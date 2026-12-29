@@ -1,36 +1,31 @@
 # The Long Drive in Rust
 
-This Windows port runs on a custom Rust engine built for high frame rates. `TheLongDriveRust.exe` runs the game and reads the original scenes, models, textures and sounds from `Data/`. You can play without installing Godot or Rust.
+A high-performance Windows port of *The Long Drive* running on a custom Rust engine. The engine handles rendering, physics, audio and multiplayer. It loads the original game's assets directly from `Data/` and runs without Godot.
 
-**To play**, extract the Windows ZIP from Releases and open `TheLongDriveRust.exe`. Keep the entire `Data/` folder beside it, including `.godot/`. Press **Shift + P** in game to toggle the performance monitor.
+## Play on Windows
 
-## What happens when you drop an oil can?
+Extract `TheLongDriveRust-Windows.zip` from **Releases** and run `TheLongDriveRust.exe`. Keep the complete `Data/` folder beside the EXE.
 
-1. **Load the can.** The engine reads `oil_can.tscn`, a scene file that describes the can, its cap and its materials. Paths starting with `res://` point to files inside `Data/`.
-2. **Simulate the fall.** The scene also defines a simple box for collisions. Rapier, the physics library built into the game, uses that box to work out how the can hits the floor. Testing one box takes less work than checking every triangle in the visible model.
-3. **Draw the motion.** The renderer blends the last two simulated positions and rotations to draw the can between physics updates. It uses the same technique for the camera and car.
+Press **F1** for controls or **Shift + P** for the performance monitor. Saves and settings live in `saves/rust/`.
 
-## Why 120 Hz physics doesn't cap your FPS
+## Inside the engine
 
-By default, the engine runs 120 physics steps per second, about one every 8.3 milliseconds. The number of frames the GPU draws in that time can vary.
-
-| Steady frame rate | What happens on average |
+| System | How it works |
 | --- | --- |
-| 60 FPS | Two physics steps per frame |
-| 120 FPS | One physics step per frame |
-| 240 FPS | Two frames per physics step |
+| Rendering | The engine uses wgpu with DirectX 12 or Vulkan. It skips objects outside the camera view and draws repeated models in batches. |
+| Simulation | Physics runs at 120 Hz by default. Rendering runs independently and smooths camera and vehicle motion between physics updates. |
+| Vehicles | The vehicle model simulates engine torque, gear changes, suspension travel and tyre grip. Rapier handles loose items and detached parts. |
+| World streaming | Background workers build terrain in 256-metre tiles. The engine adds detail as you approach and releases distant tiles as you drive away. |
+| Interface | The engine draws menus and the HUD from the original layouts, theme and artwork at the display's resolution. |
 
-At 240 FPS you see more intermediate positions than at 60 FPS. The can still takes the same amount of game time to hit the floor.
+## Tuning performance
 
-## How the engine handles a long drive
+- **In the cockpit**, enable **One mirror per frame** so the engine takes turns updating each mirror.
+- **In busy areas**, lower **Shadow distance** to limit shadows to nearby scenery.
+- **At high resolutions**, lower **Resolution Scale** to reduce GPU work while keeping menus and text sharp.
 
-- **Cars.** The vehicle simulation tracks engine torque, gear selection, suspension travel and tyre grip. When a wheel comes off, Rapier handles it as a loose object.
-- **Terrain.** Background workers build 256-metre tiles with more detail near the camera. Each tile stays visible until its replacement is ready.
-- **Graphics.** The engine uses wgpu with DirectX 12 or Vulkan. It skips objects outside the camera's view and groups copies of the same model so the GPU can draw them together.
-- **Menus and HUD.** Rust draws the interface using the original layouts, theme and artwork. You can lower the 3D render scale while keeping text and icons at screen resolution.
+## Private co-op
 
-## How co-op works
+Use the same build on both PCs. Choose **Multiplayer → Host → Host friends** and send the invite privately. Your friend selects **Join → Paste invite → Join**. Compare the six digits before accepting.
 
-The host runs the world and owns the save. Each PC draws its own view from local game files. Players exchange updates about movement, vehicles and items.
-
-**Host friends** creates an unlisted session. Guests need an invite code and the host's approval. By default, an iroh relay forwards the game traffic. The session ends when the host leaves.
+The host runs the world and keeps the save. Sessions are unlisted and use an iroh relay by default. When the host exits, the session ends.
