@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://0tbel2cmti02"]
+
+[ext_resource type="ArrayMesh" uid="uid://b2i6oh5junp88" path="res://assets/items/pickupable/parts/car04/_shared/car04kmh_meshes/balkijelzo.res" id="1"]
+[ext_resource type="Material" uid="uid://hbtycw4nt8cf" path="res://assets/items/pickupable/parts/car04/car04_bal/car04bal.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://i77v2ov1u3ua" path="res://assets/items/pickupable/parts/car04/_shared/car04kmh_meshes/balplexi.res" id="3"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://do7308u5v335t" path="res://assets/items/pickupable/parts/car04/_shared/car04kmh_meshes/baltok.res" id="5"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://didqxjsl1a6ii" path="res://assets/items/pickupable/parts/car04/_shared/car04kmh_meshes/fuelmutato.res" id="7"]
+[ext_resource type="Material" uid="uid://bt0hi5mibeep3" path="res://assets/shared/materials/mutato_white.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://gvxyprp4mxon" path="res://assets/items/pickupable/parts/car04/_shared/car04kmh_meshes/ledenginehot.res" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://cufkov1n155l4" path="res://assets/items/pickupable/parts/car04/_shared/car04kmh_meshes/ledfuel.res" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://dxlwkkafxlshq" path="res://assets/items/pickupable/parts/car04/_shared/car04kmh_meshes/ledindex.res" id="11"]
+[ext_resource type="Material" uid="uid://dle14yfs3et6k" path="res://assets/shared/materials/light_small_green_off.tres" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://c7iyxb2o32ys6" path="res://assets/items/pickupable/parts/car04/_shared/car04kmh_meshes/ledoil.res" id="13"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jpn5a"]
+size = Vector3(0.087547936, 0.08754981, 0.055111513)
+
+[node name="Car04Bal" type="Node3D" unique_id=1962330412]
+metadata/unity_name = "Car04Bal"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car04/Car04Bal.prefab"
+
+[node name="BalKijelzo" type="MeshInstance3D" parent="." unique_id=276718009]
+transform = Transform3D(-100, 3.9e-05, 0, 0, 6e-06, 100, 3.9e-05, 100, -1e-05, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "BalKijelzo"
+metadata/lit_mat = "res://assets/shared/materials/lit/car04kmhbalon__car04bal.tres"
+
+[node name="BalPlexi" type="MeshInstance3D" parent="." unique_id=13121537]
+transform = Transform3D(-100, 3.9e-05, 0, 0, 6e-06, 100, 3.9e-05, 100, -1e-05, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "BalPlexi"
+
+[node name="BalTok" type="MeshInstance3D" parent="." unique_id=645495902]
+transform = Transform3D(-100, 3.9e-05, 0, 0, 6e-06, 100, 3.9e-05, 100, -1e-05, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "BalTok"
+
+[node name="FuelMutato" type="Node3D" parent="." unique_id=500785682]
+transform = Transform3D(-1, 0, 0, 0, -0.180633, -0.983551, 0, -0.983551, 0.180633, 0.001014, 0.001929, 0.010379)
+metadata/unity_name = "FuelMutato"
+
+[node name="fuelMutato" type="MeshInstance3D" parent="FuelMutato" unique_id=1944617935]
+transform = Transform3D(-100, 0, 0, 0, 100.00001, -2e-06, 0, -2e-06, -100.00001, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "fuelMutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="LedEngineHot" type="MeshInstance3D" parent="." unique_id=1210722499]
+transform = Transform3D(81.91519, 0, 57.357643, -56.41534, -18.051922, 80.56946, 10.354154, -98.357155, -14.787274, -0.020576, -0.020776, 0.014892)
+mesh = ExtResource("9")
+metadata/unity_name = "LedEngineHot"
+
+[node name="LedFuel" type="MeshInstance3D" parent="." unique_id=1374141533]
+transform = Transform3D(98.3832, 6.174127, -16.811466, 17.632895, -16.96328, 96.96047, 3.134688, -98.357155, -17.777699, 0.00687, -0.028149, 0.01621)
+mesh = ExtResource("10")
+metadata/unity_name = "LedFuel"
+
+[node name="LedIndex" type="MeshInstance3D" parent="." unique_id=478462632]
+transform = Transform3D(82.93223, 6e-06, -55.87708, 54.959103, -18.051933, 81.56976, -10.086888, -98.35715, -14.970874, 0.021018, -0.020776, 0.014892)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "LedIndex"
+
+[node name="LedOil" type="MeshInstance3D" parent="." unique_id=1435642877]
+transform = Transform3D(96.27031, 6.174121, 26.34219, -24.99644, -16.96328, 95.32799, 10.354163, -98.35715, -14.787278, -0.006668, -0.028149, 0.01621)
+mesh = ExtResource("13")
+metadata/unity_name = "LedOil"
+
+[node name="Collider" type="Node3D" parent="." unique_id=615707198]
+transform = Transform3D(-1, 0, 0, 0, 0.983571, -0.180519, 0, -0.180519, -0.983571, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1718604216]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1199924122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.012437)
+shape = SubResource("BoxShape3D_jpn5a")
+
+[node name="LedScript" type="Node3D" parent="." unique_id=511493228]
+metadata/unity_name = "LedScript"

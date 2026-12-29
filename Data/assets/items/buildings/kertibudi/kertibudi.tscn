@@ -1,0 +1,267 @@
+[gd_scene format=3 uid="uid://ghkojw64n55h"]
+
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://tnxqmvljdbsm" path="res://assets/items/reflection_probe/reflection_probe.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bx0kughml28ub" path="res://assets/items/seat/seat.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://c0l1fbqtep66i" path="res://assets/items/buildings/kertibudi/kertibudi_opt_assign.glb" id="4"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="5"]
+[ext_resource type="Material" uid="uid://cpo3c7ix67i23" path="res://assets/shared/materials/fa2.tres" id="6"]
+[ext_resource type="Shape3D" uid="uid://c1ddoy4je3nwm" path="res://assets/items/buildings/kertibudi/kertibudi_opt_assign_meshes/collision/kertibudi_concave.res" id="7"]
+[ext_resource type="PackedScene" uid="uid://ctt8fqca86qcn" path="res://assets/items/cob_web/cob_web.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://bp46b6t6ebgia" path="res://assets/items/buildings/buildings_road_desert/1_underground/1_underground.tscn" id="9"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tqi4b"]
+size = Vector3(1.436972, 0.47689414, 2.2875051)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5fdvc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bb887"]
+size = Vector3(1.0383861, 0.12282729, 0.68523306)
+
+[node name="KERTIBUDI" type="Node3D" unique_id=898287645]
+metadata/unity_name = "KERTIBUDI"
+metadata/unity_source = "Assets/prefabs/buildings/KERTIBUDI.prefab"
+
+[node name="Spawn" type="Node3D" parent="." unique_id=2117464322]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.296519, 0.97595, 0.688712)
+metadata/unity_name = "Spawn"
+
+[node name="TurdSpawn" type="Node3D" parent="Spawn" unique_id=120193200]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -1.23518, 0.005037, 0.735794)
+metadata/unity_name = "TurdSpawn"
+
+[node name="TurdSpawn (1)" type="Node3D" parent="Spawn" unique_id=1292304705]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -1.282078, 0.005037, 0.259109)
+metadata/unity_name = "TurdSpawn (1)"
+
+[node name="TurdSpawn (2)" type="Node3D" parent="Spawn" unique_id=1992672704]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.873078, 0.005037, 0.005109)
+metadata/unity_name = "TurdSpawn (2)"
+
+[node name="TurdSpawn (3)" type="Node3D" parent="Spawn" unique_id=565632652]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.108078, 0.005037, 0.098109)
+metadata/unity_name = "TurdSpawn (3)"
+
+[node name="TurdSpawn (4)" type="Node3D" parent="Spawn" unique_id=963752043]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.229921, 0.005037, 0.379109)
+metadata/unity_name = "TurdSpawn (4)"
+
+[node name="TurdSpawn (5)" type="Node3D" parent="Spawn" unique_id=33616560]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.004078, 0.005037, 0.796109)
+metadata/unity_name = "TurdSpawn (5)"
+
+[node name="TurdSpawn (6)" type="Node3D" parent="Spawn" unique_id=1754664433]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -1.178078, -0.269963, 0.494109)
+metadata/unity_name = "TurdSpawn (6)"
+
+[node name="TurdSpawn (7)" type="Node3D" parent="Spawn" unique_id=1555930932]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.799078, -0.269963, 0.248109)
+metadata/unity_name = "TurdSpawn (7)"
+
+[node name="TurdSpawn (8)" type="Node3D" parent="Spawn" unique_id=1848484783]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.54308, -0.269963, 0.528109)
+metadata/unity_name = "TurdSpawn (8)"
+
+[node name="TurdSpawn (9)" type="Node3D" parent="Spawn" unique_id=498259114]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.189078, -0.269963, 0.680109)
+metadata/unity_name = "TurdSpawn (9)"
+
+[node name="TurdSpawn (10)" type="Node3D" parent="Spawn" unique_id=1333343430]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.147923, -0.269963, 0.283109)
+metadata/unity_name = "TurdSpawn (10)"
+
+[node name="TurdSpawn (11)" type="Node3D" parent="Spawn" unique_id=687085031]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -1.070078, 1.876038, 1.61711)
+metadata/unity_name = "TurdSpawn (11)"
+
+[node name="TurdSpawn (12)" type="Node3D" parent="Spawn" unique_id=1105970978]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.518078, 1.876038, 1.83811)
+metadata/unity_name = "TurdSpawn (12)"
+
+[node name="TurdSpawn (13)" type="Node3D" parent="Spawn" unique_id=1103521746]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.035921, 1.876038, 1.98111)
+metadata/unity_name = "TurdSpawn (13)"
+
+[node name="TurdSpawn (14)" type="Node3D" parent="Spawn" unique_id=446373799]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.135078, 3.031037, 0.909109)
+metadata/unity_name = "TurdSpawn (14)"
+
+[node name="TurdSpawn (15)" type="Node3D" parent="Spawn" unique_id=902004077]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.796078, 3.031037, 0.666109)
+metadata/unity_name = "TurdSpawn (15)"
+
+[node name="TurdSpawn (16)" type="Node3D" parent="Spawn" unique_id=625379471]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.771078, 3.031037, -0.011891)
+metadata/unity_name = "TurdSpawn (16)"
+
+[node name="TurdSpawn (17)" type="Node3D" parent="Spawn" unique_id=1376155617]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.249079, 3.031037, 0.059109)
+metadata/unity_name = "TurdSpawn (17)"
+
+[node name="TurdSpawn (18)" type="Node3D" parent="Spawn" unique_id=665978853]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.521078, 3.558037, 0.397109)
+metadata/unity_name = "TurdSpawn (18)"
+
+[node name="WifeSpawn" type="Node3D" parent="Spawn" unique_id=144729631]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.521078, 3.558037, 0.397109)
+metadata/unity_name = "WifeSpawn"
+
+[node name="RubberWoman" type="Node3D" parent="Spawn/WifeSpawn" unique_id=1046572435]
+transform = Transform3D(-0.998513, 0, -0.054522, 0, 1, 0, 0.054522, 0, -0.998513, -0.0085, -1.57, -0.316)
+metadata/unity_name = "RubberWoman"
+
+[node name="RubberWoman (1)" type="Node3D" parent="Spawn/WifeSpawn" unique_id=1490405850]
+transform = Transform3D(-0.998513, 0, -0.054522, 0, 1, 0, 0.054522, 0, -0.998513, 0.0475, -1.57, 0.0705)
+metadata/unity_name = "RubberWoman (1)"
+
+[node name="RubberWoman (2)" type="Node3D" parent="Spawn/WifeSpawn" unique_id=633239955]
+transform = Transform3D(-0.998513, 0, -0.054522, 0, 1, 0, 0.054522, 0, -0.998513, -0.3455, -1.4575, -0.099)
+metadata/unity_name = "RubberWoman (2)"
+
+[node name="RubberWoman (3)" type="Node3D" parent="Spawn/WifeSpawn" unique_id=441566610]
+transform = Transform3D(-0.998513, 0, -0.054522, 0, 1, 0, 0.054522, 0, -0.998513, 0.1975, -1.4575, -0.041)
+metadata/unity_name = "RubberWoman (3)"
+
+[node name="RubberWoman (4)" type="Node3D" parent="Spawn/WifeSpawn" unique_id=732770869]
+transform = Transform3D(0.100775, 0.961933, 0.254025, 0.052794, 0.249795, -0.966858, -0.993508, 0.110846, -0.025611, 0.0285, -2.066, 0.028)
+metadata/unity_name = "RubberWoman (4)"
+
+[node name="GoldSpawn" type="Node3D" parent="Spawn" unique_id=1613938075]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.552225, -0.537387, 0.259915)
+metadata/unity_name = "GoldSpawn"
+
+[node name="gold" type="Node3D" parent="Spawn/GoldSpawn" unique_id=308631063]
+transform = Transform3D(1, 0, 0, 0, 0.114063, -0.993473, 0, 0.993473, 0.114063, -0.333426, 0.282212, 0.029597)
+metadata/unity_name = "gold"
+
+[node name="gold (1)" type="Node3D" parent="Spawn/GoldSpawn" unique_id=271663780]
+transform = Transform3D(1, 0, 0, 0, 0.114063, -0.993473, 0, 0.993473, 0.114063, 0.388574, 0.282212, -0.012903)
+metadata/unity_name = "gold (1)"
+
+[node name="gold (2)" type="Node3D" parent="Spawn/GoldSpawn" unique_id=880973574]
+transform = Transform3D(1, 0, 0, 0, 0.114063, -0.993473, 0, 0.993473, 0.114063, 0.323073, 0.067212, -0.012903)
+metadata/unity_name = "gold (2)"
+
+[node name="gold (3)" type="Node3D" parent="Spawn/GoldSpawn" unique_id=2100428623]
+transform = Transform3D(1, 0, 0, 0, 0.114063, -0.993473, 0, 0.993473, 0.114063, -0.418427, 0.067212, -0.012903)
+metadata/unity_name = "gold (3)"
+
+[node name="gold (4)" type="Node3D" parent="Spawn/GoldSpawn" unique_id=406325869]
+transform = Transform3D(1, 0, 0, 0, 0.114063, -0.993473, 0, 0.993473, 0.114063, 0.002573, -0.208788, -0.021403)
+metadata/unity_name = "gold (4)"
+
+[node name="StuffSpawn" type="Node3D" parent="Spawn" unique_id=1748282668]
+transform = Transform3D(0.096543, 0, 1.997669, -1.628696, 1.158082, 0.078712, -1.156732, -1.630597, 0.055902, -0.607309, -0.448963, 0.305165)
+metadata/unity_name = "StuffSpawn"
+
+[node name="PumpkinSpawn" type="Node3D" parent="Spawn" unique_id=1762424377]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+metadata/unity_name = "PumpkinSpawn"
+
+[node name="PumpKinSpawn (1)" type="Node3D" parent="Spawn/PumpkinSpawn" unique_id=775511463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.327039, 0.628519, 0.169055)
+metadata/unity_name = "PumpKinSpawn (1)"
+
+[node name="PumpKinSpawn (2)" type="Node3D" parent="Spawn/PumpkinSpawn" unique_id=183388184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.327039, 1.322519, 0.169055)
+metadata/unity_name = "PumpKinSpawn (2)"
+
+[node name="collider" type="Node3D" parent="." unique_id=1656135418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00259, 0.117688, 0.206634)
+metadata/unity_name = "collider"
+
+[node name="Collider" type="StaticBody3D" parent="collider" unique_id=949077198]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="collider/Collider" unique_id=2128125569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.078027, -0.565182, -0.027308)
+shape = SubResource("BoxShape3D_tqi4b")
+
+[node name="grassdisplacement" type="MeshInstance3D" parent="." unique_id=1889719572]
+transform = Transform3D(1.923036, 0, 0, 0, 1, 0, 0, 0, 2.440985, 0.02571, -0.870012, 0.100234)
+layers = 128
+cast_shadow = 0
+mesh = SubResource("BoxMesh_5fdvc")
+surface_material_override/0 = ExtResource("1")
+metadata/unity_name = "grassdisplacement"
+metadata/unity_layer = "displacement"
+
+[node name="ReflectionProbe" parent="." unique_id=675066811 instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00259, 1.651988, 0.191634)
+
+[node name="Seat" parent="." unique_id=342055690 instance=ExtResource("3")]
+transform = Transform3D(0, 0, 2, 0, 2, 0, -2, 0, 0, -0.12559, 0.646988, 0.194634)
+
+[node name="GameObject" type="Node3D" parent="Seat" unique_id=506643457]
+metadata/unity_name = "GameObject"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Seat/GameObject" unique_id=2090176740]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Seat/GameObject/Collider" unique_id=1349932271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019193, 0.062994, 0.072934)
+shape = SubResource("BoxShape3D_bb887")
+
+[node name="KERTIBUDI opt assign" parent="." unique_id=1006608700 groups=["Metal"] instance=ExtResource("4")]
+transform = Transform3D(-1.000002, 0, 0, 0, 1, 0, 0, 0, -1.000002, -0.002592, 1.651988, 1.018635)
+metadata/unity_name = "KERTIBUDI opt assign"
+
+[node name="kertibudi" parent="KERTIBUDI opt assign" index="0" unique_id=204235284]
+surface_material_override/0 = ExtResource("5")
+surface_material_override/1 = ExtResource("6")
+
+[node name="Collider" type="StaticBody3D" parent="KERTIBUDI opt assign" unique_id=47546519]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="KERTIBUDI opt assign/Collider" unique_id=1650446126]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("7")
+
+[node name="CobWeb" parent="." unique_id=2067318697 instance=ExtResource("8")]
+transform = Transform3D(-2, 0, 0, 0, 2, 0, 0, 0, -2, -0.48, 3.163, -0.7131)
+
+[node name="CobWeb (1)" parent="." unique_id=1910228346 instance=ExtResource("8")]
+transform = Transform3D(-6e-06, 0, -2, 0, 2, 0, 2, 0, -6e-06, -0.48, 3.28, 0.796)
+metadata/unity_name = "CobWeb (1)"
+
+[node name="CobWeb (2)" parent="." unique_id=1594760497 instance=ExtResource("8")]
+transform = Transform3D(2, 0, -0.000328, 0, 2, 0, 0.000328, 0, 2, 0.626, 2.773, 0.84)
+metadata/unity_name = "CobWeb (2)"
+
+[node name="CobWeb (3)" parent="." unique_id=517483347 instance=ExtResource("8")]
+transform = Transform3D(-0.001003, 0, 2, 0, 2, 0, -2, 0, -0.001003, 0.645, 2.762, -0.757)
+metadata/unity_name = "CobWeb (3)"
+
+[node name="CobWeb (4)" parent="." unique_id=456521112 instance=ExtResource("8")]
+transform = Transform3D(8.1e-05, 2, 0, -2, 8.1e-05, 0.000328, 0.000328, 0, 2, 0.518, 1.078, 0.916)
+metadata/unity_name = "CobWeb (4)"
+
+[node name="CobWeb (5)" parent="." unique_id=160801568 instance=ExtResource("8")]
+transform = Transform3D(0, 2, 8.2e-05, 0.001003, 8.2e-05, -2, -2, 0, -0.001003, 0.537, 1.067, -0.666)
+metadata/unity_name = "CobWeb (5)"
+
+[node name="CobWeb (6)" parent="." unique_id=1281762175 instance=ExtResource("8")]
+transform = Transform3D(8.1e-05, 2, 0, -2, 8.1e-05, 0.000328, 0.000328, 0, 2, -0.882, 0.168, 0.916)
+metadata/unity_name = "CobWeb (6)"
+
+[node name="CobWeb (7)" parent="." unique_id=833820359 instance=ExtResource("8")]
+transform = Transform3D(0, 2, 8.2e-05, 0.001003, 8.2e-05, -2, -2, 0, -0.001003, -0.863, 0.157, -0.666)
+metadata/unity_name = "CobWeb (7)"
+
+[node name="CobWeb (8)" parent="." unique_id=321230847 instance=ExtResource("8")]
+transform = Transform3D(8.1e-05, 2, 0, -2, 8.1e-05, 0.000328, 0.000328, 0, 2, 0.209, 0.216, 0.916)
+metadata/unity_name = "CobWeb (8)"
+
+[node name="CobWeb (9)" parent="." unique_id=1526137201 instance=ExtResource("8")]
+transform = Transform3D(0, 2, 8.2e-05, 0.001003, 8.2e-05, -2, -2, 0, -0.001003, 0.228, 0.205, -0.666)
+metadata/unity_name = "CobWeb (9)"
+
+[node name="Impostor" type="Node3D" parent="." unique_id=1779303657]
+metadata/unity_name = "Impostor"
+
+[node name="1Underground" parent="." unique_id=1631008291 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+
+[editable path="KERTIBUDI opt assign"]

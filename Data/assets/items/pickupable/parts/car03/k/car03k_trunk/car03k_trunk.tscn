@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://bvhsy2aq6stpm"]
+
+[ext_resource type="ArrayMesh" uid="uid://qdfos70or8n3" path="res://assets/shared/meshes/car03k_meshes/rear_gumi.res" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://iyr6pwu4x0kf" path="res://assets/shared/meshes/car03k_meshes/trunklock.res" id="2"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://difqjgae5pv6d" path="res://assets/shared/meshes/car03k_meshes/trunk.res" id="4"]
+[ext_resource type="Material" uid="uid://cpcthys4rjjic" path="res://assets/shared/materials/def_tarbanc.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://c0c4ax3wd5bjq" path="res://assets/shared/meshes/car03k_meshes/rear_window_trunk_2.res" id="6"]
+[ext_resource type="Material" uid="uid://84ydts07eflq" path="res://assets/shared/materials/glass_no_reflection.tres" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://dyilqfk3y4mny" path="res://assets/shared/meshes/car03k_meshes/rear_window_trunk.res" id="8"]
+[ext_resource type="Material" uid="uid://drisgk2dn8pos" path="res://assets/shared/materials/glass.tres" id="9"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_51ttl"]
+size = Vector3(1.1398003, 0.05, 0.42728487)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hvpg2"]
+size = Vector3(1.1398003, 0.05, 0.42728487)
+
+[node name="Car03kTrunk" type="Node3D" unique_id=1106185605]
+metadata/unity_name = "Car03kTrunk"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car03/k/Car03kTrunk.prefab"
+
+[node name="TrunkRot" type="Node3D" parent="." unique_id=2112896275]
+metadata/unity_name = "TrunkRot"
+
+[node name="rear gumi" type="MeshInstance3D" parent="TrunkRot" unique_id=113860891]
+transform = Transform3D(-49.98284, -86.60262, -1.308839, -2.61769, 1.4e-05, 99.96577, -86.57286, 50.000023, -2.266999, 0, 0, 0)
+mesh = ExtResource("1")
+metadata/unity_name = "rear gumi"
+
+[node name="Collider" type="Node3D" parent="TrunkRot" unique_id=1801971323]
+transform = Transform3D(0, 0.964446, 0.264279, -1, 0, 0, 0, -0.264279, 0.964446, -0.057, 0, -0.6)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider" unique_id=68650332]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/Collider" unique_id=787613005]
+shape = SubResource("BoxShape3D_51ttl")
+
+[node name="Collider (1)" type="Node3D" parent="TrunkRot/Collider" unique_id=1984939213]
+transform = Transform3D(1, 0, 0, 0, 0.972341, -0.233564, 0, 0.233564, 0.972341, 0, -0.067528, 0.359951)
+metadata/unity_name = "Collider (1)"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/Collider (1)" unique_id=592978031]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/Collider (1)/Collider" unique_id=53374223]
+shape = SubResource("BoxShape3D_hvpg2")
+
+[node name="trunklock" type="MeshInstance3D" parent="TrunkRot" unique_id=1184817293]
+transform = Transform3D(-0.02077, 17.364801, 98.48082, 100.00001, 0.039057, 0.014202, -0.035995, 98.48078, -17.364817, 0, 0, 0)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "trunklock"
+
+[node name="trunk" type="MeshInstance3D" parent="TrunkRot" unique_id=1362287559]
+transform = Transform3D(-49.999954, -86.60261, 4e-06, 5e-06, -5e-06, 100.00001, -86.60253, 50.00001, 4e-06, 0, 0, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "trunk"
+
+[node name="rear window trunk 2" type="MeshInstance3D" parent="TrunkRot" unique_id=928561019]
+transform = Transform3D(-49.999954, -86.60261, 4e-06, 5e-06, -5e-06, 100.00001, -86.60253, 50.00001, 4e-06, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "rear window trunk 2"
+metadata/unity_layer = "Glass"
+
+[node name="rear window trunk" type="MeshInstance3D" parent="TrunkRot" unique_id=1250248143]
+transform = Transform3D(-49.999954, -86.60261, 4e-06, 5e-06, -5e-06, 100.00001, -86.60253, 50.00001, 4e-06, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "rear window trunk"
+metadata/unity_layer = "Glass"
+
+[node name="ChildMetalCondition" type="Node3D" parent="TrunkRot" unique_id=848676807]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+metadata/unity_name = "ChildMetalCondition"
+
+[node name="ChildLeatherCondition" type="Node3D" parent="TrunkRot" unique_id=578345040]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+metadata/unity_name = "ChildLeatherCondition"

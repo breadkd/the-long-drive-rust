@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://dckn4ca6a63og"]
+
+[ext_resource type="ArrayMesh" uid="uid://upifxcvrvxmg" path="res://assets/shared/meshes/car06_meshes/trunk.res" id="1"]
+[ext_resource type="Material" uid="uid://dmxclyv0lqhn4" path="res://assets/shared/materials/lada1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://boelctsnym8eg" path="res://assets/shared/meshes/car06_meshes/trunk_glass_inner.res" id="3"]
+[ext_resource type="Material" uid="uid://84ydts07eflq" path="res://assets/shared/materials/glass_no_reflection.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://xoaeani2uxkq" path="res://assets/shared/meshes/car06_meshes/trunk_glass_outer.res" id="5"]
+[ext_resource type="Material" uid="uid://drisgk2dn8pos" path="res://assets/shared/materials/glass.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://ukiyxclgnbou" path="res://assets/shared/meshes/car06_meshes/trunk_rubber.res" id="7"]
+[ext_resource type="Material" uid="uid://difnx8ht8uu1r" path="res://assets/shared/materials/leather0_new_3.tres" id="8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yywnt"]
+size = Vector3(0.06439578, 1.3344072, 0.14129695)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7f6fm"]
+size = Vector3(0.05553697, 1.3838596, 0.118086584)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qoj16"]
+size = Vector3(0.05553697, 1.023298, 0.07307294)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5r1do"]
+size = Vector3(0.05553697, 0.1486947, 0.52743566)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_onpx0"]
+size = Vector3(0.05553697, 0.12392865, 0.52743566)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1ab13"]
+size = Vector3(0.03581821, 0.9913226, 0.52743566)
+
+[node name="Car06Trunk" type="Node3D" unique_id=1040386881]
+metadata/unity_name = "Car06Trunk"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car06/Car06Trunk.prefab"
+
+[node name="PartConLeather" type="Node3D" parent="." unique_id=844325421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.831818, 0.420182, -1.78894)
+metadata/unity_name = "PartConLeather"
+
+[node name="TrunkRot" type="Node3D" parent="." unique_id=971491832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006444, -0.009, 0.071384)
+metadata/unity_name = "TrunkRot"
+
+[node name="trunk" type="MeshInstance3D" parent="TrunkRot" unique_id=434060117]
+transform = Transform3D(0, 0.803279, -0.595602, -1, 0, 0, 0, 0.595602, 0.80328, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "trunk"
+
+[node name="trunk glass inner" type="MeshInstance3D" parent="TrunkRot" unique_id=1897217060]
+transform = Transform3D(0, 0.803279, -0.595602, -1, 0, 0, 0, 0.595602, 0.80328, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "trunk glass inner"
+metadata/unity_layer = "Glass"
+
+[node name="trunk glass outer" type="MeshInstance3D" parent="TrunkRot" unique_id=1866193949]
+transform = Transform3D(0, 0.803279, -0.595602, -1, 0, 0, 0, 0.595602, 0.80328, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "trunk glass outer"
+metadata/unity_layer = "Glass"
+
+[node name="trunk rubber" type="MeshInstance3D" parent="TrunkRot" unique_id=435136563]
+transform = Transform3D(0, 0.803279, -0.595602, -1, 0, 0, 0, 0.595602, 0.80328, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "trunk rubber"
+
+[node name="Collider" type="Node3D" parent="TrunkRot" unique_id=1087509607 groups=["Metal"]]
+transform = Transform3D(0.994242, 0, 0.107156, 0, 1, 0, -0.107156, 0, 0.994242, -0.045444, -0.025, -0.418384)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider" unique_id=486301552]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/Collider" unique_id=1479984012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001928, 0.031783, -0.242228)
+shape = SubResource("BoxShape3D_yywnt")
+
+[node name="GameObject" type="Node3D" parent="TrunkRot/Collider" unique_id=1982471267]
+transform = Transform3D(0.687658, 0, 0.726035, 0, 1, 0, -0.726035, 0, 0.687658, -0.016, 0, -0.321)
+metadata/unity_name = "GameObject"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/GameObject" unique_id=1875313966]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/GameObject/Collider" unique_id=1922524028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002955, 0.02521, -0.01352)
+shape = SubResource("BoxShape3D_7f6fm")
+
+[node name="GameObject (1)" type="Node3D" parent="TrunkRot/Collider" unique_id=1652410314]
+transform = Transform3D(0.999425, 0, 0.033906, 0, 1, 0, -0.033906, 0, 0.999425, -0.0106, 0, 0.3488)
+metadata/unity_name = "GameObject (1)"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/GameObject (1)" unique_id=89365186]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/GameObject (1)/Collider" unique_id=1895455288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002955, 0.02521, 0.008986)
+shape = SubResource("BoxShape3D_qoj16")
+
+[node name="GameObject (2)" type="Node3D" parent="TrunkRot/Collider" unique_id=1133758949]
+transform = Transform3D(0.999642, 0.021652, -0.015713, -0.018049, 0.979373, 0.201251, 0.019746, -0.200895, 0.979414, -0.009, -0.019, 0.235)
+metadata/unity_name = "GameObject (2)"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/GameObject (2)" unique_id=1959642304]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/GameObject (2)/Collider" unique_id=1716872564]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002955, -0.412092, -0.256891)
+shape = SubResource("BoxShape3D_5r1do")
+
+[node name="GameObject (3)" type="Node3D" parent="TrunkRot/Collider" unique_id=267168834]
+transform = Transform3D(0.999761, 0.0152, -0.015711, -0.018053, 0.979374, -0.201249, 0.012328, 0.201484, 0.979414, 0.013, 0.173, -0.266)
+metadata/unity_name = "GameObject (3)"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/GameObject (3)" unique_id=1787359452]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/GameObject (3)/Collider" unique_id=1454030321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002955, 0.424475, 0.256891)
+shape = SubResource("BoxShape3D_onpx0")
+
+[node name="GameObject (4)" type="Node3D" parent="TrunkRot/Collider" unique_id=67292835]
+transform = Transform3D(0.999871, 0, -0.016039, 0, 1, 0, 0.016039, 0, 0.999871, 0.005, 0.031, 0.093)
+metadata/unity_name = "GameObject (4)"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/GameObject (4)" unique_id=663256130]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/GameObject (4)/Collider" unique_id=450518038]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009859, 0, 0)
+shape = SubResource("BoxShape3D_1ab13")

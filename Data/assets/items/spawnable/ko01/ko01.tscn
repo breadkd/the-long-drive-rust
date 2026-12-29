@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://7ntr6dl4man2"]
+
+[ext_resource type="Shape3D" uid="uid://cyypkyrk20eh" path="res://assets/items/spawnable/ko01/ko01_meshes/collision/sphere_convex.res" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://dci46t5ruxtcy" path="res://assets/items/spawnable/ko01/ko01_meshes/sphere.res" id="2"]
+[ext_resource type="Material" uid="uid://cu1prsw0u0ljs" path="res://assets/shared/materials/rock_cliff_granite4_1k_albedo.tres" id="3"]
+
+[node name="KO01" type="Node3D" unique_id=1454097858]
+metadata/unity_name = "KO01"
+metadata/unity_source = "Assets/prefabs/spawnable/KO01.prefab"
+
+[node name="ko01" type="Node3D" parent="." unique_id=1915606295]
+transform = Transform3D(44.966, 0, 0, 0, -1e-06, -19.752584, 0, 26.435383, -1e-06, 0, 0.138, 0)
+metadata/unity_name = "ko01"
+
+[node name="Collider" type="StaticBody3D" parent="ko01" unique_id=179289313]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="ko01/Collider" unique_id=1943040226]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("1")
+
+[node name="mesh" type="MeshInstance3D" parent="ko01" unique_id=952484771]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/mesh_part = true
+
+[node name="Impostor" type="Node3D" parent="." unique_id=40773146]
+metadata/unity_name = "Impostor"

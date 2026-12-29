@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://dh7fopf8e4dos"]
+
+[ext_resource type="PackedScene" uid="uid://bigwj8a7ijh11" path="res://assets/items/pickupable/waterlevel_vizmertek/waterlevel.glb" id="1"]
+[ext_resource type="Material" uid="uid://cuj3nnfqg8cjw" path="res://assets/shared/materials/firearmwood3worn.tres" id="2"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="3"]
+[ext_resource type="Material" uid="uid://xy3ulnpjo0xm" path="res://assets/items/pickupable/waterlevel_vizmertek/waterleveltube.tres" id="4"]
+[ext_resource type="Material" uid="uid://dmj23rqdvdtvl" path="res://assets/items/pickupable/waterlevel_vizmertek/koszospleximaterial.tres" id="5"]
+[ext_resource type="Material" uid="uid://bblviwro5s8aq" path="res://assets/items/pickupable/waterlevel_vizmertek/waterlevelbubble.tres" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fh6fv"]
+size = Vector3(0.031891808, 0.091740035, 0.59866303)
+
+[node name="waterlevel_vizmertek" type="Node3D" unique_id=1662364766]
+metadata/unity_name = "waterlevel_vizmertek"
+metadata/unity_source = "Assets/prefabs/pickupable/waterlevel_vizmertek.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=27698772 groups=["Wood"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=452710095]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1846225524]
+shape = SubResource("BoxShape3D_fh6fv")
+
+[node name="t1" type="Node3D" parent="." unique_id=1036668056]
+transform = Transform3D(-100.000015, 8.3e-05, -8e-05, 8.3e-05, 100, 7e-06, 8e-05, 7e-06, -100, 0, 0.029476, -0.048)
+metadata/unity_name = "t1"
+
+[node name="t2" type="Node3D" parent="." unique_id=365767020]
+transform = Transform3D(-6e-06, -100.00001, 1.8e-05, 0, -2.4e-05, -100.00001, 100.00002, 0, -6e-06, 0, 0.029476, 0.048)
+metadata/unity_name = "t2"
+
+[node name="waterlevel" parent="." unique_id=1984917015 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 0)
+metadata/unity_name = "waterlevel"
+
+[node name="wood" parent="waterlevel" index="0" unique_id=1849162178]
+surface_material_override/0 = ExtResource("2")
+
+[node name="black" parent="waterlevel" index="1" unique_id=84198448]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("3")
+
+[node name="zyl" parent="waterlevel" index="2" unique_id=1267115249]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("4")
+
+[node name="plexi" parent="waterlevel" index="3" unique_id=601745678]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("5")
+
+[node name="bubble" parent="waterlevel" index="4" unique_id=749699103]
+transform = Transform3D(70.71072, -1.7e-05, 70.71063, -70.71063, -1.3e-05, 70.71071, 4e-06, -99.99999, -1.8e-05, 0.239405, 0, 0)
+surface_material_override/0 = ExtResource("6")
+
+[node name="t1 (1)" type="Node3D" parent="waterlevel" unique_id=1741095826]
+transform = Transform3D(6e-05, -100.00004, -4.3e-05, 2.3e-05, -5.2e-05, 100.00001, -100.00001, -5.1e-05, 3.2e-05, -0.239405, 0.0223, 0)
+metadata/unity_name = "t1 (1)"
+
+[node name="t2 (1)" type="Node3D" parent="waterlevel" unique_id=1406684703]
+transform = Transform3D(-4e-05, 4e-06, 100.00001, -100.00001, -4.8e-05, -4.4e-05, 4.4e-05, -100.00004, 8e-06, -0.239405, -0.0223, 0)
+metadata/unity_name = "t2 (1)"
+
+[node name="t1 (1)2" type="Node3D" parent="waterlevel" unique_id=40216924]
+transform = Transform3D(1.3e-05, -70.71061, -70.71082, 5.2e-05, 70.7108, -70.71061, 100.000046, -4.1e-05, 5.1e-05, 0.223637, -0.015768, 0)
+metadata/unity_name = "t1 (1)"
+
+[node name="t2 (1)2" type="Node3D" parent="waterlevel" unique_id=791400770]
+transform = Transform3D(70.71073, 2.1e-05, -70.71064, 70.71063, 4e-06, 70.71075, 1e-05, -100.00002, -3e-05, 0.255174, 0.015769, 0)
+metadata/unity_name = "t2 (1)"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=1655823153]
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="BubbleLevel" type="Node3D" parent="." unique_id=129953762]
+metadata/unity_name = "BubbleLevel"
+
+[editable path="waterlevel"]

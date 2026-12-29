@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://bjwaig2j0gx6h"]
+
+[ext_resource type="ArrayMesh" uid="uid://dpwr1hdvyyvtr" path="res://assets/shared/meshes/car06_meshes/hatchback_body_sunroof_inner_glass.res" id="1"]
+[ext_resource type="Material" uid="uid://c6t6jpoj511ep" path="res://assets/shared/materials/sunglasses.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://3llkqqgi4421" path="res://assets/shared/meshes/car06_meshes/hatchback_sunroof_rubber.res" id="3"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://v1tldq6w2bmj" path="res://assets/shared/meshes/car06_meshes/hatchback_body_sunroof_outer_glass.res" id="5"]
+[ext_resource type="Material" uid="uid://c7bdbc6grc8r5" path="res://assets/items/pickupable/_shared/bluesunglasses.tres" id="6"]
+[ext_resource type="Material" uid="uid://bm7xaljlnngm" path="res://assets/items/pickupable/_shared/greensunglasses.tres" id="7"]
+[ext_resource type="Material" uid="uid://sto6j222kr0i" path="res://assets/items/pickupable/_shared/orangesunglasses.tres" id="8"]
+[ext_resource type="Material" uid="uid://ds18hycmvvha4" path="res://assets/items/pickupable/_shared/redsunglasses.tres" id="9"]
+[ext_resource type="Material" uid="uid://c1hssb17ffrsd" path="res://assets/items/pickupable/_shared/yellowsunglasses.tres" id="10"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tpgx0"]
+size = Vector3(0.9763802, 0.05668559, 0.5728824)
+
+[node name="Car06SunRoof" type="Node3D" unique_id=1591769289]
+metadata/unity_name = "Car06SunRoof"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car06/Car06SunRoof.prefab"
+
+[node name="SunRoof" type="Node3D" parent="." unique_id=226564342]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.015763, -0.020228, 0)
+metadata/unity_name = "SunRoof"
+metadata/unity_layer = "Glass"
+
+[node name="SunRoofCollider" type="Node3D" parent="SunRoof" unique_id=1291030317 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.999645, 0.026655, 0, -0.026655, 0.999645, 0, -0.008772, -0.059237)
+metadata/unity_name = "SunRoofCollider"
+
+[node name="Collider" type="StaticBody3D" parent="SunRoof/SunRoofCollider" unique_id=355508393]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="SunRoof/SunRoofCollider/Collider" unique_id=120916635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.073842)
+shape = SubResource("BoxShape3D_tpgx0")
+
+[node name="hatchback body sunroof inner glass" type="MeshInstance3D" parent="SunRoof" unique_id=1720355120]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "hatchback body sunroof inner glass"
+metadata/unity_layer = "Glass"
+
+[node name="hatchback sunroof rubber" type="MeshInstance3D" parent="SunRoof" unique_id=2015862725]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "hatchback sunroof rubber"
+
+[node name="hatchback body sunroof outer glass" type="MeshInstance3D" parent="SunRoof" unique_id=2145007169]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "hatchback body sunroof outer glass"
+metadata/unity_layer = "Glass"
+
+[node name="hatchback body sunroof outer glass (1)" type="MeshInstance3D" parent="SunRoof" unique_id=2099896976]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "hatchback body sunroof outer glass (1)"
+metadata/unity_layer = "Glass"
+
+[node name="hatchback body sunroof outer glass (2)" type="MeshInstance3D" parent="SunRoof" unique_id=97361709]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "hatchback body sunroof outer glass (2)"
+metadata/unity_layer = "Glass"
+
+[node name="hatchback body sunroof outer glass (3)" type="MeshInstance3D" parent="SunRoof" unique_id=1927394935]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "hatchback body sunroof outer glass (3)"
+metadata/unity_layer = "Glass"
+
+[node name="hatchback body sunroof outer glass (4)" type="MeshInstance3D" parent="SunRoof" unique_id=1283013712]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "hatchback body sunroof outer glass (4)"
+metadata/unity_layer = "Glass"
+
+[node name="hatchback body sunroof outer glass (5)" type="MeshInstance3D" parent="SunRoof" unique_id=1328139291]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "hatchback body sunroof outer glass (5)"
+metadata/unity_layer = "Glass"
+
+[node name="SunRoofClosed" type="Node3D" parent="." unique_id=1036513872]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.015763, -0.020228, 0)
+metadata/unity_name = "SunRoofClosed"
+metadata/unity_layer = "Glass"
+
+[node name="SunRoofOpen" type="Node3D" parent="." unique_id=1699114895]
+transform = Transform3D(0, -0.061037, -0.998136, 0, 0.998136, -0.061037, 1, 0, 0, -0.508, -0.025, 0)
+metadata/unity_name = "SunRoofOpen"
+metadata/unity_layer = "Glass"

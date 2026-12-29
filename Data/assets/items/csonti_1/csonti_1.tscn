@@ -1,0 +1,434 @@
+[gd_scene format=3 uid="uid://drrmscaunfrfe"]
+
+[ext_resource type="ArrayMesh" uid="uid://c2vgyere5d870" path="res://assets/items/csonti_1/csonti_1_meshes/arm_0022.res" id="1"]
+[ext_resource type="Material" uid="uid://cj4hjpm7tu5v3" path="res://assets/shared/surfaces/csernobilfal/csernobilfal.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dhprsh8wrq4e6" path="res://assets/items/csonti_1/csonti_1_meshes/circle2.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://cr1nos8kkts7d" path="res://assets/items/csonti_1/csonti_1_meshes/arm_0052.res" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://cc5paw7s6c27y" path="res://assets/items/csonti_1/csonti_1_meshes/arm_0102.res" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://b82u4wjtxrmuk" path="res://assets/items/csonti_1/csonti_1_meshes/arm_0042.res" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://c4f718meiqoh0" path="res://assets/items/csonti_1/csonti_1_meshes/lower_arm1_0072.res" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://b1ubpr82xo1lf" path="res://assets/items/csonti_1/csonti_1_meshes/lower_arm1_0042.res" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://cbtutuudje1e3" path="res://assets/items/csonti_1/csonti_1_meshes/arm_0072.res" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://cxio51bs1ogd0" path="res://assets/items/csonti_1/csonti_1_meshes/lower_arm1_0532.res" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://bm8dmunos0cgj" path="res://assets/items/csonti_1/csonti_1_meshes/cube2.res" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://b657ml8igm4p4" path="res://assets/items/csonti_1/csonti_1_meshes/lower_arm1_0032.res" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://dm3cca74kn6sw" path="res://assets/items/csonti_1/csonti_1_meshes/cube_0042.res" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://cl1m74c5iijq8" path="res://assets/items/csonti_1/csonti_1_meshes/arm2.res" id="14"]
+[ext_resource type="ArrayMesh" uid="uid://3mkb7cq2iwnp" path="res://assets/items/csonti_1/csonti_1_meshes/lower_arm1_0062.res" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://1to7ysfubsq" path="res://assets/items/csonti_1/csonti_1_meshes/lower_arm1_0022.res" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://cmvhcemr4ami8" path="res://assets/items/csonti_1/csonti_1_meshes/cube_0062.res" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://dnfm4qywfbjtm" path="res://assets/items/csonti_1/csonti_1_meshes/arm_0112.res" id="18"]
+[ext_resource type="ArrayMesh" uid="uid://g6sopbi53asa" path="res://assets/items/csonti_1/csonti_1_meshes/arm_0122.res" id="19"]
+[ext_resource type="ArrayMesh" uid="uid://c741uck55y3i5" path="res://assets/items/csonti_1/csonti_1_meshes/plane_0022.res" id="20"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_km1hv"]
+radius = 0.0012
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d7ahj"]
+size = Vector3(0.0031009675, 0.0017686011, 0.0024809362)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p2kpb"]
+size = Vector3(0.0031009675, 0.0031993524, 0.002473443)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_73r6q"]
+radius = 0.0014144846
+height = 0.0047149486
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wry3u"]
+radius = 0.0010420565
+height = 0.004168226
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ihfhd"]
+radius = 0.0014144853
+height = 0.004714951
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0b2qc"]
+radius = 0.0010420571
+height = 0.0041682282
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_an5xg"]
+radius = 0.00077781396
+height = 0.0031112558
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_rrmqd"]
+radius = 0.0007622784
+height = 0.003811392
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_76fyl"]
+radius = 0.00077782106
+height = 0.0031112842
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ycreq"]
+radius = 0.0007622851
+height = 0.0038114253
+
+[node name="csonti (1)" type="Node3D" unique_id=762403048]
+metadata/unity_name = "csonti (1)"
+metadata/unity_source = "Assets/prefabs/csonti (1).prefab"
+
+[node name="arm_001" type="Node3D" parent="." unique_id=1690332711]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99999, 0, 99.99999, -5e-06, 0, 0, 0)
+metadata/unity_name = "arm.001"
+
+[node name="Armature" type="Node3D" parent="." unique_id=1191797794]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99999, 0, 99.99999, -5e-06, 0, 0.084546, 0)
+metadata/unity_name = "Armature"
+
+[node name="head" type="Node3D" parent="Armature" unique_id=1863944918]
+transform = Transform3D(1, 0, 0, 0, 0.827601, 0.561316, 0, -0.561316, 0.827601, 0, -0.000579, -0.00648)
+metadata/unity_name = "head"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/head" unique_id=561774874]
+collision_mask = 4039039487
+
+[node name="Sphere" type="CollisionShape3D" parent="Armature/head/Collider" unique_id=1046491129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0003, -0.0003)
+shape = SubResource("SphereShape3D_km1hv")
+
+[node name="Bone_012" type="Node3D" parent="Armature/head" unique_id=1816044355]
+transform = Transform3D(1, 0, 0, 0, 0.386356, -0.92235, 0, 0.92235, 0.386356, 0, 0.00025, 0.000389)
+metadata/unity_name = "Bone.012"
+
+[node name="Bone_012_end" type="Node3D" parent="Armature/head/Bone_012" unique_id=1890561664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00085, 0)
+metadata/unity_name = "Bone.012_end"
+
+[node name="Cube_003" type="MeshInstance3D" parent="Armature/head/Bone_012" unique_id=1019938328]
+transform = Transform3D(-1, -3e-06, -2e-06, -2e-06, 0.837482, -0.546465, 3e-06, -0.546465, -0.837482, 0, 0.004033, 0.005899)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube.003"
+
+[node name="Circle" type="MeshInstance3D" parent="Armature/head" unique_id=771117158]
+transform = Transform3D(-1, 0, 0, 0, 0.827601, 0.561316, 0, 0.561316, -0.827601, 0, -0.003633, 0.006388)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Circle"
+
+[node name="kneeIK_L" type="Node3D" parent="Armature" unique_id=942230496]
+transform = Transform3D(-0.950624, 0, 0.310345, 0, 1, 0, -0.310345, 0, -0.950624, 0.000869, 0.005235, 0.005029)
+metadata/unity_name = "kneeIK.L"
+
+[node name="kneeIK_L_end" type="Node3D" parent="Armature/kneeIK_L" unique_id=1745926874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001691, 0)
+metadata/unity_name = "kneeIK.L_end"
+
+[node name="kneeIK_R" type="Node3D" parent="Armature" unique_id=1991701588]
+transform = Transform3D(-0.950624, 0, -0.310345, 0, 1, 0, 0.310345, 0, -0.950624, -0.000869, 0.005235, 0.005029)
+metadata/unity_name = "kneeIK.R"
+
+[node name="kneeIK_R_end" type="Node3D" parent="Armature/kneeIK_R" unique_id=205902793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001691, 0)
+metadata/unity_name = "kneeIK.R_end"
+
+[node name="spine1" type="Node3D" parent="Armature" unique_id=1353939465]
+transform = Transform3D(1, 0, 0, 0, -0.132143, 0.991231, 0, -0.991231, -0.132143, 0, 0, 0)
+metadata/unity_name = "spine1"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1" unique_id=1094256353]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Armature/spine1/Collider" unique_id=1643663925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000607, -0.000162)
+shape = SubResource("BoxShape3D_d7ahj")
+
+[node name="arm_005" type="MeshInstance3D" parent="Armature/spine1" unique_id=700598840]
+transform = Transform3D(-1, 0, 0, 0, -0.132143, 0.991231, 0, 0.991231, 0.132143, 0, -0.000838, -0.000112)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "arm.005"
+
+[node name="spine2" type="Node3D" parent="Armature/spine1" unique_id=678842156]
+transform = Transform3D(1, 0, 0, 0, 0.998407, 0.056414, 0, -0.056414, 0.998407, 0, 0.001491, 0)
+metadata/unity_name = "spine2"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1/spine2" unique_id=808981195]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Armature/spine1/spine2/Collider" unique_id=1780728026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0016, -0.000211)
+shape = SubResource("BoxShape3D_p2kpb")
+
+[node name="arm_010" type="MeshInstance3D" parent="Armature/spine1/spine2" unique_id=1452400501]
+transform = Transform3D(-1, 0, 0, 0, -0.187852, 0.982197, 0, 0.982197, 0.187852, 0, -0.002319, -0.000243)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "arm.010"
+
+[node name="Bone_010" type="Node3D" parent="Armature/spine1/spine2" unique_id=1061994343]
+transform = Transform3D(1, 0, 0, 0, 0.812096, -0.583523, 0, 0.583523, 0.812096, 0, 0.003905, -5.3e-05)
+metadata/unity_name = "Bone.010"
+
+[node name="Bone_010_end" type="Node3D" parent="Armature/spine1/spine2/Bone_010" unique_id=2134204800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00085, 0)
+metadata/unity_name = "Bone.010_end"
+
+[node name="led_L" type="Node3D" parent="Armature/spine1/spine2" unique_id=686920318]
+transform = Transform3D(-0.834758, -0.026292, 0.549989, -0.071648, -0.985181, -0.155842, 0.545935, -0.169496, 0.820504, 0.001041, -0.001748, -0.000423)
+metadata/unity_name = "led.L"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1/spine2/led_L" unique_id=1163927764]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Armature/spine1/spine2/led_L/Collider" unique_id=992248128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002357, 0)
+shape = SubResource("CapsuleShape3D_73r6q")
+
+[node name="calf_L" type="Node3D" parent="Armature/spine1/spine2/led_L" unique_id=2016870452]
+transform = Transform3D(0.999111, -0.041969, -0.004011, 0.042133, 0.997347, 0.059368, 0.001508, -0.059484, 0.998228, 0, 0.004715, 0)
+metadata/unity_name = "calf.L"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1/spine2/led_L/calf_L" unique_id=2072372095]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Armature/spine1/spine2/led_L/calf_L/Collider" unique_id=2125723370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002084, 0)
+shape = SubResource("CapsuleShape3D_wry3u")
+
+[node name="arm_004" type="MeshInstance3D" parent="Armature/spine1/spine2/led_L/calf_L" unique_id=1554393722]
+transform = Transform3D(0.98613, 0.165975, -0.000109, 0.008373, -0.050401, -0.998693, -0.165764, 0.98484, -0.051092, 0.000875, -0.004181, -0.000146)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "arm.004"
+
+[node name="calf_L_end" type="Node3D" parent="Armature/spine1/spine2/led_L/calf_L" unique_id=203519109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004168, 0)
+metadata/unity_name = "calf.L_end"
+
+[node name="heelIK_L" type="Node3D" parent="Armature/spine1/spine2/led_L/calf_L" unique_id=1437717490]
+transform = Transform3D(0.807477, -0.55123, -0.210062, 0.285894, 0.054208, 0.956727, -0.515989, -0.832591, 0.201365, 0, 0.004168, 0)
+metadata/unity_name = "heelIK.L"
+
+[node name="foot_L" type="Node3D" parent="Armature/spine1/spine2/led_L/calf_L/heelIK_L" unique_id=416815713]
+transform = Transform3D(0.298598, -0.117092, -0.947169, -0.411673, -0.911171, -0.01714, -0.861025, 0.395042, -0.320278, 0, 0, 0)
+metadata/unity_name = "foot.L"
+
+[node name="foot_L_end" type="Node3D" parent="Armature/spine1/spine2/led_L/calf_L/heelIK_L/foot_L" unique_id=1381527009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001823, 0)
+metadata/unity_name = "foot.L_end"
+
+[node name="lower arm1_007" type="MeshInstance3D" parent="Armature/spine1/spine2/led_L/calf_L/heelIK_L/foot_L" unique_id=266813012]
+transform = Transform3D(0.514767, 0.411673, 0.752024, -0.216973, 0.91117, -0.350273, -0.82942, 0.01714, 0.558362, 0.006871, -0.002716, 0.003989)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "lower arm1.007"
+
+[node name="Cube_005" type="MeshInstance3D" parent="Armature/spine1/spine2/led_L" unique_id=1243152746]
+transform = Transform3D(0.834758, 0.549676, 0.032181, 0.026291, 0.018588, -0.999481, -0.549989, 0.835171, 0.001066, 0.001008, 0.00056, -0.000336)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube.005"
+
+[node name="led_R" type="Node3D" parent="Armature/spine1/spine2" unique_id=1011044692]
+transform = Transform3D(-0.835716, 0.026349, -0.54853, 0.07133, -0.985179, -0.155999, -0.54451, -0.169497, 0.821451, -0.001041, -0.001748, -0.000423)
+metadata/unity_name = "led.R"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1/spine2/led_R" unique_id=1449485294]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Armature/spine1/spine2/led_R/Collider" unique_id=1807021567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002357, 0)
+shape = SubResource("CapsuleShape3D_ihfhd")
+
+[node name="calf_R" type="Node3D" parent="Armature/spine1/spine2/led_R" unique_id=231269119]
+transform = Transform3D(0.999111, 0.041969, 0.004011, -0.042133, 0.997347, 0.059368, -0.001508, -0.059484, 0.998228, 0, 0.004715, 0)
+metadata/unity_name = "calf.R"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1/spine2/led_R/calf_R" unique_id=1289648300]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Armature/spine1/spine2/led_R/calf_R/Collider" unique_id=1350098744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002084, 0)
+shape = SubResource("CapsuleShape3D_0b2qc")
+
+[node name="arm_007" type="MeshInstance3D" parent="Armature/spine1/spine2/led_R/calf_R" unique_id=382787626]
+transform = Transform3D(0.9863, -0.164968, 8.1e-05, -0.008312, -0.050182, -0.998704, 0.164764, 0.984988, -0.050867, -0.000875, -0.004181, -0.000144)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "arm.007"
+
+[node name="calf_R_end" type="Node3D" parent="Armature/spine1/spine2/led_R/calf_R" unique_id=1119058794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004168, 0)
+metadata/unity_name = "calf.R_end"
+
+[node name="heelIK_R" type="Node3D" parent="Armature/spine1/spine2/led_R/calf_R" unique_id=1818817425]
+transform = Transform3D(0.808393, 0.549772, 0.210359, -0.285827, 0.054206, 0.956747, 0.51459, -0.833554, 0.200959, 0, 0.004168, 0)
+metadata/unity_name = "heelIK.R"
+
+[node name="foot_R" type="Node3D" parent="Armature/spine1/spine2/led_R/calf_R/heelIK_R" unique_id=717461003]
+transform = Transform3D(0.298598, 0.117092, 0.947169, 0.411673, -0.911171, -0.01714, 0.861025, 0.395042, -0.320278, 0, 0, 0)
+metadata/unity_name = "foot.R"
+
+[node name="foot_R_end" type="Node3D" parent="Armature/spine1/spine2/led_R/calf_R/heelIK_R/foot_R" unique_id=291904992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001823, 0)
+metadata/unity_name = "foot.R_end"
+
+[node name="lower arm1_053" type="MeshInstance3D" parent="Armature/spine1/spine2/led_R/calf_R/heelIK_R/foot_R" unique_id=264058188]
+transform = Transform3D(0.514767, -0.411673, -0.752024, 0.216973, 0.91117, -0.350273, 0.82942, 0.01714, 0.558362, -0.006871, -0.002716, 0.003989)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "lower arm1.053"
+
+[node name="Cube" type="MeshInstance3D" parent="Armature/spine1/spine2/led_R" unique_id=411731528]
+transform = Transform3D(0.985633, -0.162933, -0.044513, -0.042622, 0.015089, -0.998976, 0.163444, 0.986489, 0.007928, -0.001061, 0.000576, 0.000104)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube"
+
+[node name="shoulder_L" type="Node3D" parent="Armature/spine1/spine2" unique_id=722038301]
+transform = Transform3D(0.132468, 0.767212, -0.627565, -0.798716, 0.45755, 0.39077, 0.586945, 0.449482, 0.673395, 0.000442, 0.002538, -0.000667)
+metadata/unity_name = "shoulder.L"
+
+[node name="arm_L" type="Node3D" parent="Armature/spine1/spine2/shoulder_L" unique_id=1339593907]
+transform = Transform3D(0.539709, 0.703562, 0.462293, -0.604409, -0.058418, 0.79453, 0.586008, -0.708228, 0.39371, 0, 0.001444, 0)
+metadata/unity_name = "arm.L"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1/spine2/shoulder_L/arm_L" unique_id=1769867271]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Armature/spine1/spine2/shoulder_L/arm_L/Collider" unique_id=1409511340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001556, 0)
+shape = SubResource("CapsuleShape3D_an5xg")
+
+[node name="arm_002" type="MeshInstance3D" parent="Armature/spine1/spine2/shoulder_L/arm_L" unique_id=1175333639]
+transform = Transform3D(0.759972, 0.521811, -0.387499, -0.492839, 0.073959, -0.866972, -0.423736, 0.849849, 0.313375, 0.00372, 0.004032, -0.001676)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "arm.002"
+
+[node name="lowerarm_L" type="Node3D" parent="Armature/spine1/spine2/shoulder_L/arm_L" unique_id=196922809]
+transform = Transform3D(0.994406, -0.105592, -0.002783, 0.103431, 0.978726, -0.177193, 0.021434, 0.175914, 0.984172, 0, 0.003111, 0)
+metadata/unity_name = "lowerarm.L"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1/spine2/shoulder_L/arm_L/lowerarm_L" unique_id=165262990]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Armature/spine1/spine2/shoulder_L/arm_L/lowerarm_L/Collider" unique_id=1944127778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001906, 0)
+shape = SubResource("CapsuleShape3D_rrmqd")
+
+[node name="hand_L" type="Node3D" parent="Armature/spine1/spine2/shoulder_L/arm_L/lowerarm_L" unique_id=353067827]
+transform = Transform3D(0.996761, -0.080266, -0.004899, 0.080109, 0.985817, 0.147473, -0.007007, -0.147388, 0.989054, 0, 0.002345, 0)
+metadata/unity_name = "hand.L"
+
+[node name="hand_L_end" type="Node3D" parent="Armature/spine1/spine2/shoulder_L/arm_L/lowerarm_L/hand_L" unique_id=1976971138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001487, 0)
+metadata/unity_name = "hand.L_end"
+
+[node name="lower arm1_003" type="MeshInstance3D" parent="Armature/spine1/spine2/shoulder_L/arm_L/lowerarm_L/hand_L" unique_id=337307250]
+transform = Transform3D(0.644695, 0.55059, -0.5303, -0.635038, -0.000436, -0.77248, -0.425552, 0.834776, 0.349365, 0.003589, -0.002135, -0.002136)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "lower arm1.003"
+
+[node name="lower arm1_004" type="MeshInstance3D" parent="Armature/spine1/spine2/shoulder_L/arm_L/lowerarm_L" unique_id=1841219492]
+transform = Transform3D(0.695664, 0.544752, -0.468292, -0.637143, 0.166784, -0.752483, -0.331813, 0.821845, 0.463111, 0.003759, 0.000213, -0.001823)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "lower arm1.004"
+
+[node name="Cube_004" type="MeshInstance3D" parent="Armature/spine1/spine2/shoulder_L" unique_id=369400410]
+transform = Transform3D(-0.132468, 0.726537, -0.674238, -0.767212, 0.355528, 0.53384, 0.627565, 0.588, 0.510312, 0.002532, -0.001805, -0.000967)
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube.004"
+
+[node name="shoulder_R" type="Node3D" parent="Armature/spine1/spine2" unique_id=1660041654]
+transform = Transform3D(0.132468, -0.767212, 0.627565, 0.798716, 0.45755, 0.39077, -0.586945, 0.449482, 0.673395, -0.000442, 0.002538, -0.000667)
+metadata/unity_name = "shoulder.R"
+
+[node name="arm_R" type="Node3D" parent="Armature/spine1/spine2/shoulder_R" unique_id=1746105933]
+transform = Transform3D(0.539709, -0.703562, -0.462293, 0.604409, -0.058418, 0.79453, -0.586008, -0.708228, 0.39371, 0, 0.001444, 0)
+metadata/unity_name = "arm.R"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1/spine2/shoulder_R/arm_R" unique_id=1690918068]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Armature/spine1/spine2/shoulder_R/arm_R/Collider" unique_id=798490084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001556, 0)
+shape = SubResource("CapsuleShape3D_76fyl")
+
+[node name="arm" type="MeshInstance3D" parent="Armature/spine1/spine2/shoulder_R/arm_R" unique_id=634799089]
+transform = Transform3D(0.759972, -0.521811, 0.387499, 0.492839, 0.073959, -0.866972, 0.423736, 0.849849, 0.313375, -0.00372, 0.004032, -0.001676)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "arm"
+
+[node name="lowerarm_R" type="Node3D" parent="Armature/spine1/spine2/shoulder_R/arm_R" unique_id=276156884]
+transform = Transform3D(0.994406, 0.105592, 0.002783, -0.103431, 0.978726, -0.177193, -0.021434, 0.175914, 0.984172, 0, 0.003111, 0)
+metadata/unity_name = "lowerarm.R"
+
+[node name="Collider" type="StaticBody3D" parent="Armature/spine1/spine2/shoulder_R/arm_R/lowerarm_R" unique_id=910920168]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Armature/spine1/spine2/shoulder_R/arm_R/lowerarm_R/Collider" unique_id=470958780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001906, 0)
+shape = SubResource("CapsuleShape3D_ycreq")
+
+[node name="hand_R" type="Node3D" parent="Armature/spine1/spine2/shoulder_R/arm_R/lowerarm_R" unique_id=1109987858]
+transform = Transform3D(0.996761, 0.080266, 0.004899, -0.080109, 0.985817, 0.147473, 0.007007, -0.147388, 0.989054, 0, 0.002345, 0)
+metadata/unity_name = "hand.R"
+
+[node name="hand_R_end" type="Node3D" parent="Armature/spine1/spine2/shoulder_R/arm_R/lowerarm_R/hand_R" unique_id=756277230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001487, 0)
+metadata/unity_name = "hand.R_end"
+
+[node name="lower arm1_006" type="MeshInstance3D" parent="Armature/spine1/spine2/shoulder_R/arm_R/lowerarm_R/hand_R" unique_id=1318544000]
+transform = Transform3D(0.644695, -0.55059, 0.5303, 0.635038, -0.000436, -0.77248, 0.425552, 0.834776, 0.349365, -0.003589, -0.002135, -0.002136)
+mesh = ExtResource("15")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "lower arm1.006"
+
+[node name="lower arm1_002" type="MeshInstance3D" parent="Armature/spine1/spine2/shoulder_R/arm_R/lowerarm_R" unique_id=1544114443]
+transform = Transform3D(0.695664, -0.544752, 0.468292, 0.637143, 0.166784, -0.752483, 0.331813, 0.821845, 0.463111, -0.003759, 0.000213, -0.001823)
+mesh = ExtResource("16")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "lower arm1.002"
+
+[node name="Cube_006" type="MeshInstance3D" parent="Armature/spine1/spine2/shoulder_R" unique_id=1445791578]
+transform = Transform3D(-0.132468, -0.726537, 0.674238, 0.767212, 0.355528, 0.53384, -0.627565, 0.588, 0.510312, -0.002532, -0.001805, -0.000967)
+mesh = ExtResource("17")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube.006"
+
+[node name="spinr3" type="Node3D" parent="Armature/spine1/spine2" unique_id=859912143]
+transform = Transform3D(1, 0, 0, 0, 0.996937, 0.078204, 0, -0.078204, 0.996937, 0, 0.00137, 0)
+metadata/unity_name = "spinr3"
+
+[node name="arm_011" type="MeshInstance3D" parent="Armature/spine1/spine2/spinr3" unique_id=1658186471]
+transform = Transform3D(-1, 0, 0, 0, -0.264089, 0.964498, 0, 0.964498, 0.264089, 0, -0.003694, -0.000403)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "arm.011"
+
+[node name="arm_012" type="MeshInstance3D" parent="Armature/spine1/spine2/spinr3" unique_id=1473418395]
+transform = Transform3D(-1, 0, 0, 0, -0.264089, 0.964498, 0, 0.964498, 0.264089, 0, -0.003659, -0.000531)
+mesh = ExtResource("19")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "arm.012"
+
+[node name="Plane_002" type="MeshInstance3D" parent="Armature/spine1/spine2/spinr3" unique_id=97985875]
+transform = Transform3D(-1, 0, 0, 0, -0.264089, 0.964498, 0, 0.964498, 0.264089, 0, -0.003675, -0.000469)
+mesh = ExtResource("20")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Plane.002"
+
+[node name="spinr3_end" type="Node3D" parent="Armature/spine1/spine2/spinr3" unique_id=904311672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001921, 0)
+metadata/unity_name = "spinr3_end"
+
+[node name="Cube_001" type="Node3D" parent="." unique_id=879268473]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99999, 0, 99.99999, -5e-06, 0, 0, 0)
+metadata/unity_name = "Cube.001"
+
+[node name="lower arm1_001" type="Node3D" parent="." unique_id=1906210742]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99999, 0, 99.99999, -5e-06, 0, 0, 0)
+metadata/unity_name = "lower arm1.001"
+
+[node name="lower arm1_009" type="Node3D" parent="." unique_id=345254849]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99999, 0, 99.99999, -5e-06, 0, 0, 0)
+metadata/unity_name = "lower arm1.009"
+
+[node name="lower arm1_010" type="Node3D" parent="." unique_id=750161643]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99999, 0, 99.99999, -5e-06, 0, 0, 0)
+metadata/unity_name = "lower arm1.010"

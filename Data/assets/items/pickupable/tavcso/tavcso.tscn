@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://e5d16bigp2d3"]
+
+[ext_resource type="PackedScene" uid="uid://bpdx6myhqa3ab" path="res://assets/items/pickupable/tavcso/binocular.glb" id="1"]
+[ext_resource type="Material" uid="uid://bm6lscur7l05i" path="res://assets/shared/materials/darkrubber.tres" id="2"]
+[ext_resource type="Material" uid="uid://bsqx0d47kblfx" path="res://assets/shared/materials/feketefem.tres" id="3"]
+[ext_resource type="Material" uid="uid://cxvy4nn4rrq6t" path="res://assets/shared/materials/tavccso03.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sutx3"]
+size = Vector3(0.2887802, 0.09233284, 0.19224906)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dekbj"]
+size = Vector3(0.3, 0.1, 0.2)
+
+[node name="TÁVCSO" type="Node3D" unique_id=969388316]
+metadata/unity_name = "TÁVCSO"
+metadata/unity_source = "Assets/prefabs/pickupable/TÁVCSO.prefab"
+
+[node name="CameraR" type="Node3D" parent="." unique_id=888700374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003301, 0, 0)
+visible = false
+metadata/unity_name = "CameraR"
+
+[node name="collider" type="Node3D" parent="." unique_id=465235023 groups=["ContainsMetal"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.001499, 0.0007, -0.0407)
+metadata/unity_name = "collider"
+
+[node name="Collider" type="StaticBody3D" parent="collider" unique_id=2060049320]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="collider/Collider" unique_id=1643372027]
+shape = SubResource("BoxShape3D_sutx3")
+
+[node name="CameraS" type="Node3D" parent="." unique_id=1458041731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003301, 0, 0)
+visible = false
+metadata/unity_name = "CameraS"
+metadata/unity_layer = "PostProcessing2"
+
+[node name="Camera" type="Node3D" parent="CameraS" unique_id=271703818]
+metadata/unity_name = "Camera"
+metadata/unity_layer = "PostProcessing2"
+
+[node name="binocular" parent="." unique_id=1186016556 instance=ExtResource("1")]
+transform = Transform3D(-100, 0, 0, 0, 100, 0, 0, 0, -100, 0, 0, 0)
+metadata/unity_name = "binocular"
+
+[node name="Cylinder_003" parent="binocular" index="0" unique_id=598838010]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder_004" parent="binocular" index="1" unique_id=1680935888]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+surface_material_override/0 = ExtResource("3")
+
+[node name="Cylinder_000" parent="binocular" index="2" unique_id=235650598]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+
+[node name="Cylinder_002" parent="binocular" index="3" unique_id=1183777482]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+surface_material_override/0 = ExtResource("4")
+
+[node name="partconleather" type="Node3D" parent="." unique_id=1931886527]
+metadata/unity_name = "partconleather"
+
+[node name="RH" type="Node3D" parent="." unique_id=1901781288]
+transform = Transform3D(0, 0.866026, 0.5, -1e-06, 0.5, -0.866026, -1, 0, 0, 0.1387, -0.0128, -0.0104)
+metadata/unity_name = "RH"
+
+[node name="LH" type="Node3D" parent="." unique_id=739824600]
+transform = Transform3D(0, -0.866026, -0.5, 1e-06, 0.5, -0.866026, 1, 0, 1e-06, -0.1387, -0.0128, -0.0104)
+metadata/unity_name = "LH"
+
+[node name="PP" type="Node3D" parent="." unique_id=1804778704]
+metadata/unity_name = "PP"
+metadata/unity_layer = "PostProcessing2"
+
+[node name="Trigger" type="Area3D" parent="PP" unique_id=638176616]
+collision_layer = 2097152
+collision_mask = 4030725631
+
+[node name="Box" type="CollisionShape3D" parent="PP/Trigger" unique_id=1901453631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.05)
+shape = SubResource("BoxShape3D_dekbj")
+
+[editable path="binocular"]

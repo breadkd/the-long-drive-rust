@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://e3pc5d8remw0"]
+
+[ext_resource type="ArrayMesh" uid="uid://cclponhflpefy" path="res://assets/shared/meshes/bus02_meshes/fedel_ori.res" id="1"]
+[ext_resource type="Material" uid="uid://cxa4alw5g5yoq" path="res://assets/shared/materials/metal2_middle.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://nyd872ngot1" path="res://assets/shared/meshes/bus02_meshes/fedel_l.res" id="3"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o5ggw"]
+size = Vector3(0.48278892, 0.47573754, 0.034547538)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j3sc5"]
+size = Vector3(0.016379476, 0.27634367, 0.03454742)
+
+[node name="Fedel" type="Node3D" unique_id=843478994]
+metadata/unity_name = "Fedel"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/Fedel.prefab"
+
+[node name="Rotparent" type="Node3D" parent="." unique_id=1885963425]
+transform = Transform3D(0, -1, 0, 0, 0, 1, -1, 0, 0, 0, 0, 0)
+metadata/unity_name = "Rotparent"
+
+[node name="Rot" type="Node3D" parent="Rotparent" unique_id=472941751]
+metadata/unity_name = "Rot"
+
+[node name="fedel ori" type="MeshInstance3D" parent="Rotparent/Rot" unique_id=421391339]
+transform = Transform3D(-0.660002, 0.751264, 0, 0, 0, 1, 0.751264, 0.660002, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "fedel ori"
+
+[node name="fedel l" type="MeshInstance3D" parent="Rotparent/Rot" unique_id=1266748430]
+transform = Transform3D(-0.660002, 0.751264, 0, 0, 0, 1, 0.751264, 0.660002, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "fedel l"
+
+[node name="Collider" type="Node3D" parent="Rotparent/Rot" unique_id=506239923 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Rotparent/Rot/Collider" unique_id=1847353467]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Rotparent/Rot/Collider/Collider" unique_id=1015008872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.293474, 0, 0)
+shape = SubResource("BoxShape3D_o5ggw")
+
+[node name="Collider (1)" type="Node3D" parent="Rotparent/Rot/Collider" unique_id=1117659860 groups=["Metal"]]
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Rotparent/Rot/Collider/Collider (1)" unique_id=1453110594]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Rotparent/Rot/Collider/Collider (1)/Collider" unique_id=605824051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.491344, -0.00384, 0.033567)
+shape = SubResource("BoxShape3D_j3sc5")

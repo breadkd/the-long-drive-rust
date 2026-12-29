@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d2r4ntol6g7jg"]
+
+[ext_resource type="PackedScene" uid="uid://djl252tctli8r" path="res://assets/items/pickupable/szopol69/szopol69_half_l.glb" id="1"]
+[ext_resource type="Script" uid="uid://45vdqw1naavn" path="res://addons/tld_items/tld_szopol_half.gd" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_half"]
+size = Vector3(0.129, 0.12, 0.05)
+
+[node name="Szopol69HalfL" type="Node3D" unique_id=1287603330]
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=180056298]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=1364151970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0545, 0.06, 0)
+shape = SubResource("BoxShape3D_half")
+
+[node name="Model" parent="." unique_id=485163202 instance=ExtResource("1")]
+
+[node name="Broken" type="Node3D" parent="." unique_id=1326586908]
+script = ExtResource("2")

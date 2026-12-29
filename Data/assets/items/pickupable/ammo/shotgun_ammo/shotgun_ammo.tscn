@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://2fni8nm3gvcw"]
+
+[ext_resource type="PackedScene" uid="uid://duai1oea3e3vf" path="res://assets/items/pickupable/ammo/_shared/magnumammo2.glb" id="1"]
+[ext_resource type="Material" uid="uid://km2pdxngi24n" path="res://assets/items/pickupable/ammo/shotgun_ammo/shotgunammobox.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d2iwa"]
+size = Vector3(0.15, 0.075, 0.1)
+
+[node name="ShotgunAmmo" type="Node3D" unique_id=485498091]
+metadata/unity_name = "ShotgunAmmo"
+metadata/unity_source = "Assets/prefabs/pickupable/Ammo/ShotgunAmmo.prefab"
+
+[node name="magnumammo" parent="." unique_id=1182272708 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "magnumammo"
+
+[node name="MagnumAmmo" parent="magnumammo" index="0" unique_id=355574526]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1575154556 groups=["ContainsMetal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=526785695]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1109816598]
+shape = SubResource("BoxShape3D_d2iwa")
+
+[editable path="magnumammo"]

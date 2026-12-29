@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://df0obs5ao8s0c"]
+
+[ext_resource type="PackedScene" uid="uid://cnp5xd04b22iq" path="res://assets/items/pickupable/cleaning/portorlo/portorlo.glb" id="1"]
+[ext_resource type="Material" uid="uid://devcautv5xn6v" path="res://assets/items/pickupable/cleaning/portorlo/portorlo.tres" id="2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kee1i"]
+radius = 0.02
+height = 0.40475017
+
+[node name="portorlo" type="Node3D" unique_id=1569804696]
+metadata/unity_name = "portorlo"
+metadata/unity_source = "Assets/prefabs/pickupable/cleaning/portorlo.prefab"
+
+[node name="torlo" type="Node3D" parent="." unique_id=1621025367]
+metadata/unity_name = "torlo"
+
+[node name="Particle System" type="Node3D" parent="torlo" unique_id=1837257495]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.071, -0.031)
+metadata/unity_name = "Particle System"
+
+[node name="portorlo" parent="torlo" unique_id=1549207837 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "portorlo"
+
+[node name="nyel" parent="torlo/portorlo" index="0" unique_id=680909479]
+surface_material_override/0 = ExtResource("2")
+
+[node name="RH" type="Node3D" parent="torlo" unique_id=2097408157]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, -0.1401, 0)
+metadata/unity_name = "RH"
+
+[node name="LH" type="Node3D" parent="torlo" unique_id=1183875705]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, -0.1401, 0)
+metadata/unity_name = "LH"
+
+[node name="DefPos" type="Node3D" parent="." unique_id=678790273]
+metadata/unity_name = "DefPos"
+
+[node name="Local" type="Node3D" parent="." unique_id=1754462081]
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+metadata/unity_name = "Local"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1310613192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0711, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1923259756]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=971697102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.077375, 0)
+shape = SubResource("CapsuleShape3D_kee1i")
+
+[editable path="torlo/portorlo"]

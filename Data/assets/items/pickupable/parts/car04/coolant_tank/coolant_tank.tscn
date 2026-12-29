@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cphfhey5j8eyd"]
+
+[ext_resource type="ArrayMesh" uid="uid://ckemqbbhtny11" path="res://assets/shared/meshes/car04_meshes/cooling_tank.res" id="1"]
+[ext_resource type="Material" uid="uid://4l7rjq0ytyq5" path="res://assets/shared/materials/fem3.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://b74lahcprllba" path="res://assets/items/pickupable/parts/_shared/cap_meshes/capmodel.res" id="4"]
+[ext_resource type="Material" uid="uid://cxvy4nn4rrq6t" path="res://assets/shared/materials/tavccso03.tres" id="5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gsvqf"]
+size = Vector3(0.52338564, 0.40327853, 0.044215)
+
+[node name="Coolant Tank" type="Node3D" unique_id=1710988164]
+metadata/unity_name = "Coolant Tank"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car04/Coolant Tank.prefab"
+
+[node name="cooling tank" type="MeshInstance3D" parent="." unique_id=894831937]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99987, 0, 99.99987, 1.2e-05, -0.13415, 0.177331, -0.005916)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "cooling tank"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1792370609 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0658, -0.029, -0.0055)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1775823005]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=423569069]
+shape = SubResource("BoxShape3D_gsvqf")
+
+[node name="TankCap" parent="." unique_id=1874327601 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.1467, 0.2015, -0.0011)
+
+[node name="TankCapModel" type="MeshInstance3D" parent="." unique_id=1398075987]
+transform = Transform3D(-75, 0, 0, 0, -9e-06, 75, 0, 75, 9e-06, -0.148, 0.1777, -0.0006)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "TankCapModel"
+
+[node name="TankCapClosed" type="Node3D" parent="." unique_id=44140779]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.148, 0.1777, -0.0006)
+metadata/unity_name = "TankCapClosed"
+
+[node name="TankCapOpen" type="Node3D" parent="." unique_id=585983267]
+transform = Transform3D(-0.697285, -0.710166, -0.097255, 0.045364, 0.091688, -0.994754, 0.715357, -0.698039, -0.031717, -0.0524, 0.1765, -0.0028)
+metadata/unity_name = "TankCapOpen"
+
+[node name="TankCap (1)" parent="." unique_id=1935786593 instance=ExtResource("3")]
+transform = Transform3D(1, -6e-06, 5e-06, -5e-06, 0, 1, -6e-06, -1, 0, -0.1311, -0.26, -0.002)
+metadata/unity_name = "TankCap (1)"
+
+[node name="TankCapClosed (1)" type="Node3D" parent="." unique_id=203443477]
+transform = Transform3D(1, -6e-06, 5e-06, -5e-06, 0, 1, -6e-06, -1, 0, -0.1379, -0.2372, -0.0025)
+metadata/unity_name = "TankCapClosed (1)"
+
+[node name="TankCapOpen (1)" type="Node3D" parent="." unique_id=1444352879]
+transform = Transform3D(-0.69729, -0.710162, -0.09725, -0.04536, -0.091684, 0.994755, -0.715353, 0.698043, 0.031717, -0.0368, -0.235, -0.0003)
+metadata/unity_name = "TankCapOpen (1)"
+
+[node name="TankCapModel2" type="MeshInstance3D" parent="." unique_id=993659580]
+transform = Transform3D(-75, -0.00043, -0.00039, 0.00039, 8e-06, -75, 0.00043, -75, -8e-06, -0.1379, -0.2372, -0.0025)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "TankCapModel"

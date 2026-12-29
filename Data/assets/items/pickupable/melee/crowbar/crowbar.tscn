@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://bort7c1nxd53f"]
+
+[ext_resource type="PackedScene" uid="uid://c0p65jdjgm5ef" path="res://assets/items/pickupable/melee/crowbar/tomegrud.glb" id="1"]
+[ext_resource type="Material" uid="uid://c6osytjoajye2" path="res://assets/shared/materials/lada2_middle.tres" id="2"]
+[ext_resource type="Material" uid="uid://8frd6gkje8e3" path="res://assets/shared/surfaces/metal2_2_middle/metal2_2_middle.tres" id="3"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_62bti"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_amk4k"]
+radius = 0.011
+height = 0.62
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_44a25"]
+radius = 0.012
+height = 0.13
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ukmvo"]
+radius = 0.012
+height = 0.08
+
+[node name="crowbar" type="Node3D" unique_id=1102654143 groups=["Metal"]]
+metadata/unity_name = "crowbar"
+metadata/unity_source = "Assets/prefabs/pickupable/melee/crowbar.prefab"
+
+[node name="RHPos" type="Node3D" parent="." unique_id=10851089 groups=["Metal"]]
+transform = Transform3D(0, 1, 0, -1, 0, 1e-06, 1e-06, 0, 1, 0, -0.248, 0.005)
+metadata/unity_name = "RHPos"
+
+[node name="LHPos" type="Node3D" parent="." unique_id=1549736275 groups=["Metal"]]
+transform = Transform3D(0, -1, 0, 0.999999, 0, -0.001167, 0.001167, 0, 0.999999, 0, -0.344, 0.005)
+metadata/unity_name = "LHPos"
+
+[node name="AttackTrigger" type="MeshInstance3D" parent="." unique_id=97466186 groups=["Metal"]]
+transform = Transform3D(0.1, 0, 0, 0, 0.664348, 0, 0, 0, 0.189432, 0, -0.1031, -0.0512)
+layers = 0
+cast_shadow = 0
+mesh = SubResource("BoxMesh_62bti")
+metadata/unity_name = "AttackTrigger"
+
+[node name="AttackMoveObj" type="Node3D" parent="." unique_id=1491131636 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.177, 0)
+metadata/unity_name = "AttackMoveObj"
+
+[node name="tomegrud" parent="." unique_id=1870915516 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 0, 1, 0, 1, 0, 0, -0.107, -0.043)
+metadata/unity_name = "tomegrud"
+
+[node name="red" parent="tomegrud" index="0" unique_id=840722534]
+surface_material_override/0 = ExtResource("2")
+
+[node name="metal" parent="tomegrud" index="1" unique_id=733825525]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Collider" type="Node3D" parent="." unique_id=291810883 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.125, 0.0099)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=613881403]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=1434170474]
+shape = SubResource("CapsuleShape3D_amk4k")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=2083559955 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.547334, -0.836914, 0, 0.836914, 0.547334, 0, 0.1837, -0.0801)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=479236375]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=907602353]
+shape = SubResource("CapsuleShape3D_44a25")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=1894778196 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, -0.628202, -0.77805, 0, 0.77805, -0.628202, 0, 0.1902, -0.0128)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1532788791]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=899388523]
+shape = SubResource("CapsuleShape3D_ukmvo")
+
+[node name="RHPosStab" type="Node3D" parent="." unique_id=2043823252 groups=["Metal"]]
+transform = Transform3D(0, -1, 1e-06, -2e-06, 1e-06, 1, -1, 0, -2e-06, 0, 0.203, -0.03)
+metadata/unity_name = "RHPosStab"
+
+[node name="LHPosStab" type="Node3D" parent="." unique_id=1924731732 groups=["Metal"]]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, -0.03, 0.006)
+metadata/unity_name = "LHPosStab"
+
+[node name="RHPosIdle" type="Node3D" parent="." unique_id=1866936761 groups=["Metal"]]
+transform = Transform3D(0, 1, 0, -1, 0, 1e-06, 1e-06, 0, 1, 0, -0.248, 0.005)
+metadata/unity_name = "RHPosIdle"
+
+[node name="LHPosIdle" type="Node3D" parent="." unique_id=1797516832 groups=["Metal"]]
+transform = Transform3D(0, -1, 0, 0.999999, 0, -0.001167, 0.001167, 0, 0.999999, 0, -0.344, 0.005)
+metadata/unity_name = "LHPosIdle"
+
+[editable path="tomegrud"]

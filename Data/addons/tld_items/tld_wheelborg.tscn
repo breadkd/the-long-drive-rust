@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://boi0vrw5r86gw"]
+
+[ext_resource type="Script" uid="uid://osylqycakh0m" path="res://addons/tld_items/tld_wheelborg.gd" id="1"]
+
+[node name="Wheelborg" type="CharacterBody3D" unique_id=242440544]
+script = ExtResource("1")

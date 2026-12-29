@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ddoyvv24v4sgt"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_q7t0u"]
+radius = 0.2
+
+[node name="HornSound" type="Node3D" unique_id=719649033]
+metadata/unity_name = "HornSound"
+metadata/unity_source = "Assets/prefabs/HornSound.prefab"
+
+[node name="SoundStimul" type="Node3D" parent="." unique_id=1033282552]
+metadata/unity_name = "SoundStimul"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="SoundStimul" unique_id=718294359]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="SoundStimul/Trigger" unique_id=1266952558]
+shape = SubResource("SphereShape3D_q7t0u")

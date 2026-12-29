@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bo43frx4rb0lu"]
+
+[ext_resource type="PackedScene" uid="uid://cgxmggpimhap" path="res://assets/items/buildings/kezdolevel/kezdolevel.glb" id="1"]
+[ext_resource type="Material" uid="uid://cmppcmreopeeg" path="res://assets/items/buildings/kezdolevel/kezdolevel.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nhivc"]
+size = Vector3(0.18, 0.3, 0.015)
+
+[node name="Kezdolevel" type="Node3D" unique_id=1166764025]
+metadata/unity_name = "Kezdolevel"
+metadata/unity_source = "Assets/prefabs/buildings/Kezdolevel.prefab"
+
+[node name="kezdolevel" parent="." unique_id=1841427069 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "kezdolevel"
+
+[node name="Cube" parent="kezdolevel" index="0" unique_id=1697669617]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube_0012" parent="kezdolevel" index="1" unique_id=1616647536]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=540942278 groups=["Flesh"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=124428072]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1947279711]
+shape = SubResource("BoxShape3D_nhivc")
+
+[editable path="kezdolevel"]

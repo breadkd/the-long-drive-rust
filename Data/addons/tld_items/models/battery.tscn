@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://cy8rwe32eqo1n" path="res://addons/tld_items/models/akku1.glb" id="1"]
+
+[node name="Battery" type="Node3D" unique_id=1222452055]
+
+[node name="akku1" parent="." unique_id=201387515 instance=ExtResource("1")]
+transform = Transform3D(0.086, 0, 0, 0, 0.086, 0, 0, 0, 0.086, 0, 0.086, 0)

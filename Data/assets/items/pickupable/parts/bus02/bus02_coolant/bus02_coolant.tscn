@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://de0nax7jk2tkt"]
+
+[ext_resource type="ArrayMesh" uid="uid://bi6udlvywt1u5" path="res://assets/shared/meshes/bus02_meshes/cube_001.res" id="1"]
+[ext_resource type="Material" uid="uid://chsrq5aufrc73" path="res://assets/shared/materials/metal2_0_new.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://dnsvsua2gt5sd" path="res://assets/shared/meshes/car02_meshes/circle_001.res" id="4"]
+[ext_resource type="Material" uid="uid://eqoycghhqeso" path="res://assets/shared/materials/gold.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://bq6bpkawu63gi" path="res://assets/items/lukobj/lukobj.tscn" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ebv13"]
+size = Vector3(0.62228376, 0.5641035, 0.16114518)
+
+[node name="Bus02Coolant" type="Node3D" unique_id=1923297901]
+metadata/unity_name = "Bus02Coolant"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/Bus02Coolant.prefab"
+
+[node name="Cube_001" type="MeshInstance3D" parent="." unique_id=576654200]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.053595, 0.218606, 0.164852)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube.001"
+
+[node name="Collider" type="Node3D" parent="." unique_id=574302003 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017, 0.008, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=890620783]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1384849869]
+shape = SubResource("BoxShape3D_ebv13")
+
+[node name="Cap1" type="Node3D" parent="." unique_id=410004704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1725, 0.32, 0.111)
+metadata/unity_name = "Cap1"
+
+[node name="TankCap" parent="Cap1" unique_id=1874327601 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.0196, 0.002, -0.0652)
+
+[node name="Cap" type="MeshInstance3D" parent="Cap1" unique_id=2112780708]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99984, 0, 99.99984, 1.2e-05, -0.011533, -0.035496, 0.052867)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Cap"
+
+[node name="CapOpen" type="Node3D" parent="Cap1" unique_id=134162372]
+transform = Transform3D(95.51627, -29.60807, 0, -4e-06, -7e-06, -99.99981, 29.608122, 95.516106, -8e-06, -0.134203, -0.033843, 0.031855)
+metadata/unity_name = "CapOpen"
+
+[node name="CapClosed" type="Node3D" parent="Cap1" unique_id=486766477]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99981, 0, 99.99981, -5e-06, -0.011533, -0.035496, 0.052867)
+metadata/unity_name = "CapClosed"
+
+[node name="Cap2" type="Node3D" parent="." unique_id=1730398123]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0.1517, -0.3034, 0.0868)
+metadata/unity_name = "Cap2"
+
+[node name="TankCap (1)" parent="Cap2" unique_id=1025301164 instance=ExtResource("3")]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, -0.006, 0.002, -0.057255)
+metadata/unity_name = "TankCap (1)"
+
+[node name="Cap" type="MeshInstance3D" parent="Cap2" unique_id=2124120324]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99984, 0, 99.99984, 1.2e-05, 0.00337, -0.035496, 0.0763)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Cap"
+
+[node name="CapOpen" type="Node3D" parent="Cap2" unique_id=809577818]
+transform = Transform3D(95.51627, -29.60807, 0, -4e-06, -7e-06, -99.99981, 29.608122, 95.516106, -8e-06, 0.080703, -0.033843, 0.0714)
+metadata/unity_name = "CapOpen"
+
+[node name="CapClosed" type="Node3D" parent="Cap2" unique_id=1980420601]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99981, 0, 99.99981, -5e-06, 0.00337, -0.035496, 0.0763)
+metadata/unity_name = "CapClosed"
+
+[node name="lukobj" parent="Cap2" unique_id=1127989168 instance=ExtResource("6")]
+transform = Transform3D(0.628893, 0, -0.192049, 0, 0.657564, 0, 0.192049, 0, 0.628893, -0.0054, -0.02401, -0.0451)

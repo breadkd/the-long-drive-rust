@@ -1,0 +1,767 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_paint_body.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_car_12_bay.res" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_dark_inside.res" id="3"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_chrome.res" id="4"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_upholstery_cream.res" id="5"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_interior_grey.res" id="6"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_lamp_red.res" id="7"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_plate_green.res" id="8"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_glass.res" id="9"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_lamp_clear.res" id="10"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_rim_silver.res" id="11"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_plastic_black.res" id="12"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_lamp_orange.res" id="13"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_rubber.res" id="14"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_pipe_black.res" id="15"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_body_pipe_inside.res" id="16"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_tail_lamp_l_lamp_red.res" id="17"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_tail_lamp_r_lamp_red.res" id="18"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_ignition_chrome.res" id="19"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_light_chrome.res" id="20"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_prop_button_ring.res" id="21"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_prop_button_cap.res" id="22"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_prop_l_propeller.res" id="23"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_prop_r_propeller.res" id="24"]
+[ext_resource type="PackedScene" uid="uid://btwf47r238f3y" path="res://assets/items/pickupable/parts/mirrors/bike01_lmirror/bike01_lmirror.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://rdpw6lca5baq" path="res://assets/items/pickupable/parts/mirrors/bike01_rmirror/bike01_rmirror.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://ttlbn5mhhc1x" path="res://assets/items/pickupable/parts/variation/wheel/wheel.tscn" id="27"]
+[ext_resource type="PackedScene" uid="uid://b2o6uulx623v7" path="res://assets/shared/meshes/tire2kerekagyblend.glb" id="28"]
+[ext_resource type="PackedScene" uid="uid://dh42d51a1c2n6" path="res://assets/items/cars/interact_ignition/interact_ignition.tscn" id="29"]
+[ext_resource type="PackedScene" uid="uid://cyjpeqf78ea51" path="res://assets/items/cars/interact_light/interact_light.tscn" id="30"]
+[ext_resource type="PackedScene" uid="uid://ccoyten1gy7ej" path="res://assets/items/cars/smoke/smoke.tscn" id="31"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_fldoor/car12_fldoor.tscn" id="32"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_frdoor/car12_frdoor.tscn" id="33"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_hood/car12_hood.tscn" id="34"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_trunk/car12_trunk.tscn" id="35"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_engine/car12_engine.tscn" id="36"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_front_bumper/car12_front_bumper.tscn" id="37"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_rear_bumper/car12_rear_bumper.tscn" id="38"]
+[ext_resource type="PackedScene" uid="uid://bbp8gmycaeg08" path="res://assets/items/pickupable/parts/head_lights/head_light/head_light.tscn" id="39"]
+[ext_resource type="PackedScene" uid="uid://c7qcy8g0sw2gr" path="res://assets/items/pickupable/parts/plate/plate.tscn" id="40"]
+[ext_resource type="PackedScene" uid="uid://cgltlhxlatakn" path="res://assets/items/pickupable/parts/car08/car08_kmh/car08_kmh.tscn" id="41"]
+[ext_resource type="PackedScene" uid="uid://btoalx0fa20tu" path="res://assets/items/pickupable/parts/car08/car08_radio_plate/car08_radio_plate.tscn" id="42"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_fuel/car12_fuel.tscn" id="43"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_temp/car12_temp.tscn" id="44"]
+[ext_resource type="PackedScene" uid="uid://mcbg6mr4miqa" path="res://assets/items/pickupable/parts/mirrors/front_mirror/front_mirror.tscn" id="45"]
+[ext_resource type="PackedScene" path="res://assets/items/pickupable/parts/car12/car12_tank/car12_tank.tscn" id="46"]
+[ext_resource type="PackedScene" uid="uid://c6g1o4p3hct5b" path="res://assets/items/pickupable/parts/car11/car11_coolant/car11_coolant.tscn" id="47"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_steering_wheel_upholstery_cream.res" id="48"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_steering_wheel_chrome.res" id="49"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_pedal_0_plastic_black.res" id="50"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_pedal_1_plastic_black.res" id="51"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_pedal_2_plastic_black.res" id="52"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_gear_lever_chrome.res" id="53"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_gear_lever_plastic_black.res" id="54"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_handbrake.res" id="55"]
+[ext_resource type="PackedScene" uid="uid://drxh1xugyic6l" path="res://assets/items/vono_horog/vono_horog.tscn" id="56"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_convertible_top.res" id="57"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_convertible_rubber_back.res" id="58"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_convertible_window_back_inner.res" id="59"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_convertible_back_window_outer.res" id="60"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qpdmi"]
+radius = 0.015
+height = 0.3
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4anu5"]
+size = Vector3(0.1000003, 0.03630127, 0.1)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tifsc"]
+radius = 0.015
+height = 0.3
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b6lpr"]
+size = Vector3(0.1000003, 0.03630127, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uiigh"]
+size = Vector3(1.3973399, 0.07928799, 2.220166)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x4dkx"]
+size = Vector3(1.3973399, 0.1635315, 1.0447841)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_udu8q"]
+size = Vector3(1.19772, 0.40635103, 0.15069008)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_acew3"]
+size = Vector3(0.14971495, 0.41626203, 1.0447841)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f5716"]
+size = Vector3(0.14971495, 0.41626203, 1.0447841)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_33xsr"]
+size = Vector3(1.3973399, 0.61448205, 0.050229967)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jpi2h"]
+size = Vector3(1.377378, 0.059465915, 0.28128797)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_beyan"]
+size = Vector3(1.277568, 0.14866504, 0.20091999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_itrvx"]
+size = Vector3(0.07984799, 0.20813099, 0.924232)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_adbwc"]
+size = Vector3(0.07984799, 0.20813099, 0.924232)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_423av"]
+size = Vector3(0.10480046, 0.6343039, 1.8183261)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y0qo3"]
+size = Vector3(0.10480046, 0.6343039, 1.8183261)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sq3j2"]
+size = Vector3(1.157796, 0.25768602, 0.48220807)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6vdlt"]
+size = Vector3(1.157796, 0.465817, 0.13059798)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4f0hb"]
+size = Vector3(0.908271, 0.26759702, 0.46211594)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x05vx"]
+size = Vector3(1.327473, 0.634304, 0.31142622)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gjp3o"]
+size = Vector3(1.327473, 0.11893197, 0.7032199)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mhvus"]
+size = Vector3(1.3973399, 0.54510504, 0.10046005)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ypn2"]
+size = Vector3(1.26, 0.47923747, 0.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g8pcb"]
+size = Vector3(0.20495088, 0.05669628, 0.0065791197)
+
+[sub_resource type="Skin" id="Skin_4hwwt"]
+bind_count = 5
+bind/0/name = &"Bone_004"
+bind/0/bone = -1
+bind/0/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3812611e-07, -0.41311893, 1.5799786)
+bind/1/name = &"Bone2"
+bind/1/bone = -1
+bind/1/pose = Transform3D(1, 0, 0, 0, 0.9997752, -0.021204162, 0, 0.021204162, 0.9997752, -1.10521015e-07, -0.6670147, 1.2503507)
+bind/2/name = &"Bone_001"
+bind/2/bone = -1
+bind/2/pose = Transform3D(1, 0, 0, 0, 0.85846794, 0.5128671, 0, -0.5128671, 0.85846794, -7.978629e-08, -0.30849525, 1.2474148)
+bind/3/name = &"Bone_0022"
+bind/3/bone = -1
+bind/3/pose = Transform3D(1, 0, 0, 0, 0.783856, 0.6209425, 0, -0.6209425, 0.783856, -3.597813e-08, -0.49896872, 0.92028743)
+bind/4/name = &"Bone_003"
+bind/4/bone = -1
+bind/4/pose = Transform3D(1, 0, 0, 0, 0.7425021, 0.6698435, 0, -0.6698435, 0.7425021, -6.5614003e-10, -0.70791465, 0.6487499)
+
+[node name="Car12Full" type="Node3D" unique_id=227369469]
+
+[node name="car12" type="Node3D" parent="." unique_id=995282069]
+
+[node name="body paint body" type="MeshInstance3D" parent="car12" unique_id=1780557984]
+mesh = ExtResource("1")
+metadata/tld_cond = ["body paint body", "car12paint", true, []]
+
+[node name="body car 12 bay" type="MeshInstance3D" parent="car12" unique_id=1691318480]
+mesh = ExtResource("2")
+metadata/tld_cond = ["body car 12 bay", "car12bay", false, []]
+
+[node name="body dark inside" type="MeshInstance3D" parent="car12" unique_id=188048267]
+mesh = ExtResource("3")
+metadata/tld_cond = ["body dark inside", "darkmetal", false, []]
+
+[node name="body chrome" type="MeshInstance3D" parent="car12" unique_id=1367346142]
+mesh = ExtResource("4")
+metadata/tld_cond = ["body chrome", "metals", false, []]
+
+[node name="body upholstery cream" type="MeshInstance3D" parent="car12" unique_id=1161086505]
+mesh = ExtResource("5")
+metadata/tld_cond = ["body upholstery cream", "coloredleather", true, ["huzat02", "huzat03", "huzat04"]]
+
+[node name="body interior grey" type="MeshInstance3D" parent="car12" unique_id=331839326]
+mesh = ExtResource("6")
+metadata/tld_cond = ["body interior grey", "karpit", false, []]
+
+[node name="body lamp red" type="MeshInstance3D" parent="car12" unique_id=1440318235]
+mesh = ExtResource("7")
+
+[node name="body plate green" type="MeshInstance3D" parent="car12" unique_id=2097057123]
+mesh = ExtResource("8")
+
+[node name="body glass" type="MeshInstance3D" parent="car12" unique_id=2065075408]
+mesh = ExtResource("9")
+
+[node name="body lamp clear" type="MeshInstance3D" parent="car12" unique_id=1948421685]
+mesh = ExtResource("10")
+
+[node name="body rim silver" type="MeshInstance3D" parent="car12" unique_id=1922256683]
+mesh = ExtResource("11")
+metadata/tld_cond = ["body rim silver", "metals", false, []]
+
+[node name="body plastic black" type="MeshInstance3D" parent="car12" unique_id=1510770702]
+mesh = ExtResource("12")
+metadata/tld_cond = ["body plastic black", "leather", false, []]
+
+[node name="body lamp orange" type="MeshInstance3D" parent="car12" unique_id=37299508]
+mesh = ExtResource("13")
+
+[node name="body rubber" type="MeshInstance3D" parent="car12" unique_id=593585169]
+mesh = ExtResource("14")
+metadata/tld_cond = ["body rubber", "leather", false, []]
+
+[node name="body pipe black" type="MeshInstance3D" parent="car12" unique_id=1133944514]
+mesh = ExtResource("15")
+
+[node name="body pipe inside" type="MeshInstance3D" parent="car12" unique_id=381831396]
+mesh = ExtResource("16")
+
+[node name="tail light l" type="MeshInstance3D" parent="car12" unique_id=42063958]
+mesh = ExtResource("17")
+
+[node name="tail light r" type="MeshInstance3D" parent="car12" unique_id=656544390]
+mesh = ExtResource("18")
+
+[node name="IgnitionKnob" type="Node3D" parent="car12" unique_id=1382964383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.385, -0.63221145)
+
+[node name="switch ignition chrome" type="MeshInstance3D" parent="car12/IgnitionKnob" unique_id=748685459]
+mesh = ExtResource("19")
+metadata/tld_cond = ["switch ignition chrome", "metals", false, []]
+
+[node name="LightKnob" type="Node3D" parent="car12" unique_id=850239367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.565, 0.375, -0.56299704)
+
+[node name="switch light chrome" type="MeshInstance3D" parent="car12/LightKnob" unique_id=1885819095]
+mesh = ExtResource("20")
+metadata/tld_cond = ["switch light chrome", "metals", false, []]
+
+[node name="PropButton" type="Node3D" parent="car12" unique_id=538871758]
+transform = Transform3D(1, 0, 0, 0, -0.1385245, -0.990359, 0, 0.990359, -0.1385245, 0.235, 0.432, -0.62274283)
+
+[node name="Ring" type="Node3D" parent="car12/PropButton" unique_id=149024581]
+
+[node name="prop button ring" type="MeshInstance3D" parent="car12/PropButton/Ring" unique_id=309469698]
+mesh = ExtResource("21")
+metadata/tld_no_wear = true
+
+[node name="Cap" type="Node3D" parent="car12/PropButton" unique_id=1171068619]
+
+[node name="prop button cap" type="MeshInstance3D" parent="car12/PropButton/Cap" unique_id=1796456665]
+mesh = ExtResource("22")
+metadata/tld_no_wear = true
+
+[node name="PropL" type="Node3D" parent="car12" unique_id=263657795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2744775, -0.1117647, 1.9215275)
+
+[node name="propeller l propeller" type="MeshInstance3D" parent="car12/PropL" unique_id=1871326006]
+mesh = ExtResource("23")
+
+[node name="PropR" type="Node3D" parent="car12" unique_id=483645858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2744775, -0.1117647, 1.9215275)
+
+[node name="propeller r propeller" type="MeshInstance3D" parent="car12/PropR" unique_id=476473771]
+mesh = ExtResource("24")
+
+[node name="MirrorL" type="Node3D" parent="car12" unique_id=1365441926]
+transform = Transform3D(0.96534616, 0.2609728, -9.60542e-08, -0.018204514, 0.067338675, -0.9975641, -0.26033708, 0.9629947, 0.06975601, -0.6405, 0.52445, -0.89989)
+
+[node name="Bike01LeftMirror" parent="car12/MirrorL" unique_id=190156404 instance=ExtResource("25")]
+
+[node name="LMirrorBotHolder" parent="car12/MirrorL/Bike01LeftMirror" index="0" unique_id=1214714172]
+metadata/tld_no_wear = true
+
+[node name="LMirrorBot" parent="car12/MirrorL/Bike01LeftMirror/MirrorBotRot/MirrorRot" parent_id_path=PackedInt32Array(190156404, 186185255) index="0" unique_id=1654116587]
+metadata/tld_cond = ["mirror rod", "metals", false, []]
+
+[node name="Capsule" parent="car12/MirrorL/Bike01LeftMirror/MirrorBotRot/MirrorRot/Collider/Collider" parent_id_path=PackedInt32Array(190156404, 934132327) index="0" unique_id=373956315]
+shape = SubResource("CapsuleShape3D_qpdmi")
+
+[node name="Box" parent="car12/MirrorL/Bike01LeftMirror/MirrorBotRot/MirrorRot/MirrorRot/Mirror/Collider/Collider" parent_id_path=PackedInt32Array(190156404, 339067554) index="0" unique_id=1104614239]
+shape = SubResource("BoxShape3D_4anu5")
+
+[node name="LMirrorHandle" parent="car12/MirrorL/Bike01LeftMirror/MirrorBotRot/MirrorRot/MirrorRot/Mirror" parent_id_path=PackedInt32Array(190156404, 1701189278) index="2" unique_id=558595606]
+metadata/tld_cond = ["mirror shell", "darkmetal", false, []]
+
+[node name="MirrorR" type="Node3D" parent="car12" unique_id=1505597568]
+transform = Transform3D(0.96592575, -0.2563004, -0.036020916, -3.7997953e-07, 0.13917266, -0.9902681, 0.25881922, 0.95652556, 0.13443035, 0.6405, 0.52445, -0.90793)
+
+[node name="Bike01RMirror" parent="car12/MirrorR" unique_id=1091915753 instance=ExtResource("26")]
+
+[node name="RMirrorBotHolder" parent="car12/MirrorR/Bike01RMirror" index="0" unique_id=405985007]
+metadata/tld_no_wear = true
+
+[node name="RMirrorBot" parent="car12/MirrorR/Bike01RMirror/MirrorBotRot/MirrorRot" parent_id_path=PackedInt32Array(1091915753, 201075836) index="0" unique_id=1411242905]
+metadata/tld_cond = ["mirror rod", "metals", false, []]
+
+[node name="Capsule" parent="car12/MirrorR/Bike01RMirror/MirrorBotRot/MirrorRot/Collider/Collider" parent_id_path=PackedInt32Array(1091915753, 801569892) index="0" unique_id=1766343734]
+shape = SubResource("CapsuleShape3D_tifsc")
+
+[node name="RMirrorHandle" parent="car12/MirrorR/Bike01RMirror/MirrorBotRot/MirrorRot/MirrorRot/Mirror" parent_id_path=PackedInt32Array(1091915753, 209886183) index="2" unique_id=1031880677]
+metadata/tld_cond = ["mirror shell", "darkmetal", false, []]
+
+[node name="Box" parent="car12/MirrorR/Bike01RMirror/MirrorBotRot/MirrorRot/MirrorRot/Mirror/Collider/Collider" parent_id_path=PackedInt32Array(1091915753, 1253995547) index="0" unique_id=1782284343]
+shape = SubResource("BoxShape3D_b6lpr")
+
+[node name="CarStuff" type="Node3D" parent="." unique_id=1022666172]
+
+[node name="FL" type="Node3D" parent="CarStuff" unique_id=1033550178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6108372, -0.13100001, -1.10483)
+
+[node name="TFLROT" type="Node3D" parent="CarStuff" unique_id=739145255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6108372, -0.13100001, -1.10483)
+
+[node name="TFL" type="Node3D" parent="CarStuff/TFLROT" unique_id=1100906084]
+
+[node name="Wheel" parent="CarStuff/TFLROT/TFL" unique_id=785055569 instance=ExtResource("27")]
+
+[node name="tire2kerekagyblend" parent="CarStuff/TFLROT" unique_id=1168824911 instance=ExtResource("28")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="FR" type="Node3D" parent="CarStuff" unique_id=1778151418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6108372, -0.13100001, -1.10483)
+
+[node name="TFRROT" type="Node3D" parent="CarStuff" unique_id=676652454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6108372, -0.13100001, -1.10483)
+
+[node name="TFR" type="Node3D" parent="CarStuff/TFRROT" unique_id=1205438106]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Wheel" parent="CarStuff/TFRROT/TFR" unique_id=2114700524 instance=ExtResource("27")]
+
+[node name="tire2kerekagyblend" parent="CarStuff/TFRROT" unique_id=593880527 instance=ExtResource("28")]
+
+[node name="RL" type="Node3D" parent="CarStuff" unique_id=267873660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6108372, -0.13100001, 1.00483)
+
+[node name="TRLROT" type="Node3D" parent="CarStuff" unique_id=1205555150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6108372, -0.13100001, 1.00483)
+
+[node name="TRL" type="Node3D" parent="CarStuff/TRLROT" unique_id=2068799528]
+
+[node name="Wheel" parent="CarStuff/TRLROT/TRL" unique_id=1825135518 instance=ExtResource("27")]
+
+[node name="tire2kerekagyblend" parent="CarStuff/TRLROT" unique_id=1389618883 instance=ExtResource("28")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="RR" type="Node3D" parent="CarStuff" unique_id=388423369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6108372, -0.13100001, 1.00483)
+
+[node name="TRRROT" type="Node3D" parent="CarStuff" unique_id=1540491959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6108372, -0.13100001, 1.00483)
+
+[node name="TRR" type="Node3D" parent="CarStuff/TRRROT" unique_id=1804934765]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Wheel" parent="CarStuff/TRRROT/TRR" unique_id=1051126831 instance=ExtResource("27")]
+
+[node name="tire2kerekagyblend" parent="CarStuff/TRRROT" unique_id=388813126 instance=ExtResource("28")]
+
+[node name="InteractIgnition" parent="CarStuff" unique_id=584450033 instance=ExtResource("29")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.385, -0.63221145)
+
+[node name="InteractLight" parent="CarStuff" unique_id=1085823611 instance=ExtResource("30")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.565, 0.375, -0.56299704)
+
+[node name="FLamp (1)" type="Node3D" parent="CarStuff" unique_id=258365417]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.6357897, 0.2727821, 2.079752)
+
+[node name="FLamp (2)" type="Node3D" parent="CarStuff" unique_id=226749369]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.6357897, 0.2727821, 2.079752)
+
+[node name="RLamp" type="Node3D" parent="CarStuff" unique_id=1203329292]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.6437745, 0.4214471, 2.099844)
+
+[node name="RLamp2" type="Node3D" parent="CarStuff" unique_id=33290646]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.6437745, 0.4214471, 2.099844)
+
+[node name="particles" type="Node3D" parent="CarStuff" unique_id=668759412]
+
+[node name="Smoke" parent="CarStuff/particles" unique_id=961359398 instance=ExtResource("31")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.449145, 0.3124261, 2.089798)
+
+[node name="Colliders" type="StaticBody3D" parent="." unique_id=1011600017]
+
+[node name="Box0" type="CollisionShape3D" parent="Colliders" unique_id=1916603050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.19303489, 0.19612703)
+shape = SubResource("BoxShape3D_uiigh")
+
+[node name="Box1" type="CollisionShape3D" parent="Colliders" unique_id=2039412827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.002248168, -1.436348)
+shape = SubResource("BoxShape3D_x4dkx")
+
+[node name="Box2" type="CollisionShape3D" parent="Colliders" unique_id=1280818822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14889461, -2.034085)
+shape = SubResource("BoxShape3D_udu8q")
+
+[node name="Box3" type="CollisionShape3D" parent="Colliders" unique_id=1823847017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6737175, 0.25296012, -1.436348)
+shape = SubResource("BoxShape3D_acew3")
+
+[node name="Box4" type="CollisionShape3D" parent="Colliders" unique_id=1048556712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6737175, 0.25296012, -1.436348)
+shape = SubResource("BoxShape3D_f5716")
+
+[node name="Box5" type="CollisionShape3D" parent="Colliders" unique_id=820013220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15385011, -0.91897905)
+shape = SubResource("BoxShape3D_33xsr")
+
+[node name="Box6" type="CollisionShape3D" parent="Colliders" unique_id=253757228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4908241, -0.793404)
+shape = SubResource("BoxShape3D_jpi2h")
+
+[node name="Box7" type="CollisionShape3D" parent="Colliders" unique_id=1604204578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.40658057, -0.682898)
+shape = SubResource("BoxShape3D_beyan")
+
+[node name="Box8" type="CollisionShape3D" parent="Colliders" unique_id=1709376474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.718632, -0.1286134, -0.22078198)
+shape = SubResource("BoxShape3D_itrvx")
+
+[node name="Box9" type="CollisionShape3D" parent="Colliders" unique_id=538561821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.718632, -0.1286134, -0.22078198)
+shape = SubResource("BoxShape3D_adbwc")
+
+[node name="Box10" type="CollisionShape3D" parent="Colliders" unique_id=666161605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71613675, 0.21331608, 1.1504971)
+shape = SubResource("BoxShape3D_423av")
+
+[node name="Box11" type="CollisionShape3D" parent="Colliders" unique_id=1740962723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.71613675, 0.21331608, 1.1504971)
+shape = SubResource("BoxShape3D_y0qo3")
+
+[node name="Box12" type="CollisionShape3D" parent="Colliders" unique_id=937936364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.024547894, -0.019861989)
+shape = SubResource("BoxShape3D_sq3j2")
+
+[node name="Box13" type="CollisionShape3D" parent="Colliders" unique_id=2129138417]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.27773762, 0.29658705)
+shape = SubResource("BoxShape3D_6vdlt")
+
+[node name="Box14" type="CollisionShape3D" parent="Colliders" unique_id=632456139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.019592397, 0.763726)
+shape = SubResource("BoxShape3D_4f0hb")
+
+[node name="Box15" type="CollisionShape3D" parent="Colliders" unique_id=327091316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16376111, 1.1304051)
+shape = SubResource("BoxShape3D_x05vx")
+
+[node name="Box16" type="CollisionShape3D" parent="Colliders" unique_id=1106965098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1434799, 1.65782)
+shape = SubResource("BoxShape3D_gjp3o")
+
+[node name="Box17" type="CollisionShape3D" parent="Colliders" unique_id=321907976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18853861, 2.039568)
+shape = SubResource("BoxShape3D_mhvus")
+
+[node name="Windscreen" type="CollisionShape3D" parent="Colliders" unique_id=273063938]
+transform = Transform3D(1, 0, 0, 0, 0.7858692, -0.61839277, 0, 0.61839277, 0.7858692, 0, 0.7088661, -0.66531754)
+shape = SubResource("BoxShape3D_5ypn2")
+
+[node name="FrontSeat" type="Node3D" parent="Colliders" unique_id=1088177555]
+
+[node name="Seat" type="Node3D" parent="Colliders/FrontSeat" unique_id=1448020216]
+
+[node name="SitPos" type="Node3D" parent="Colliders/FrontSeat/Seat" unique_id=1873914517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.329373, 0.0943841, 0.05046)
+
+[node name="FrontSeat (1)" type="Node3D" parent="Colliders" unique_id=896106242]
+
+[node name="Seat" type="Node3D" parent="Colliders/FrontSeat (1)" unique_id=1700731204]
+
+[node name="SitPos" type="Node3D" parent="Colliders/FrontSeat (1)/Seat" unique_id=1820795992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.329373, 0.0943841, 0.05046)
+
+[node name="RearSeat" type="Node3D" parent="Colliders" unique_id=661592445]
+
+[node name="Seat" type="Node3D" parent="Colliders/RearSeat" unique_id=1482058720]
+
+[node name="SitPos" type="Node3D" parent="Colliders/RearSeat/Seat" unique_id=204728018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.259506, 0.1142061, 0.80391)
+
+[node name="RearSeat (1)" type="Node3D" parent="Colliders" unique_id=1402273208]
+
+[node name="Seat" type="Node3D" parent="Colliders/RearSeat (1)" unique_id=952714701]
+
+[node name="SitPos" type="Node3D" parent="Colliders/RearSeat (1)/Seat" unique_id=652721779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.259506, 0.1142061, 0.80391)
+
+[node name="centerofmass" type="Node3D" parent="." unique_id=1669345809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2326789, 0.070552)
+
+[node name="Slots" type="Node3D" parent="." unique_id=760039408]
+
+[node name="FLDoorSlot" type="Node3D" parent="Slots" unique_id=1739621280]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.73360354, 0.2430491, -0.682898)
+
+[node name="Car12FLDoor" parent="Slots/FLDoorSlot" unique_id=433652702 instance=ExtResource("32")]
+
+[node name="FRDoorSlot" type="Node3D" parent="Slots" unique_id=274771999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.73360354, 0.2430491, -0.682898)
+
+[node name="Car12FRDoor" parent="Slots/FRDoorSlot" unique_id=258431007 instance=ExtResource("33")]
+
+[node name="HoodSlot" type="Node3D" parent="Slots" unique_id=443992129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52055705, -0.939071)
+
+[node name="Car12Hood" parent="Slots/HoodSlot" unique_id=37782267 instance=ExtResource("34")]
+
+[node name="TrunkSlot" type="Node3D" parent="Slots" unique_id=2128897126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52055705, 1.3042008)
+
+[node name="Car12Trunk" parent="Slots/TrunkSlot" unique_id=992744928 instance=ExtResource("35")]
+
+[node name="EngineSlot" type="Node3D" parent="Slots" unique_id=205543603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0069867, 0.2529601, 1.4940702)
+
+[node name="Car12Engine" parent="Slots/EngineSlot" unique_id=279486318 instance=ExtResource("36")]
+
+[node name="FrontBumperSlot" type="Node3D" parent="Slots" unique_id=209548376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -2.05)
+
+[node name="Car12FrontBumper" parent="Slots/FrontBumperSlot" unique_id=1894741878 instance=ExtResource("37")]
+
+[node name="RearBumperSlot" type="Node3D" parent="Slots" unique_id=248883214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.105, 2)
+
+[node name="Car12RearBumper" parent="Slots/RearBumperSlot" unique_id=284173086 instance=ExtResource("38")]
+
+[node name="LeftHeadLightSlot" type="Node3D" parent="Slots" unique_id=1382028887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5868828, 0.2777376, -2.0149975)
+
+[node name="HeadLight" parent="Slots/LeftHeadLightSlot" unique_id=1028679812 instance=ExtResource("39")]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+
+[node name="RightHeadLightSlot" type="Node3D" parent="Slots" unique_id=2139937252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5868828, 0.2777376, -2.0149975)
+
+[node name="HeadLight" parent="Slots/RightHeadLightSlot" unique_id=724014013 instance=ExtResource("39")]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+
+[node name="FrontPlateSlot" type="Node3D" parent="Slots" unique_id=629803389]
+transform = Transform3D(-1, 0, 0, 0, 0.9763253, -0.21630764, 0, -0.21630764, -0.9763253, 0, 0.2, -2.091632)
+
+[node name="plate" parent="Slots/FrontPlateSlot" unique_id=417702430 instance=ExtResource("40")]
+
+[node name="RearPlateSlot" type="Node3D" parent="Slots" unique_id=1508614276]
+transform = Transform3D(1, 0, 0, 0, 0.9803332, -0.19734962, 0, 0.19734962, 0.9803332, 0, 0.29, 2.0584931)
+
+[node name="plate" parent="Slots/RearPlateSlot" unique_id=2138747972 instance=ExtResource("40")]
+
+[node name="KMHSlot" type="Node3D" parent="Slots" unique_id=1900694347]
+transform = Transform3D(0.98981017, 1.6417004e-09, 0.14239384, 0.019725306, 0.99035877, -0.13711484, -0.14102098, 0.13852641, 0.9802671, -0.3292065, 0.42923594, -0.6175213)
+
+[node name="Car08Kmh" parent="Slots/KMHSlot" unique_id=958681182 instance=ExtResource("41")]
+
+[node name="RadioSlot" type="Node3D" parent="Slots" unique_id=1757311009]
+transform = Transform3D(1, 0, 0, 0, 0.99045306, -0.1378505, 0, 0.1378505, 0.99045306, 0.05, 0.435, -0.63629776)
+
+[node name="Car08RadioPlate" parent="Slots/RadioSlot" unique_id=422784153 instance=ExtResource("42")]
+
+[node name="no radio plate" parent="Slots/RadioSlot/Car08RadioPlate" index="1" unique_id=657784121]
+metadata/tld_cond = ["no radio plate", "car12paint", true, []]
+
+[node name="Box" parent="Slots/RadioSlot/Car08RadioPlate/Collider/Collider" parent_id_path=PackedInt32Array(422784153, 352712002) index="0" unique_id=719868327]
+shape = SubResource("BoxShape3D_g8pcb")
+
+[node name="FuelSlot" type="Node3D" parent="Slots" unique_id=1727006667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.418, -0.6193569)
+
+[node name="Car12Fuel" parent="Slots/FuelSlot" unique_id=1951102939 instance=ExtResource("43")]
+
+[node name="TempSlot" type="Node3D" parent="Slots" unique_id=27150746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.48, 0.418, -0.57494485)
+
+[node name="Car12Temp" parent="Slots/TempSlot" unique_id=10965170 instance=ExtResource("44")]
+
+[node name="FrontMirrorCraft" type="Node3D" parent="Slots" unique_id=1510003084]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.8793353, -0.50207)
+
+[node name="FrontMirror" parent="Slots/FrontMirrorCraft" unique_id=1840100497 instance=ExtResource("45")]
+
+[node name="TankSlot" type="Node3D" parent="Slots" unique_id=1274950874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08150491, 0.19915342, -1.1113657)
+
+[node name="Car12Tank" parent="Slots/TankSlot" unique_id=578108613 instance=ExtResource("46")]
+
+[node name="CoolantSlot" type="Node3D" parent="Slots" unique_id=1812032632]
+transform = Transform3D(-1, 0, 0, 0, 0.978509, 0.206204, 0, 0.206204, -0.978509, 0.097, 0.1792, 1.9755)
+
+[node name="Car07Coolant" parent="Slots/CoolantSlot" unique_id=50077279 instance=ExtResource("47")]
+
+[node name="SteeringWheelRot" type="Node3D" parent="." unique_id=849321718]
+transform = Transform3D(1, 0, 0, 0, 0.6277524, -0.778413, 0, 0.778413, 0.6277524, -0.329373, 0.46604663, -0.366449)
+
+[node name="SteeringWheel" type="Node3D" parent="SteeringWheelRot" unique_id=1830893054]
+
+[node name="steering wheel upholstery cream" type="MeshInstance3D" parent="SteeringWheelRot/SteeringWheel" unique_id=71406083]
+mesh = ExtResource("48")
+metadata/tld_cond = ["steering wheel upholstery cream", "fociw", false, []]
+
+[node name="steering wheel chrome" type="MeshInstance3D" parent="SteeringWheelRot/SteeringWheel" unique_id=99380764]
+mesh = ExtResource("49")
+metadata/tld_cond = ["steering wheel chrome", "metals", false, []]
+
+[node name="LH" type="Node3D" parent="SteeringWheelRot/SteeringWheel" unique_id=29806708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19, 0.01, -0.04)
+
+[node name="RH" type="Node3D" parent="SteeringWheelRot/SteeringWheel" unique_id=1922555408]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19, 0.01, -0.04)
+
+[node name="InteractHorn" type="Node3D" parent="SteeringWheelRot/SteeringWheel" unique_id=388769932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02, 0)
+
+[node name="ClutchRot" type="Node3D" parent="." unique_id=1237274736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.419202, 0.2331381, -0.713036)
+
+[node name="Clutch" type="Node3D" parent="ClutchRot" unique_id=575866893]
+
+[node name="clutch pedal plastic black" type="MeshInstance3D" parent="ClutchRot/Clutch" unique_id=1382973561]
+mesh = ExtResource("50")
+metadata/tld_cond = ["clutch pedal plastic black", "leather", false, []]
+
+[node name="ClutchPos" type="Node3D" parent="ClutchRot/Clutch" unique_id=2137320643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.27, 0.03)
+
+[node name="BrakeRot" type="Node3D" parent="." unique_id=490286335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.329373, 0.2331381, -0.713036)
+
+[node name="Brake" type="Node3D" parent="BrakeRot" unique_id=1048539315]
+
+[node name="brake pedal plastic black" type="MeshInstance3D" parent="BrakeRot/Brake" unique_id=1315081193]
+mesh = ExtResource("51")
+metadata/tld_cond = ["brake pedal plastic black", "leather", false, []]
+
+[node name="BrakePos" type="Node3D" parent="BrakeRot/Brake" unique_id=661399044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.27, 0.03)
+
+[node name="GasRot" type="Node3D" parent="." unique_id=2000479871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.219582, 0.2331381, -0.713036)
+
+[node name="Gas" type="Node3D" parent="GasRot" unique_id=1611030624]
+
+[node name="gas pedal plastic black" type="MeshInstance3D" parent="GasRot/Gas" unique_id=1622785890]
+mesh = ExtResource("52")
+metadata/tld_cond = ["gas pedal plastic black", "leather", false, []]
+
+[node name="GasPos" type="Node3D" parent="GasRot/Gas" unique_id=1885083687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.27, 0.03)
+
+[node name="LLPos" type="Node3D" parent="." unique_id=438106617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.538974, -0.0840139, -0.642714)
+
+[node name="RLPos" type="Node3D" parent="." unique_id=1077812163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.219582, -0.0840139, -0.642714)
+
+[node name="Transmission" type="Node3D" parent="." unique_id=1593225466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019962, -0.1533909, -0.30115)
+
+[node name="gear lever chrome" type="MeshInstance3D" parent="Transmission" unique_id=1109566444]
+mesh = ExtResource("53")
+metadata/tld_cond = ["gear lever chrome", "metals", false, []]
+
+[node name="gear lever plastic black" type="MeshInstance3D" parent="Transmission" unique_id=1805431109]
+mesh = ExtResource("54")
+metadata/tld_cond = ["gear lever plastic black", "leather", false, []]
+
+[node name="TransmissionR" type="Node3D" parent="." unique_id=745183801]
+transform = Transform3D(0.98162717, -0.18730329, -0.036408074, 0.190809, 0.9635919, 0.18730329, 0, -0.190809, 0.98162717, 0.019962, -0.1533909, -0.30115)
+
+[node name="TransmissionN" type="Node3D" parent="." unique_id=1371133556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019962, -0.1533909, -0.30115)
+
+[node name="Transmission1" type="Node3D" parent="." unique_id=987816208]
+transform = Transform3D(1, 0, 0, 0, 0.98162717, 0.190809, 0, -0.190809, 0.98162717, 0.019962, -0.1533909, -0.30115)
+
+[node name="Transmission2" type="Node3D" parent="." unique_id=502605464]
+transform = Transform3D(1, 0, 0, 0, 0.98162717, -0.190809, 0, 0.190809, 0.98162717, 0.019962, -0.1533909, -0.30115)
+
+[node name="Transmission3" type="Node3D" parent="." unique_id=1003721911]
+transform = Transform3D(0.98162717, 0.18730329, 0.036408074, -0.190809, 0.9635919, 0.18730329, 0, -0.190809, 0.98162717, 0.019962, -0.1533909, -0.30115)
+
+[node name="Transmission4" type="Node3D" parent="." unique_id=1299857176]
+transform = Transform3D(0.98162717, 0.18730329, -0.036408074, -0.190809, 0.9635919, -0.18730329, 0, 0.190809, 0.98162717, 0.019962, -0.1533909, -0.30115)
+
+[node name="HandBrakeRot" type="Node3D" parent="." unique_id=629288904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.049905, 0.2926041, -0.582438)
+
+[node name="HandBrake" type="Node3D" parent="HandBrakeRot" unique_id=1813946740]
+
+[node name="handbrake" type="MeshInstance3D" parent="HandBrakeRot/HandBrake" unique_id=784963558]
+mesh = ExtResource("55")
+metadata/tld_cond = ["handbrake", "leather", false, []]
+
+[node name="HandBrakeHandPos" type="Node3D" parent="HandBrakeRot/HandBrake" unique_id=1533954917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.01, 0.01)
+
+[node name="VonoHorog" parent="." unique_id=2057082336 instance=ExtResource("56")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0741029, 2.150074)
+
+[node name="Top" type="Node3D" parent="." unique_id=1560428661]
+
+[node name="Skeleton3D" type="Skeleton3D" parent="Top" unique_id=1583602519]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+bones/0/name = "Bone_004"
+bones/0/parent = -1
+bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3812611e-07, 0.41311893, -1.5799786)
+bones/0/enabled = true
+bones/0/position = Vector3(1.3812611e-07, 0.41311893, -1.5799786)
+bones/0/rotation = Quaternion(0, 0, 0, 1)
+bones/0/scale = Vector3(1, 1, 1)
+bones/0/skin_scale = Vector3(1, 1, 1)
+bones/1/name = "Bone2"
+bones/1/parent = 0
+bones/1/rest = Transform3D(1, 0, 0, 0, 0.9997752, 0.021204162, 0, -0.021204162, 0.9997752, -2.7605097e-08, 0.22723314, 0.3157655)
+bones/1/enabled = true
+bones/1/position = Vector3(-2.7605097e-08, 0.22723314, 0.3157655)
+bones/1/rotation = Quaternion(-0.010602678, 0, 0, 0.9999438)
+bones/1/scale = Vector3(1, 1, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
+bones/2/name = "Bone_001"
+bones/2/parent = 1
+bones/2/rest = Transform3D(1, 0, 0, 0, 0.84740007, -0.53095496, 0, 0.53095496, 0.84740007, -3.0734725e-08, 0.25672537, 0.35708827)
+bones/2/enabled = true
+bones/2/position = Vector3(-3.0734725e-08, 0.25672537, 0.35708827)
+bones/2/rotation = Quaternion(0.27622452, 0, 0, 0.9610931)
+bones/2/scale = Vector3(1, 1, 1)
+bones/2/skin_scale = Vector3(1, 1, 1)
+bones/3/name = "Bone_0022"
+bones/3/parent = 2
+bones/3/rest = Transform3D(1, 0, 0, 0, 0.9913764, -0.1310453, 0, 0.1310453, 0.9913764, -4.380816e-08, 0.30676994, 0.40045106)
+bones/3/enabled = true
+bones/3/position = Vector3(-4.380816e-08, 0.30676994, 0.40045106)
+bones/3/rotation = Quaternion(0.065664366, 0, 0, 0.9978418)
+bones/3/scale = Vector3(1, 1, 1)
+bones/3/skin_scale = Vector3(1, 1, 1)
+bones/4/name = "Bone_003"
+bones/4/parent = 3
+bones/4/rest = Transform3D(1, 0, 0, 0, 0.99794924, -0.064009786, 0, 0.064009786, 0.99794924, -3.532199e-08, 0.24902058, 0.3181814)
+bones/4/enabled = true
+bones/4/position = Vector3(-3.532199e-08, 0.24902058, 0.3181814)
+bones/4/rotation = Quaternion(0.032021318, 0, 0, 0.9994872)
+bones/4/scale = Vector3(1, 1, 1)
+bones/4/skin_scale = Vector3(1, 1, 1)
+
+[node name="convertible top" type="MeshInstance3D" parent="Top/Skeleton3D" unique_id=1964216726]
+mesh = ExtResource("57")
+skin = SubResource("Skin_4hwwt")
+skeleton = NodePath("..")
+metadata/tld_cond = ["convertible top", "chleathercar08c", true, []]
+
+[node name="convertible rubber back" type="MeshInstance3D" parent="Top/Skeleton3D" unique_id=75604654]
+mesh = ExtResource("58")
+skin = SubResource("Skin_4hwwt")
+skeleton = NodePath("..")
+metadata/tld_cond = ["convertible rubber back", "leather", false, []]
+
+[node name="convertible window back inner" type="MeshInstance3D" parent="Top/Skeleton3D" unique_id=1312759465]
+mesh = ExtResource("59")
+skin = SubResource("Skin_4hwwt")
+skeleton = NodePath("..")
+
+[node name="convertible back window outer" type="MeshInstance3D" parent="Top/Skeleton3D" unique_id=573713287]
+mesh = ExtResource("60")
+skin = SubResource("Skin_4hwwt")
+skeleton = NodePath("..")
+
+[editable path="car12/MirrorL/Bike01LeftMirror"]
+[editable path="car12/MirrorR/Bike01RMirror"]
+[editable path="Slots/RadioSlot/Car08RadioPlate"]

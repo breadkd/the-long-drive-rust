@@ -1,0 +1,147 @@
+[gd_scene format=3 uid="uid://dkw1hnm564bgv"]
+
+[ext_resource type="ArrayMesh" uid="uid://bpf1w3ywjo57d" path="res://assets/shared/meshes/bike01_meshes/tire_001.res" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://bhayu0760lqyw" path="res://assets/shared/meshes/bike03_meshes/wheel_rim.res" id="2"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="3"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_j011p"]
+radius = 0.045
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0o8wr"]
+radius = 0.045
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0785f"]
+radius = 0.045
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_pmkth"]
+radius = 0.045
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xbnm8"]
+radius = 0.045
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_nhki4"]
+radius = 0.045
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bax1g"]
+radius = 0.045
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kok0q"]
+radius = 0.045
+height = 0.5
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lcjmk"]
+size = Vector3(0.04, 0.5, 0.5)
+
+[node name="Bike03Rim" type="Node3D" unique_id=327516293]
+metadata/unity_name = "Bike03Rim"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bike03/Bike03Rim.prefab"
+
+[node name="tire_001" type="MeshInstance3D" parent="." unique_id=1393978355]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+visible = false
+mesh = ExtResource("1")
+metadata/unity_name = "tire.001"
+
+[node name="hatsokullo" type="MeshInstance3D" parent="." unique_id=622948296]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "hatsokullo"
+
+[node name="Collider (4)" type="Node3D" parent="." unique_id=397310034 groups=["Metal"]]
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (4)" unique_id=960824920]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (4)/Collider" unique_id=533292229]
+shape = SubResource("CapsuleShape3D_j011p")
+
+[node name="Collider (5)" type="Node3D" parent="." unique_id=464420591 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (5)" unique_id=282973641]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (5)/Collider" unique_id=557151649]
+shape = SubResource("CapsuleShape3D_0o8wr")
+
+[node name="Collider (6)" type="Node3D" parent="." unique_id=315703470 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (6)" unique_id=282967088]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (6)/Collider" unique_id=1633028752]
+shape = SubResource("CapsuleShape3D_0785f")
+
+[node name="Collider (7)" type="Node3D" parent="." unique_id=1721152507 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, -0.707107, 0.707107, 0, -0.707107, -0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (7)" unique_id=1689368620]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (7)/Collider" unique_id=1821298513]
+shape = SubResource("CapsuleShape3D_pmkth")
+
+[node name="Collider (9)" type="Node3D" parent="." unique_id=20418421 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.92388, 0.382684, 0, -0.382684, 0.92388, 0, 0, 0)
+metadata/unity_name = "Collider (9)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (9)" unique_id=623329462]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (9)/Collider" unique_id=1122048975]
+shape = SubResource("CapsuleShape3D_xbnm8")
+
+[node name="Collider (10)" type="Node3D" parent="." unique_id=1834526190 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.382683, 0.92388, 0, -0.92388, 0.382683, 0, 0, 0)
+metadata/unity_name = "Collider (10)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (10)" unique_id=774715455]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (10)/Collider" unique_id=733562016]
+shape = SubResource("CapsuleShape3D_nhki4")
+
+[node name="Collider (11)" type="Node3D" parent="." unique_id=2071781688 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, -0.382684, 0.92388, 0, -0.92388, -0.382684, 0, 0, 0)
+metadata/unity_name = "Collider (11)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (11)" unique_id=441611849]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (11)/Collider" unique_id=2004825796]
+shape = SubResource("CapsuleShape3D_bax1g")
+
+[node name="Collider (8)" type="Node3D" parent="." unique_id=1353078802 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.92388, -0.382683, 0, 0.382683, 0.92388, 0, 0, 0)
+metadata/unity_name = "Collider (8)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (8)" unique_id=1713772101]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (8)/Collider" unique_id=2022555622]
+shape = SubResource("CapsuleShape3D_kok0q")
+
+[node name="GumiSlot" type="Node3D" parent="." unique_id=348556764]
+metadata/unity_name = "GumiSlot"
+
+[node name="GumiSLotCol" type="Node3D" parent="GumiSlot" unique_id=1708278559]
+metadata/unity_name = "GumiSLotCol"
+
+[node name="Trigger" type="Area3D" parent="GumiSlot/GumiSLotCol" unique_id=208559143]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GumiSlot/GumiSLotCol/Trigger" unique_id=1593508756]
+shape = SubResource("BoxShape3D_lcjmk")

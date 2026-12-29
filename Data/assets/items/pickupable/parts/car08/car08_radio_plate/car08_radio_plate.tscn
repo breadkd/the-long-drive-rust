@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://btoalx0fa20tu"]
+
+[ext_resource type="ArrayMesh" uid="uid://btvq4m7djjhnn" path="res://assets/shared/meshes/car08_meshes/no_radio_chrome.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://6nq7g5v8nti5" path="res://assets/shared/meshes/car08_meshes/no_radio_plate.res" id="3"]
+[ext_resource type="Material" uid="uid://chmoym7jf4mlm" path="res://assets/shared/materials/car081_used.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g8pcb"]
+size = Vector3(0.20495088, 0.05669628, 0.0065791197)
+
+[node name="Car08RadioPlate" type="Node3D" unique_id=422784153]
+metadata/unity_name = "Car08RadioPlate"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car08/Car08RadioPlate.prefab"
+
+[node name="no radio chrome" type="MeshInstance3D" parent="." unique_id=745547579]
+transform = Transform3D(-1, 0, 0, 0, 0.985186, 0.171487, 0, 0.171487, -0.985186, -0.147291, -0.007425, 0.030678)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "no radio chrome"
+
+[node name="no radio plate" type="MeshInstance3D" parent="." unique_id=657784121]
+transform = Transform3D(-1, 0, 0, 0, 0.985186, 0.171487, 0, 0.171487, -0.985186, 0, 0.097181, 1.740565)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "no radio plate"
+
+[node name="Collider" type="Node3D" parent="." unique_id=299518599 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=352712002]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=719868327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001987, 0.030005)
+shape = SubResource("BoxShape3D_g8pcb")
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=2011749072]
+metadata/unity_name = "PartConMetal"

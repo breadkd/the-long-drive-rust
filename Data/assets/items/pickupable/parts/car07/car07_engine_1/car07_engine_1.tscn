@@ -1,0 +1,192 @@
+[gd_scene format=3 uid="uid://bfmlpsw4pmph1"]
+
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://c1qnd4u8mvrsk" path="res://assets/items/pickupable/parts/_shared/cap.glb" id="2"]
+[ext_resource type="Material" uid="uid://eqoycghhqeso" path="res://assets/shared/materials/gold.tres" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://bybe6ax1v7ncg" path="res://assets/shared/meshes/car07_meshes/engine_block.res" id="4"]
+[ext_resource type="Material" uid="uid://clr2uny0ch22o" path="res://assets/items/pickupable/_shared/oh_metalsilverrust.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://scj5t44nwkgy" path="res://assets/shared/meshes/car07_meshes/cube_0052.res" id="6"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://8yjyj720w0qc" path="res://assets/shared/meshes/car07_meshes/double_fan.res" id="8"]
+[ext_resource type="Material" uid="uid://chsrq5aufrc73" path="res://assets/shared/materials/metal2_0_new.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://ctrjrlflwrjwk" path="res://assets/shared/meshes/car07_meshes/szelepfedel.res" id="10"]
+[ext_resource type="Material" uid="uid://866orchaaq06" path="res://assets/shared/materials/goldmetal.tres" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://cethdrfnk40f" path="res://assets/shared/meshes/car07_meshes/carburettors.res" id="12"]
+[ext_resource type="Material" uid="uid://bjuijlmg1bfwn" path="res://assets/shared/materials/metal2_3_old.tres" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://b7ce6y0xr0sw5" path="res://assets/shared/meshes/car07_meshes/engine_hole.res" id="14"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://b7f5ju0celmti" path="res://assets/shared/meshes/car07_meshes/coolingfan.res" id="16"]
+[ext_resource type="Material" uid="uid://cq7vrfs5tcvw8" path="res://assets/shared/materials/darkmetal4_rusty.tres" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://dmx6shi7bbgli" path="res://assets/shared/meshes/car07_meshes/engine_003.res" id="18"]
+[ext_resource type="Material" uid="uid://cy7rvsljkcwls" path="res://assets/shared/materials/darkrubber_1.tres" id="19"]
+[ext_resource type="ArrayMesh" uid="uid://bjtkjfvtvy7mq" path="res://assets/shared/meshes/car07_meshes/spinning3_001.res" id="20"]
+[ext_resource type="ArrayMesh" uid="uid://b0fcjtf86huv4" path="res://assets/shared/meshes/car07_meshes/spinning3.res" id="21"]
+[ext_resource type="ArrayMesh" uid="uid://3qnrsonivguc" path="res://assets/shared/meshes/car07_meshes/spinning2.res" id="22"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ilg85"]
+size = Vector3(0.65497494, 0.32627058, 0.84028494)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_caajp"]
+size = Vector3(0.33715215, 0.1655229, 0.4306154)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_i23vv"]
+radius = 0.2
+
+[node name="Car07Engine 1" type="Node3D" unique_id=728914634]
+metadata/unity_name = "Car07Engine 1"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car07/Car07Engine 1.prefab"
+
+[node name="TMove" type="Node3D" parent="." unique_id=412237285]
+metadata/unity_name = "TMove"
+
+[node name="TankCap" parent="TMove" unique_id=1874327601 instance=ExtResource("1")]
+transform = Transform3D(0.999901, 0.013263, -0.004684, -0.004663, -0.001654, -0.999988, -0.013271, 0.999911, -0.001592, -0.282594, 0.1536, -0.1385)
+
+[node name="cap" parent="TMove" unique_id=127139187 instance=ExtResource("2")]
+transform = Transform3D(-0.958865, -0.283862, -2e-05, -0.283862, 0.958865, 6.8e-05, 0, 7.1e-05, -1, -0.2832, 0.1149, -0.1383)
+metadata/unity_name = "cap"
+
+[node name="CapModel" parent="TMove/cap" index="0" unique_id=176244215]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Open" type="Node3D" parent="TMove" unique_id=670291693]
+transform = Transform3D(-0.004475, 0.973116, 0.230273, 0.087728, 0.229769, -0.969283, -0.996134, 0.015864, -0.086398, -0.2767, 0.1143, -0.0719)
+metadata/unity_name = "Open"
+
+[node name="Closed" type="Node3D" parent="TMove" unique_id=2096027311]
+transform = Transform3D(0.958865, 2e-05, 0.283862, 0.283862, -6.8e-05, -0.958865, 0, 1, -7.1e-05, -0.2832, 0.1149, -0.1383)
+metadata/unity_name = "Closed"
+
+[node name="TankCap (1)" parent="TMove" unique_id=808510256 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 0.000288, 1, 0, 1, -0.000288, -0.0009, -0.296321, -0.087424)
+metadata/unity_name = "TankCap (1)"
+
+[node name="cap (1)" parent="TMove" unique_id=21297814 instance=ExtResource("2")]
+transform = Transform3D(1, -1e-06, 0, -1e-06, -1, -0.000287, 0, 0.000288, -1, -0.0022, -0.2486, -0.0896)
+metadata/unity_name = "cap (1)"
+
+[node name="CapModel" parent="TMove/cap (1)" index="0" unique_id=176244215]
+surface_material_override/0 = ExtResource("3")
+
+[node name="TankCapClosed (1)" type="Node3D" parent="TMove" unique_id=1175895300]
+transform = Transform3D(-1, 0, 1e-06, 1e-06, 0.000287, 1, 0, 1, -0.000288, -0.0022, -0.2486, -0.0896)
+metadata/unity_name = "TankCapClosed (1)"
+
+[node name="TankCapOpen (1)" type="Node3D" parent="TMove" unique_id=1490450978]
+transform = Transform3D(-0.702738, 0.711448, 1e-06, 0.037487, 0.037027, 0.998611, 0.71046, 0.701762, -0.052691, 0.0027, -0.2502, -0.0278)
+metadata/unity_name = "TankCapOpen (1)"
+
+[node name="ENGINE BLOCK" type="MeshInstance3D" parent="TMove" unique_id=614651072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.167957, 0.115713, 0.026813)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "ENGINE BLOCK"
+
+[node name="Cube_017" type="MeshInstance3D" parent="TMove" unique_id=829570172]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.405156, 0.305766, 1.041061)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "Cube.017"
+
+[node name="double fan" type="MeshInstance3D" parent="TMove" unique_id=2036256837]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.005987, 0.237693, 0.022213)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "double fan"
+
+[node name="szelepfedel" type="MeshInstance3D" parent="TMove" unique_id=2132925253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.167957, 0.115713, 0.026813)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "szelepfedel"
+
+[node name="carburettors" type="MeshInstance3D" parent="TMove" unique_id=209946987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.167957, 0.115713, 0.026813)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("13")
+metadata/unity_name = "carburettors"
+
+[node name="engine hole" type="MeshInstance3D" parent="TMove" unique_id=140649908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.167957, 0.115713, 0.026813)
+cast_shadow = 0
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "engine hole"
+
+[node name="coolingfan" type="MeshInstance3D" parent="TMove" unique_id=894414729]
+transform = Transform3D(0.957114, 0.289713, 1e-06, -0.289713, 0.957114, 0, -1e-06, -1e-06, 1, -0.007277, -0.062757, -0.368562)
+mesh = ExtResource("16")
+surface_material_override/0 = ExtResource("17")
+metadata/unity_name = "coolingfan"
+
+[node name="ENGINE_003" type="MeshInstance3D" parent="TMove" unique_id=181046427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.167957, 0.115713, 0.026813)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("19")
+metadata/unity_name = "ENGINE.003"
+
+[node name="GameObject" type="Node3D" parent="TMove" unique_id=127538340]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.231673, 0.053477, -0.393271)
+metadata/unity_name = "GameObject"
+
+[node name="spinning3_001" type="MeshInstance3D" parent="TMove/GameObject" unique_id=1210279805]
+transform = Transform3D(-0.436696, 0, 0.899609, -0.899609, 0, -0.436696, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("20")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "spinning3.001"
+
+[node name="GameObject2" type="Node3D" parent="TMove" unique_id=1739928617]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.102502, -0.186207, -0.393271)
+metadata/unity_name = "GameObject"
+
+[node name="spinning3" type="MeshInstance3D" parent="TMove/GameObject2" unique_id=1832559212]
+transform = Transform3D(0.97853, -1e-06, 0.206103, -0.206103, 0, 0.97853, -1e-06, -1, 0, 0, 0, 0)
+mesh = ExtResource("21")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "spinning3"
+
+[node name="GameObject3" type="Node3D" parent="TMove" unique_id=701630493]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.368157, 0.04244, -0.393668)
+metadata/unity_name = "GameObject"
+
+[node name="spinning2" type="MeshInstance3D" parent="TMove/GameObject3" unique_id=910551106]
+transform = Transform3D(0.964001, -1e-06, -0.2659, 0.265901, 0, 0.964001, -1e-06, -1, 0, 0, 0, 0)
+mesh = ExtResource("22")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "spinning2"
+
+[node name="Collider" type="Node3D" parent="." unique_id=711582525 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.025, -0.019, 0.101)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1513226112]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=2075146632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01302, -0.050258, -0.124895)
+shape = SubResource("BoxShape3D_ilg85")
+
+[node name="Collider (1)" type="Node3D" parent="Collider" unique_id=1692398122 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.169, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider/Collider (1)" unique_id=87717080]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider (1)/Collider" unique_id=1783576371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.030473, 0.030116, -0.082642)
+shape = SubResource("BoxShape3D_caajp")
+
+[node name="soundStimul" type="Node3D" parent="." unique_id=216176565]
+metadata/unity_name = "soundStimul"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="soundStimul" unique_id=1916457799]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="soundStimul/Trigger" unique_id=1937986513]
+shape = SubResource("SphereShape3D_i23vv")
+
+[editable path="TMove/cap"]
+[editable path="TMove/cap (1)"]

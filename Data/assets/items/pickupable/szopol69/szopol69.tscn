@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bb7lt04usl6r7"]
+
+[ext_resource type="PackedScene" uid="uid://d1tj4sn75j5pj" path="res://assets/items/pickupable/szopol69/szopol69.glb" id="1"]
+[ext_resource type="Script" uid="uid://b87it7rljtfgn" path="res://addons/tld_items/tld_szopol.gd" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(0.205, 0.12, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_antenna"]
+size = Vector3(0.008, 0.14, 0.008)
+
+[node name="Szopol69" type="Node3D" unique_id=467190399]
+metadata/unity_name = "Szopol69"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=603160234]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=639928144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0161, 0.06, 0)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Antenna" type="CollisionShape3D" parent="Collider" unique_id=1432258713]
+transform = Transform3D(0.95159, 0.30736, 0, -0.30736, 0.95159, 0, 0, 0, 1, 0.0972, 0.179, -0.0208)
+shape = SubResource("BoxShape3D_antenna")
+
+[node name="Model" parent="." unique_id=826476725 instance=ExtResource("1")]
+
+[node name="Radio" type="Node3D" parent="." unique_id=699650892]
+script = ExtResource("2")

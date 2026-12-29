@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cbjoeep8l62hr"]
+
+[ext_resource type="ArrayMesh" uid="uid://bjufyh0uviefs" path="res://assets/shared/meshes/bike01_meshes/blokk.res" id="1"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://b2a2kbydybqk5" path="res://assets/shared/meshes/bike01_meshes/motorvalami.res" id="3"]
+[ext_resource type="Material" uid="uid://dmyx351wlq6yd" path="res://assets/shared/materials/plasticfem.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://ddqvk311sq02" path="res://assets/shared/meshes/bike01_meshes/motorvalami_001.res" id="5"]
+[ext_resource type="Material" uid="uid://cxa4alw5g5yoq" path="res://assets/shared/materials/metal2_middle.tres" id="6"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_ufb76"]
+radius = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5pwn1"]
+size = Vector3(0.15443152, 0.13743082, 0.41692927)
+
+[node name="Bike01Engine" type="Node3D" unique_id=1021589268]
+metadata/unity_name = "Bike01Engine"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bike01/Bike01Engine.prefab"
+
+[node name="Move" type="Node3D" parent="." unique_id=952493201]
+metadata/unity_name = "Move"
+
+[node name="blokk" type="MeshInstance3D" parent="Move" unique_id=683658120]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.09304, -0.098776, 0.089)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "blokk"
+
+[node name="motorvalami" type="MeshInstance3D" parent="Move" unique_id=525203442]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.09304, 0.302499, 0.656067)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "motorvalami"
+
+[node name="motorvalami_001" type="MeshInstance3D" parent="Move" unique_id=2057408806]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.09304, -0.094589, -0.044724)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "motorvalami.001"
+
+[node name="soundStimul" type="Node3D" parent="Move" unique_id=1165218046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0952, -0.0687, 0.0908)
+metadata/unity_name = "soundStimul"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="Move/soundStimul" unique_id=1766071821]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="Move/soundStimul/Trigger" unique_id=2095551312]
+shape = SubResource("SphereShape3D_ufb76")
+
+[node name="Collider" type="Node3D" parent="Move" unique_id=1528299487 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0927, -0.108, 0.099)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Move/Collider" unique_id=841257322]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Move/Collider/Collider" unique_id=2091630772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.018715, -0.002552)
+shape = SubResource("BoxShape3D_5pwn1")

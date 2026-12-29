@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://c7qcy8g0sw2gr"]
+
+[ext_resource type="Material" uid="uid://clhmm4hpdwt5e" path="res://assets/shared/materials/rendszam.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://dsgg4jrrk8pv6" path="res://assets/shared/meshes/id_table.glb" id="2"]
+[ext_resource type="Material" uid="uid://bsqx0d47kblfx" path="res://assets/shared/materials/feketefem.tres" id="3"]
+[ext_resource type="Material" uid="uid://brfxsg0m7c56e" path="res://assets/shared/materials/plate.tres" id="4"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_m8lmr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wwven"]
+size = Vector3(0.48116744, 0.123061776, 0.018464245)
+
+[node name="plate" type="Node3D" unique_id=417702430]
+metadata/unity_name = "plate"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/plate.prefab"
+
+[node name="Text (TMP)" type="MeshInstance3D" parent="." unique_id=1431227499]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.003125)
+visible = false
+cast_shadow = 0
+mesh = SubResource("BoxMesh_m8lmr")
+surface_material_override/0 = ExtResource("1")
+metadata/unity_name = "Text (TMP)"
+
+[node name="TMP SubMesh [rendszam + LiberationSans SDF Atlas]" type="Node3D" parent="Text (TMP)" unique_id=810089855]
+metadata/unity_name = "TMP SubMesh [rendszam + LiberationSans SDF Atlas]"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1861251095 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1878565528]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1653797764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.002664, 0)
+shape = SubResource("BoxShape3D_wwven")
+
+[node name="ID table" parent="." unique_id=1567694721 instance=ExtResource("2")]
+metadata/unity_name = "ID table"
+
+[node name="ID frame" parent="ID table" index="0" unique_id=483281449]
+surface_material_override/0 = ExtResource("3")
+
+[node name="ID" parent="ID table" index="1" unique_id=1912305306]
+surface_material_override/0 = ExtResource("4")
+
+[editable path="ID table"]

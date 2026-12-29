@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://daex8ombkn0h1"]
+
+[ext_resource type="PackedScene" uid="uid://crkssnlw1i4g5" path="res://assets/items/pickupable/sunglasses/sunglasses01.glb" id="1"]
+[ext_resource type="Material" uid="uid://sto6j222kr0i" path="res://assets/items/pickupable/_shared/orangesunglasses.tres" id="2"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="3"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://jr1hj4m08ssk" path="res://assets/items/pickupable/sunglasses/sunglasses02.glb" id="5"]
+[ext_resource type="PackedScene" uid="uid://b8x4k2vlh2qw0" path="res://assets/items/pickupable/sunglasses/sunglasses03.glb" id="6"]
+[ext_resource type="Material" uid="uid://c6t6jpoj511ep" path="res://assets/shared/materials/sunglasses.tres" id="7"]
+[ext_resource type="PackedScene" uid="uid://bw4o0dkpe33bo" path="res://assets/items/pickupable/sunglasses/sunglasses04.glb" id="8"]
+[ext_resource type="Material" uid="uid://wp1cailciyrt" path="res://assets/items/pickupable/sunglasses/t3_keret.tres" id="9"]
+[ext_resource type="PackedScene" uid="uid://daovvqs2mjorb" path="res://assets/items/pickupable/sunglasses/sunglasses05.glb" id="10"]
+[ext_resource type="Material" uid="uid://ds18hycmvvha4" path="res://assets/items/pickupable/_shared/redsunglasses.tres" id="11"]
+[ext_resource type="Material" uid="uid://eqoycghhqeso" path="res://assets/shared/materials/gold.tres" id="12"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xr5u6"]
+size = Vector3(0.12618262, 0.048300415, 0.020565445)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t5i2h"]
+size = Vector3(0.12618262, 0.026163101, 0.008367515)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cgpwk"]
+size = Vector3(0.12618262, 0.026163101, 0.008367515)
+
+[node name="sunglasses" type="Node3D" unique_id=1734405634]
+metadata/unity_name = "sunglasses"
+metadata/unity_source = "Assets/prefabs/pickupable/sunglasses.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=298312166 groups=["ContainsMetal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0044)
+metadata/unity_name = "Collider"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1670780703]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=915275922]
+shape = SubResource("BoxShape3D_xr5u6")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1845537995]
+transform = Transform3D(0.092163, 0, -0.995744, 0.131535, 0.991237, 0.012175, 0.987018, -0.132098, 0.091355, 0.0659, 0, 0.057)
+metadata/unity_name = "Collider (1)"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=95701263]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1703079322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002534, 0)
+shape = SubResource("BoxShape3D_t5i2h")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=116662070]
+transform = Transform3D(0.092164, -7e-06, 0.995744, -0.131537, 0.991236, 0.012182, -0.987018, -0.1321, 0.091356, -0.0659, 0, 0.057)
+metadata/unity_name = "Collider (2)"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1921658723]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=917872983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002534, 0)
+shape = SubResource("BoxShape3D_cgpwk")
+
+[node name="sunglasses01" parent="." unique_id=223330670 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "sunglasses01"
+
+[node name="lens" parent="sunglasses01" index="0" unique_id=1685860155]
+visible = false
+surface_material_override/0 = ExtResource("2")
+
+[node name="frame 1" parent="sunglasses01" index="1" unique_id=254330491]
+surface_material_override/0 = ExtResource("3")
+
+[node name="frame 2" parent="sunglasses01" index="2" unique_id=809782188]
+surface_material_override/0 = ExtResource("4")
+
+[node name="sunglasses02" parent="." unique_id=412887618 instance=ExtResource("5")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "sunglasses02"
+
+[node name="lens" parent="sunglasses02" index="0" unique_id=413037881]
+visible = false
+surface_material_override/0 = ExtResource("2")
+
+[node name="frame" parent="sunglasses02" index="1" unique_id=1839828851]
+surface_material_override/0 = ExtResource("3")
+
+[node name="sunglasses03" parent="." unique_id=2001829490 instance=ExtResource("6")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "sunglasses03"
+
+[node name="lens" parent="sunglasses03" index="0" unique_id=2110917911]
+surface_material_override/0 = ExtResource("7")
+
+[node name="frame" parent="sunglasses03" index="1" unique_id=361776525]
+surface_material_override/0 = ExtResource("4")
+
+[node name="sunglasses04" parent="." unique_id=679285244 instance=ExtResource("8")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "sunglasses04"
+
+[node name="frame" parent="sunglasses04" index="0" unique_id=1127897933]
+surface_material_override/0 = ExtResource("9")
+
+[node name="lens" parent="sunglasses04" index="1" unique_id=1627930954]
+visible = false
+surface_material_override/0 = ExtResource("2")
+
+[node name="sunglasses05" parent="." unique_id=745698927 instance=ExtResource("10")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "sunglasses05"
+
+[node name="lens" parent="sunglasses05" index="0" unique_id=1408747753]
+surface_material_override/0 = ExtResource("11")
+
+[node name="frame" parent="sunglasses05" index="1" unique_id=1322716563]
+surface_material_override/0 = ExtResource("12")
+
+[node name="PartConChild" type="Node3D" parent="." unique_id=245595172]
+metadata/unity_name = "PartConChild"
+
+[editable path="sunglasses01"]
+[editable path="sunglasses02"]
+[editable path="sunglasses03"]
+[editable path="sunglasses04"]
+[editable path="sunglasses05"]

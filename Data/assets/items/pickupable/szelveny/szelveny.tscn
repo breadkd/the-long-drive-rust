@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://d2wly2yt8xl02"]
+
+[ext_resource type="PackedScene" uid="uid://ccnirujws388j" path="res://assets/items/pickupable/szelveny/szelveny2.glb" id="1"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3k5ke"]
+size = Vector3(0.15, 0.15, 0.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hv1qg"]
+size = Vector3(0.05, 0.05, 0.75)
+
+[node name="Szelveny" type="Node3D" unique_id=1851046913]
+metadata/unity_name = "Szelveny"
+metadata/unity_source = "Assets/prefabs/pickupable/Szelveny.prefab"
+
+[node name="Mount" type="Node3D" parent="." unique_id=1715563557]
+metadata/unity_name = "Mount"
+
+[node name="Collider" type="StaticBody3D" parent="Mount" unique_id=675234165]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Mount/Collider" unique_id=2083160579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.35)
+shape = SubResource("BoxShape3D_3k5ke")
+disabled = true
+
+[node name="szelveny" parent="." unique_id=1560783129 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "szelveny"
+
+[node name="Cube_001" parent="szelveny" index="0" unique_id=2137474326]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1284855087 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.35)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1771575357]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1952492436]
+shape = SubResource("BoxShape3D_hv1qg")
+
+[editable path="szelveny"]

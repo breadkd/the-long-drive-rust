@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bp46b6t6ebgia"]
+
+[node name="1Underground" type="Node3D" unique_id=1631008291]
+metadata/unity_name = "1Underground"
+metadata/unity_source = "Assets/prefabs/buildings/buildings road desert/1Underground.prefab"

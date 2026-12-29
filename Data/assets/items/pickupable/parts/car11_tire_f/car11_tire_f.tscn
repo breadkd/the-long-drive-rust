@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://hy81j8c3f7mu"]
+
+[ext_resource type="ArrayMesh" uid="uid://bb4ufpklufkjd" path="res://assets/items/pickupable/parts/_shared/car11tires_meshes/car11_front_gumi.res" id="1"]
+[ext_resource type="Material" uid="uid://chy2uvpgsywed" path="res://assets/shared/materials/tire1_used.tres" id="2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_inw6w"]
+radius = 0.135
+height = 0.64
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_052gp"]
+radius = 0.135
+height = 0.64
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8xd3a"]
+radius = 0.135
+height = 0.64
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lp61j"]
+radius = 0.135
+height = 0.64
+
+[node name="Car11TireF" type="Node3D" unique_id=114939893]
+metadata/unity_name = "Car11TireF"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car11TireF.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=280174913]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1414126898]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=1604250105]
+shape = SubResource("CapsuleShape3D_inw6w")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=560305478]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1205399413]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1776047059]
+shape = SubResource("CapsuleShape3D_052gp")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=732023580]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1417682658]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=455413975]
+shape = SubResource("CapsuleShape3D_8xd3a")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1856894309]
+transform = Transform3D(1, 0, 0, 0, -0.707107, 0.707107, 0, -0.707107, -0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=809541494]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=904619865]
+shape = SubResource("CapsuleShape3D_lp61j")
+
+[node name="car11 front gumi" type="MeshInstance3D" parent="." unique_id=152398544]
+transform = Transform3D(-1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "car11 front gumi"

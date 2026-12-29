@@ -1,0 +1,87 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" uid="uid://dhj82p1m45qb7" path="res://assets/shared/meshes/car08_meshes/simlis_02.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mg8kq"]
+size = Vector3(0.07659833, 0.007260874, 0.046614617)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_638l7"]
+size = Vector3(0.032618225, 0.007260874, 0.17130092)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_koooh"]
+size = Vector3(0.07308255, 0.007260874, 0.04534953)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_antrq"]
+size = Vector3(0.07308255, 0.007260874, 0.04534953)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p4vik"]
+size = Vector3(0.032618225, 0.007260874, 0.17130092)
+
+[node name="Simli" type="Node3D" unique_id=257024276]
+metadata/unity_name = "Simli"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car08/Simli.prefab"
+
+[node name="simlis 02" type="Node3D" parent="." unique_id=1247232929]
+metadata/unity_name = "simlis 02"
+
+[node name="mesh" type="MeshInstance3D" parent="simlis 02" unique_id=884259278]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="Collider (6)" type="Node3D" parent="simlis 02" unique_id=1904518579 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0248, -0.0092)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="simlis 02/Collider (6)" unique_id=1861415927]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="simlis 02/Collider (6)/Collider" unique_id=1432711195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.000633)
+shape = SubResource("BoxShape3D_mg8kq")
+
+[node name="Collider (6)2" type="Node3D" parent="simlis 02" unique_id=2013519079 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0248, -0.0092)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="simlis 02/Collider (6)2" unique_id=995186207]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="simlis 02/Collider (6)2/Collider" unique_id=539462821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.034697, 0, -0.062976)
+shape = SubResource("BoxShape3D_638l7")
+
+[node name="Collider (7)" type="Node3D" parent="simlis 02" unique_id=1082241495 groups=["Metal"]]
+transform = Transform3D(0.608604, 0.793474, 0, -0.793474, 0.608604, 0, 0, 0, 1, 0.0604, -0.0022, -0.0092)
+metadata/unity_name = "Collider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="simlis 02/Collider (7)" unique_id=861367155]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="simlis 02/Collider (7)/Collider" unique_id=1465656322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001758, 0, 0)
+shape = SubResource("BoxShape3D_koooh")
+
+[node name="Collider (8)" type="Node3D" parent="simlis 02" unique_id=555097921 groups=["Metal"]]
+transform = Transform3D(0.608609, -0.79347, 0, 0.79347, 0.608609, 0, 0, 0, 1, -0.0604, -0.0022, -0.0092)
+metadata/unity_name = "Collider (8)"
+
+[node name="Collider" type="StaticBody3D" parent="simlis 02/Collider (8)" unique_id=1552348168]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="simlis 02/Collider (8)/Collider" unique_id=435411203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001758, 0, 0)
+shape = SubResource("BoxShape3D_antrq")
+
+[node name="Collider (9)" type="Node3D" parent="simlis 02" unique_id=851389170 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0248, -0.0092)
+metadata/unity_name = "Collider (9)"
+
+[node name="Collider" type="StaticBody3D" parent="simlis 02/Collider (9)" unique_id=1495697349]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="simlis 02/Collider (9)/Collider" unique_id=110243036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034697, 0, -0.062976)
+shape = SubResource("BoxShape3D_p4vik")

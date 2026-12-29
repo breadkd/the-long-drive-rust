@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://bjg78o7har8uw"]
+
+[ext_resource type="ArrayMesh" uid="uid://dx0fpy48osh7o" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02tanktok.res" id="1"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cht5gscyf6epf" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02tankszamlap.res" id="3"]
+[ext_resource type="Material" uid="uid://bu0so2pq167pk" path="res://assets/items/pickupable/parts/bus02/bus02_tank_indicator/bus02_tank.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://7260in2q77sd" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02tankplexi.res" id="5"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://dk2336k3tqwlu" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02tankmutato.res" id="7"]
+[ext_resource type="Material" uid="uid://bt0hi5mibeep3" path="res://assets/shared/materials/mutato_white.tres" id="8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oec5c"]
+size = Vector3(0.065030456, 0.064603396, 0.024736537)
+
+[node name="Bus02TankIndicator" type="Node3D" unique_id=705347357]
+metadata/unity_name = "Bus02TankIndicator"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/Bus02TankIndicator.prefab"
+
+[node name="Bus02TankTok" type="MeshInstance3D" parent="." unique_id=1477316496]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Bus02TankTok"
+
+[node name="Bus02TankSzamlap" type="MeshInstance3D" parent="." unique_id=1090557025]
+transform = Transform3D(-1, 0, 0, 0, 0.80696, 0.590606, 0, 0.590606, -0.80696, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Bus02TankSzamlap"
+metadata/lit_mat = "res://assets/shared/materials/lit/bus02tankon__bus02_tank.tres"
+
+[node name="Bus02TankPlexi" type="MeshInstance3D" parent="." unique_id=1155304580]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Bus02TankPlexi"
+
+[node name="Mutato" type="Node3D" parent="." unique_id=1393145302]
+transform = Transform3D(0.747794, -0.663931, 0, 0.663927, 0.747789, -0.003491, 0.002318, 0.00261, 0.999994, 0, -0.004187, 0.000568)
+metadata/unity_name = "Mutato"
+
+[node name="Bus02TankMutato" type="MeshInstance3D" parent="Mutato" unique_id=481621626]
+transform = Transform3D(-0.99824, -0.059306, 0, -0.059306, 0.99824, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "Bus02TankMutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="Collider" type="Node3D" parent="." unique_id=325414512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0003)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1431259951]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=625645452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012285, -0.00624)
+shape = SubResource("BoxShape3D_oec5c")

@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://dwe0wlhm3groy"]
+
+[ext_resource type="ArrayMesh" uid="uid://b8winxmeonslg" path="res://assets/shared/meshes/car09_meshes/right_mirror_back.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bncy1ris1kbfd" path="res://assets/shared/meshes/car09_meshes/right_mirror_mirror.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://db5gatgpefdcf" path="res://assets/shared/meshes/car09_meshes/mirror_rod_right.res" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://dvje6bn5eigl" path="res://assets/shared/meshes/car09_meshes/right_mirror_base.res" id="5"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ewgpu"]
+size = Vector3(0.16746211, 0.024703383, 0.26549292)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_og6ki"]
+size = Vector3(0.0191722, 0.033743918, 0.030977633)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ma5pf"]
+radius = 0.012
+height = 0.13725527
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8ubrs"]
+radius = 0.012
+height = 0.14818004
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_o6fp8"]
+radius = 0.012
+height = 0.116023645
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d5vqw"]
+radius = 0.012
+height = 0.18393424
+
+[node name="Car09RMirror" type="Node3D" unique_id=806249565]
+metadata/unity_name = "Car09RMirror"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Mirrors/Car09RMirror.prefab"
+
+[node name="RotY" type="Node3D" parent="." unique_id=1712863353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.127985, 0.13926, -0.174824)
+metadata/unity_name = "RotY"
+
+[node name="RotX" type="Node3D" parent="RotY" unique_id=740907636]
+metadata/unity_name = "RotX"
+
+[node name="Collider (2)" type="Node3D" parent="RotY/RotX" unique_id=1612997661 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0039, 0.0209, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="RotY/RotX/Collider (2)" unique_id=951614995]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="RotY/RotX/Collider (2)/Collider" unique_id=1905798097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01646, 0.025705, -0.001353)
+shape = SubResource("BoxShape3D_ewgpu")
+
+[node name="Collider (4)" type="Node3D" parent="RotY/RotX/Collider (2)" unique_id=272097823 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0039, 0.0109, 0)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="RotY/RotX/Collider (2)/Collider (4)" unique_id=374352797]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="RotY/RotX/Collider (2)/Collider (4)/Collider" unique_id=1296487653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.012205, 0)
+shape = SubResource("BoxShape3D_og6ki")
+
+[node name="Camera" type="Node3D" parent="RotY/RotX" unique_id=1604900481]
+transform = Transform3D(100.00004, 0, 0, 0, 0.00029, -100.000175, 0, 100.00014, 0.00029, 0, 0, 0)
+metadata/unity_name = "Camera"
+
+[node name="Plane" type="Node3D" parent="RotY/RotX" unique_id=241555159]
+transform = Transform3D(100, 0, 0, 0, 100.000145, 0, 0, 0, 100.000145, 0, 0.0592, 0)
+metadata/unity_name = "Plane"
+
+[node name="right mirror back Chrome" type="MeshInstance3D" parent="RotY/RotX" unique_id=766883112]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "right mirror back Chrome"
+
+[node name="right mirror mirror" type="MeshInstance3D" parent="RotY/RotX" unique_id=1527420551]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, -0.849238, 1.53721, 1.371203)
+mesh = ExtResource("3")
+metadata/unity_name = "right mirror mirror"
+
+[node name="right mirror back DarkMetal" type="MeshInstance3D" parent="RotY/RotX" unique_id=1337809821]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "right mirror back DarkMetal"
+
+[node name="mirror rod right Chrome" type="MeshInstance3D" parent="." unique_id=358209840]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, -0.721253, 1.67647, 1.196378)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "mirror rod right Chrome"
+
+[node name="right mirror base" type="MeshInstance3D" parent="." unique_id=1735153436]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, -0.721253, 1.67647, 1.196379)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "right mirror base"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=664349404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.143941, -0.754681, 2.531371)
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="mirror rod right DarkMetal" type="MeshInstance3D" parent="." unique_id=1223998010]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, -0.721253, 1.67647, 1.196378)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "mirror rod right DarkMetal"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1315983321 groups=["Metal"]]
+transform = Transform3D(0.999234, 0.039125, 0, -0.014238, 0.36364, 0.931431, 0.036442, -0.930718, 0.363918, 0.127985, 0.1271, -0.1607)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=2062419841]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=1496817175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.003628, 0)
+shape = SubResource("CapsuleShape3D_ma5pf")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=927403060 groups=["Metal"]]
+transform = Transform3D(0.939106, 0.343221, 0.016702, -0.260199, 0.678514, 0.686961, 0.224447, -0.649475, 0.726503, 0.1125, 0.0561, -0.0629)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=717818940]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=377365742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00591, 0)
+shape = SubResource("CapsuleShape3D_8ubrs")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=1530602740 groups=["Metal"]]
+transform = Transform3D(0.259636, 0.943454, -0.206115, -0.6792, 0.330125, 0.655519, 0.686495, -0.030203, 0.726507, 0.0742, 0.0096, -0.0227)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=588241536]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1595688144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.021988, 0)
+shape = SubResource("CapsuleShape3D_o6fp8")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1351903997 groups=["Metal"]]
+transform = Transform3D(-0.018804, 0.885013, -0.465186, -0.786103, 0.274411, 0.553842, 0.61781, 0.376099, 0.690551, 0.0737, 0.1266, -0.2557)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=699237852]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=187121740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.010021, 0)
+shape = SubResource("CapsuleShape3D_d5vqw")

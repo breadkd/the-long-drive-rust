@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://d3ajbuv6vxicm"]
+
+[ext_resource type="PackedScene" uid="uid://dkwdavt72vto" path="res://assets/items/pickupable/palack01/gazpalack.glb" id="1"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="2"]
+[ext_resource type="Material" uid="uid://c41abuqmmbnth" path="res://assets/shared/materials/fem4.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4iyi2"]
+size = Vector3(0.2, 0.2, 0.2)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_joc1e"]
+radius = 0.15
+height = 0.6
+
+[node name="Palack01" type="Node3D" unique_id=1310540577]
+metadata/unity_name = "Palack01"
+metadata/unity_source = "Assets/prefabs/pickupable/Palack01.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=363166244 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.145, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=509567690]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1487287929]
+shape = SubResource("BoxShape3D_4iyi2")
+
+[node name="Collider2" type="Node3D" parent="." unique_id=1123909035 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0065, 0.095, 0.0022)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider2" unique_id=7059425]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider2/Collider" unique_id=2019193021]
+shape = SubResource("CapsuleShape3D_joc1e")
+
+[node name="gazpalack" parent="." unique_id=2073860803 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "gazpalack"
+
+[node name="Cylinder" parent="gazpalack" index="0" unique_id=1942768200]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder_001" parent="gazpalack" index="1" unique_id=1087606298]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Cylinder_002" parent="gazpalack" index="2" unique_id=1374495205]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("2")
+
+[node name="Cylinder_004" parent="gazpalack" index="3" unique_id=899281239]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Cylinder_007" parent="gazpalack" index="5" unique_id=108155817]
+surface_material_override/0 = ExtResource("3")
+surface_material_override/1 = ExtResource("3")
+
+[editable path="gazpalack"]

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c88gcilrvsryg"]
+
+[ext_resource type="Script" uid="uid://b8ajk4kphj2n" path="res://addons/alapok_views/film_camera.gd" id="1"]
+
+[node name="FilmCamera" type="Node3D" unique_id=1424306745]
+script = ExtResource("1")

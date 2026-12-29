@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://cfk83w1y53vs1"]
+
+[ext_resource type="PackedScene" uid="uid://b53082dhv27po" path="res://assets/items/pickupable/food/zsemle/zsemle.glb" id="1"]
+[ext_resource type="Material" uid="uid://y7fotcjg0g8y" path="res://assets/items/pickupable/food/zsemle/zsemle2.tres" id="2"]
+[ext_resource type="Material" uid="uid://clt30jmkxlfyi" path="res://assets/items/pickupable/food/zsemle/zsemle.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jfafj"]
+size = Vector3(0.13419534, 0.088531956, 0.13431457)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nthr3"]
+size = Vector3(0.08642222, 0.09749693, 0.14430663)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_pe52g"]
+radius = 0.05
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8shif"]
+size = Vector3(0.09441463, 0.09770805, 0.073526)
+
+[node name="Zsemle" type="Node3D" unique_id=698524263]
+metadata/unity_name = "Zsemle"
+metadata/unity_source = "Assets/prefabs/pickupable/food/Zsemle.prefab"
+
+[node name="zsemle" parent="." unique_id=454929285 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "zsemle"
+
+[node name="Zsemle0" parent="zsemle" index="0" unique_id=1195908220]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collider" type="Node3D" parent="zsemle/Zsemle0" index="0" unique_id=1106078922]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="zsemle/Zsemle0/Collider" unique_id=2077311706]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="zsemle/Zsemle0/Collider/Collider" unique_id=996568770]
+shape = SubResource("BoxShape3D_jfafj")
+
+[node name="Zsemle1" parent="zsemle" index="1" unique_id=1416191498]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collider" type="Node3D" parent="zsemle/Zsemle1" index="0" unique_id=1352790056]
+transform = Transform3D(-0.985632, 0, -0.168905, 0, 1, 0, 0.168905, 0, -0.985632, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="zsemle/Zsemle1/Collider" unique_id=1819007362]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="zsemle/Zsemle1/Collider/Collider" unique_id=650197717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004377, 0, 0)
+shape = SubResource("BoxShape3D_nthr3")
+
+[node name="Collider (1)" type="Node3D" parent="zsemle/Zsemle1" index="1" unique_id=786429385]
+transform = Transform3D(-0.985632, 0, -0.168905, 0, 1, 0, 0.168905, 0, -0.985632, -0.0099, 0, 0.0018)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="zsemle/Zsemle1/Collider (1)" unique_id=2030491605]
+collision_mask = 4039039487
+
+[node name="Sphere" type="CollisionShape3D" parent="zsemle/Zsemle1/Collider (1)/Collider" unique_id=432678498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012064, 0, 0)
+shape = SubResource("SphereShape3D_pe52g")
+
+[node name="Zsemle2" parent="zsemle" index="2" unique_id=1444541996]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collider" type="Node3D" parent="zsemle/Zsemle2" index="0" unique_id=1324354080]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.0224, 0, -0.0427)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="zsemle/Zsemle2/Collider" unique_id=876817725]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="zsemle/Zsemle2/Collider/Collider" unique_id=1355987028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000743, 0, -0.008076)
+shape = SubResource("BoxShape3D_8shif")
+
+[editable path="zsemle"]

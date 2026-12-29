@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://bsfidr6w1srmq"]
+
+[ext_resource type="ArrayMesh" uid="uid://cb3u2lesisu66" path="res://assets/items/pickupable/cleaning/paint_spray/spraycan_meshes/test_002.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://d1fqr8s7vf0mo" path="res://assets/items/pickupable/cleaning/paint_spray/spraycan_meshes/test_001.res" id="3"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://bfx443bbjo0oj" path="res://assets/items/pickupable/cleaning/paint_spray/spraycan_meshes/szin.res" id="5"]
+[ext_resource type="Material" uid="uid://cnjrxwlkydko8" path="res://assets/items/pickupable/cleaning/paint_spray/spraycancolor.tres" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o1g25"]
+size = Vector3(0.11368769, 0.25844812, 0.109288014)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1smqh"]
+radius = 0.09
+height = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p4ddd"]
+size = Vector3(0.029556554, 0.024779826, 0.25643063)
+
+[node name="PaintSpray" type="Node3D" unique_id=184799259]
+metadata/unity_name = "PaintSpray"
+metadata/unity_source = "Assets/prefabs/pickupable/cleaning/PaintSpray.prefab"
+
+[node name="test_002" type="MeshInstance3D" parent="." unique_id=587130692]
+transform = Transform3D(11.607199, 99.32414, 2e-05, 2e-06, -3.2e-05, 100.000046, 99.32415, -11.607186, 8e-06, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "test.002"
+
+[node name="test_001" type="MeshInstance3D" parent="." unique_id=1296964156]
+transform = Transform3D(11.607199, 99.32414, 2e-05, 2e-06, -3.2e-05, 100.000046, 99.32415, -11.607186, 8e-06, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "test.001"
+
+[node name="szin" type="MeshInstance3D" parent="." unique_id=209724251]
+transform = Transform3D(11.607199, 99.32414, 2e-05, 2e-06, -3.2e-05, 100.000046, 99.32415, -11.607186, 8e-06, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "szin"
+
+[node name="Collider" type="Node3D" parent="." unique_id=808316910 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=571206897]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=152157042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.038512, 0.001222)
+shape = SubResource("BoxShape3D_o1g25")
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=330990027]
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="Hole" type="Node3D" parent="." unique_id=1660924343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1514, -0.1304)
+metadata/unity_name = "Hole"
+
+[node name="Particle System" type="Node3D" parent="Hole" unique_id=1380651717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.017)
+metadata/unity_name = "Particle System"
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=166106441 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0122, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1864758005]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1277483001]
+shape = SubResource("CapsuleShape3D_1smqh")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=808467940 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1418, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1056481210]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=929564633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002826, -0.004888)
+shape = SubResource("BoxShape3D_p4ddd")
+
+[node name="RH" type="Node3D" parent="." unique_id=1087229941]
+transform = Transform3D(0, 0.989293, -0.145946, -0.98701, 0.023447, 0.158936, 0.160656, 0.144051, 0.976442, -0.0001, 0.1142, 0.1138)
+metadata/unity_name = "RH"
+
+[node name="LH" type="Node3D" parent="." unique_id=1581101493]
+transform = Transform3D(-7e-06, -0.99575, -0.092094, 0.987012, -0.014802, 0.159966, -0.16065, -0.090897, 0.982817, -0.0001, 0.1142, 0.1138)
+metadata/unity_name = "LH"

@@ -1,0 +1,4122 @@
+[gd_scene format=3 uid="uid://dklvxnlpr2da0"]
+
+[ext_resource type="PackedScene" uid="uid://b2o6uulx623v7" path="res://assets/shared/meshes/tire2kerekagyblend.glb" id="1"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="2"]
+[ext_resource type="Material" uid="uid://cov505ob3wq0v" path="res://assets/shared/materials/fem5.tres" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://dlswbmfscip35" path="res://assets/shared/meshes/busz01_meshes/gumi_012.res" id="4"]
+[ext_resource type="Material" uid="uid://cxa4alw5g5yoq" path="res://assets/shared/materials/metal2_middle.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://seiobgc45qgq" path="res://assets/shared/meshes/car02_meshes/hand_brake.res" id="6"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="7"]
+[ext_resource type="Material" uid="uid://edsyekefujgp" path="res://assets/shared/materials/light_small_red.tres" id="8"]
+[ext_resource type="Material" uid="uid://cb1fdbr41py4v" path="res://assets/shared/materials/light_small_green.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://bpd7wpdjdb00r" path="res://assets/shared/meshes/bus02_meshes/plato.res" id="10"]
+[ext_resource type="Material" uid="uid://b5uhuijp0w3kc" path="res://assets/shared/materials/metal3_old.tres" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://c7kl2ndk77psd" path="res://assets/shared/meshes/bus02_meshes/tarto_002.res" id="12"]
+[ext_resource type="Material" uid="uid://c41abuqmmbnth" path="res://assets/shared/materials/fem4.tres" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://d0s45cc0cyqq6" path="res://assets/shared/meshes/bus02_meshes/plato1_002.res" id="14"]
+[ext_resource type="ArrayMesh" uid="uid://5svu7njjl0bn" path="res://assets/shared/meshes/bus02_meshes/tanker_tank.res" id="15"]
+[ext_resource type="Material" uid="uid://qfq4f5k1l8ju" path="res://assets/shared/materials/metal4_rusty.tres" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://db0mqyvjpcwvu" path="res://assets/shared/meshes/bus02_meshes/plato1_004.res" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://c0cfpy3lp0703" path="res://assets/shared/meshes/bus02_meshes/tank_cap.res" id="18"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="19"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="20"]
+[ext_resource type="PackedScene" uid="uid://c6o0b8uvvr17t" path="res://assets/items/buildings/csap/csap.tscn" id="21"]
+[ext_resource type="ArrayMesh" uid="uid://r0qeo6ulhgax" path="res://assets/shared/meshes/bus02_meshes/sajtreszelo.res" id="22"]
+[ext_resource type="Material" uid="uid://gfakvbmhulji" path="res://assets/shared/materials/metal2_1_used.tres" id="23"]
+[ext_resource type="ArrayMesh" uid="uid://ir0nup8jugcd" path="res://assets/shared/meshes/bus02_meshes/lak.res" id="24"]
+[ext_resource type="ArrayMesh" uid="uid://c311tb361ofy1" path="res://assets/shared/meshes/bus02_meshes/rear_door_015.res" id="25"]
+[ext_resource type="Material" uid="uid://ccpalrjyxnyh3" path="res://assets/shared/materials/oh_metalgood.tres" id="26"]
+[ext_resource type="ArrayMesh" uid="uid://bqlvh2wskqwmj" path="res://assets/shared/meshes/bus02_meshes/plato1_001.res" id="27"]
+[ext_resource type="ArrayMesh" uid="uid://b58x7hecvu3q3" path="res://assets/shared/meshes/bus02_meshes/plato1_003.res" id="28"]
+[ext_resource type="ArrayMesh" uid="uid://cnt6guv7sgwqp" path="res://assets/shared/meshes/bus02_meshes/front_axel_rose_002.res" id="29"]
+[ext_resource type="ArrayMesh" uid="uid://ctp4ol05w0f6b" path="res://assets/shared/meshes/bus02_meshes/kampo.res" id="30"]
+[ext_resource type="PackedScene" uid="uid://dmwo0iip3f3v5" path="res://assets/shared/meshes/bus02.glb" id="31"]
+[ext_resource type="ArrayMesh" uid="uid://dmcxrl1akv431" path="res://assets/shared/meshes/bus02_meshes/potkocsi_rear.res" id="32"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="33"]
+[ext_resource type="ArrayMesh" uid="uid://c01u75nkwkj5g" path="res://assets/shared/meshes/bus02_meshes/rear_axel_rose_002.res" id="34"]
+[ext_resource type="ArrayMesh" uid="uid://biggkk0aqa7fx" path="res://assets/shared/meshes/bus02_meshes/vas_001.res" id="35"]
+[ext_resource type="ArrayMesh" uid="uid://bewht27q0mt2r" path="res://assets/shared/meshes/bus02_meshes/laprugo_tarto_002.res" id="36"]
+[ext_resource type="ArrayMesh" uid="uid://3cv4veppdghp" path="res://assets/shared/meshes/bus02_meshes/plane_002.res" id="37"]
+[ext_resource type="Material" uid="uid://chsrq5aufrc73" path="res://assets/shared/materials/metal2_0_new.tres" id="38"]
+[ext_resource type="ArrayMesh" uid="uid://bfp8ed7bg0hib" path="res://assets/shared/meshes/bus02_meshes/tengely.res" id="39"]
+[ext_resource type="ArrayMesh" uid="uid://c8icpmx64yot8" path="res://assets/shared/meshes/bus02_meshes/tail_light_potkocsi.res" id="40"]
+[ext_resource type="Material" uid="uid://bv7vl3einnkwv" path="res://assets/shared/surfaces/red_lamp_off/red_lamp_off.tres" id="41"]
+[ext_resource type="ArrayMesh" uid="uid://cq2dmyhit33cr" path="res://assets/shared/meshes/bus02_meshes/tail_light_frame_001.res" id="42"]
+[ext_resource type="ArrayMesh" uid="uid://doedkvv1d0onf" path="res://assets/shared/meshes/bus02_meshes/tail_reverse_light_potkocsi.res" id="43"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="44"]
+[ext_resource type="PackedScene" uid="uid://drxh1xugyic6l" path="res://assets/items/vono_horog/vono_horog.tscn" id="45"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="46"]
+[ext_resource type="PackedScene" uid="uid://se70ith5x08c" path="res://assets/items/plus_wheel_to_keep_awake/plus_wheel_to_keep_awake.tscn" id="47"]
+[ext_resource type="PackedScene" uid="uid://tnxqmvljdbsm" path="res://assets/items/reflection_probe/reflection_probe.tscn" id="48"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iflqo"]
+size = Vector3(0.2, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gueby"]
+size = Vector3(0.2, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4v8k4"]
+size = Vector3(0.2, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xg2rd"]
+size = Vector3(0.2, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v3rwi"]
+size = Vector3(0.13613325, 0.26827073, 4.271677)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8tvyh"]
+size = Vector3(0.7887904, 0.23659497, 0.032955438)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_igy5k"]
+size = Vector3(0.13613325, 0.26827073, 4.271677)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ctlvl"]
+size = Vector3(0.14065768, 0.18900177, 0.109012365)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fhdva"]
+size = Vector3(0.50511575, 0.115596555, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ukeye"]
+size = Vector3(0.50511575, 0.115596555, 0.1)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tirej"]
+radius = 0.05
+height = 1.85
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y84jy"]
+size = Vector3(0.032275796, 0.1736396, 0.04413616)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7hdww"]
+size = Vector3(0.032275796, 0.1736396, 0.04413616)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_skg7x"]
+size = Vector3(0.021270268, 0.032264188, 1.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_myvp4"]
+size = Vector3(0.021270268, 0.032264188, 1.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_epv8m"]
+size = Vector3(0.32717073, 0.032264188, 0.014719283)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ffkf0"]
+size = Vector3(0.7469647, 0.059360724, 0.05678944)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tcpje"]
+size = Vector3(0.7469647, 0.059360724, 0.05678944)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0dp5p"]
+size = Vector3(1.3410023, 0.063078746, 0.030932054)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7vg2n"]
+size = Vector3(1.3410023, 0.063078746, 0.031195495)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ng2ac"]
+size = Vector3(1.4252214, 0.063078746, 0.031195793)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6v8vu"]
+size = Vector3(1.4252214, 0.063078746, 0.031195793)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hbn6t"]
+size = Vector3(0.85, 0.04781517, 0.85)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wy3mv"]
+size = Vector3(0.1377107, 0.30386293, 0.08300948)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j3d7j"]
+size = Vector3(0.1377107, 0.30386293, 0.08300948)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j6uqs"]
+size = Vector3(0.1377107, 0.30386293, 0.08300948)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7wqbd"]
+size = Vector3(0.1377107, 0.30386293, 0.08300948)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_81yjb"]
+size = Vector3(0.14966902, 0.3800066, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6b3cj"]
+size = Vector3(0.08981437, 0.059007972, 0.23110327)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1v4x0"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_yvk4m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ewijj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l22be"]
+size = Vector3(2.0893288, 0.042513132, 4.3335133)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ywjpj"]
+size = Vector3(0.024118511, 0.6258796, 4.3335133)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mftgv"]
+size = Vector3(0.024118511, 0.6258796, 4.3335133)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jsgpe"]
+size = Vector3(0.024118511, 0.6258796, 2.0508423)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lg0dv"]
+size = Vector3(0.13098857, 0.12382588, 2.0787885)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_drl6q"]
+size = Vector3(0.13098857, 0.12382588, 2.0787885)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2xygk"]
+size = Vector3(0.13098857, 0.12382588, 2.0787885)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4315v"]
+size = Vector3(0.09914912, 0.12382588, 3.613443)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a6ncp"]
+size = Vector3(0.09914912, 0.12382588, 3.613443)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wjkdc"]
+radius = 0.05
+height = 0.8
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_pjw8n"]
+radius = 0.05
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_yiu51"]
+radius = 0.05
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_rg4tt"]
+radius = 0.05
+height = 0.8
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_awlj4"]
+radius = 0.05
+height = 0.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qqwqq"]
+radius = 0.05
+height = 0.5
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vmxs8"]
+size = Vector3(2.05, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m5gjt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_21rg8"]
+size = Vector3(1.9901342, 0.6773062, 0.34074858)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y7yje"]
+size = Vector3(1.9901342, 0.6773062, 0.34074858)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_23rve"]
+height = 3.7
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xyq7l"]
+height = 3.7
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mtkk7"]
+radius = 0.62
+height = 3.7
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3tq3c"]
+size = Vector3(1.6325743, 0.77071387, 3.676966)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hafj6"]
+size = Vector3(0.52032113, 0.18475755, 0.51354265)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_emc4q"]
+size = Vector3(0.68039995, 0.50860786, 0.26240134)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8haui"]
+size = Vector3(2.4797854, 0.038604654, 4.261134)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_45tot"]
+size = Vector3(1.1916168, 0.797508, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2d4b6"]
+size = Vector3(0.9672788, 0.74266994, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m7bia"]
+size = Vector3(0.745227, 1.2599196, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mml3b"]
+size = Vector3(0.6715564, 1.2599196, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gfxv2"]
+size = Vector3(0.613341, 0.9272866, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lpmy2"]
+size = Vector3(0.613341, 0.9272866, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xrpr5"]
+size = Vector3(1.0323056, 1.2599196, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_er4lb"]
+size = Vector3(0.613341, 0.9272866, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uonmx"]
+size = Vector3(0.4626336, 1.2599196, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bxost"]
+size = Vector3(0.8215023, 0.22656536, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_734va"]
+size = Vector3(0.47464436, 0.63771963, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8v7m3"]
+size = Vector3(0.10512071, 0.8711252, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1aj5b"]
+size = Vector3(0.18118852, 0.33931077, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0tvkd"]
+size = Vector3(0.18118852, 0.15520507, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tpk2i"]
+size = Vector3(0.05375402, 1.285633, 4.24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_twk8b"]
+size = Vector3(0.05375402, 1.285633, 4.24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lilsq"]
+size = Vector3(1.2761931, 0.038604654, 1.7171167)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_akhwk"]
+size = Vector3(1.2761931, 0.038604654, 1.7332325)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0cysu"]
+size = Vector3(0.33895665, 0.038604654, 0.86366117)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_twakf"]
+size = Vector3(0.29797623, 0.038604654, 0.8786906)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_68g1n"]
+size = Vector3(0.30127156, 0.038604654, 4.261134)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ce1uy"]
+size = Vector3(0.1522781, 0.038604654, 4.261134)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_84pp2"]
+size = Vector3(0.49752766, 0.038604654, 0.38058972)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m65iu"]
+size = Vector3(0.49752766, 0.038604654, 1.0953634)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qsduq"]
+size = Vector3(0.49752766, 0.038604654, 1.0685613)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y44rq"]
+size = Vector3(0.49752766, 0.038604654, 0.39785165)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_68k31"]
+size = Vector3(0.30127156, 0.038604654, 4.261134)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tke2l"]
+size = Vector3(0.1522781, 0.038604654, 4.261134)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_is4fk"]
+size = Vector3(0.49752766, 0.038604654, 0.38058972)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_72wvf"]
+size = Vector3(0.49752766, 0.038604654, 1.0953634)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_68777"]
+size = Vector3(0.49752766, 0.038604654, 1.0685613)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j3ml8"]
+size = Vector3(0.49752766, 0.038604654, 0.39785165)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tc56l"]
+size = Vector3(1.6256746, 0.076316, 0.07065072)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yhosj"]
+size = Vector3(0.02, 0.01, 0.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pgvl1"]
+size = Vector3(0.05, 0.51, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6slni"]
+size = Vector3(0.05, 0.51, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vewtl"]
+size = Vector3(0.05, 0.51, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hta27"]
+size = Vector3(0.05, 0.51, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ul53j"]
+size = Vector3(0.05, 0.51, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nq7jg"]
+size = Vector3(0.05, 0.51, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3gtrr"]
+size = Vector3(2.3668687, 1.8389833, 4.2348647)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4umyw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ykhvv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t5q8l"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q5aib"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jtpj8"]
+radius = 0.15
+height = 0.4
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vy444"]
+radius = 0.05
+height = 2.2
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_irv3e"]
+radius = 0.15
+height = 0.4
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_eal8u"]
+radius = 0.05
+height = 2.2
+
+[node name="Bus02Utanfuto" type="Node3D" unique_id=1016109629]
+metadata/unity_name = "Bus02Utanfuto"
+metadata/unity_source = "Assets/prefabs/cars/Bus02Utanfuto.prefab"
+
+[node name="FR (1)" type="Node3D" parent="." unique_id=1460176196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0926, -0.33141, -1.2343)
+metadata/unity_name = "FR (1)"
+metadata/unity_layer = "wheel"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.3,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+
+[node name="RL (1)" type="Node3D" parent="." unique_id=732575575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0985, -0.32872, 1.4767)
+metadata/unity_name = "RL (1)"
+metadata/unity_layer = "wheel"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.3,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+
+[node name="RR (1)" type="Node3D" parent="." unique_id=193622914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0926, -0.32872, 1.4833)
+metadata/unity_name = "RR (1)"
+metadata/unity_layer = "wheel"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.3,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+
+[node name="FL (1)" type="Node3D" parent="." unique_id=1907399898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0985, -0.32872, -1.2347)
+metadata/unity_name = "FL (1)"
+metadata/unity_layer = "wheel"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.3,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+
+[node name="TFLROT (1)" type="Node3D" parent="." unique_id=1303534354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0985, -0.51872, -1.2347)
+metadata/unity_name = "TFLROT (1)"
+
+[node name="TFL" type="Node3D" parent="TFLROT (1)" unique_id=572150071]
+metadata/unity_name = "TFL"
+
+[node name="FLWheelSlotScript" type="Node3D" parent="TFLROT (1)/TFL" unique_id=2144776946]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+metadata/unity_name = "FLWheelSlotScript"
+
+[node name="Trigger" type="Area3D" parent="TFLROT (1)/TFL/FLWheelSlotScript" unique_id=229126473]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TFLROT (1)/TFL/FLWheelSlotScript/Trigger" unique_id=1800853801]
+shape = SubResource("BoxShape3D_iflqo")
+
+[node name="DT" type="Node3D" parent="TFLROT (1)/TFL" unique_id=1682030913]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, -0.298, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="tire2kerekagyblend" parent="TFLROT (1)" unique_id=189662802 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+visible = false
+metadata/unity_name = "tire2kerekagyblend"
+
+[node name="kerekagy" parent="TFLROT (1)/tire2kerekagyblend" index="0" unique_id=817368627]
+surface_material_override/0 = ExtResource("2")
+
+[node name="screw" parent="TFLROT (1)/tire2kerekagyblend" index="1" unique_id=1704833646]
+surface_material_override/0 = ExtResource("3")
+
+[node name="gumi_012" type="MeshInstance3D" parent="TFLROT (1)" unique_id=1228234752]
+transform = Transform3D(100, 0, 0, 0, 99.999985, 7e-06, 0, -7e-06, 99.999985, 0.09, -1e-06, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "gumi.012"
+
+[node name="TRRROT (1)" type="Node3D" parent="." unique_id=1661112206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0926, -0.51872, 1.4833)
+metadata/unity_name = "TRRROT (1)"
+
+[node name="TRR" type="Node3D" parent="TRRROT (1)" unique_id=1650880360]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "TRR"
+
+[node name="RRWheelSlotScript" type="Node3D" parent="TRRROT (1)/TRR" unique_id=1670285928]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+metadata/unity_name = "RRWheelSlotScript"
+
+[node name="Trigger" type="Area3D" parent="TRRROT (1)/TRR/RRWheelSlotScript" unique_id=1168838568]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TRRROT (1)/TRR/RRWheelSlotScript/Trigger" unique_id=289655128]
+shape = SubResource("BoxShape3D_gueby")
+
+[node name="DT" type="Node3D" parent="TRRROT (1)/TRR" unique_id=1988254195]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, -0.167, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="tire2kerekagyblend" parent="TRRROT (1)" unique_id=109246326 instance=ExtResource("1")]
+visible = false
+metadata/unity_name = "tire2kerekagyblend"
+
+[node name="kerekagy" parent="TRRROT (1)/tire2kerekagyblend" index="0" unique_id=817368627]
+surface_material_override/0 = ExtResource("2")
+
+[node name="screw" parent="TRRROT (1)/tire2kerekagyblend" index="1" unique_id=1704833646]
+surface_material_override/0 = ExtResource("3")
+
+[node name="gumi_012" type="MeshInstance3D" parent="TRRROT (1)" unique_id=39831529]
+transform = Transform3D(-100, 0, 0, 0, 99.999985, 7e-06, 0, 7e-06, -99.999985, -0.09, -1e-06, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "gumi.012"
+
+[node name="TRLROT (1)" type="Node3D" parent="." unique_id=1310190522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0985, -0.51872, 1.4767)
+metadata/unity_name = "TRLROT (1)"
+
+[node name="TRL" type="Node3D" parent="TRLROT (1)" unique_id=1946607907]
+metadata/unity_name = "TRL"
+
+[node name="RLWheelSlotScript" type="Node3D" parent="TRLROT (1)/TRL" unique_id=1109361089]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+metadata/unity_name = "RLWheelSlotScript"
+
+[node name="Trigger" type="Area3D" parent="TRLROT (1)/TRL/RLWheelSlotScript" unique_id=1020931330]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TRLROT (1)/TRL/RLWheelSlotScript/Trigger" unique_id=1122217532]
+shape = SubResource("BoxShape3D_4v8k4")
+
+[node name="DT" type="Node3D" parent="TRLROT (1)/TRL" unique_id=13421962]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, -0.281, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="tire2kerekagyblend" parent="TRLROT (1)" unique_id=112118914 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+visible = false
+metadata/unity_name = "tire2kerekagyblend"
+
+[node name="kerekagy" parent="TRLROT (1)/tire2kerekagyblend" index="0" unique_id=817368627]
+surface_material_override/0 = ExtResource("2")
+
+[node name="screw" parent="TRLROT (1)/tire2kerekagyblend" index="1" unique_id=1704833646]
+surface_material_override/0 = ExtResource("3")
+
+[node name="gumi_012" type="MeshInstance3D" parent="TRLROT (1)" unique_id=72406024]
+transform = Transform3D(100, 0, 0, 0, 99.999985, 7e-06, 0, -7e-06, 99.999985, 0.09, -1e-06, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "gumi.012"
+
+[node name="TFRROT (1)" type="Node3D" parent="." unique_id=142995487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0926, -0.52141, -1.2343)
+metadata/unity_name = "TFRROT (1)"
+
+[node name="TFR" type="Node3D" parent="TFRROT (1)" unique_id=2123956534]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "TFR"
+
+[node name="FRWheelSlotScript" type="Node3D" parent="TFRROT (1)/TFR" unique_id=1535820087]
+metadata/unity_name = "FRWheelSlotScript"
+
+[node name="Trigger" type="Area3D" parent="TFRROT (1)/TFR/FRWheelSlotScript" unique_id=343622910]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TFRROT (1)/TFR/FRWheelSlotScript/Trigger" unique_id=716239648]
+shape = SubResource("BoxShape3D_xg2rd")
+
+[node name="DT" type="Node3D" parent="TFRROT (1)/TFR" unique_id=1645583807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.228, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="tire2kerekagyblend" parent="TFRROT (1)" unique_id=395464420 instance=ExtResource("1")]
+visible = false
+metadata/unity_name = "tire2kerekagyblend"
+
+[node name="kerekagy" parent="TFRROT (1)/tire2kerekagyblend" index="0" unique_id=817368627]
+surface_material_override/0 = ExtResource("2")
+
+[node name="screw" parent="TFRROT (1)/tire2kerekagyblend" index="1" unique_id=1704833646]
+surface_material_override/0 = ExtResource("3")
+
+[node name="gumi_012" type="MeshInstance3D" parent="TFRROT (1)" unique_id=1742165179]
+transform = Transform3D(-100, 0, 0, 0, 99.999985, 7e-06, 0, 7e-06, -99.999985, -0.09, -1e-06, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "gumi.012"
+
+[node name="Osszes (1)" type="Node3D" parent="." unique_id=1690158428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, -0.313)
+metadata/unity_name = "Osszes (1)"
+
+[node name="Collider" type="Node3D" parent="Osszes (1)" unique_id=1516426832 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.339, 0.135, 0.424)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider" unique_id=1503086969]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider/Collider" unique_id=264370584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.00864)
+shape = SubResource("BoxShape3D_v3rwi")
+
+[node name="Collider (1)" type="Node3D" parent="Osszes (1)" unique_id=290785 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 2.308)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (1)" unique_id=728064186]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (1)/Collider" unique_id=1770981240]
+shape = SubResource("BoxShape3D_8tvyh")
+
+[node name="Collider (2)" type="Node3D" parent="Osszes (1)" unique_id=1632355486 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.339, 0.135, 0.424)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (2)" unique_id=1379709879]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (2)/Collider" unique_id=746338765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.00864)
+shape = SubResource("BoxShape3D_igy5k")
+
+[node name="Collider (3)" type="Node3D" parent="Osszes (1)" unique_id=687337639 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 2.381)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (3)" unique_id=1335922435]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (3)/Collider" unique_id=389829146]
+shape = SubResource("BoxShape3D_ctlvl")
+
+[node name="Collider (4)" type="Node3D" parent="Osszes (1)" unique_id=356543487 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.656, 0.1938, 2.56)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (4)" unique_id=1746687638]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (4)/Collider" unique_id=1935042775]
+shape = SubResource("BoxShape3D_fhdva")
+
+[node name="Collider (5)" type="Node3D" parent="Osszes (1)" unique_id=1496603082 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.656, 0.1938, 2.56)
+metadata/unity_name = "Collider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (5)" unique_id=19815389]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (5)/Collider" unique_id=1926017279]
+shape = SubResource("BoxShape3D_ukeye")
+
+[node name="CapsuleCollider (8)" type="Node3D" parent="Osszes (1)" unique_id=222594507 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.208, 2.5459)
+metadata/unity_name = "CapsuleCollider (8)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/CapsuleCollider (8)" unique_id=988952594]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Osszes (1)/CapsuleCollider (8)/Collider" unique_id=948479285]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_tirej")
+
+[node name="Collider (48)" type="Node3D" parent="Osszes (1)" unique_id=268904073 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3273, 0.04, 2.5463)
+metadata/unity_name = "Collider (48)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (48)" unique_id=1599308149]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (48)/Collider" unique_id=1378892546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.134377, 0)
+shape = SubResource("BoxShape3D_y84jy")
+
+[node name="Collider (49)" type="Node3D" parent="Osszes (1)" unique_id=512962536 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3273, 0.04, 2.5463)
+metadata/unity_name = "Collider (49)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (49)" unique_id=1639324616]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (49)/Collider" unique_id=1311718653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.134377, 0)
+shape = SubResource("BoxShape3D_7hdww")
+
+[node name="Collider (50)" type="Node3D" parent="Osszes (1)" unique_id=255385837 groups=["Metal"]]
+transform = Transform3D(0.991057, 0, 0.133436, 0, 1, 0, -0.133436, 0, 0.991057, 0.115, -0.08, -2.355)
+metadata/unity_name = "Collider (50)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (50)" unique_id=413733645]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (50)/Collider" unique_id=979498096]
+shape = SubResource("BoxShape3D_skg7x")
+
+[node name="Collider (51)" type="Node3D" parent="Osszes (1)" unique_id=212815826 groups=["Metal"]]
+transform = Transform3D(0.991058, 0, -0.133433, 0, 1, 0, 0.133433, 0, 0.991058, -0.115, -0.08, -2.355)
+metadata/unity_name = "Collider (51)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (51)" unique_id=422634743]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (51)/Collider" unique_id=1262415170]
+shape = SubResource("BoxShape3D_myvp4")
+
+[node name="Collider (52)" type="Node3D" parent="Osszes (1)" unique_id=1931063530 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.08, -1.8814)
+metadata/unity_name = "Collider (52)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (52)" unique_id=629269909]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (52)/Collider" unique_id=237517367]
+shape = SubResource("BoxShape3D_epv8m")
+
+[node name="Collider (53)" type="Node3D" parent="Osszes (1)" unique_id=223569644 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.08, -1.5577)
+metadata/unity_name = "Collider (53)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (53)" unique_id=1753061824]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (53)/Collider" unique_id=1513220265]
+shape = SubResource("BoxShape3D_ffkf0")
+
+[node name="Collider (54)" type="Node3D" parent="Osszes (1)" unique_id=1385758394 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.08, -0.2503)
+metadata/unity_name = "Collider (54)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (54)" unique_id=412362072]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (54)/Collider" unique_id=778941114]
+shape = SubResource("BoxShape3D_tcpje")
+
+[node name="Collider (55)" type="Node3D" parent="Osszes (1)" unique_id=1000476465 groups=["Metal"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.385, -0.08, -0.6107)
+metadata/unity_name = "Collider (55)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (55)" unique_id=210193910]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (55)/Collider" unique_id=1330770225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.297019, 0.001859, 0.00467)
+shape = SubResource("BoxShape3D_0dp5p")
+
+[node name="Collider (56)" type="Node3D" parent="Osszes (1)" unique_id=888417055 groups=["Metal"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.365, -0.08, -0.6107)
+metadata/unity_name = "Collider (56)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (56)" unique_id=670347658]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (56)/Collider" unique_id=2023075267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.297019, 0.001859, -0.012797)
+shape = SubResource("BoxShape3D_7vg2n")
+
+[node name="Collider (57)" type="Node3D" parent="Osszes (1)" unique_id=782888862 groups=["Metal"]]
+transform = Transform3D(0.504853, 0, -0.863205, 0, 1, 0, 0.863205, 0, 0.504853, 0.1568, -0.08, -0.602)
+metadata/unity_name = "Collider (57)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (57)" unique_id=62167500]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (57)/Collider" unique_id=1631510784]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.339118, 0.001859, -0.012799)
+shape = SubResource("BoxShape3D_ng2ac")
+
+[node name="Collider (58)" type="Node3D" parent="Osszes (1)" unique_id=359242145 groups=["Metal"]]
+transform = Transform3D(0.504859, 0, 0.863202, 0, 1, 0, -0.863202, 0, 0.504859, 0.1884, -0.08, -1.1922)
+metadata/unity_name = "Collider (58)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (58)" unique_id=877754659]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (58)/Collider" unique_id=1817685749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.339118, 0.001859, -0.012799)
+shape = SubResource("BoxShape3D_6v8vu")
+
+[node name="Collider (59)" type="Node3D" parent="Osszes (1)" unique_id=800496076 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0285, -0.93)
+metadata/unity_name = "Collider (59)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (59)" unique_id=1860962747]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (59)/Collider" unique_id=577088997]
+shape = SubResource("BoxShape3D_hbn6t")
+
+[node name="Collider (60)" type="Node3D" parent="Osszes (1)" unique_id=584354059 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.457, 0.049, 1.146)
+metadata/unity_name = "Collider (60)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (60)" unique_id=89608143]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (60)/Collider" unique_id=1997643145]
+shape = SubResource("BoxShape3D_wy3mv")
+
+[node name="Collider (61)" type="Node3D" parent="Osszes (1)" unique_id=7423046 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.457, 0.049, 2.4502)
+metadata/unity_name = "Collider (61)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (61)" unique_id=2136815016]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (61)/Collider" unique_id=32068222]
+shape = SubResource("BoxShape3D_j3d7j")
+
+[node name="Collider (62)" type="Node3D" parent="Osszes (1)" unique_id=370343430 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.457, 0.049, 1.146)
+metadata/unity_name = "Collider (62)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (62)" unique_id=520720580]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (62)/Collider" unique_id=2121773670]
+shape = SubResource("BoxShape3D_j6uqs")
+
+[node name="Collider (63)" type="Node3D" parent="Osszes (1)" unique_id=1237349926 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.457, 0.049, 2.4502)
+metadata/unity_name = "Collider (63)"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Collider (63)" unique_id=56649846]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Collider (63)/Collider" unique_id=1340562475]
+shape = SubResource("BoxShape3D_7wqbd")
+
+[node name="GameObject (1)" type="Node3D" parent="Osszes (1)" unique_id=1702672554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3457, 0.1269, -1.6988)
+metadata/unity_name = "GameObject (1)"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/GameObject (1)" unique_id=1734678893]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/GameObject (1)/Collider" unique_id=1733988501]
+shape = SubResource("BoxShape3D_81yjb")
+
+[node name="Down" type="Node3D" parent="Osszes (1)/GameObject (1)" unique_id=510396367]
+transform = Transform3D(1, 0, 0, 0, 0.173648, 0.984808, 0, -0.984808, 0.173648, 0.00903, 0, 0)
+metadata/unity_name = "Down"
+metadata/unity_layer = "ray"
+
+[node name="Up" type="Node3D" parent="Osszes (1)/GameObject (1)" unique_id=1331169876]
+transform = Transform3D(1, 0, 0, 0, 0.173648, -0.984808, 0, 0.984808, 0.173648, 0.00903, 0, 0)
+metadata/unity_name = "Up"
+
+[node name="GameObject" type="Node3D" parent="Osszes (1)/GameObject (1)" unique_id=1788691313]
+transform = Transform3D(1, 0, 0, 0, 0.620678, -0.784065, 0, 0.784065, 0.620678, 0.00903, 0, 0)
+metadata/unity_name = "GameObject"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/GameObject (1)/GameObject" unique_id=601451071]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/GameObject (1)/GameObject/Collider" unique_id=627696563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008492, -0.086488)
+shape = SubResource("BoxShape3D_6b3cj")
+
+[node name="hand brake" type="MeshInstance3D" parent="Osszes (1)/GameObject (1)/GameObject" unique_id=479420237]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 100.00005, 0, 100.00005, 1.2e-05, 0, -0.0151, 0.0505)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "hand brake"
+
+[node name="Cylinder" type="MeshInstance3D" parent="Osszes (1)/GameObject (1)/GameObject" unique_id=1079472046]
+transform = Transform3D(0.015, 0, 0, 0, 0, -0.015, 0, 0.02, 0, 0, -0.0038, -0.17007)
+mesh = SubResource("CylinderMesh_1v4x0")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "Cylinder"
+
+[node name="Cylinder (1)" type="MeshInstance3D" parent="Osszes (1)/GameObject (1)/GameObject" unique_id=970854255]
+transform = Transform3D(0.015, 0, 0, 0, 0, -0.015, 0, 0.02, 0, 0, 0.0021, -0.17007)
+mesh = SubResource("CylinderMesh_1v4x0")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "Cylinder (1)"
+
+[node name="Cube" type="MeshInstance3D" parent="Osszes (1)" unique_id=4587829]
+transform = Transform3D(0.167776, 0, 0, 0, 0.39799, 0, 0, 0, 0.170634, -0.33982, 0.12742, -1.60929)
+mesh = SubResource("BoxMesh_yvk4m")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="Osszes (1)/Cube" unique_id=2101012603]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Osszes (1)/Cube/Collider" unique_id=118033310]
+shape = SubResource("BoxShape3D_ewijj")
+
+[node name="Cube (1)" type="MeshInstance3D" parent="Osszes (1)" unique_id=2016460558]
+transform = Transform3D(0.071083, 0, 0, 0, 0.079214, 0, 0, 0, 0.058707, -0.33539, 0.12742, -1.7074)
+layers = 8
+mesh = SubResource("BoxMesh_yvk4m")
+metadata/unity_name = "Cube (1)"
+metadata/unity_layer = "ray"
+
+[node name="Plato" type="Node3D" parent="." unique_id=1048068971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.546)
+visible = false
+metadata/unity_name = "Plato"
+
+[node name="plato" type="MeshInstance3D" parent="Plato" unique_id=1634049808]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.247687, 2.406474)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "plato"
+
+[node name="tarto_002" type="MeshInstance3D" parent="Plato" unique_id=196624180]
+transform = Transform3D(1, 1e-06, 0, -1e-06, 1, 0, 0, 0, -1, 0, 0.247687, 2.406474)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("13")
+metadata/unity_name = "tarto.002"
+
+[node name="plato1_002" type="MeshInstance3D" parent="Plato" unique_id=23625924]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1.312146, 0.405088)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "plato1.002"
+
+[node name="Plato (1)" type="Node3D" parent="Plato" unique_id=1586090829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0.043)
+metadata/unity_name = "Plato (1)"
+
+[node name="Collider" type="Node3D" parent="Plato/Plato (1)" unique_id=1928146643 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.573, 0.783)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/Collider" unique_id=1799382165]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/Plato (1)/Collider/Collider" unique_id=1020927407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.063356, 0)
+shape = SubResource("BoxShape3D_l22be")
+
+[node name="Collider (1)" type="Node3D" parent="Plato/Plato (1)" unique_id=960361618 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.014, 0.889, 0.783)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/Collider (1)" unique_id=1183960967]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/Plato (1)/Collider (1)/Collider" unique_id=420060223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.063356, 0)
+shape = SubResource("BoxShape3D_ywjpj")
+
+[node name="Collider (2)" type="Node3D" parent="Plato/Plato (1)" unique_id=1027163853 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.014, 0.889, 0.783)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/Collider (2)" unique_id=438202675]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/Plato (1)/Collider (2)/Collider" unique_id=105853733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.063356, 0)
+shape = SubResource("BoxShape3D_mftgv")
+
+[node name="Collider (3)" type="Node3D" parent="Plato/Plato (1)" unique_id=1244052595 groups=["Wood"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.889, -1.381)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/Collider (3)" unique_id=862920776]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/Plato (1)/Collider (3)/Collider" unique_id=1397034513]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.063356, 0)
+shape = SubResource("BoxShape3D_jsgpe")
+
+[node name="Collider (4)" type="Node3D" parent="Plato/Plato (1)" unique_id=1496123792 groups=["Metal"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.505, -1.123)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/Collider (4)" unique_id=2024390656]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/Plato (1)/Collider (4)/Collider" unique_id=585449883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.063356, 0)
+shape = SubResource("BoxShape3D_lg0dv")
+
+[node name="Collider (5)" type="Node3D" parent="Plato/Plato (1)" unique_id=899055667 groups=["Metal"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.505, 0.769)
+metadata/unity_name = "Collider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/Collider (5)" unique_id=2037638832]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/Plato (1)/Collider (5)/Collider" unique_id=1639782319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.063356, 0)
+shape = SubResource("BoxShape3D_drl6q")
+
+[node name="Collider (6)" type="Node3D" parent="Plato/Plato (1)" unique_id=1273795499 groups=["Metal"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.505, 2.611)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/Collider (6)" unique_id=1301846474]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/Plato (1)/Collider (6)/Collider" unique_id=389186453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.063356, 0)
+shape = SubResource("BoxShape3D_2xygk")
+
+[node name="Collider (7)" type="Node3D" parent="Plato/Plato (1)" unique_id=1806567089 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.679, 0.57, 0.739)
+metadata/unity_name = "Collider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/Collider (7)" unique_id=710025131]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/Plato (1)/Collider (7)/Collider" unique_id=465845267]
+shape = SubResource("BoxShape3D_4315v")
+
+[node name="Collider (8)" type="Node3D" parent="Plato/Plato (1)" unique_id=1752597238 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.679, 0.57, 0.739)
+metadata/unity_name = "Collider (8)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/Collider (8)" unique_id=692092422]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/Plato (1)/Collider (8)/Collider" unique_id=1198541566]
+shape = SubResource("BoxShape3D_a6ncp")
+
+[node name="CapsuleCollider" type="Node3D" parent="Plato/Plato (1)" unique_id=926257622 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.313, -0.769)
+metadata/unity_name = "CapsuleCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/CapsuleCollider" unique_id=1801785655]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Plato/Plato (1)/CapsuleCollider/Collider" unique_id=407173082]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_wjkdc")
+
+[node name="CapsuleCollider (1)" type="Node3D" parent="Plato/Plato (1)" unique_id=282443667 groups=["Metal"]]
+transform = Transform3D(0.928095, 0.372343, 0, -0.372343, 0.928095, 0, 0, 0, 1, -0.533, 0.392, -0.769)
+metadata/unity_name = "CapsuleCollider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/CapsuleCollider (1)" unique_id=1395048415]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Plato/Plato (1)/CapsuleCollider (1)/Collider" unique_id=24111205]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_pjw8n")
+
+[node name="CapsuleCollider (2)" type="Node3D" parent="Plato/Plato (1)" unique_id=78435113 groups=["Metal"]]
+transform = Transform3D(0.928096, -0.37234, 0, 0.37234, 0.928096, 0, 0, 0, 1, 0.533, 0.392, -0.769)
+metadata/unity_name = "CapsuleCollider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/CapsuleCollider (2)" unique_id=631261620]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Plato/Plato (1)/CapsuleCollider (2)/Collider" unique_id=705304486]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_yiu51")
+
+[node name="CapsuleCollider (3)" type="Node3D" parent="Plato/Plato (1)" unique_id=474844105 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.313, 2.362)
+metadata/unity_name = "CapsuleCollider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/CapsuleCollider (3)" unique_id=1977380743]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Plato/Plato (1)/CapsuleCollider (3)/Collider" unique_id=31238504]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_rg4tt")
+
+[node name="CapsuleCollider (4)" type="Node3D" parent="Plato/Plato (1)" unique_id=853148531 groups=["Metal"]]
+transform = Transform3D(0.928095, 0.372343, 0, -0.372343, 0.928095, 0, 0, 0, 1, -0.533, 0.392, 2.362)
+metadata/unity_name = "CapsuleCollider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/CapsuleCollider (4)" unique_id=637776471]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Plato/Plato (1)/CapsuleCollider (4)/Collider" unique_id=1063055627]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_awlj4")
+
+[node name="CapsuleCollider (5)" type="Node3D" parent="Plato/Plato (1)" unique_id=325300827 groups=["Metal"]]
+transform = Transform3D(0.928096, -0.37234, 0, 0.37234, 0.928096, 0, 0, 0, 1, 0.533, 0.392, 2.362)
+metadata/unity_name = "CapsuleCollider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/Plato (1)/CapsuleCollider (5)" unique_id=1570934888]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Plato/Plato (1)/CapsuleCollider (5)/Collider" unique_id=1383085640]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_qqwqq")
+
+[node name="PlatoAjtoSlot" type="Node3D" parent="Plato" unique_id=91793252]
+transform = Transform3D(0, -1, 0, 0, 0, -1, 1, 0, 0, 0, 0.427188, 2.993096)
+metadata/unity_name = "PlatoAjtoSlot"
+
+[node name="PlatoAjtoSlotCollider" type="Node3D" parent="Plato/PlatoAjtoSlot" unique_id=1886151768]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.011, 0, -0.017)
+metadata/unity_name = "PlatoAjtoSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/PlatoAjtoSlot/PlatoAjtoSlotCollider" unique_id=1753083365]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Plato/PlatoAjtoSlot/PlatoAjtoSlotCollider/Collider" unique_id=1914567419]
+shape = SubResource("BoxShape3D_vmxs8")
+
+[node name="DT" type="Node3D" parent="Plato/PlatoAjtoSlot" unique_id=538604198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="PassengerMount (2)" type="Node3D" parent="Plato" unique_id=1237646965]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.248, 2.404)
+metadata/unity_name = "PassengerMount (2)"
+
+[node name="Cube" type="MeshInstance3D" parent="Plato/PassengerMount (2)" unique_id=7718413]
+transform = Transform3D(2.021564, 0, 0, 0, 0.620279, 0, 0, 0, 4.322704, 0, 0.5057, 1.5778)
+mesh = SubResource("BoxMesh_yvk4m")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="Plato/PassengerMount (2)/Cube" unique_id=1884177240]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Plato/PassengerMount (2)/Cube/Collider" unique_id=604634839]
+shape = SubResource("BoxShape3D_m5gjt")
+disabled = true
+
+[node name="Tanker" type="Node3D" parent="." unique_id=1726800760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.546)
+metadata/unity_name = "Tanker"
+
+[node name="tank tarto" type="Node3D" parent="Tanker" unique_id=1600362257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.343001, -0.726324)
+metadata/unity_name = "tank tarto"
+
+[node name="tank tarto 2" type="Node3D" parent="Tanker" unique_id=1084486485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.343001, 2.037458)
+metadata/unity_name = "tank tarto 2"
+
+[node name="tanker tank" type="MeshInstance3D" parent="Tanker" unique_id=838970598]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.954507, 0.813786)
+mesh = ExtResource("15")
+surface_material_override/0 = ExtResource("16")
+metadata/unity_name = "tanker tank"
+
+[node name="plato1_004" type="MeshInstance3D" parent="Tanker" unique_id=359265603]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1.312146, 0.405088)
+mesh = ExtResource("17")
+metadata/unity_name = "plato1.004"
+
+[node name="Tanker (1)" type="Node3D" parent="Tanker" unique_id=294823180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0.043)
+metadata/unity_name = "Tanker (1)"
+
+[node name="Collider" type="Node3D" parent="Tanker/Tanker (1)" unique_id=956780229 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.602, -0.765)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Tanker/Tanker (1)/Collider" unique_id=932506893]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Tanker/Tanker (1)/Collider/Collider" unique_id=54773173]
+shape = SubResource("BoxShape3D_21rg8")
+
+[node name="Collider (1)" type="Node3D" parent="Tanker/Tanker (1)" unique_id=1617239074 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.602, 1.981)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Tanker/Tanker (1)/Collider (1)" unique_id=975111775]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Tanker/Tanker (1)/Collider (1)/Collider" unique_id=42469340]
+shape = SubResource("BoxShape3D_y7yje")
+
+[node name="CapsuleCollider" type="Node3D" parent="Tanker/Tanker (1)" unique_id=1684748071 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.508, 1.155, 0.769)
+metadata/unity_name = "CapsuleCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Tanker/Tanker (1)/CapsuleCollider" unique_id=1890298846]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Tanker/Tanker (1)/CapsuleCollider/Collider" unique_id=2029633911]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_23rve")
+
+[node name="CapsuleCollider (1)" type="Node3D" parent="Tanker/Tanker (1)" unique_id=995019022 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.508, 1.155, 0.769)
+metadata/unity_name = "CapsuleCollider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Tanker/Tanker (1)/CapsuleCollider (1)" unique_id=2059753351]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Tanker/Tanker (1)/CapsuleCollider (1)/Collider" unique_id=1682120822]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_xyq7l")
+
+[node name="CapsuleCollider (2)" type="Node3D" parent="Tanker/Tanker (1)" unique_id=1430478278 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.155, 0.769)
+metadata/unity_name = "CapsuleCollider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Tanker/Tanker (1)/CapsuleCollider (2)" unique_id=1991819146]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Tanker/Tanker (1)/CapsuleCollider (2)/Collider" unique_id=1337457387]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_mtkk7")
+
+[node name="Collider (2)" type="Node3D" parent="Tanker/Tanker (1)" unique_id=1669626869 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.158, 2.454)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Tanker/Tanker (1)/Collider (2)" unique_id=1855074100]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Tanker/Tanker (1)/Collider (2)/Collider" unique_id=1684108985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.668109)
+shape = SubResource("BoxShape3D_3tq3c")
+
+[node name="Collider (3)" type="Node3D" parent="Tanker/Tanker (1)" unique_id=1135723787 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.836, -0.164)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Tanker/Tanker (1)/Collider (3)" unique_id=304050734]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Tanker/Tanker (1)/Collider (3)/Collider" unique_id=1787600550]
+shape = SubResource("BoxShape3D_hafj6")
+
+[node name="OpenPos (1)" type="Node3D" parent="Tanker" unique_id=1948547673]
+transform = Transform3D(0.096511, 0.696871, 0.710673, -0.820386, 0.46, -0.339656, -0.563606, -0.550246, 0.616099, 0.5309, 1.5416, -0.2)
+metadata/unity_name = "OpenPos (1)"
+
+[node name="ClosedPos (1)" type="Node3D" parent="Tanker" unique_id=1060229160]
+transform = Transform3D(0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0, 0, 1, 0.0006, 1.7697, -0.121)
+metadata/unity_name = "ClosedPos (1)"
+
+[node name="tank cap (1)" type="MeshInstance3D" parent="Tanker" unique_id=1930514805]
+transform = Transform3D(-3.535534, 3.535534, 1e-06, 3.535534, 3.535534, 1e-06, 0, 1e-06, -5, 0.0006, 1.7697, -0.121)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("19")
+metadata/unity_name = "tank cap (1)"
+
+[node name="TankCap (1)" type="Node3D" parent="Tanker" unique_id=1310832906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0119, 1.8176, -0.1188)
+metadata/unity_name = "TankCap (1)"
+
+[node name="TankCap" type="Node3D" parent="Tanker/TankCap (1)" unique_id=1000965945]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+metadata/unity_name = "TankCap"
+metadata/unity_layer = "tankcap"
+
+[node name="Collider" type="StaticBody3D" parent="Tanker/TankCap (1)/TankCap" unique_id=682791213]
+collision_layer = 4194304
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Tanker/TankCap (1)/TankCap/Collider" unique_id=1347642089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.250764, 0, 0.117348)
+shape = SubResource("BoxShape3D_emc4q")
+
+[node name="Particle System" type="Node3D" parent="Tanker/TankCap (1)/TankCap" unique_id=780328540]
+transform = Transform3D(1, 0, 0, 0, 0.982636, -0.185543, 0, 0.185543, 0.982636, -0.0112, -0.0046, -0.0457)
+metadata/unity_name = "Particle System"
+metadata/unity_layer = "Water"
+
+[node name="SubEmitter0" type="Node3D" parent="Tanker/TankCap (1)/TankCap/Particle System" unique_id=1246710333]
+visible = false
+metadata/unity_name = "SubEmitter0"
+metadata/unity_layer = "Water"
+
+[node name="hole" type="MeshInstance3D" parent="Tanker" unique_id=676498506]
+transform = Transform3D(-2.828427, 2.828427, 1e-06, 2.828427, 2.828427, 1e-06, 0, 1e-06, -4, 0.0027, 1.719, -0.1197)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("20")
+metadata/unity_name = "hole"
+
+[node name="Csap" parent="Tanker" unique_id=178804396 instance=ExtResource("21")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.5461, 2.669)
+
+[node name="Szin" parent="Tanker/Csap/Tekero" parent_id_path=PackedInt32Array(178804396, 928120998) index="2" unique_id=135180435]
+visible = false
+
+[node name="Csap (1)" parent="Tanker" unique_id=1981257932 instance=ExtResource("21")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.758, 0.5107, -0.228)
+metadata/unity_name = "Csap (1)"
+
+[node name="Szin" parent="Tanker/Csap (1)/Tekero" parent_id_path=PackedInt32Array(1981257932, 928120998) index="2" unique_id=135180435]
+visible = false
+
+[node name="Cylinder" type="MeshInstance3D" parent="Tanker/Csap (1)" unique_id=1682522478]
+transform = Transform3D(0, 0, -0.225, 0.225, 0, 0, 0, -0.225, 0, 0, 0, 0.2485)
+mesh = SubResource("CylinderMesh_1v4x0")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Cylinder"
+
+[node name="sajtreszelo" type="MeshInstance3D" parent="Tanker" unique_id=115077783]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.343001, -0.726324)
+mesh = ExtResource("22")
+surface_material_override/0 = ExtResource("23")
+metadata/unity_name = "sajtreszelo"
+
+[node name="Katona" type="Node3D" parent="." unique_id=1719367162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.546)
+visible = false
+metadata/unity_name = "Katona"
+
+[node name="lak" type="MeshInstance3D" parent="Katona" unique_id=731083588]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1.312146, 0.433444)
+mesh = ExtResource("24")
+surface_material_override/0 = ExtResource("19")
+metadata/unity_name = "lak"
+
+[node name="rear door_015" type="MeshInstance3D" parent="Katona" unique_id=1540983091]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.050648, 2.515863, 2.289273)
+mesh = ExtResource("25")
+surface_material_override/0 = ExtResource("26")
+metadata/unity_name = "rear door.015"
+
+[node name="plato1_001" type="MeshInstance3D" parent="Katona" unique_id=1877269297]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1.312146, 0.405088)
+mesh = ExtResource("27")
+surface_material_override/0 = ExtResource("16")
+metadata/unity_name = "plato1.001"
+
+[node name="plato1_003" type="MeshInstance3D" parent="Katona" unique_id=1474567166]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1.312146, 0.405088)
+mesh = ExtResource("28")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "plato1.003"
+
+[node name="Katona (1)" type="Node3D" parent="Katona" unique_id=1731405453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0.043)
+metadata/unity_name = "Katona (1)"
+
+[node name="Collider" type="Node3D" parent="Katona/Katona (1)" unique_id=151420772 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5179, 0.768)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider" unique_id=1069912936]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider/Collider" unique_id=2068146545]
+shape = SubResource("BoxShape3D_8haui")
+
+[node name="Collider (1)" type="Node3D" parent="Katona/Katona (1)" unique_id=1075656224 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.033, -1.3328)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (1)" unique_id=2037379939]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (1)/Collider" unique_id=712974705]
+shape = SubResource("BoxShape3D_45tot")
+
+[node name="Collider (2)" type="Node3D" parent="Katona/Katona (1)" unique_id=1293966365 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.038, 0.902, -1.3328)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (2)" unique_id=593415284]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (2)/Collider" unique_id=263297268]
+shape = SubResource("BoxShape3D_2d4b6")
+
+[node name="Collider (3)" type="Node3D" parent="Katona/Katona (1)" unique_id=1503274425 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.812, 1.155, -1.3328)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (3)" unique_id=1641963927]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (3)/Collider" unique_id=281473211]
+shape = SubResource("BoxShape3D_m7bia")
+
+[node name="Collider (4)" type="Node3D" parent="Katona/Katona (1)" unique_id=1527865844 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.851, 1.155, -1.3328)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (4)" unique_id=1190432556]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (4)/Collider" unique_id=795705640]
+shape = SubResource("BoxShape3D_mml3b")
+
+[node name="Collider (5)" type="Node3D" parent="Katona/Katona (1)" unique_id=1178811582 groups=["Metal"]]
+transform = Transform3D(0.740238, -0.672345, 0, 0.672345, 0.740238, 0, 0, 0, 1, 0.68, 1.885, -1.3328)
+metadata/unity_name = "Collider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (5)" unique_id=721233249]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (5)/Collider" unique_id=1272108569]
+shape = SubResource("BoxShape3D_gfxv2")
+
+[node name="Collider (6)" type="Node3D" parent="Katona/Katona (1)" unique_id=1142795182 groups=["Metal"]]
+transform = Transform3D(0.740241, 0.672341, 0, -0.672341, 0.740241, 0, 0, 0, 1, -0.68, 1.885, -1.3328)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (6)" unique_id=1616955490]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (6)/Collider" unique_id=180541825]
+shape = SubResource("BoxShape3D_lpmy2")
+
+[node name="Collider (7)" type="Node3D" parent="Katona/Katona (1)" unique_id=725385331 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.675, 1.155, 2.8194)
+metadata/unity_name = "Collider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (7)" unique_id=525922632]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (7)/Collider" unique_id=366311948]
+shape = SubResource("BoxShape3D_xrpr5")
+
+[node name="Collider (8)" type="Node3D" parent="Katona/Katona (1)" unique_id=2079370629 groups=["Metal"]]
+transform = Transform3D(0.740238, -0.672345, 0, 0.672345, 0.740238, 0, 0, 0, 1, 0.68, 1.885, 2.8194)
+metadata/unity_name = "Collider (8)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (8)" unique_id=475059619]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (8)/Collider" unique_id=402409585]
+shape = SubResource("BoxShape3D_er4lb")
+
+[node name="Collider (9)" type="Node3D" parent="Katona/Katona (1)" unique_id=1894351393 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.97, 1.155, 2.8194)
+metadata/unity_name = "Collider (9)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (9)" unique_id=1209995121]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (9)/Collider" unique_id=552743210]
+shape = SubResource("BoxShape3D_uonmx")
+
+[node name="Collider (10)" type="Node3D" parent="Katona/Katona (1)" unique_id=1816947858 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.243, 2.316, 2.8194)
+metadata/unity_name = "Collider (10)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (10)" unique_id=609753723]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (10)/Collider" unique_id=1382775639]
+shape = SubResource("BoxShape3D_bxost")
+
+[node name="Collider (11)" type="Node3D" parent="Katona/Katona (1)" unique_id=620376331 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.398, 2.109, 2.8194)
+metadata/unity_name = "Collider (11)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (11)" unique_id=705596840]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (11)/Collider" unique_id=1392891573]
+shape = SubResource("BoxShape3D_734va")
+
+[node name="Collider (12)" type="Node3D" parent="Katona/Katona (1)" unique_id=999482595 groups=["Metal"]]
+transform = Transform3D(0.759126, 0.650943, 0, -0.650943, 0.759126, 0, 0, 0, 1, -0.876, 2.061, 2.8194)
+metadata/unity_name = "Collider (12)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (12)" unique_id=1247308285]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (12)/Collider" unique_id=474637660]
+shape = SubResource("BoxShape3D_8v7m3")
+
+[node name="Collider (13)" type="Node3D" parent="Katona/Katona (1)" unique_id=1904017297 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.834, 1.95, 2.8194)
+metadata/unity_name = "Collider (13)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (13)" unique_id=2109616711]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (13)/Collider" unique_id=625700971]
+shape = SubResource("BoxShape3D_1aj5b")
+
+[node name="Collider (14)" type="Node3D" parent="Katona/Katona (1)" unique_id=150505933 groups=["Metal"]]
+transform = Transform3D(0.763233, -0.646124, 0, 0.646124, 0.763233, 0, 0, 0, 1, -0.964, 1.833, 2.8194)
+metadata/unity_name = "Collider (14)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (14)" unique_id=1341488088]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (14)/Collider" unique_id=1742069968]
+shape = SubResource("BoxShape3D_0tvkd")
+
+[node name="Collider (15)" type="Node3D" parent="Katona/Katona (1)" unique_id=1566961072 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.184, 1.166, 0.76)
+metadata/unity_name = "Collider (15)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (15)" unique_id=805323645]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (15)/Collider" unique_id=600145828]
+shape = SubResource("BoxShape3D_tpk2i")
+
+[node name="Collider (16)" type="Node3D" parent="Katona/Katona (1)" unique_id=1546745293 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.184, 1.166, 0.76)
+metadata/unity_name = "Collider (16)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (16)" unique_id=1885323246]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (16)/Collider" unique_id=1615713322]
+shape = SubResource("BoxShape3D_twk8b")
+
+[node name="Collider (17)" type="Node3D" parent="Katona/Katona (1)" unique_id=748329702 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.451, -0.512)
+metadata/unity_name = "Collider (17)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (17)" unique_id=2058235643]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (17)/Collider" unique_id=996096320]
+shape = SubResource("BoxShape3D_lilsq")
+
+[node name="Collider (18)" type="Node3D" parent="Katona/Katona (1)" unique_id=2104303777 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.451, 2.04)
+metadata/unity_name = "Collider (18)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (18)" unique_id=20020148]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (18)/Collider" unique_id=1649540208]
+shape = SubResource("BoxShape3D_akhwk")
+
+[node name="Collider (19)" type="Node3D" parent="Katona/Katona (1)" unique_id=201689113 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.451, 2.451, 0.768)
+metadata/unity_name = "Collider (19)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (19)" unique_id=713868025]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (19)/Collider" unique_id=1804030683]
+shape = SubResource("BoxShape3D_0cysu")
+
+[node name="Collider (20)" type="Node3D" parent="Katona/Katona (1)" unique_id=1594886765 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.482, 2.451, 0.768)
+metadata/unity_name = "Collider (20)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (20)" unique_id=2051471078]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (20)/Collider" unique_id=236916498]
+shape = SubResource("BoxShape3D_twakf")
+
+[node name="Collider (21)" type="Node3D" parent="Katona/Katona (1)" unique_id=1976872127 groups=["Metal"]]
+transform = Transform3D(0.694517, -0.719476, 0, 0.719476, 0.694517, 0, 0, 0, 1, -0.698, 2.328, 0.768)
+metadata/unity_name = "Collider (21)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (21)" unique_id=1914747650]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (21)/Collider" unique_id=977690406]
+shape = SubResource("BoxShape3D_68g1n")
+
+[node name="Collider (22)" type="Node3D" parent="Katona/Katona (1)" unique_id=943122992 groups=["Metal"]]
+transform = Transform3D(0.630676, -0.776046, 0, 0.776046, 0.630676, 0, 0, 0, 1, -1.15, 1.826, 0.768)
+metadata/unity_name = "Collider (22)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (22)" unique_id=1339658145]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (22)/Collider" unique_id=206176276]
+shape = SubResource("BoxShape3D_ce1uy")
+
+[node name="Collider (23)" type="Node3D" parent="Katona/Katona (1)" unique_id=1374416548 groups=["Metal"]]
+transform = Transform3D(0.659114, -0.752043, 0, 0.752043, 0.659114, 0, 0, 0, 1, -0.955, 2.043, -1.1668)
+metadata/unity_name = "Collider (23)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (23)" unique_id=1160725846]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (23)/Collider" unique_id=1326208345]
+shape = SubResource("BoxShape3D_84pp2")
+
+[node name="Collider (24)" type="Node3D" parent="Katona/Katona (1)" unique_id=1642470977 groups=["Metal"]]
+transform = Transform3D(0.659114, -0.752043, 0, 0.752043, 0.659114, 0, 0, 0, 1, -0.955, 2.043, -0.004)
+metadata/unity_name = "Collider (24)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (24)" unique_id=136951110]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (24)/Collider" unique_id=300613408]
+shape = SubResource("BoxShape3D_m65iu")
+
+[node name="Collider (25)" type="Node3D" parent="Katona/Katona (1)" unique_id=232603947 groups=["Metal"]]
+transform = Transform3D(0.659114, -0.752043, 0, 0.752043, 0.659114, 0, 0, 0, 1, -0.955, 2.043, 1.507)
+metadata/unity_name = "Collider (25)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (25)" unique_id=1326634170]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (25)/Collider" unique_id=1191340294]
+shape = SubResource("BoxShape3D_qsduq")
+
+[node name="Collider (26)" type="Node3D" parent="Katona/Katona (1)" unique_id=340821935 groups=["Metal"]]
+transform = Transform3D(0.659114, -0.752043, 0, 0.752043, 0.659114, 0, 0, 0, 1, -0.955, 2.043, 2.687)
+metadata/unity_name = "Collider (26)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (26)" unique_id=2055588197]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (26)/Collider" unique_id=104228427]
+shape = SubResource("BoxShape3D_y44rq")
+
+[node name="Collider (27)" type="Node3D" parent="Katona/Katona (1)" unique_id=1608879464 groups=["Metal"]]
+transform = Transform3D(0.69452, 0.719473, 0, -0.719473, 0.69452, 0, 0, 0, 1, 0.698, 2.328, 0.768)
+metadata/unity_name = "Collider (27)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (27)" unique_id=1362732642]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (27)/Collider" unique_id=704507070]
+shape = SubResource("BoxShape3D_68k31")
+
+[node name="Collider (28)" type="Node3D" parent="Katona/Katona (1)" unique_id=1655899589 groups=["Metal"]]
+transform = Transform3D(0.630676, 0.776046, 0, -0.776046, 0.630676, 0, 0, 0, 1, 1.15, 1.826, 0.768)
+metadata/unity_name = "Collider (28)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (28)" unique_id=157658387]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (28)/Collider" unique_id=256724505]
+shape = SubResource("BoxShape3D_tke2l")
+
+[node name="Collider (29)" type="Node3D" parent="Katona/Katona (1)" unique_id=2124998397 groups=["Metal"]]
+transform = Transform3D(0.65911, 0.752047, 0, -0.752047, 0.65911, 0, 0, 0, 1, 0.955, 2.043, -1.1668)
+metadata/unity_name = "Collider (29)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (29)" unique_id=669523063]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (29)/Collider" unique_id=1873675888]
+shape = SubResource("BoxShape3D_is4fk")
+
+[node name="Collider (30)" type="Node3D" parent="Katona/Katona (1)" unique_id=1199652362 groups=["Metal"]]
+transform = Transform3D(0.65911, 0.752047, 0, -0.752047, 0.65911, 0, 0, 0, 1, 0.955, 2.043, -0.004)
+metadata/unity_name = "Collider (30)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (30)" unique_id=1364207339]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (30)/Collider" unique_id=2142358578]
+shape = SubResource("BoxShape3D_72wvf")
+
+[node name="Collider (31)" type="Node3D" parent="Katona/Katona (1)" unique_id=475574826 groups=["Metal"]]
+transform = Transform3D(0.65911, 0.752047, 0, -0.752047, 0.65911, 0, 0, 0, 1, 0.955, 2.043, 1.507)
+metadata/unity_name = "Collider (31)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (31)" unique_id=300779836]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (31)/Collider" unique_id=953337117]
+shape = SubResource("BoxShape3D_68777")
+
+[node name="Collider (32)" type="Node3D" parent="Katona/Katona (1)" unique_id=137684114 groups=["Metal"]]
+transform = Transform3D(0.65911, 0.752047, 0, -0.752047, 0.65911, 0, 0, 0, 1, 0.955, 2.043, 2.687)
+metadata/unity_name = "Collider (32)"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/Collider (32)" unique_id=1702803106]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/Collider (32)/Collider" unique_id=1067863265]
+shape = SubResource("BoxShape3D_j3ml8")
+
+[node name="RearDoorSlot" type="Node3D" parent="Katona/Katona (1)" unique_id=1352790100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23008, 1.373732, 2.870022)
+metadata/unity_name = "RearDoorSlot"
+
+[node name="RearDoorSlotCollider" type="Node3D" parent="Katona/Katona (1)/RearDoorSlot" unique_id=927622550]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -0.029, 0, -0.0164)
+metadata/unity_name = "RearDoorSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/RearDoorSlot/RearDoorSlotCollider" unique_id=1695445646]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/RearDoorSlot/RearDoorSlotCollider/Collider" unique_id=362870732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.013158, -0.010325)
+shape = SubResource("BoxShape3D_tc56l")
+
+[node name="DT" type="Node3D" parent="Katona/Katona (1)/RearDoorSlot" unique_id=1043289150]
+transform = Transform3D(100.00018, 0, 0, 0, 100.00018, 0, 0, 0, 100, 0.207, 0, -0.025)
+metadata/unity_name = "DT"
+
+[node name="TrapDoorSlot1" type="Node3D" parent="Katona/Katona (1)" unique_id=339454323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014953, 2.466835, 0.760921)
+metadata/unity_name = "TrapDoorSlot1"
+
+[node name="TrapDoorSlotCollider" type="Node3D" parent="Katona/Katona (1)/TrapDoorSlot1" unique_id=1237036538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.005, 0)
+metadata/unity_name = "TrapDoorSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/TrapDoorSlot1/TrapDoorSlotCollider" unique_id=781889491]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/TrapDoorSlot1/TrapDoorSlotCollider/Collider" unique_id=98295246]
+shape = SubResource("BoxShape3D_yhosj")
+
+[node name="DT" type="Node3D" parent="Katona/Katona (1)/TrapDoorSlot1" unique_id=1170395457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+metadata/unity_name = "DT"
+
+[node name="FedelSlot" type="Node3D" parent="Katona/Katona (1)" unique_id=1254460030]
+transform = Transform3D(0, -0.751264, -0.660002, 0, 0.660002, -0.751264, 1, 0, 0, -0.787389, 2.289288, -0.752671)
+metadata/unity_name = "FedelSlot"
+
+[node name="DT" type="Node3D" parent="Katona/Katona (1)/FedelSlot" unique_id=1089280900]
+metadata/unity_name = "DT"
+
+[node name="FedelSlotCollider" type="Node3D" parent="Katona/Katona (1)/FedelSlot" unique_id=748533219]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 0.004322, 0.010576, 0.032204)
+metadata/unity_name = "FedelSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/FedelSlot/FedelSlotCollider" unique_id=1325968072]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/FedelSlot/FedelSlotCollider/Collider" unique_id=1199628290]
+shape = SubResource("BoxShape3D_pgvl1")
+
+[node name="FedelSlot (1)" type="Node3D" parent="Katona/Katona (1)" unique_id=577459046]
+transform = Transform3D(0, -0.751264, -0.660002, 0, 0.660002, -0.751264, 1, 0, 0, -0.787389, 2.289288, 0.750698)
+metadata/unity_name = "FedelSlot (1)"
+
+[node name="DT" type="Node3D" parent="Katona/Katona (1)/FedelSlot (1)" unique_id=1936327174]
+metadata/unity_name = "DT"
+
+[node name="FedelSlotCollider" type="Node3D" parent="Katona/Katona (1)/FedelSlot (1)" unique_id=1124072828]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 0.004322, 0.010576, 0.032204)
+metadata/unity_name = "FedelSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/FedelSlot (1)/FedelSlotCollider" unique_id=1916909529]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/FedelSlot (1)/FedelSlotCollider/Collider" unique_id=1475868886]
+shape = SubResource("BoxShape3D_6slni")
+
+[node name="FedelSlot (2)" type="Node3D" parent="Katona/Katona (1)" unique_id=295551743]
+transform = Transform3D(0, -0.751264, -0.660002, 0, 0.660002, -0.751264, 1, 0, 0, -0.787389, 2.289288, 2.254216)
+metadata/unity_name = "FedelSlot (2)"
+
+[node name="DT" type="Node3D" parent="Katona/Katona (1)/FedelSlot (2)" unique_id=82967133]
+metadata/unity_name = "DT"
+
+[node name="FedelSlotCollider" type="Node3D" parent="Katona/Katona (1)/FedelSlot (2)" unique_id=682122690]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 0.004322, 0.010576, 0.032204)
+metadata/unity_name = "FedelSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/FedelSlot (2)/FedelSlotCollider" unique_id=499680709]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/FedelSlot (2)/FedelSlotCollider/Collider" unique_id=2050112100]
+shape = SubResource("BoxShape3D_vewtl")
+
+[node name="FedelSlot (3)" type="Node3D" parent="Katona/Katona (1)" unique_id=1269401911]
+transform = Transform3D(0, 0.751264, 0.660002, 0, 0.660002, -0.751264, -1, 0, 0, 0.787472, 2.289288, -0.752671)
+metadata/unity_name = "FedelSlot (3)"
+
+[node name="DT" type="Node3D" parent="Katona/Katona (1)/FedelSlot (3)" unique_id=1257825453]
+metadata/unity_name = "DT"
+
+[node name="FedelSlotCollider" type="Node3D" parent="Katona/Katona (1)/FedelSlot (3)" unique_id=2125019555]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 0.004322, 0.010576, 0.032204)
+metadata/unity_name = "FedelSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/FedelSlot (3)/FedelSlotCollider" unique_id=1264328139]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/FedelSlot (3)/FedelSlotCollider/Collider" unique_id=18926888]
+shape = SubResource("BoxShape3D_hta27")
+
+[node name="FedelSlot (4)" type="Node3D" parent="Katona/Katona (1)" unique_id=563756356]
+transform = Transform3D(0, 0.751264, 0.660002, 0, 0.660002, -0.751264, -1, 0, 0, 0.787472, 2.289288, 0.750698)
+metadata/unity_name = "FedelSlot (4)"
+
+[node name="DT" type="Node3D" parent="Katona/Katona (1)/FedelSlot (4)" unique_id=1438686977]
+metadata/unity_name = "DT"
+
+[node name="FedelSlotCollider" type="Node3D" parent="Katona/Katona (1)/FedelSlot (4)" unique_id=263764787]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 0.004322, 0.010576, 0.032204)
+metadata/unity_name = "FedelSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/FedelSlot (4)/FedelSlotCollider" unique_id=2116685255]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/FedelSlot (4)/FedelSlotCollider/Collider" unique_id=456513583]
+shape = SubResource("BoxShape3D_ul53j")
+
+[node name="FedelSlot (5)" type="Node3D" parent="Katona/Katona (1)" unique_id=1225619070]
+transform = Transform3D(0, 0.751264, 0.660002, 0, 0.660002, -0.751264, -1, 0, 0, 0.787472, 2.289288, 2.254216)
+metadata/unity_name = "FedelSlot (5)"
+
+[node name="DT" type="Node3D" parent="Katona/Katona (1)/FedelSlot (5)" unique_id=2051175867]
+metadata/unity_name = "DT"
+
+[node name="FedelSlotCollider" type="Node3D" parent="Katona/Katona (1)/FedelSlot (5)" unique_id=234851676]
+transform = Transform3D(0, 1, 0, 1, 0, 0, 0, 0, -1, 0.004322, 0.010576, 0.032204)
+metadata/unity_name = "FedelSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/FedelSlot (5)/FedelSlotCollider" unique_id=1376471741]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/FedelSlot (5)/FedelSlotCollider/Collider" unique_id=1870015649]
+shape = SubResource("BoxShape3D_nq7jg")
+
+[node name="interior" type="Node3D" parent="Katona/Katona (1)" unique_id=1198029046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0034, 2.121, 0.77)
+visible = false
+metadata/unity_name = "interior"
+metadata/unity_layer = "interior"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/Katona (1)/interior" unique_id=439330891]
+collision_layer = 8192
+collision_mask = 4028899528
+
+[node name="Box" type="CollisionShape3D" parent="Katona/Katona (1)/interior/Collider" unique_id=917534328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.622159, 0)
+shape = SubResource("BoxShape3D_3gtrr")
+disabled = true
+
+[node name="PassengerMount (3)" type="Node3D" parent="Katona" unique_id=1525225166]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.248, 2.456)
+metadata/unity_name = "PassengerMount (3)"
+
+[node name="Cube" type="MeshInstance3D" parent="Katona/PassengerMount (3)" unique_id=1018273130]
+transform = Transform3D(2.385243, 0, 0, 0, 1.137034, 0, 0, 0, 4.176059, 0, 0.7641, 1.632)
+mesh = SubResource("BoxMesh_yvk4m")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/PassengerMount (3)/Cube" unique_id=1583905444]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/PassengerMount (3)/Cube/Collider" unique_id=381999677]
+shape = SubResource("BoxShape3D_4umyw")
+disabled = true
+
+[node name="PassengerMount (4)" type="Node3D" parent="Katona" unique_id=387938090]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.248, 2.456)
+metadata/unity_name = "PassengerMount (4)"
+
+[node name="Cube" type="MeshInstance3D" parent="Katona/PassengerMount (4)" unique_id=1624747165]
+transform = Transform3D(1.282307, 0, 0, 0, 0.647655, 0, 0, 0, 4.176059, 0, 1.6607, 1.632)
+mesh = SubResource("BoxMesh_yvk4m")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/PassengerMount (4)/Cube" unique_id=1671712765]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/PassengerMount (4)/Cube/Collider" unique_id=674656122]
+shape = SubResource("BoxShape3D_ykhvv")
+disabled = true
+
+[node name="PassengerMount (5)" type="Node3D" parent="Katona" unique_id=454415621]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.248, 2.456)
+metadata/unity_name = "PassengerMount (5)"
+
+[node name="Cube" type="MeshInstance3D" parent="Katona/PassengerMount (5)" unique_id=1939884415]
+transform = Transform3D(0.59914, 0.475926, 0, -0.649148, 0.439262, 0, 0, 0, 4.176059, 0.6557, 1.4386, 1.632)
+mesh = SubResource("BoxMesh_yvk4m")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/PassengerMount (5)/Cube" unique_id=362443255]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/PassengerMount (5)/Cube/Collider" unique_id=1671263574]
+shape = SubResource("BoxShape3D_t5q8l")
+disabled = true
+
+[node name="PassengerMount (6)" type="Node3D" parent="Katona" unique_id=1680373378]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.248, 2.456)
+metadata/unity_name = "PassengerMount (6)"
+
+[node name="Cube" type="MeshInstance3D" parent="Katona/PassengerMount (6)" unique_id=1024523026]
+transform = Transform3D(0.599141, -0.475925, 0, 0.649147, 0.439263, 0, 0, 0, 4.176059, -0.6557, 1.4386, 1.632)
+mesh = SubResource("BoxMesh_yvk4m")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="Katona/PassengerMount (6)/Cube" unique_id=447303222]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Katona/PassengerMount (6)/Cube/Collider" unique_id=1421987414]
+shape = SubResource("BoxShape3D_q5aib")
+disabled = true
+
+[node name="front axel rose_002" type="Node3D" parent="." unique_id=844623223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.530725, -1.242738)
+metadata/unity_name = "front axel rose.002"
+
+[node name="Collider" type="StaticBody3D" parent="front axel rose_002" unique_id=1231833228]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="front axel rose_002/Collider" unique_id=1356115897]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_jtpj8")
+
+[node name="Capsule2" type="CollisionShape3D" parent="front axel rose_002/Collider" unique_id=460082330]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_vy444")
+
+[node name="mesh" type="MeshInstance3D" parent="front axel rose_002" unique_id=1368773301]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("29")
+surface_material_override/0 = ExtResource("5")
+metadata/mesh_part = true
+
+[node name="Spring" type="Node3D" parent="front axel rose_002" unique_id=636401705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.337267, 0, 0)
+metadata/unity_name = "Spring"
+
+[node name="Spring (1)" type="Node3D" parent="front axel rose_002" unique_id=1266684886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.337267, 0, 0)
+metadata/unity_name = "Spring (1)"
+
+[node name="kampo" type="MeshInstance3D" parent="." unique_id=941183177]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.530725, -1.242738)
+mesh = ExtResource("30")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "kampo"
+
+[node name="laprugo_002" parent="." unique_id=702654258 instance=ExtResource("31")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -1e-06, -6.000001)
+metadata/unity_name = "laprugo.002"
+
+[node name="index front" parent="laprugo_002" index="0" unique_id=1301664175]
+visible = false
+
+[node name="front bumper" parent="laprugo_002" index="1" unique_id=698685276]
+visible = false
+
+[node name="steering wheel" parent="laprugo_002" index="2" unique_id=389222586]
+visible = false
+
+[node name="seats" parent="laprugo_002" index="3" unique_id=46725712]
+visible = false
+
+[node name="cockpit" parent="laprugo_002" index="4" unique_id=94056949]
+visible = false
+
+[node name="doors" parent="laprugo_002" index="5" unique_id=57251480]
+visible = false
+
+[node name="front door" parent="laprugo_002" index="6" unique_id=1578156237]
+visible = false
+
+[node name="rubber" parent="laprugo_002" index="7" unique_id=836154619]
+visible = false
+
+[node name="windshield out" parent="laprugo_002" index="8" unique_id=180334979]
+visible = false
+
+[node name="windhield inner" parent="laprugo_002" index="9" unique_id=1168932444]
+visible = false
+
+[node name="fl window inner" parent="laprugo_002" index="10" unique_id=537068298]
+visible = false
+
+[node name="fr mirror" parent="laprugo_002" index="11" unique_id=1430011198]
+visible = false
+
+[node name="fr mirror bot" parent="laprugo_002" index="12" unique_id=1586094393]
+visible = false
+
+[node name="fr mirror cam" parent="laprugo_002" index="13" unique_id=1586672106]
+visible = false
+
+[node name="rear fender" parent="laprugo_002" index="14" unique_id=1928105864]
+visible = false
+
+[node name="rear" parent="laprugo_002" index="15" unique_id=195554728]
+visible = false
+
+[node name="tank" parent="laprugo_002" index="16" unique_id=655656410]
+visible = false
+
+[node name="tank hole object" parent="laprugo_002" index="17" unique_id=615794220]
+visible = false
+
+[node name="fl door  carpet" parent="laprugo_002" index="18" unique_id=1543116954]
+visible = false
+
+[node name="fl door handles inner" parent="laprugo_002" index="19" unique_id=108159284]
+visible = false
+
+[node name="tank cap" parent="laprugo_002" index="20" unique_id=1261786894]
+visible = false
+
+[node name="transmission" parent="laprugo_002" index="21" unique_id=2141969020]
+visible = false
+
+[node name="tail light" parent="laprugo_002" index="22" unique_id=265468264]
+visible = false
+
+[node name="tail light frame" parent="laprugo_002" index="23" unique_id=1635881563]
+visible = false
+
+[node name="tail reverse light" parent="laprugo_002" index="24" unique_id=1155814454]
+visible = false
+
+[node name="kardantengely" parent="laprugo_002" index="25" unique_id=1204012586]
+visible = false
+
+[node name="muffler 1" parent="laprugo_002" index="26" unique_id=1310123115]
+visible = false
+
+[node name="muffler 2" parent="laprugo_002" index="27" unique_id=1119113579]
+visible = false
+
+[node name="inner hood" parent="laprugo_002" index="28" unique_id=907906615]
+visible = false
+
+[node name="brake" parent="laprugo_002" index="29" unique_id=303903126]
+visible = false
+
+[node name="transmission_001" parent="laprugo_002" index="30" unique_id=551157626]
+visible = false
+
+[node name="transmission knob" parent="laprugo_002" index="31" unique_id=1548704353]
+visible = false
+
+[node name="billencsbot" parent="laprugo_002" index="32" unique_id=949452133]
+visible = false
+
+[node name="tarto_001" parent="laprugo_002" index="33" unique_id=379226897]
+visible = false
+
+[node name="vas" parent="laprugo_002" index="34" unique_id=1645173087]
+visible = false
+
+[node name="rear axel rose" parent="laprugo_002" index="35" unique_id=1540689871]
+visible = false
+
+[node name="kardantengely_001" parent="laprugo_002" index="36" unique_id=701683301]
+visible = false
+
+[node name="front axel rose" parent="laprugo_002" index="37" unique_id=1195083699]
+visible = false
+
+[node name="laprugo" parent="laprugo_002/laprugo rig/Skeleton3D" parent_id_path=PackedInt32Array(702654258, 1729162069) index="2" unique_id=415939858]
+visible = false
+
+[node name="laprugo tarto" parent="laprugo_002" index="42" unique_id=511605824]
+visible = false
+
+[node name="cockpit mat 2" parent="laprugo_002" index="43" unique_id=561067432]
+visible = false
+
+[node name="glovestore handler" parent="laprugo_002" index="44" unique_id=282280100]
+visible = false
+
+[node name="glovestore" parent="laprugo_002" index="45" unique_id=127152221]
+visible = false
+
+[node name="fl mirror bot" parent="laprugo_002" index="46" unique_id=147548665]
+visible = false
+
+[node name="fl mirror" parent="laprugo_002" index="47" unique_id=1394291773]
+visible = false
+
+[node name="fl mirror cam" parent="laprugo_002" index="48" unique_id=713956836]
+visible = false
+
+[node name="fl door handles" parent="laprugo_002" index="49" unique_id=1478856695]
+visible = false
+
+[node name="fl door" parent="laprugo_002" index="50" unique_id=2057878843]
+visible = false
+
+[node name="clutch" parent="laprugo_002" index="51" unique_id=825401807]
+visible = false
+
+[node name="gas" parent="laprugo_002" index="52" unique_id=766493387]
+visible = false
+
+[node name="Cylinder_010" parent="laprugo_002" index="53" unique_id=48724340]
+visible = false
+
+[node name="light low tank" parent="laprugo_002" index="55" unique_id=877354634]
+visible = false
+
+[node name="light low oil" parent="laprugo_002" index="56" unique_id=386101196]
+visible = false
+
+[node name="light charge" parent="laprugo_002" index="57" unique_id=1003924525]
+visible = false
+
+[node name="light reflektor" parent="laprugo_002" index="58" unique_id=976327545]
+visible = false
+
+[node name="light headligh" parent="laprugo_002" index="59" unique_id=1018349762]
+visible = false
+
+[node name="light handbrake" parent="laprugo_002" index="60" unique_id=1790380645]
+visible = false
+
+[node name="Cube_001" parent="laprugo_002" index="61" unique_id=990601268]
+visible = false
+
+[node name="Cylinder_001" parent="laprugo_002" index="62" unique_id=1299695531]
+visible = false
+
+[node name="Cylinder_002" parent="laprugo_002" index="63" unique_id=1449707464]
+visible = false
+
+[node name="Cylinder_003" parent="laprugo_002" index="64" unique_id=1921124775]
+visible = false
+
+[node name="Cylinder_004" parent="laprugo_002" index="65" unique_id=70108029]
+visible = false
+
+[node name="cabin army" parent="laprugo_002" index="66" unique_id=1660331066]
+visible = false
+
+[node name="plato1_001" parent="laprugo_002" index="67" unique_id=313040595]
+visible = false
+
+[node name="lak" parent="laprugo_002" index="68" unique_id=920091788]
+visible = false
+
+[node name="rear door" parent="laprugo_002" index="69" unique_id=158191777]
+visible = false
+
+[node name="kukafedel" parent="laprugo_002" index="70" unique_id=2032638017]
+visible = false
+
+[node name="rear door hinge" parent="laprugo_002" index="71" unique_id=799470977]
+visible = false
+
+[node name="rear door handler" parent="laprugo_002" index="72" unique_id=825036761]
+visible = false
+
+[node name="fedel 4" parent="laprugo_002" index="73" unique_id=1017994461]
+visible = false
+
+[node name="fedel 4 ori" parent="laprugo_002" index="74" unique_id=2129760970]
+visible = false
+
+[node name="fedel 5" parent="laprugo_002" index="75" unique_id=2051397176]
+visible = false
+
+[node name="fedel 5 ori" parent="laprugo_002" index="76" unique_id=1542496487]
+visible = false
+
+[node name="fedel 6" parent="laprugo_002" index="77" unique_id=1530307011]
+visible = false
+
+[node name="fedel 6 ori" parent="laprugo_002" index="78" unique_id=577628368]
+visible = false
+
+[node name="fedel l" parent="laprugo_002" index="79" unique_id=1327535441]
+visible = false
+
+[node name="fedel ori" parent="laprugo_002" index="80" unique_id=729302008]
+visible = false
+
+[node name="fedel 2" parent="laprugo_002" index="81" unique_id=1148527619]
+visible = false
+
+[node name="fedel 2 ori" parent="laprugo_002" index="82" unique_id=1058684952]
+visible = false
+
+[node name="fedel 3" parent="laprugo_002" index="83" unique_id=100230015]
+visible = false
+
+[node name="fedel 3 ori" parent="laprugo_002" index="84" unique_id=289618124]
+visible = false
+
+[node name="roof fedel" parent="laprugo_002" index="85" unique_id=1552644540]
+visible = false
+
+[node name="rear door_015" parent="laprugo_002" index="86" unique_id=545574230]
+visible = false
+
+[node name="plato1_003" parent="laprugo_002" index="87" unique_id=937462605]
+visible = false
+
+[node name="cabin tanker platos" parent="laprugo_002" index="88" unique_id=1016345283]
+visible = false
+
+[node name="plato" parent="laprugo_002" index="89" unique_id=1529563746]
+visible = false
+
+[node name="tarto_002" parent="laprugo_002" index="90" unique_id=35337114]
+visible = false
+
+[node name="plato1_002" parent="laprugo_002" index="91" unique_id=414506477]
+visible = false
+
+[node name="Cylinder" parent="laprugo_002" index="92" unique_id=1193478633]
+visible = false
+
+[node name="Cylinder_006" parent="laprugo_002" index="93" unique_id=684549420]
+visible = false
+
+[node name="Cylinder_007" parent="laprugo_002" index="94" unique_id=344264646]
+visible = false
+
+[node name="Cylinder_008" parent="laprugo_002" index="95" unique_id=1184283789]
+visible = false
+
+[node name="plato_001" parent="laprugo_002" index="96" unique_id=453176776]
+visible = false
+
+[node name="plato1_004" parent="laprugo_002" index="97" unique_id=1803678871]
+visible = false
+
+[node name="tanker tank" parent="laprugo_002" index="98" unique_id=1491408184]
+visible = false
+
+[node name="sajtreszelo" parent="laprugo_002" index="99" unique_id=1733293656]
+visible = false
+
+[node name="vas_001" parent="laprugo_002" index="100" unique_id=1699152775]
+visible = false
+
+[node name="rear axel rose_002" parent="laprugo_002" index="101" unique_id=626944]
+visible = false
+
+[node name="front axel rose_002" parent="laprugo_002" index="102" unique_id=124626435]
+visible = false
+
+[node name="laprugo tarto_002" parent="laprugo_002" index="103" unique_id=1597744042]
+visible = false
+
+[node name="tengely" parent="laprugo_002" index="104" unique_id=473188632]
+visible = false
+
+[node name="Plane_002" parent="laprugo_002" index="105" unique_id=1430251517]
+visible = false
+
+[node name="kampo" parent="laprugo_002" index="110" unique_id=1315215880]
+visible = false
+
+[node name="potkocsi rear" parent="laprugo_002" index="111" unique_id=486413656]
+visible = false
+
+[node name="tail light potkocsi" parent="laprugo_002" index="112" unique_id=1670290482]
+visible = false
+
+[node name="tail light frame_001" parent="laprugo_002" index="113" unique_id=1335749439]
+visible = false
+
+[node name="tail reverse light potkocsi" parent="laprugo_002" index="114" unique_id=641369885]
+visible = false
+
+[node name="fl window KERET" parent="laprugo_002" index="115" unique_id=979431236]
+visible = false
+
+[node name="fl window outer" parent="laprugo_002" index="116" unique_id=816905883]
+visible = false
+
+[node name="fl door handles_001" parent="laprugo_002" index="117" unique_id=1878272272]
+visible = false
+
+[node name="fr door handles" parent="laprugo_002" index="118" unique_id=438757441]
+visible = false
+
+[node name="fl door  carpet_001" parent="laprugo_002" index="119" unique_id=1653181317]
+visible = false
+
+[node name="fr door" parent="laprugo_002" index="120" unique_id=1241719183]
+visible = false
+
+[node name="fl door handles_003" parent="laprugo_002" index="121" unique_id=111711126]
+visible = false
+
+[node name="fl door handles inner_001" parent="laprugo_002" index="122" unique_id=675764554]
+visible = false
+
+[node name="fr window outer" parent="laprugo_002" index="123" unique_id=1581531684]
+visible = false
+
+[node name="fr window inner" parent="laprugo_002" index="124" unique_id=555281022]
+visible = false
+
+[node name="fr window KERET" parent="laprugo_002" index="125" unique_id=1493323424]
+visible = false
+
+[node name="tank ejectus" parent="laprugo_002" index="126" unique_id=1957801677]
+visible = false
+
+[node name="potkocsi rear" type="MeshInstance3D" parent="." unique_id=670896407]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.405961, 2.231547)
+mesh = ExtResource("32")
+surface_material_override/0 = ExtResource("33")
+metadata/unity_name = "potkocsi rear"
+
+[node name="rear axel rose_002" type="Node3D" parent="." unique_id=1995665777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.530725, 1.474554)
+metadata/unity_name = "rear axel rose.002"
+
+[node name="Collider" type="StaticBody3D" parent="rear axel rose_002" unique_id=664394560]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rear axel rose_002/Collider" unique_id=900221350]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_irv3e")
+
+[node name="Capsule2" type="CollisionShape3D" parent="rear axel rose_002/Collider" unique_id=1572975594]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_eal8u")
+
+[node name="mesh" type="MeshInstance3D" parent="rear axel rose_002" unique_id=1537648471]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("34")
+metadata/mesh_part = true
+
+[node name="Spring" type="Node3D" parent="rear axel rose_002" unique_id=450055539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.465329, 0, -4.9e-05)
+metadata/unity_name = "Spring"
+
+[node name="Spring (1)" type="Node3D" parent="rear axel rose_002" unique_id=2135713160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.465329, 0, -4.9e-05)
+metadata/unity_name = "Spring (1)"
+
+[node name="middle" type="Node3D" parent="rear axel rose_002" unique_id=1377299885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.9e-05)
+metadata/unity_name = "middle"
+
+[node name="vas_001" type="MeshInstance3D" parent="." unique_id=1977059962]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0.801864)
+mesh = ExtResource("35")
+surface_material_override/0 = ExtResource("33")
+metadata/unity_name = "vas.001"
+
+[node name="laprugo tarto_002" type="MeshInstance3D" parent="." unique_id=1263477246]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0.801864)
+mesh = ExtResource("36")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "laprugo tarto.002"
+
+[node name="Plane_002" type="MeshInstance3D" parent="." unique_id=173904182]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.530725, -1.242738)
+mesh = ExtResource("37")
+surface_material_override/0 = ExtResource("38")
+metadata/unity_name = "Plane.002"
+
+[node name="tengely" type="MeshInstance3D" parent="." unique_id=1958699361]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.530725, -1.242738)
+mesh = ExtResource("39")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "tengely"
+
+[node name="tail light potkocsi" type="MeshInstance3D" parent="." unique_id=130814520]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.538368, 2.255194)
+mesh = ExtResource("40")
+surface_material_override/0 = ExtResource("41")
+metadata/unity_name = "tail light potkocsi"
+
+[node name="tail light frame_001" type="MeshInstance3D" parent="." unique_id=1006295332]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.538368, 2.255194)
+mesh = ExtResource("42")
+surface_material_override/0 = ExtResource("33")
+metadata/unity_name = "tail light frame.001"
+
+[node name="tail reverse light potkocsi" type="MeshInstance3D" parent="." unique_id=701367042]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.538368, 2.255194)
+mesh = ExtResource("43")
+metadata/unity_name = "tail reverse light potkocsi"
+
+[node name="right laprugo helye huja_002" type="Node3D" parent="." unique_id=1542961567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.337267, -0.314404, -1.240123)
+metadata/unity_name = "right laprugo helye huja.002"
+
+[node name="Laprugo" type="Node3D" parent="." unique_id=737432470]
+transform = Transform3D(100, 0, 0, 0, 99.99995, 0, 0, 0, 99.99995, -0.337267, -0.46911, -1.2235)
+metadata/unity_name = "Laprugo"
+
+[node name="FLT1" type="Node3D" parent="Laprugo" unique_id=1805063603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002922, 0)
+metadata/unity_name = "FLT1"
+
+[node name="FLT2" type="Node3D" parent="Laprugo" unique_id=732107668]
+metadata/unity_name = "FLT2"
+
+[node name="FLTT1" type="Node3D" parent="Laprugo" unique_id=405434094]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0.000711, -0.00023)
+metadata/unity_name = "FLTT1"
+
+[node name="FLTT2" type="Node3D" parent="Laprugo" unique_id=1978302650]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, -0.000609, -0.00023)
+metadata/unity_name = "FLTT2"
+
+[node name="laprugo rig_002" type="Node3D" parent="Laprugo" unique_id=1902925826]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, -0.002716, -0.000166)
+metadata/unity_name = "laprugo rig.002"
+
+[node name="laprugo fix 1" type="Node3D" parent="Laprugo/laprugo rig_002" unique_id=1901851644]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "laprugo fix 1"
+
+[node name="laprugo fix_end" type="Node3D" parent="Laprugo/laprugo rig_002/laprugo fix 1" unique_id=1872230738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000993, 0)
+metadata/unity_name = "laprugo fix_end"
+
+[node name="laprugo pose 1" type="Node3D" parent="Laprugo/laprugo rig_002" unique_id=1191767960]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, -0.004766)
+metadata/unity_name = "laprugo pose 1"
+
+[node name="laprugo pose_end" type="Node3D" parent="Laprugo/laprugo rig_002/laprugo pose 1" unique_id=327337919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000993, 0)
+metadata/unity_name = "laprugo pose_end"
+
+[node name="laprugo_002" parent="Laprugo" unique_id=1915130969 instance=ExtResource("31")]
+transform = Transform3D(-0.01, 0, 0, 0, 0.01, 0, 0, 0, -0.01, 0.003373, 0.004691, -0.095364)
+metadata/unity_name = "laprugo.002"
+
+[node name="index front" parent="Laprugo/laprugo_002" index="0" unique_id=1301664175]
+visible = false
+
+[node name="front bumper" parent="Laprugo/laprugo_002" index="1" unique_id=698685276]
+visible = false
+
+[node name="steering wheel" parent="Laprugo/laprugo_002" index="2" unique_id=389222586]
+visible = false
+
+[node name="seats" parent="Laprugo/laprugo_002" index="3" unique_id=46725712]
+visible = false
+
+[node name="cockpit" parent="Laprugo/laprugo_002" index="4" unique_id=94056949]
+visible = false
+
+[node name="doors" parent="Laprugo/laprugo_002" index="5" unique_id=57251480]
+visible = false
+
+[node name="front door" parent="Laprugo/laprugo_002" index="6" unique_id=1578156237]
+visible = false
+
+[node name="rubber" parent="Laprugo/laprugo_002" index="7" unique_id=836154619]
+visible = false
+
+[node name="windshield out" parent="Laprugo/laprugo_002" index="8" unique_id=180334979]
+visible = false
+
+[node name="windhield inner" parent="Laprugo/laprugo_002" index="9" unique_id=1168932444]
+visible = false
+
+[node name="fl window inner" parent="Laprugo/laprugo_002" index="10" unique_id=537068298]
+visible = false
+
+[node name="fr mirror" parent="Laprugo/laprugo_002" index="11" unique_id=1430011198]
+visible = false
+
+[node name="fr mirror bot" parent="Laprugo/laprugo_002" index="12" unique_id=1586094393]
+visible = false
+
+[node name="fr mirror cam" parent="Laprugo/laprugo_002" index="13" unique_id=1586672106]
+visible = false
+
+[node name="rear fender" parent="Laprugo/laprugo_002" index="14" unique_id=1928105864]
+visible = false
+
+[node name="rear" parent="Laprugo/laprugo_002" index="15" unique_id=195554728]
+visible = false
+
+[node name="tank" parent="Laprugo/laprugo_002" index="16" unique_id=655656410]
+visible = false
+
+[node name="tank hole object" parent="Laprugo/laprugo_002" index="17" unique_id=615794220]
+visible = false
+
+[node name="fl door  carpet" parent="Laprugo/laprugo_002" index="18" unique_id=1543116954]
+visible = false
+
+[node name="fl door handles inner" parent="Laprugo/laprugo_002" index="19" unique_id=108159284]
+visible = false
+
+[node name="tank cap" parent="Laprugo/laprugo_002" index="20" unique_id=1261786894]
+visible = false
+
+[node name="transmission" parent="Laprugo/laprugo_002" index="21" unique_id=2141969020]
+visible = false
+
+[node name="tail light" parent="Laprugo/laprugo_002" index="22" unique_id=265468264]
+visible = false
+
+[node name="tail light frame" parent="Laprugo/laprugo_002" index="23" unique_id=1635881563]
+visible = false
+
+[node name="tail reverse light" parent="Laprugo/laprugo_002" index="24" unique_id=1155814454]
+visible = false
+
+[node name="kardantengely" parent="Laprugo/laprugo_002" index="25" unique_id=1204012586]
+visible = false
+
+[node name="muffler 1" parent="Laprugo/laprugo_002" index="26" unique_id=1310123115]
+visible = false
+
+[node name="muffler 2" parent="Laprugo/laprugo_002" index="27" unique_id=1119113579]
+visible = false
+
+[node name="inner hood" parent="Laprugo/laprugo_002" index="28" unique_id=907906615]
+visible = false
+
+[node name="brake" parent="Laprugo/laprugo_002" index="29" unique_id=303903126]
+visible = false
+
+[node name="transmission_001" parent="Laprugo/laprugo_002" index="30" unique_id=551157626]
+visible = false
+
+[node name="transmission knob" parent="Laprugo/laprugo_002" index="31" unique_id=1548704353]
+visible = false
+
+[node name="billencsbot" parent="Laprugo/laprugo_002" index="32" unique_id=949452133]
+visible = false
+
+[node name="tarto_001" parent="Laprugo/laprugo_002" index="33" unique_id=379226897]
+visible = false
+
+[node name="vas" parent="Laprugo/laprugo_002" index="34" unique_id=1645173087]
+visible = false
+
+[node name="rear axel rose" parent="Laprugo/laprugo_002" index="35" unique_id=1540689871]
+visible = false
+
+[node name="kardantengely_001" parent="Laprugo/laprugo_002" index="36" unique_id=701683301]
+visible = false
+
+[node name="front axel rose" parent="Laprugo/laprugo_002" index="37" unique_id=1195083699]
+visible = false
+
+[node name="laprugo" parent="Laprugo/laprugo_002/laprugo rig/Skeleton3D" parent_id_path=PackedInt32Array(1915130969, 1729162069) index="2" unique_id=415939858]
+visible = false
+
+[node name="laprugo tarto" parent="Laprugo/laprugo_002" index="42" unique_id=511605824]
+visible = false
+
+[node name="cockpit mat 2" parent="Laprugo/laprugo_002" index="43" unique_id=561067432]
+visible = false
+
+[node name="glovestore handler" parent="Laprugo/laprugo_002" index="44" unique_id=282280100]
+visible = false
+
+[node name="glovestore" parent="Laprugo/laprugo_002" index="45" unique_id=127152221]
+visible = false
+
+[node name="fl mirror bot" parent="Laprugo/laprugo_002" index="46" unique_id=147548665]
+visible = false
+
+[node name="fl mirror" parent="Laprugo/laprugo_002" index="47" unique_id=1394291773]
+visible = false
+
+[node name="fl mirror cam" parent="Laprugo/laprugo_002" index="48" unique_id=713956836]
+visible = false
+
+[node name="fl door handles" parent="Laprugo/laprugo_002" index="49" unique_id=1478856695]
+visible = false
+
+[node name="fl door" parent="Laprugo/laprugo_002" index="50" unique_id=2057878843]
+visible = false
+
+[node name="clutch" parent="Laprugo/laprugo_002" index="51" unique_id=825401807]
+visible = false
+
+[node name="gas" parent="Laprugo/laprugo_002" index="52" unique_id=766493387]
+visible = false
+
+[node name="Cylinder_010" parent="Laprugo/laprugo_002" index="53" unique_id=48724340]
+visible = false
+
+[node name="light low tank" parent="Laprugo/laprugo_002" index="55" unique_id=877354634]
+visible = false
+
+[node name="light low oil" parent="Laprugo/laprugo_002" index="56" unique_id=386101196]
+visible = false
+
+[node name="light charge" parent="Laprugo/laprugo_002" index="57" unique_id=1003924525]
+visible = false
+
+[node name="light reflektor" parent="Laprugo/laprugo_002" index="58" unique_id=976327545]
+visible = false
+
+[node name="light headligh" parent="Laprugo/laprugo_002" index="59" unique_id=1018349762]
+visible = false
+
+[node name="light handbrake" parent="Laprugo/laprugo_002" index="60" unique_id=1790380645]
+visible = false
+
+[node name="Cube_001" parent="Laprugo/laprugo_002" index="61" unique_id=990601268]
+visible = false
+
+[node name="Cylinder_001" parent="Laprugo/laprugo_002" index="62" unique_id=1299695531]
+visible = false
+
+[node name="Cylinder_002" parent="Laprugo/laprugo_002" index="63" unique_id=1449707464]
+visible = false
+
+[node name="Cylinder_003" parent="Laprugo/laprugo_002" index="64" unique_id=1921124775]
+visible = false
+
+[node name="Cylinder_004" parent="Laprugo/laprugo_002" index="65" unique_id=70108029]
+visible = false
+
+[node name="cabin army" parent="Laprugo/laprugo_002" index="66" unique_id=1660331066]
+visible = false
+
+[node name="plato1_001" parent="Laprugo/laprugo_002" index="67" unique_id=313040595]
+visible = false
+
+[node name="lak" parent="Laprugo/laprugo_002" index="68" unique_id=920091788]
+visible = false
+
+[node name="rear door" parent="Laprugo/laprugo_002" index="69" unique_id=158191777]
+visible = false
+
+[node name="kukafedel" parent="Laprugo/laprugo_002" index="70" unique_id=2032638017]
+visible = false
+
+[node name="rear door hinge" parent="Laprugo/laprugo_002" index="71" unique_id=799470977]
+visible = false
+
+[node name="rear door handler" parent="Laprugo/laprugo_002" index="72" unique_id=825036761]
+visible = false
+
+[node name="fedel 4" parent="Laprugo/laprugo_002" index="73" unique_id=1017994461]
+visible = false
+
+[node name="fedel 4 ori" parent="Laprugo/laprugo_002" index="74" unique_id=2129760970]
+visible = false
+
+[node name="fedel 5" parent="Laprugo/laprugo_002" index="75" unique_id=2051397176]
+visible = false
+
+[node name="fedel 5 ori" parent="Laprugo/laprugo_002" index="76" unique_id=1542496487]
+visible = false
+
+[node name="fedel 6" parent="Laprugo/laprugo_002" index="77" unique_id=1530307011]
+visible = false
+
+[node name="fedel 6 ori" parent="Laprugo/laprugo_002" index="78" unique_id=577628368]
+visible = false
+
+[node name="fedel l" parent="Laprugo/laprugo_002" index="79" unique_id=1327535441]
+visible = false
+
+[node name="fedel ori" parent="Laprugo/laprugo_002" index="80" unique_id=729302008]
+visible = false
+
+[node name="fedel 2" parent="Laprugo/laprugo_002" index="81" unique_id=1148527619]
+visible = false
+
+[node name="fedel 2 ori" parent="Laprugo/laprugo_002" index="82" unique_id=1058684952]
+visible = false
+
+[node name="fedel 3" parent="Laprugo/laprugo_002" index="83" unique_id=100230015]
+visible = false
+
+[node name="fedel 3 ori" parent="Laprugo/laprugo_002" index="84" unique_id=289618124]
+visible = false
+
+[node name="roof fedel" parent="Laprugo/laprugo_002" index="85" unique_id=1552644540]
+visible = false
+
+[node name="rear door_015" parent="Laprugo/laprugo_002" index="86" unique_id=545574230]
+visible = false
+
+[node name="plato1_003" parent="Laprugo/laprugo_002" index="87" unique_id=937462605]
+visible = false
+
+[node name="cabin tanker platos" parent="Laprugo/laprugo_002" index="88" unique_id=1016345283]
+visible = false
+
+[node name="plato" parent="Laprugo/laprugo_002" index="89" unique_id=1529563746]
+visible = false
+
+[node name="tarto_002" parent="Laprugo/laprugo_002" index="90" unique_id=35337114]
+visible = false
+
+[node name="plato1_002" parent="Laprugo/laprugo_002" index="91" unique_id=414506477]
+visible = false
+
+[node name="Cylinder" parent="Laprugo/laprugo_002" index="92" unique_id=1193478633]
+visible = false
+
+[node name="Cylinder_006" parent="Laprugo/laprugo_002" index="93" unique_id=684549420]
+visible = false
+
+[node name="Cylinder_007" parent="Laprugo/laprugo_002" index="94" unique_id=344264646]
+visible = false
+
+[node name="Cylinder_008" parent="Laprugo/laprugo_002" index="95" unique_id=1184283789]
+visible = false
+
+[node name="plato_001" parent="Laprugo/laprugo_002" index="96" unique_id=453176776]
+visible = false
+
+[node name="plato1_004" parent="Laprugo/laprugo_002" index="97" unique_id=1803678871]
+visible = false
+
+[node name="tanker tank" parent="Laprugo/laprugo_002" index="98" unique_id=1491408184]
+visible = false
+
+[node name="sajtreszelo" parent="Laprugo/laprugo_002" index="99" unique_id=1733293656]
+visible = false
+
+[node name="vas_001" parent="Laprugo/laprugo_002" index="100" unique_id=1699152775]
+visible = false
+
+[node name="rear axel rose_002" parent="Laprugo/laprugo_002" index="101" unique_id=626944]
+visible = false
+
+[node name="front axel rose_002" parent="Laprugo/laprugo_002" index="102" unique_id=124626435]
+visible = false
+
+[node name="laprugo tarto_002" parent="Laprugo/laprugo_002" index="103" unique_id=1597744042]
+visible = false
+
+[node name="tengely" parent="Laprugo/laprugo_002" index="104" unique_id=473188632]
+visible = false
+
+[node name="Plane_002" parent="Laprugo/laprugo_002" index="105" unique_id=1430251517]
+visible = false
+
+[node name="laprugo_002" parent="Laprugo/laprugo_002/laprugo rig_002/Skeleton3D" parent_id_path=PackedInt32Array(1915130969, 368029953) index="2" unique_id=1604535560]
+surface_material_override/0 = ExtResource("33")
+
+[node name="kampo" parent="Laprugo/laprugo_002" index="110" unique_id=1315215880]
+visible = false
+
+[node name="potkocsi rear" parent="Laprugo/laprugo_002" index="111" unique_id=486413656]
+visible = false
+
+[node name="tail light potkocsi" parent="Laprugo/laprugo_002" index="112" unique_id=1670290482]
+visible = false
+
+[node name="tail light frame_001" parent="Laprugo/laprugo_002" index="113" unique_id=1335749439]
+visible = false
+
+[node name="tail reverse light potkocsi" parent="Laprugo/laprugo_002" index="114" unique_id=641369885]
+visible = false
+
+[node name="fl window KERET" parent="Laprugo/laprugo_002" index="115" unique_id=979431236]
+visible = false
+
+[node name="fl window outer" parent="Laprugo/laprugo_002" index="116" unique_id=816905883]
+visible = false
+
+[node name="fl door handles_001" parent="Laprugo/laprugo_002" index="117" unique_id=1878272272]
+visible = false
+
+[node name="fr door handles" parent="Laprugo/laprugo_002" index="118" unique_id=438757441]
+visible = false
+
+[node name="fl door  carpet_001" parent="Laprugo/laprugo_002" index="119" unique_id=1653181317]
+visible = false
+
+[node name="fr door" parent="Laprugo/laprugo_002" index="120" unique_id=1241719183]
+visible = false
+
+[node name="fl door handles_003" parent="Laprugo/laprugo_002" index="121" unique_id=111711126]
+visible = false
+
+[node name="fl door handles inner_001" parent="Laprugo/laprugo_002" index="122" unique_id=675764554]
+visible = false
+
+[node name="fr window outer" parent="Laprugo/laprugo_002" index="123" unique_id=1581531684]
+visible = false
+
+[node name="fr window inner" parent="Laprugo/laprugo_002" index="124" unique_id=555281022]
+visible = false
+
+[node name="fr window KERET" parent="Laprugo/laprugo_002" index="125" unique_id=1493323424]
+visible = false
+
+[node name="tank ejectus" parent="Laprugo/laprugo_002" index="126" unique_id=1957801677]
+visible = false
+
+[node name="Laprugo (1)" type="Node3D" parent="." unique_id=225029567]
+transform = Transform3D(100, 0, 0, 0, 99.99995, 0, 0, 0, 99.99995, 0.337267, -0.46911, -1.2235)
+metadata/unity_name = "Laprugo (1)"
+
+[node name="FLT1" type="Node3D" parent="Laprugo (1)" unique_id=705229391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002922, 0)
+metadata/unity_name = "FLT1"
+
+[node name="FLT2" type="Node3D" parent="Laprugo (1)" unique_id=1974274985]
+metadata/unity_name = "FLT2"
+
+[node name="FLTT1" type="Node3D" parent="Laprugo (1)" unique_id=640477029]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0.000711, -0.00023)
+metadata/unity_name = "FLTT1"
+
+[node name="FLTT2" type="Node3D" parent="Laprugo (1)" unique_id=575060622]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, -0.000609, -0.00023)
+metadata/unity_name = "FLTT2"
+
+[node name="laprugo rig_002" type="Node3D" parent="Laprugo (1)" unique_id=142428067]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, -0.002716, -0.000166)
+metadata/unity_name = "laprugo rig.002"
+
+[node name="laprugo fix 1" type="Node3D" parent="Laprugo (1)/laprugo rig_002" unique_id=1200690718]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "laprugo fix 1"
+
+[node name="laprugo fix_end" type="Node3D" parent="Laprugo (1)/laprugo rig_002/laprugo fix 1" unique_id=2004107467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000993, 0)
+metadata/unity_name = "laprugo fix_end"
+
+[node name="laprugo pose 1" type="Node3D" parent="Laprugo (1)/laprugo rig_002" unique_id=862300250]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, -0.004766)
+metadata/unity_name = "laprugo pose 1"
+
+[node name="laprugo pose_end" type="Node3D" parent="Laprugo (1)/laprugo rig_002/laprugo pose 1" unique_id=2142993652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000993, 0)
+metadata/unity_name = "laprugo pose_end"
+
+[node name="laprugo_002" parent="Laprugo (1)" unique_id=472277431 instance=ExtResource("31")]
+transform = Transform3D(-0.01, 0, 0, 0, 0.01, 0, 0, 0, -0.01, 0.003373, 0.004691, -0.095364)
+metadata/unity_name = "laprugo.002"
+
+[node name="index front" parent="Laprugo (1)/laprugo_002" index="0" unique_id=1301664175]
+visible = false
+
+[node name="front bumper" parent="Laprugo (1)/laprugo_002" index="1" unique_id=698685276]
+visible = false
+
+[node name="steering wheel" parent="Laprugo (1)/laprugo_002" index="2" unique_id=389222586]
+visible = false
+
+[node name="seats" parent="Laprugo (1)/laprugo_002" index="3" unique_id=46725712]
+visible = false
+
+[node name="cockpit" parent="Laprugo (1)/laprugo_002" index="4" unique_id=94056949]
+visible = false
+
+[node name="doors" parent="Laprugo (1)/laprugo_002" index="5" unique_id=57251480]
+visible = false
+
+[node name="front door" parent="Laprugo (1)/laprugo_002" index="6" unique_id=1578156237]
+visible = false
+
+[node name="rubber" parent="Laprugo (1)/laprugo_002" index="7" unique_id=836154619]
+visible = false
+
+[node name="windshield out" parent="Laprugo (1)/laprugo_002" index="8" unique_id=180334979]
+visible = false
+
+[node name="windhield inner" parent="Laprugo (1)/laprugo_002" index="9" unique_id=1168932444]
+visible = false
+
+[node name="fl window inner" parent="Laprugo (1)/laprugo_002" index="10" unique_id=537068298]
+visible = false
+
+[node name="fr mirror" parent="Laprugo (1)/laprugo_002" index="11" unique_id=1430011198]
+visible = false
+
+[node name="fr mirror bot" parent="Laprugo (1)/laprugo_002" index="12" unique_id=1586094393]
+visible = false
+
+[node name="fr mirror cam" parent="Laprugo (1)/laprugo_002" index="13" unique_id=1586672106]
+visible = false
+
+[node name="rear fender" parent="Laprugo (1)/laprugo_002" index="14" unique_id=1928105864]
+visible = false
+
+[node name="rear" parent="Laprugo (1)/laprugo_002" index="15" unique_id=195554728]
+visible = false
+
+[node name="tank" parent="Laprugo (1)/laprugo_002" index="16" unique_id=655656410]
+visible = false
+
+[node name="tank hole object" parent="Laprugo (1)/laprugo_002" index="17" unique_id=615794220]
+visible = false
+
+[node name="fl door  carpet" parent="Laprugo (1)/laprugo_002" index="18" unique_id=1543116954]
+visible = false
+
+[node name="fl door handles inner" parent="Laprugo (1)/laprugo_002" index="19" unique_id=108159284]
+visible = false
+
+[node name="tank cap" parent="Laprugo (1)/laprugo_002" index="20" unique_id=1261786894]
+visible = false
+
+[node name="transmission" parent="Laprugo (1)/laprugo_002" index="21" unique_id=2141969020]
+visible = false
+
+[node name="tail light" parent="Laprugo (1)/laprugo_002" index="22" unique_id=265468264]
+visible = false
+
+[node name="tail light frame" parent="Laprugo (1)/laprugo_002" index="23" unique_id=1635881563]
+visible = false
+
+[node name="tail reverse light" parent="Laprugo (1)/laprugo_002" index="24" unique_id=1155814454]
+visible = false
+
+[node name="kardantengely" parent="Laprugo (1)/laprugo_002" index="25" unique_id=1204012586]
+visible = false
+
+[node name="muffler 1" parent="Laprugo (1)/laprugo_002" index="26" unique_id=1310123115]
+visible = false
+
+[node name="muffler 2" parent="Laprugo (1)/laprugo_002" index="27" unique_id=1119113579]
+visible = false
+
+[node name="inner hood" parent="Laprugo (1)/laprugo_002" index="28" unique_id=907906615]
+visible = false
+
+[node name="brake" parent="Laprugo (1)/laprugo_002" index="29" unique_id=303903126]
+visible = false
+
+[node name="transmission_001" parent="Laprugo (1)/laprugo_002" index="30" unique_id=551157626]
+visible = false
+
+[node name="transmission knob" parent="Laprugo (1)/laprugo_002" index="31" unique_id=1548704353]
+visible = false
+
+[node name="billencsbot" parent="Laprugo (1)/laprugo_002" index="32" unique_id=949452133]
+visible = false
+
+[node name="tarto_001" parent="Laprugo (1)/laprugo_002" index="33" unique_id=379226897]
+visible = false
+
+[node name="vas" parent="Laprugo (1)/laprugo_002" index="34" unique_id=1645173087]
+visible = false
+
+[node name="rear axel rose" parent="Laprugo (1)/laprugo_002" index="35" unique_id=1540689871]
+visible = false
+
+[node name="kardantengely_001" parent="Laprugo (1)/laprugo_002" index="36" unique_id=701683301]
+visible = false
+
+[node name="front axel rose" parent="Laprugo (1)/laprugo_002" index="37" unique_id=1195083699]
+visible = false
+
+[node name="laprugo" parent="Laprugo (1)/laprugo_002/laprugo rig/Skeleton3D" parent_id_path=PackedInt32Array(472277431, 1729162069) index="2" unique_id=415939858]
+visible = false
+
+[node name="laprugo tarto" parent="Laprugo (1)/laprugo_002" index="42" unique_id=511605824]
+visible = false
+
+[node name="cockpit mat 2" parent="Laprugo (1)/laprugo_002" index="43" unique_id=561067432]
+visible = false
+
+[node name="glovestore handler" parent="Laprugo (1)/laprugo_002" index="44" unique_id=282280100]
+visible = false
+
+[node name="glovestore" parent="Laprugo (1)/laprugo_002" index="45" unique_id=127152221]
+visible = false
+
+[node name="fl mirror bot" parent="Laprugo (1)/laprugo_002" index="46" unique_id=147548665]
+visible = false
+
+[node name="fl mirror" parent="Laprugo (1)/laprugo_002" index="47" unique_id=1394291773]
+visible = false
+
+[node name="fl mirror cam" parent="Laprugo (1)/laprugo_002" index="48" unique_id=713956836]
+visible = false
+
+[node name="fl door handles" parent="Laprugo (1)/laprugo_002" index="49" unique_id=1478856695]
+visible = false
+
+[node name="fl door" parent="Laprugo (1)/laprugo_002" index="50" unique_id=2057878843]
+visible = false
+
+[node name="clutch" parent="Laprugo (1)/laprugo_002" index="51" unique_id=825401807]
+visible = false
+
+[node name="gas" parent="Laprugo (1)/laprugo_002" index="52" unique_id=766493387]
+visible = false
+
+[node name="Cylinder_010" parent="Laprugo (1)/laprugo_002" index="53" unique_id=48724340]
+visible = false
+
+[node name="light low tank" parent="Laprugo (1)/laprugo_002" index="55" unique_id=877354634]
+visible = false
+
+[node name="light low oil" parent="Laprugo (1)/laprugo_002" index="56" unique_id=386101196]
+visible = false
+
+[node name="light charge" parent="Laprugo (1)/laprugo_002" index="57" unique_id=1003924525]
+visible = false
+
+[node name="light reflektor" parent="Laprugo (1)/laprugo_002" index="58" unique_id=976327545]
+visible = false
+
+[node name="light headligh" parent="Laprugo (1)/laprugo_002" index="59" unique_id=1018349762]
+visible = false
+
+[node name="light handbrake" parent="Laprugo (1)/laprugo_002" index="60" unique_id=1790380645]
+visible = false
+
+[node name="Cube_001" parent="Laprugo (1)/laprugo_002" index="61" unique_id=990601268]
+visible = false
+
+[node name="Cylinder_001" parent="Laprugo (1)/laprugo_002" index="62" unique_id=1299695531]
+visible = false
+
+[node name="Cylinder_002" parent="Laprugo (1)/laprugo_002" index="63" unique_id=1449707464]
+visible = false
+
+[node name="Cylinder_003" parent="Laprugo (1)/laprugo_002" index="64" unique_id=1921124775]
+visible = false
+
+[node name="Cylinder_004" parent="Laprugo (1)/laprugo_002" index="65" unique_id=70108029]
+visible = false
+
+[node name="cabin army" parent="Laprugo (1)/laprugo_002" index="66" unique_id=1660331066]
+visible = false
+
+[node name="plato1_001" parent="Laprugo (1)/laprugo_002" index="67" unique_id=313040595]
+visible = false
+
+[node name="lak" parent="Laprugo (1)/laprugo_002" index="68" unique_id=920091788]
+visible = false
+
+[node name="rear door" parent="Laprugo (1)/laprugo_002" index="69" unique_id=158191777]
+visible = false
+
+[node name="kukafedel" parent="Laprugo (1)/laprugo_002" index="70" unique_id=2032638017]
+visible = false
+
+[node name="rear door hinge" parent="Laprugo (1)/laprugo_002" index="71" unique_id=799470977]
+visible = false
+
+[node name="rear door handler" parent="Laprugo (1)/laprugo_002" index="72" unique_id=825036761]
+visible = false
+
+[node name="fedel 4" parent="Laprugo (1)/laprugo_002" index="73" unique_id=1017994461]
+visible = false
+
+[node name="fedel 4 ori" parent="Laprugo (1)/laprugo_002" index="74" unique_id=2129760970]
+visible = false
+
+[node name="fedel 5" parent="Laprugo (1)/laprugo_002" index="75" unique_id=2051397176]
+visible = false
+
+[node name="fedel 5 ori" parent="Laprugo (1)/laprugo_002" index="76" unique_id=1542496487]
+visible = false
+
+[node name="fedel 6" parent="Laprugo (1)/laprugo_002" index="77" unique_id=1530307011]
+visible = false
+
+[node name="fedel 6 ori" parent="Laprugo (1)/laprugo_002" index="78" unique_id=577628368]
+visible = false
+
+[node name="fedel l" parent="Laprugo (1)/laprugo_002" index="79" unique_id=1327535441]
+visible = false
+
+[node name="fedel ori" parent="Laprugo (1)/laprugo_002" index="80" unique_id=729302008]
+visible = false
+
+[node name="fedel 2" parent="Laprugo (1)/laprugo_002" index="81" unique_id=1148527619]
+visible = false
+
+[node name="fedel 2 ori" parent="Laprugo (1)/laprugo_002" index="82" unique_id=1058684952]
+visible = false
+
+[node name="fedel 3" parent="Laprugo (1)/laprugo_002" index="83" unique_id=100230015]
+visible = false
+
+[node name="fedel 3 ori" parent="Laprugo (1)/laprugo_002" index="84" unique_id=289618124]
+visible = false
+
+[node name="roof fedel" parent="Laprugo (1)/laprugo_002" index="85" unique_id=1552644540]
+visible = false
+
+[node name="rear door_015" parent="Laprugo (1)/laprugo_002" index="86" unique_id=545574230]
+visible = false
+
+[node name="plato1_003" parent="Laprugo (1)/laprugo_002" index="87" unique_id=937462605]
+visible = false
+
+[node name="cabin tanker platos" parent="Laprugo (1)/laprugo_002" index="88" unique_id=1016345283]
+visible = false
+
+[node name="plato" parent="Laprugo (1)/laprugo_002" index="89" unique_id=1529563746]
+visible = false
+
+[node name="tarto_002" parent="Laprugo (1)/laprugo_002" index="90" unique_id=35337114]
+visible = false
+
+[node name="plato1_002" parent="Laprugo (1)/laprugo_002" index="91" unique_id=414506477]
+visible = false
+
+[node name="Cylinder" parent="Laprugo (1)/laprugo_002" index="92" unique_id=1193478633]
+visible = false
+
+[node name="Cylinder_006" parent="Laprugo (1)/laprugo_002" index="93" unique_id=684549420]
+visible = false
+
+[node name="Cylinder_007" parent="Laprugo (1)/laprugo_002" index="94" unique_id=344264646]
+visible = false
+
+[node name="Cylinder_008" parent="Laprugo (1)/laprugo_002" index="95" unique_id=1184283789]
+visible = false
+
+[node name="plato_001" parent="Laprugo (1)/laprugo_002" index="96" unique_id=453176776]
+visible = false
+
+[node name="plato1_004" parent="Laprugo (1)/laprugo_002" index="97" unique_id=1803678871]
+visible = false
+
+[node name="tanker tank" parent="Laprugo (1)/laprugo_002" index="98" unique_id=1491408184]
+visible = false
+
+[node name="sajtreszelo" parent="Laprugo (1)/laprugo_002" index="99" unique_id=1733293656]
+visible = false
+
+[node name="vas_001" parent="Laprugo (1)/laprugo_002" index="100" unique_id=1699152775]
+visible = false
+
+[node name="rear axel rose_002" parent="Laprugo (1)/laprugo_002" index="101" unique_id=626944]
+visible = false
+
+[node name="front axel rose_002" parent="Laprugo (1)/laprugo_002" index="102" unique_id=124626435]
+visible = false
+
+[node name="laprugo tarto_002" parent="Laprugo (1)/laprugo_002" index="103" unique_id=1597744042]
+visible = false
+
+[node name="tengely" parent="Laprugo (1)/laprugo_002" index="104" unique_id=473188632]
+visible = false
+
+[node name="Plane_002" parent="Laprugo (1)/laprugo_002" index="105" unique_id=1430251517]
+visible = false
+
+[node name="laprugo_002" parent="Laprugo (1)/laprugo_002/laprugo rig_002/Skeleton3D" parent_id_path=PackedInt32Array(472277431, 368029953) index="2" unique_id=1604535560]
+surface_material_override/0 = ExtResource("33")
+
+[node name="kampo" parent="Laprugo (1)/laprugo_002" index="110" unique_id=1315215880]
+visible = false
+
+[node name="potkocsi rear" parent="Laprugo (1)/laprugo_002" index="111" unique_id=486413656]
+visible = false
+
+[node name="tail light potkocsi" parent="Laprugo (1)/laprugo_002" index="112" unique_id=1670290482]
+visible = false
+
+[node name="tail light frame_001" parent="Laprugo (1)/laprugo_002" index="113" unique_id=1335749439]
+visible = false
+
+[node name="tail reverse light potkocsi" parent="Laprugo (1)/laprugo_002" index="114" unique_id=641369885]
+visible = false
+
+[node name="fl window KERET" parent="Laprugo (1)/laprugo_002" index="115" unique_id=979431236]
+visible = false
+
+[node name="fl window outer" parent="Laprugo (1)/laprugo_002" index="116" unique_id=816905883]
+visible = false
+
+[node name="fl door handles_001" parent="Laprugo (1)/laprugo_002" index="117" unique_id=1878272272]
+visible = false
+
+[node name="fr door handles" parent="Laprugo (1)/laprugo_002" index="118" unique_id=438757441]
+visible = false
+
+[node name="fl door  carpet_001" parent="Laprugo (1)/laprugo_002" index="119" unique_id=1653181317]
+visible = false
+
+[node name="fr door" parent="Laprugo (1)/laprugo_002" index="120" unique_id=1241719183]
+visible = false
+
+[node name="fl door handles_003" parent="Laprugo (1)/laprugo_002" index="121" unique_id=111711126]
+visible = false
+
+[node name="fl door handles inner_001" parent="Laprugo (1)/laprugo_002" index="122" unique_id=675764554]
+visible = false
+
+[node name="fr window outer" parent="Laprugo (1)/laprugo_002" index="123" unique_id=1581531684]
+visible = false
+
+[node name="fr window inner" parent="Laprugo (1)/laprugo_002" index="124" unique_id=555281022]
+visible = false
+
+[node name="fr window KERET" parent="Laprugo (1)/laprugo_002" index="125" unique_id=1493323424]
+visible = false
+
+[node name="tank ejectus" parent="Laprugo (1)/laprugo_002" index="126" unique_id=1957801677]
+visible = false
+
+[node name="RLlaprugo rig (1)" type="Node3D" parent="." unique_id=1411421261]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99987, 0, 99.99987, -5e-06, -0.465329, -0.654, 1.4913)
+metadata/unity_name = "RLlaprugo rig (1)"
+
+[node name="laprugo fix" type="Node3D" parent="RLlaprugo rig (1)" unique_id=863838307]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "laprugo fix"
+
+[node name="laprugo fix_end" type="Node3D" parent="RLlaprugo rig (1)/laprugo fix" unique_id=349848124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000993, 0)
+metadata/unity_name = "laprugo fix_end"
+
+[node name="laprugo pose" type="Node3D" parent="RLlaprugo rig (1)" unique_id=838834427]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, -0.004766)
+metadata/unity_name = "laprugo pose"
+
+[node name="laprugo pose_end" type="Node3D" parent="RLlaprugo rig (1)/laprugo pose" unique_id=711332002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000993, 0)
+metadata/unity_name = "laprugo pose_end"
+
+[node name="RLlaprugo (1)" parent="." unique_id=602419600 instance=ExtResource("31")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.128062, -3.3e-05, 3.514333)
+metadata/unity_name = "RLlaprugo (1)"
+
+[node name="index front" parent="RLlaprugo (1)" index="0" unique_id=1301664175]
+visible = false
+
+[node name="front bumper" parent="RLlaprugo (1)" index="1" unique_id=698685276]
+visible = false
+
+[node name="steering wheel" parent="RLlaprugo (1)" index="2" unique_id=389222586]
+visible = false
+
+[node name="seats" parent="RLlaprugo (1)" index="3" unique_id=46725712]
+visible = false
+
+[node name="cockpit" parent="RLlaprugo (1)" index="4" unique_id=94056949]
+visible = false
+
+[node name="doors" parent="RLlaprugo (1)" index="5" unique_id=57251480]
+visible = false
+
+[node name="front door" parent="RLlaprugo (1)" index="6" unique_id=1578156237]
+visible = false
+
+[node name="rubber" parent="RLlaprugo (1)" index="7" unique_id=836154619]
+visible = false
+
+[node name="windshield out" parent="RLlaprugo (1)" index="8" unique_id=180334979]
+visible = false
+
+[node name="windhield inner" parent="RLlaprugo (1)" index="9" unique_id=1168932444]
+visible = false
+
+[node name="fl window inner" parent="RLlaprugo (1)" index="10" unique_id=537068298]
+visible = false
+
+[node name="fr mirror" parent="RLlaprugo (1)" index="11" unique_id=1430011198]
+visible = false
+
+[node name="fr mirror bot" parent="RLlaprugo (1)" index="12" unique_id=1586094393]
+visible = false
+
+[node name="fr mirror cam" parent="RLlaprugo (1)" index="13" unique_id=1586672106]
+visible = false
+
+[node name="rear fender" parent="RLlaprugo (1)" index="14" unique_id=1928105864]
+visible = false
+
+[node name="rear" parent="RLlaprugo (1)" index="15" unique_id=195554728]
+visible = false
+
+[node name="tank" parent="RLlaprugo (1)" index="16" unique_id=655656410]
+visible = false
+
+[node name="tank hole object" parent="RLlaprugo (1)" index="17" unique_id=615794220]
+visible = false
+
+[node name="fl door  carpet" parent="RLlaprugo (1)" index="18" unique_id=1543116954]
+visible = false
+
+[node name="fl door handles inner" parent="RLlaprugo (1)" index="19" unique_id=108159284]
+visible = false
+
+[node name="tank cap" parent="RLlaprugo (1)" index="20" unique_id=1261786894]
+visible = false
+
+[node name="transmission" parent="RLlaprugo (1)" index="21" unique_id=2141969020]
+visible = false
+
+[node name="tail light" parent="RLlaprugo (1)" index="22" unique_id=265468264]
+visible = false
+
+[node name="tail light frame" parent="RLlaprugo (1)" index="23" unique_id=1635881563]
+visible = false
+
+[node name="tail reverse light" parent="RLlaprugo (1)" index="24" unique_id=1155814454]
+visible = false
+
+[node name="kardantengely" parent="RLlaprugo (1)" index="25" unique_id=1204012586]
+visible = false
+
+[node name="muffler 1" parent="RLlaprugo (1)" index="26" unique_id=1310123115]
+visible = false
+
+[node name="muffler 2" parent="RLlaprugo (1)" index="27" unique_id=1119113579]
+visible = false
+
+[node name="inner hood" parent="RLlaprugo (1)" index="28" unique_id=907906615]
+visible = false
+
+[node name="brake" parent="RLlaprugo (1)" index="29" unique_id=303903126]
+visible = false
+
+[node name="transmission_001" parent="RLlaprugo (1)" index="30" unique_id=551157626]
+visible = false
+
+[node name="transmission knob" parent="RLlaprugo (1)" index="31" unique_id=1548704353]
+visible = false
+
+[node name="billencsbot" parent="RLlaprugo (1)" index="32" unique_id=949452133]
+visible = false
+
+[node name="tarto_001" parent="RLlaprugo (1)" index="33" unique_id=379226897]
+visible = false
+
+[node name="vas" parent="RLlaprugo (1)" index="34" unique_id=1645173087]
+visible = false
+
+[node name="rear axel rose" parent="RLlaprugo (1)" index="35" unique_id=1540689871]
+visible = false
+
+[node name="kardantengely_001" parent="RLlaprugo (1)" index="36" unique_id=701683301]
+visible = false
+
+[node name="front axel rose" parent="RLlaprugo (1)" index="37" unique_id=1195083699]
+visible = false
+
+[node name="laprugo" parent="RLlaprugo (1)/laprugo rig/Skeleton3D" parent_id_path=PackedInt32Array(602419600, 1729162069) index="2" unique_id=415939858]
+surface_material_override/0 = ExtResource("44")
+
+[node name="laprugo tarto" parent="RLlaprugo (1)" index="42" unique_id=511605824]
+visible = false
+
+[node name="cockpit mat 2" parent="RLlaprugo (1)" index="43" unique_id=561067432]
+visible = false
+
+[node name="glovestore handler" parent="RLlaprugo (1)" index="44" unique_id=282280100]
+visible = false
+
+[node name="glovestore" parent="RLlaprugo (1)" index="45" unique_id=127152221]
+visible = false
+
+[node name="fl mirror bot" parent="RLlaprugo (1)" index="46" unique_id=147548665]
+visible = false
+
+[node name="fl mirror" parent="RLlaprugo (1)" index="47" unique_id=1394291773]
+visible = false
+
+[node name="fl mirror cam" parent="RLlaprugo (1)" index="48" unique_id=713956836]
+visible = false
+
+[node name="fl door handles" parent="RLlaprugo (1)" index="49" unique_id=1478856695]
+visible = false
+
+[node name="fl door" parent="RLlaprugo (1)" index="50" unique_id=2057878843]
+visible = false
+
+[node name="clutch" parent="RLlaprugo (1)" index="51" unique_id=825401807]
+visible = false
+
+[node name="gas" parent="RLlaprugo (1)" index="52" unique_id=766493387]
+visible = false
+
+[node name="Cylinder_010" parent="RLlaprugo (1)" index="53" unique_id=48724340]
+visible = false
+
+[node name="light low tank" parent="RLlaprugo (1)" index="55" unique_id=877354634]
+visible = false
+
+[node name="light low oil" parent="RLlaprugo (1)" index="56" unique_id=386101196]
+visible = false
+
+[node name="light charge" parent="RLlaprugo (1)" index="57" unique_id=1003924525]
+visible = false
+
+[node name="light reflektor" parent="RLlaprugo (1)" index="58" unique_id=976327545]
+visible = false
+
+[node name="light headligh" parent="RLlaprugo (1)" index="59" unique_id=1018349762]
+visible = false
+
+[node name="light handbrake" parent="RLlaprugo (1)" index="60" unique_id=1790380645]
+visible = false
+
+[node name="Cube_001" parent="RLlaprugo (1)" index="61" unique_id=990601268]
+visible = false
+
+[node name="Cylinder_001" parent="RLlaprugo (1)" index="62" unique_id=1299695531]
+visible = false
+
+[node name="Cylinder_002" parent="RLlaprugo (1)" index="63" unique_id=1449707464]
+visible = false
+
+[node name="Cylinder_003" parent="RLlaprugo (1)" index="64" unique_id=1921124775]
+visible = false
+
+[node name="Cylinder_004" parent="RLlaprugo (1)" index="65" unique_id=70108029]
+visible = false
+
+[node name="cabin army" parent="RLlaprugo (1)" index="66" unique_id=1660331066]
+visible = false
+
+[node name="plato1_001" parent="RLlaprugo (1)" index="67" unique_id=313040595]
+visible = false
+
+[node name="lak" parent="RLlaprugo (1)" index="68" unique_id=920091788]
+visible = false
+
+[node name="rear door" parent="RLlaprugo (1)" index="69" unique_id=158191777]
+visible = false
+
+[node name="kukafedel" parent="RLlaprugo (1)" index="70" unique_id=2032638017]
+visible = false
+
+[node name="rear door hinge" parent="RLlaprugo (1)" index="71" unique_id=799470977]
+visible = false
+
+[node name="rear door handler" parent="RLlaprugo (1)" index="72" unique_id=825036761]
+visible = false
+
+[node name="fedel 4" parent="RLlaprugo (1)" index="73" unique_id=1017994461]
+visible = false
+
+[node name="fedel 4 ori" parent="RLlaprugo (1)" index="74" unique_id=2129760970]
+visible = false
+
+[node name="fedel 5" parent="RLlaprugo (1)" index="75" unique_id=2051397176]
+visible = false
+
+[node name="fedel 5 ori" parent="RLlaprugo (1)" index="76" unique_id=1542496487]
+visible = false
+
+[node name="fedel 6" parent="RLlaprugo (1)" index="77" unique_id=1530307011]
+visible = false
+
+[node name="fedel 6 ori" parent="RLlaprugo (1)" index="78" unique_id=577628368]
+visible = false
+
+[node name="fedel l" parent="RLlaprugo (1)" index="79" unique_id=1327535441]
+visible = false
+
+[node name="fedel ori" parent="RLlaprugo (1)" index="80" unique_id=729302008]
+visible = false
+
+[node name="fedel 2" parent="RLlaprugo (1)" index="81" unique_id=1148527619]
+visible = false
+
+[node name="fedel 2 ori" parent="RLlaprugo (1)" index="82" unique_id=1058684952]
+visible = false
+
+[node name="fedel 3" parent="RLlaprugo (1)" index="83" unique_id=100230015]
+visible = false
+
+[node name="fedel 3 ori" parent="RLlaprugo (1)" index="84" unique_id=289618124]
+visible = false
+
+[node name="roof fedel" parent="RLlaprugo (1)" index="85" unique_id=1552644540]
+visible = false
+
+[node name="rear door_015" parent="RLlaprugo (1)" index="86" unique_id=545574230]
+visible = false
+
+[node name="plato1_003" parent="RLlaprugo (1)" index="87" unique_id=937462605]
+visible = false
+
+[node name="cabin tanker platos" parent="RLlaprugo (1)" index="88" unique_id=1016345283]
+visible = false
+
+[node name="plato" parent="RLlaprugo (1)" index="89" unique_id=1529563746]
+visible = false
+
+[node name="tarto_002" parent="RLlaprugo (1)" index="90" unique_id=35337114]
+visible = false
+
+[node name="plato1_002" parent="RLlaprugo (1)" index="91" unique_id=414506477]
+visible = false
+
+[node name="Cylinder" parent="RLlaprugo (1)" index="92" unique_id=1193478633]
+visible = false
+
+[node name="Cylinder_006" parent="RLlaprugo (1)" index="93" unique_id=684549420]
+visible = false
+
+[node name="Cylinder_007" parent="RLlaprugo (1)" index="94" unique_id=344264646]
+visible = false
+
+[node name="Cylinder_008" parent="RLlaprugo (1)" index="95" unique_id=1184283789]
+visible = false
+
+[node name="plato_001" parent="RLlaprugo (1)" index="96" unique_id=453176776]
+visible = false
+
+[node name="plato1_004" parent="RLlaprugo (1)" index="97" unique_id=1803678871]
+visible = false
+
+[node name="tanker tank" parent="RLlaprugo (1)" index="98" unique_id=1491408184]
+visible = false
+
+[node name="sajtreszelo" parent="RLlaprugo (1)" index="99" unique_id=1733293656]
+visible = false
+
+[node name="vas_001" parent="RLlaprugo (1)" index="100" unique_id=1699152775]
+visible = false
+
+[node name="rear axel rose_002" parent="RLlaprugo (1)" index="101" unique_id=626944]
+visible = false
+
+[node name="front axel rose_002" parent="RLlaprugo (1)" index="102" unique_id=124626435]
+visible = false
+
+[node name="laprugo tarto_002" parent="RLlaprugo (1)" index="103" unique_id=1597744042]
+visible = false
+
+[node name="tengely" parent="RLlaprugo (1)" index="104" unique_id=473188632]
+visible = false
+
+[node name="Plane_002" parent="RLlaprugo (1)" index="105" unique_id=1430251517]
+visible = false
+
+[node name="laprugo_002" parent="RLlaprugo (1)/laprugo rig_002/Skeleton3D" parent_id_path=PackedInt32Array(602419600, 368029953) index="2" unique_id=1604535560]
+visible = false
+
+[node name="kampo" parent="RLlaprugo (1)" index="110" unique_id=1315215880]
+visible = false
+
+[node name="potkocsi rear" parent="RLlaprugo (1)" index="111" unique_id=486413656]
+visible = false
+
+[node name="tail light potkocsi" parent="RLlaprugo (1)" index="112" unique_id=1670290482]
+visible = false
+
+[node name="tail light frame_001" parent="RLlaprugo (1)" index="113" unique_id=1335749439]
+visible = false
+
+[node name="tail reverse light potkocsi" parent="RLlaprugo (1)" index="114" unique_id=641369885]
+visible = false
+
+[node name="fl window KERET" parent="RLlaprugo (1)" index="115" unique_id=979431236]
+visible = false
+
+[node name="fl window outer" parent="RLlaprugo (1)" index="116" unique_id=816905883]
+visible = false
+
+[node name="fl door handles_001" parent="RLlaprugo (1)" index="117" unique_id=1878272272]
+visible = false
+
+[node name="fr door handles" parent="RLlaprugo (1)" index="118" unique_id=438757441]
+visible = false
+
+[node name="fl door  carpet_001" parent="RLlaprugo (1)" index="119" unique_id=1653181317]
+visible = false
+
+[node name="fr door" parent="RLlaprugo (1)" index="120" unique_id=1241719183]
+visible = false
+
+[node name="fl door handles_003" parent="RLlaprugo (1)" index="121" unique_id=111711126]
+visible = false
+
+[node name="fl door handles inner_001" parent="RLlaprugo (1)" index="122" unique_id=675764554]
+visible = false
+
+[node name="fr window outer" parent="RLlaprugo (1)" index="123" unique_id=1581531684]
+visible = false
+
+[node name="fr window inner" parent="RLlaprugo (1)" index="124" unique_id=555281022]
+visible = false
+
+[node name="fr window KERET" parent="RLlaprugo (1)" index="125" unique_id=1493323424]
+visible = false
+
+[node name="tank ejectus" parent="RLlaprugo (1)" index="126" unique_id=1957801677]
+visible = false
+
+[node name="RLT1 (1)" type="Node3D" parent="." unique_id=1129960470]
+transform = Transform3D(100, 0, 0, 0, 99.99998, 0, 0, 0, 99.99998, -0.465329, -0.176891, 1.491349)
+metadata/unity_name = "RLT1 (1)"
+
+[node name="RLT2 (1)" type="Node3D" parent="." unique_id=562879453]
+transform = Transform3D(100, 0, 0, 0, 99.99998, 0, 0, 0, 99.99998, -0.465329, -0.46911, 1.491349)
+metadata/unity_name = "RLT2 (1)"
+
+[node name="RLTT1 (1)" type="Node3D" parent="." unique_id=98882131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.465329, -0.398, 1.468382)
+metadata/unity_name = "RLTT1 (1)"
+
+[node name="RLTT2 (1)" type="Node3D" parent="." unique_id=1814954107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.465329, -0.53, 1.468382)
+metadata/unity_name = "RLTT2 (1)"
+
+[node name="RRlaprugo (1)" parent="." unique_id=581042140 instance=ExtResource("31")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.802596, -3.3e-05, 3.514333)
+metadata/unity_name = "RRlaprugo (1)"
+
+[node name="index front" parent="RRlaprugo (1)" index="0" unique_id=1301664175]
+visible = false
+
+[node name="front bumper" parent="RRlaprugo (1)" index="1" unique_id=698685276]
+visible = false
+
+[node name="steering wheel" parent="RRlaprugo (1)" index="2" unique_id=389222586]
+visible = false
+
+[node name="seats" parent="RRlaprugo (1)" index="3" unique_id=46725712]
+visible = false
+
+[node name="cockpit" parent="RRlaprugo (1)" index="4" unique_id=94056949]
+visible = false
+
+[node name="doors" parent="RRlaprugo (1)" index="5" unique_id=57251480]
+visible = false
+
+[node name="front door" parent="RRlaprugo (1)" index="6" unique_id=1578156237]
+visible = false
+
+[node name="rubber" parent="RRlaprugo (1)" index="7" unique_id=836154619]
+visible = false
+
+[node name="windshield out" parent="RRlaprugo (1)" index="8" unique_id=180334979]
+visible = false
+
+[node name="windhield inner" parent="RRlaprugo (1)" index="9" unique_id=1168932444]
+visible = false
+
+[node name="fl window inner" parent="RRlaprugo (1)" index="10" unique_id=537068298]
+visible = false
+
+[node name="fr mirror" parent="RRlaprugo (1)" index="11" unique_id=1430011198]
+visible = false
+
+[node name="fr mirror bot" parent="RRlaprugo (1)" index="12" unique_id=1586094393]
+visible = false
+
+[node name="fr mirror cam" parent="RRlaprugo (1)" index="13" unique_id=1586672106]
+visible = false
+
+[node name="rear fender" parent="RRlaprugo (1)" index="14" unique_id=1928105864]
+visible = false
+
+[node name="rear" parent="RRlaprugo (1)" index="15" unique_id=195554728]
+visible = false
+
+[node name="tank" parent="RRlaprugo (1)" index="16" unique_id=655656410]
+visible = false
+
+[node name="tank hole object" parent="RRlaprugo (1)" index="17" unique_id=615794220]
+visible = false
+
+[node name="fl door  carpet" parent="RRlaprugo (1)" index="18" unique_id=1543116954]
+visible = false
+
+[node name="fl door handles inner" parent="RRlaprugo (1)" index="19" unique_id=108159284]
+visible = false
+
+[node name="tank cap" parent="RRlaprugo (1)" index="20" unique_id=1261786894]
+visible = false
+
+[node name="transmission" parent="RRlaprugo (1)" index="21" unique_id=2141969020]
+visible = false
+
+[node name="tail light" parent="RRlaprugo (1)" index="22" unique_id=265468264]
+visible = false
+
+[node name="tail light frame" parent="RRlaprugo (1)" index="23" unique_id=1635881563]
+visible = false
+
+[node name="tail reverse light" parent="RRlaprugo (1)" index="24" unique_id=1155814454]
+visible = false
+
+[node name="kardantengely" parent="RRlaprugo (1)" index="25" unique_id=1204012586]
+visible = false
+
+[node name="muffler 1" parent="RRlaprugo (1)" index="26" unique_id=1310123115]
+visible = false
+
+[node name="muffler 2" parent="RRlaprugo (1)" index="27" unique_id=1119113579]
+visible = false
+
+[node name="inner hood" parent="RRlaprugo (1)" index="28" unique_id=907906615]
+visible = false
+
+[node name="brake" parent="RRlaprugo (1)" index="29" unique_id=303903126]
+visible = false
+
+[node name="transmission_001" parent="RRlaprugo (1)" index="30" unique_id=551157626]
+visible = false
+
+[node name="transmission knob" parent="RRlaprugo (1)" index="31" unique_id=1548704353]
+visible = false
+
+[node name="billencsbot" parent="RRlaprugo (1)" index="32" unique_id=949452133]
+visible = false
+
+[node name="tarto_001" parent="RRlaprugo (1)" index="33" unique_id=379226897]
+visible = false
+
+[node name="vas" parent="RRlaprugo (1)" index="34" unique_id=1645173087]
+visible = false
+
+[node name="rear axel rose" parent="RRlaprugo (1)" index="35" unique_id=1540689871]
+visible = false
+
+[node name="kardantengely_001" parent="RRlaprugo (1)" index="36" unique_id=701683301]
+visible = false
+
+[node name="front axel rose" parent="RRlaprugo (1)" index="37" unique_id=1195083699]
+visible = false
+
+[node name="laprugo" parent="RRlaprugo (1)/laprugo rig/Skeleton3D" parent_id_path=PackedInt32Array(581042140, 1729162069) index="2" unique_id=415939858]
+surface_material_override/0 = ExtResource("44")
+
+[node name="laprugo tarto" parent="RRlaprugo (1)" index="42" unique_id=511605824]
+visible = false
+
+[node name="cockpit mat 2" parent="RRlaprugo (1)" index="43" unique_id=561067432]
+visible = false
+
+[node name="glovestore handler" parent="RRlaprugo (1)" index="44" unique_id=282280100]
+visible = false
+
+[node name="glovestore" parent="RRlaprugo (1)" index="45" unique_id=127152221]
+visible = false
+
+[node name="fl mirror bot" parent="RRlaprugo (1)" index="46" unique_id=147548665]
+visible = false
+
+[node name="fl mirror" parent="RRlaprugo (1)" index="47" unique_id=1394291773]
+visible = false
+
+[node name="fl mirror cam" parent="RRlaprugo (1)" index="48" unique_id=713956836]
+visible = false
+
+[node name="fl door handles" parent="RRlaprugo (1)" index="49" unique_id=1478856695]
+visible = false
+
+[node name="fl door" parent="RRlaprugo (1)" index="50" unique_id=2057878843]
+visible = false
+
+[node name="clutch" parent="RRlaprugo (1)" index="51" unique_id=825401807]
+visible = false
+
+[node name="gas" parent="RRlaprugo (1)" index="52" unique_id=766493387]
+visible = false
+
+[node name="Cylinder_010" parent="RRlaprugo (1)" index="53" unique_id=48724340]
+visible = false
+
+[node name="light low tank" parent="RRlaprugo (1)" index="55" unique_id=877354634]
+visible = false
+
+[node name="light low oil" parent="RRlaprugo (1)" index="56" unique_id=386101196]
+visible = false
+
+[node name="light charge" parent="RRlaprugo (1)" index="57" unique_id=1003924525]
+visible = false
+
+[node name="light reflektor" parent="RRlaprugo (1)" index="58" unique_id=976327545]
+visible = false
+
+[node name="light headligh" parent="RRlaprugo (1)" index="59" unique_id=1018349762]
+visible = false
+
+[node name="light handbrake" parent="RRlaprugo (1)" index="60" unique_id=1790380645]
+visible = false
+
+[node name="Cube_001" parent="RRlaprugo (1)" index="61" unique_id=990601268]
+visible = false
+
+[node name="Cylinder_001" parent="RRlaprugo (1)" index="62" unique_id=1299695531]
+visible = false
+
+[node name="Cylinder_002" parent="RRlaprugo (1)" index="63" unique_id=1449707464]
+visible = false
+
+[node name="Cylinder_003" parent="RRlaprugo (1)" index="64" unique_id=1921124775]
+visible = false
+
+[node name="Cylinder_004" parent="RRlaprugo (1)" index="65" unique_id=70108029]
+visible = false
+
+[node name="cabin army" parent="RRlaprugo (1)" index="66" unique_id=1660331066]
+visible = false
+
+[node name="plato1_001" parent="RRlaprugo (1)" index="67" unique_id=313040595]
+visible = false
+
+[node name="lak" parent="RRlaprugo (1)" index="68" unique_id=920091788]
+visible = false
+
+[node name="rear door" parent="RRlaprugo (1)" index="69" unique_id=158191777]
+visible = false
+
+[node name="kukafedel" parent="RRlaprugo (1)" index="70" unique_id=2032638017]
+visible = false
+
+[node name="rear door hinge" parent="RRlaprugo (1)" index="71" unique_id=799470977]
+visible = false
+
+[node name="rear door handler" parent="RRlaprugo (1)" index="72" unique_id=825036761]
+visible = false
+
+[node name="fedel 4" parent="RRlaprugo (1)" index="73" unique_id=1017994461]
+visible = false
+
+[node name="fedel 4 ori" parent="RRlaprugo (1)" index="74" unique_id=2129760970]
+visible = false
+
+[node name="fedel 5" parent="RRlaprugo (1)" index="75" unique_id=2051397176]
+visible = false
+
+[node name="fedel 5 ori" parent="RRlaprugo (1)" index="76" unique_id=1542496487]
+visible = false
+
+[node name="fedel 6" parent="RRlaprugo (1)" index="77" unique_id=1530307011]
+visible = false
+
+[node name="fedel 6 ori" parent="RRlaprugo (1)" index="78" unique_id=577628368]
+visible = false
+
+[node name="fedel l" parent="RRlaprugo (1)" index="79" unique_id=1327535441]
+visible = false
+
+[node name="fedel ori" parent="RRlaprugo (1)" index="80" unique_id=729302008]
+visible = false
+
+[node name="fedel 2" parent="RRlaprugo (1)" index="81" unique_id=1148527619]
+visible = false
+
+[node name="fedel 2 ori" parent="RRlaprugo (1)" index="82" unique_id=1058684952]
+visible = false
+
+[node name="fedel 3" parent="RRlaprugo (1)" index="83" unique_id=100230015]
+visible = false
+
+[node name="fedel 3 ori" parent="RRlaprugo (1)" index="84" unique_id=289618124]
+visible = false
+
+[node name="roof fedel" parent="RRlaprugo (1)" index="85" unique_id=1552644540]
+visible = false
+
+[node name="rear door_015" parent="RRlaprugo (1)" index="86" unique_id=545574230]
+visible = false
+
+[node name="plato1_003" parent="RRlaprugo (1)" index="87" unique_id=937462605]
+visible = false
+
+[node name="cabin tanker platos" parent="RRlaprugo (1)" index="88" unique_id=1016345283]
+visible = false
+
+[node name="plato" parent="RRlaprugo (1)" index="89" unique_id=1529563746]
+visible = false
+
+[node name="tarto_002" parent="RRlaprugo (1)" index="90" unique_id=35337114]
+visible = false
+
+[node name="plato1_002" parent="RRlaprugo (1)" index="91" unique_id=414506477]
+visible = false
+
+[node name="Cylinder" parent="RRlaprugo (1)" index="92" unique_id=1193478633]
+visible = false
+
+[node name="Cylinder_006" parent="RRlaprugo (1)" index="93" unique_id=684549420]
+visible = false
+
+[node name="Cylinder_007" parent="RRlaprugo (1)" index="94" unique_id=344264646]
+visible = false
+
+[node name="Cylinder_008" parent="RRlaprugo (1)" index="95" unique_id=1184283789]
+visible = false
+
+[node name="plato_001" parent="RRlaprugo (1)" index="96" unique_id=453176776]
+visible = false
+
+[node name="plato1_004" parent="RRlaprugo (1)" index="97" unique_id=1803678871]
+visible = false
+
+[node name="tanker tank" parent="RRlaprugo (1)" index="98" unique_id=1491408184]
+visible = false
+
+[node name="sajtreszelo" parent="RRlaprugo (1)" index="99" unique_id=1733293656]
+visible = false
+
+[node name="vas_001" parent="RRlaprugo (1)" index="100" unique_id=1699152775]
+visible = false
+
+[node name="rear axel rose_002" parent="RRlaprugo (1)" index="101" unique_id=626944]
+visible = false
+
+[node name="front axel rose_002" parent="RRlaprugo (1)" index="102" unique_id=124626435]
+visible = false
+
+[node name="laprugo tarto_002" parent="RRlaprugo (1)" index="103" unique_id=1597744042]
+visible = false
+
+[node name="tengely" parent="RRlaprugo (1)" index="104" unique_id=473188632]
+visible = false
+
+[node name="Plane_002" parent="RRlaprugo (1)" index="105" unique_id=1430251517]
+visible = false
+
+[node name="laprugo_002" parent="RRlaprugo (1)/laprugo rig_002/Skeleton3D" parent_id_path=PackedInt32Array(581042140, 368029953) index="2" unique_id=1604535560]
+visible = false
+
+[node name="kampo" parent="RRlaprugo (1)" index="110" unique_id=1315215880]
+visible = false
+
+[node name="potkocsi rear" parent="RRlaprugo (1)" index="111" unique_id=486413656]
+visible = false
+
+[node name="tail light potkocsi" parent="RRlaprugo (1)" index="112" unique_id=1670290482]
+visible = false
+
+[node name="tail light frame_001" parent="RRlaprugo (1)" index="113" unique_id=1335749439]
+visible = false
+
+[node name="tail reverse light potkocsi" parent="RRlaprugo (1)" index="114" unique_id=641369885]
+visible = false
+
+[node name="fl window KERET" parent="RRlaprugo (1)" index="115" unique_id=979431236]
+visible = false
+
+[node name="fl window outer" parent="RRlaprugo (1)" index="116" unique_id=816905883]
+visible = false
+
+[node name="fl door handles_001" parent="RRlaprugo (1)" index="117" unique_id=1878272272]
+visible = false
+
+[node name="fr door handles" parent="RRlaprugo (1)" index="118" unique_id=438757441]
+visible = false
+
+[node name="fl door  carpet_001" parent="RRlaprugo (1)" index="119" unique_id=1653181317]
+visible = false
+
+[node name="fr door" parent="RRlaprugo (1)" index="120" unique_id=1241719183]
+visible = false
+
+[node name="fl door handles_003" parent="RRlaprugo (1)" index="121" unique_id=111711126]
+visible = false
+
+[node name="fl door handles inner_001" parent="RRlaprugo (1)" index="122" unique_id=675764554]
+visible = false
+
+[node name="fr window outer" parent="RRlaprugo (1)" index="123" unique_id=1581531684]
+visible = false
+
+[node name="fr window inner" parent="RRlaprugo (1)" index="124" unique_id=555281022]
+visible = false
+
+[node name="fr window KERET" parent="RRlaprugo (1)" index="125" unique_id=1493323424]
+visible = false
+
+[node name="tank ejectus" parent="RRlaprugo (1)" index="126" unique_id=1957801677]
+visible = false
+
+[node name="RRlaprugo rig (1)" type="Node3D" parent="." unique_id=1629230656]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99987, 0, 99.99987, -5e-06, 0.465329, -0.654, 1.4913)
+metadata/unity_name = "RRlaprugo rig (1)"
+
+[node name="laprugo fix" type="Node3D" parent="RRlaprugo rig (1)" unique_id=517465161]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "laprugo fix"
+
+[node name="laprugo fix_end" type="Node3D" parent="RRlaprugo rig (1)/laprugo fix" unique_id=1326637954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000993, 0)
+metadata/unity_name = "laprugo fix_end"
+
+[node name="laprugo pose" type="Node3D" parent="RRlaprugo rig (1)" unique_id=991140405]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, -0.004766)
+metadata/unity_name = "laprugo pose"
+
+[node name="laprugo pose_end" type="Node3D" parent="RRlaprugo rig (1)/laprugo pose" unique_id=62266541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000993, 0)
+metadata/unity_name = "laprugo pose_end"
+
+[node name="RLT1 (2)" type="Node3D" parent="." unique_id=267931313]
+transform = Transform3D(100, 0, 0, 0, 99.99998, 0, 0, 0, 99.99998, 0.465329, -0.176891, 1.491349)
+metadata/unity_name = "RLT1 (2)"
+
+[node name="RLT2 (2)" type="Node3D" parent="." unique_id=1237633964]
+transform = Transform3D(100, 0, 0, 0, 99.99998, 0, 0, 0, 99.99998, 0.465329, -0.46911, 1.491349)
+metadata/unity_name = "RLT2 (2)"
+
+[node name="RLTT1 (2)" type="Node3D" parent="." unique_id=1498732905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.465329, -0.398, 1.468382)
+metadata/unity_name = "RLTT1 (2)"
+
+[node name="RLTT2 (2)" type="Node3D" parent="." unique_id=62222839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.465329, -0.53, 1.468382)
+metadata/unity_name = "RLTT2 (2)"
+
+[node name="VonoHorog" parent="." unique_id=2057082336 instance=ExtResource("45")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0775, 2.0701)
+
+[node name="Cube" parent="VonoHorog" index="1" unique_id=1724340055]
+visible = false
+
+[node name="Cylinder" parent="VonoHorog" index="2" unique_id=835105011]
+visible = false
+
+[node name="VonoHorogTarget" parent="VonoHorog" index="3" unique_id=458098003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Cube (1)" type="MeshInstance3D" parent="." unique_id=321344343]
+transform = Transform3D(2.102374, 0, 0, 0, 2.945286, 0, 0, 0, 3.956458, 0.0129, 0.7738, 0.2402)
+layers = 128
+cast_shadow = 0
+mesh = SubResource("BoxMesh_yvk4m")
+surface_material_override/0 = ExtResource("46")
+metadata/unity_name = "Cube (1)"
+metadata/unity_layer = "displacement"
+
+[node name="PlusWheelToKeepAwake" parent="Cube (1)" unique_id=244917274 instance=ExtResource("47")]
+
+[node name="GripPos" type="Node3D" parent="." unique_id=1388309285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2809, -3.5307)
+metadata/unity_name = "GripPos"
+
+[node name="CenterOfMass" type="Node3D" parent="." unique_id=1209188376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.205, -0.4)
+metadata/unity_name = "CenterOfMass"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=1759371999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6)
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="PartConMetal2" type="Node3D" parent="." unique_id=1067674560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6)
+metadata/unity_name = "PartConMetal2"
+
+[node name="PartConWood" type="Node3D" parent="." unique_id=2062796107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6)
+metadata/unity_name = "PartConWood"
+
+[node name="RLamp" type="Node3D" parent="." unique_id=751786683]
+transform = Transform3D(-1, 0, 0, 0, 0.228742, 0.973487, 0, 0.973487, -0.228742, 0.82, -0.085, 2.286)
+visible = false
+metadata/unity_name = "RLamp"
+
+[node name="RLamp (1)" type="Node3D" parent="." unique_id=1489968110]
+transform = Transform3D(-1, 0, 0, 0, 0.228742, 0.973487, 0, 0.973487, -0.228742, -0.82, -0.085, 2.286)
+visible = false
+metadata/unity_name = "RLamp (1)"
+
+[node name="FLamp (1)" type="Node3D" parent="." unique_id=1461125750]
+transform = Transform3D(-1, 0, 0, 0, 0.999958, -0.009182, 0, -0.009182, -0.999958, 0.82, 0.003, 2.35)
+visible = false
+metadata/unity_name = "FLamp (1)"
+
+[node name="FLamp (2)" type="Node3D" parent="." unique_id=651295139]
+transform = Transform3D(-1, 0, 0, 0, 0.999958, -0.009182, 0, -0.009182, -0.999958, -0.82, 0.001, 2.35)
+visible = false
+metadata/unity_name = "FLamp (2)"
+
+[node name="ReflectionProbe" parent="." unique_id=675066811 instance=ExtResource("48")]
+
+[node name="dust (1)" type="Node3D" parent="." unique_id=431381149]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1.158, -0.52, 1.479)
+metadata/unity_name = "dust (1)"
+
+[node name="GrassTrailSkoda" type="Node3D" parent="dust (1)" unique_id=1764281545]
+metadata/unity_name = "GrassTrailSkoda"
+metadata/unity_layer = "displacement"
+
+[node name="SpringSource" type="Node3D" parent="dust (1)" unique_id=1513889030]
+metadata/unity_name = "SpringSource"
+metadata/unity_layer = "skystuff"
+
+[node name="slideSource" type="Node3D" parent="dust (1)" unique_id=398760413]
+metadata/unity_name = "slideSource"
+metadata/unity_layer = "skystuff"
+
+[node name="dust" type="Node3D" parent="." unique_id=1755465216]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1.169, -0.52, 1.479)
+metadata/unity_name = "dust"
+
+[node name="GrassTrailSkoda" type="Node3D" parent="dust" unique_id=2019226894]
+metadata/unity_name = "GrassTrailSkoda"
+metadata/unity_layer = "displacement"
+
+[node name="SpringSource" type="Node3D" parent="dust" unique_id=1744690745]
+metadata/unity_name = "SpringSource"
+metadata/unity_layer = "skystuff"
+
+[node name="slideSource" type="Node3D" parent="dust" unique_id=889122643]
+metadata/unity_name = "slideSource"
+metadata/unity_layer = "skystuff"
+
+[node name="dust (2)" type="Node3D" parent="." unique_id=1773657535]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1.158, -0.52, -1.235)
+metadata/unity_name = "dust (2)"
+
+[node name="GrassTrailSkoda" type="Node3D" parent="dust (2)" unique_id=385698115]
+metadata/unity_name = "GrassTrailSkoda"
+metadata/unity_layer = "displacement"
+
+[node name="SpringSource" type="Node3D" parent="dust (2)" unique_id=1571346557]
+metadata/unity_name = "SpringSource"
+metadata/unity_layer = "skystuff"
+
+[node name="slideSource" type="Node3D" parent="dust (2)" unique_id=1362167279]
+metadata/unity_name = "slideSource"
+metadata/unity_layer = "skystuff"
+
+[node name="dust (3)" type="Node3D" parent="." unique_id=1274570134]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1.169, -0.52, -1.235)
+metadata/unity_name = "dust (3)"
+
+[node name="GrassTrailSkoda" type="Node3D" parent="dust (3)" unique_id=656081831]
+metadata/unity_name = "GrassTrailSkoda"
+metadata/unity_layer = "displacement"
+
+[node name="SpringSource" type="Node3D" parent="dust (3)" unique_id=148730516]
+metadata/unity_name = "SpringSource"
+metadata/unity_layer = "skystuff"
+
+[node name="slideSource" type="Node3D" parent="dust (3)" unique_id=2096465274]
+metadata/unity_name = "slideSource"
+metadata/unity_layer = "skystuff"
+
+[node name="CenterOfMassOriginal" type="Node3D" parent="." unique_id=665252624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.205, 0.2)
+metadata/unity_name = "CenterOfMassOriginal"
+
+[editable path="TFLROT (1)/tire2kerekagyblend"]
+[editable path="TRRROT (1)/tire2kerekagyblend"]
+[editable path="TRLROT (1)/tire2kerekagyblend"]
+[editable path="TFRROT (1)/tire2kerekagyblend"]
+[editable path="Tanker/Csap"]
+[editable path="Tanker/Csap (1)"]
+[editable path="laprugo_002"]
+[editable path="Laprugo/laprugo_002"]
+[editable path="Laprugo (1)/laprugo_002"]
+[editable path="RLlaprugo (1)"]
+[editable path="RRlaprugo (1)"]
+[editable path="VonoHorog"]

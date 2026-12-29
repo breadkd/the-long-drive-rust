@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ewpa0eufmkqc"]
+
+[ext_resource type="PackedScene" uid="uid://deq5f8o31iah" path="res://assets/items/pickupable/magazin/magazin.glb" id="1"]
+[ext_resource type="Material" uid="uid://ynapycwf0c34" path="res://assets/items/pickupable/magazin/magazin01_1979.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yioh4"]
+size = Vector3(0.285, 0.17, 0.01)
+
+[node name="Magazin" type="Node3D" unique_id=2102500224]
+metadata/unity_name = "Magazin"
+metadata/unity_source = "Assets/prefabs/pickupable/Magazin.prefab"
+
+[node name="MAGAZIN" parent="." unique_id=994452356 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "MAGAZIN"
+
+[node name="Cube" parent="MAGAZIN" index="0" unique_id=517727812]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1124497717]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1064269527]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1353122076]
+shape = SubResource("BoxShape3D_yioh4")
+
+[editable path="MAGAZIN"]

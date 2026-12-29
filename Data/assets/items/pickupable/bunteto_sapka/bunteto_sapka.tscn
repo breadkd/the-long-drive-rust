@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://c8wxcsxv4nf0o"]
+
+[ext_resource type="PackedScene" uid="uid://b3go47ly2dutk" path="res://assets/items/pickupable/bunteto_sapka/buntetosapka.glb" id="1"]
+[ext_resource type="Material" uid="uid://bkptux4c7kmjk" path="res://assets/items/pickupable/bunteto_sapka/buntetosapka.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eybs5"]
+size = Vector3(0.18107274, 0.115648456, 0.27823257)
+
+[node name="buntetoSapka" type="Node3D" unique_id=1992566452]
+metadata/unity_name = "buntetoSapka"
+metadata/unity_source = "Assets/prefabs/pickupable/buntetoSapka.prefab"
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=154732295]
+transform = Transform3D(1, 0, 0, 0, 0.999715, -0.023882, 0, 0.023882, 0.999715, 0, 0.089, 0.0658)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=596190744]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1526080364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001923, 0)
+shape = SubResource("BoxShape3D_eybs5")
+
+[node name="buntetosapka" parent="." unique_id=1476086084 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.087, 0.107)
+metadata/unity_name = "buntetosapka"
+
+[node name="Circle" parent="buntetosapka" index="0" unique_id=583046214]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("2")
+
+[node name="buntetosapkaShadowsOnly" parent="." unique_id=529963506 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.087, 0.107)
+metadata/unity_name = "buntetosapkaShadowsOnly"
+
+[node name="Circle" parent="buntetosapkaShadowsOnly" index="0" unique_id=583046214]
+cast_shadow = 3
+
+[editable path="buntetosapka"]
+[editable path="buntetosapkaShadowsOnly"]

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bthq85he8c1j0"]
+
+[ext_resource type="PackedScene" uid="uid://3pmpg4t571q" path="res://assets/items/pickupable/parts/bus01/bus01_tire_felni/bus01_tire_felni.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://25u6r0ht8vec" path="res://assets/items/pickupable/parts/bus01/bus_tire_gumi/bus_tire_gumi.tscn" id="2"]
+
+[node name="Bus01WheelFull" unique_id=1563850742 instance=ExtResource("1")]
+metadata/unity_name = "Bus01WheelFull"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/variation/Bus01WheelFull.prefab"
+
+[node name="BusTireGumi" parent="GumiSlot" parent_id_path=PackedInt32Array(360595074) index="1" unique_id=160674051 instance=ExtResource("2")]

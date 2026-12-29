@@ -1,0 +1,337 @@
+[gd_scene format=3 uid="uid://cp8566yucfmyi"]
+
+[ext_resource type="PackedScene" uid="uid://t3fnhld4dspb" path="res://assets/items/animalsp/nyul/rabbi.glb" id="1"]
+[ext_resource type="Material" uid="uid://b1cwc5el0lw04" path="res://assets/shared/materials/nyulfur0.tres" id="2"]
+[ext_resource type="Material" uid="uid://dve5x4vcm8r2g" path="res://assets/items/animalsp/nyul/nyulszem.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://bx0kughml28ub" path="res://assets/items/seat/seat.tscn" id="4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_s0llh"]
+radius = 0.3
+height = 1.0
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vg3ty"]
+radius = 0.2
+height = 0.8
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_78msy"]
+radius = 0.00075
+height = 0.004
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qgyay"]
+radius = 0.00075
+height = 0.004
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wglu8"]
+radius = 0.0005
+height = 0.002
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vip2n"]
+radius = 0.0005
+height = 0.004
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3us3a"]
+radius = 0.0006
+height = 0.004
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wcyv5"]
+radius = 0.0005
+height = 0.004
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gbqb4"]
+radius = 0.0006
+height = 0.004
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_plqt4"]
+radius = 0.0005
+height = 0.004
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gt8vd"]
+size = Vector3(0.3, 0.12, 0.6)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mhrc1"]
+radius = 0.001
+height = 0.005
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6ebuo"]
+radius = 0.001
+height = 0.005
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jq2vy"]
+radius = 0.001
+height = 0.005
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_litnh"]
+radius = 0.2
+height = 1.0
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_02q0x"]
+radius = 0.25
+height = 1.05
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_comxd"]
+radius = 0.001
+height = 0.006
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7upmc"]
+radius = 0.15
+height = 0.4
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3njgi"]
+radius = 0.2
+height = 0.45
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_5n7dg"]
+radius = 0.25
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h4wgw"]
+radius = 0.001
+height = 0.005
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jwi80"]
+radius = 0.001
+height = 0.005
+
+[node name="Nyul" type="Node3D" unique_id=29810357]
+metadata/unity_name = "Nyul"
+metadata/unity_source = "Assets/prefabs/animalsp/Nyul.prefab"
+
+[node name="MainCollider" type="Node3D" parent="." unique_id=146353174 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.353, 0)
+metadata/unity_name = "MainCollider"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Collider" type="StaticBody3D" parent="MainCollider" unique_id=2081099027]
+collision_layer = 4
+collision_mask = 4029602303
+
+[node name="Capsule" type="CollisionShape3D" parent="MainCollider/Collider" unique_id=1227069174]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_s0llh")
+
+[node name="FeetCollider" type="Node3D" parent="." unique_id=355002032 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.177, 0)
+metadata/unity_name = "FeetCollider"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Collider" type="StaticBody3D" parent="FeetCollider" unique_id=307625274]
+collision_layer = 4
+collision_mask = 4029602303
+
+[node name="Capsule" type="CollisionShape3D" parent="FeetCollider/Collider" unique_id=516267389]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_vg3ty")
+
+[node name="rabbirig-alap-animalva2 (2)" parent="." unique_id=200896535 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "rabbirig-alap-animalva2 (2)"
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsaful_L" parent_id_path=PackedInt32Array(200896535, 63427584) index="1" unique_id=1711262005]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsaful_L/Collider" unique_id=1933708847]
+transform = Transform3D(-0.998945, 0.01027, -0.044749, 0.019424, 0.977672, -0.209239, 0.041601, -0.209887, -0.97684, -0.000418, -0.000751, 0.000797)
+shape = SubResource("CapsuleShape3D_78msy")
+disabled = true
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsaful_R" parent_id_path=PackedInt32Array(200896535, 819280223) index="1" unique_id=482795276]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsaful_R/Collider" unique_id=1222838978]
+transform = Transform3D(-0.998945, -0.01027, 0.044749, -0.019425, 0.977672, -0.209239, -0.041601, -0.209887, -0.97684, 0.000418, -0.000751, 0.000797)
+shape = SubResource("CapsuleShape3D_qgyay")
+disabled = true
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsaszaj" parent_id_path=PackedInt32Array(200896535, 377318127) index="1" unique_id=174032536]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsaszaj/Collider" unique_id=1164956760]
+transform = Transform3D(-1, 0, 0, 0, 0.740619, 0.671925, 0, 0.671926, -0.740619, 0, 0.002562, -0.000523)
+shape = SubResource("CapsuleShape3D_wglu8")
+disabled = true
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/rleg2_L" parent_id_path=PackedInt32Array(200896535, 428263619) index="1" unique_id=1740836956]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/rleg2_L/Collider" unique_id=1400518598]
+transform = Transform3D(-0.99694, -0.030227, 0.072085, 0.014543, 0.834374, 0.551006, -0.076801, 0.550368, -0.831382, 0.000175, 0.003481, 0.000801)
+shape = SubResource("CapsuleShape3D_vip2n")
+disabled = true
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/fleg2_L" parent_id_path=PackedInt32Array(200896535, 1371941678) index="1" unique_id=1167362828]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/fleg2_L/Collider" unique_id=1002393110]
+transform = Transform3D(-0.999024, -0.007344, 0.043556, -0.017455, 0.971463, -0.236544, -0.040576, -0.237073, -0.970644, 0.000275, -0.001575, -0.003914)
+shape = SubResource("CapsuleShape3D_3us3a")
+disabled = true
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/rleg2_R" parent_id_path=PackedInt32Array(200896535, 808624287) index="1" unique_id=1829082157]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/rleg2_R/Collider" unique_id=919052913]
+transform = Transform3D(-0.997942, 0.029482, -0.056949, -0.002757, 0.867509, 0.497416, 0.064068, 0.49655, -0.865641, -0.000109, 0.00361, 0.000662)
+shape = SubResource("CapsuleShape3D_wcyv5")
+disabled = true
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/fleg2_R" parent_id_path=PackedInt32Array(200896535, 1335970399) index="1" unique_id=1098645087]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/fleg2_R/Collider" unique_id=264611787]
+transform = Transform3D(-0.998919, 0.007016, -0.045949, 0.017704, 0.971456, -0.236556, 0.042977, -0.237113, -0.970531, -0.000284, -0.001575, -0.003913)
+shape = SubResource("CapsuleShape3D_gbqb4")
+disabled = true
+
+[node name="Icosphere" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D" parent_id_path=PackedInt32Array(200896535, 19401669) index="18" unique_id=1309271137]
+layers = 512
+surface_material_override/0 = ExtResource("2")
+
+[node name="Sphere" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D" parent_id_path=PackedInt32Array(200896535, 19401669) index="19" unique_id=1980719570]
+layers = 512
+surface_material_override/0 = ExtResource("3")
+
+[node name="picsa" type="BoneAttachment3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D" parent_id_path=PackedInt32Array(200896535, 19401669) index="21" unique_id=353908352]
+bone_name = "picsa"
+bone_idx = 0
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsa" unique_id=442171664]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsa/Collider" unique_id=2095986997]
+transform = Transform3D(-1, 0, 0, 0, 0.208827, -0.977953, 0, -0.977953, -0.208827, 0, -0.000427, 0.002)
+shape = SubResource("CapsuleShape3D_plqt4")
+disabled = true
+
+[node name="Seat" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsa" unique_id=342055690 instance=ExtResource("4")]
+transform = Transform3D(-0.01, 0, 0, 0, 0.003361, -0.009418, 0, -0.009418, -0.003361, 0, 0.001612, -0.004099)
+visible = false
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsa/Seat" unique_id=394080004]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsa/Seat/Collider" unique_id=384455233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.379602, -0.391515)
+shape = SubResource("BoxShape3D_gt8vd")
+
+[node name="fleg1_L" type="BoneAttachment3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D" parent_id_path=PackedInt32Array(200896535, 19401669) index="22" unique_id=984683039]
+bone_name = "fleg1_L"
+bone_idx = 11
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/fleg1_L" unique_id=947065265]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/fleg1_L/Collider" unique_id=385538721]
+transform = Transform3D(-0.997284, -0.073607, -0.002611, -0.004194, 0.021362, 0.999763, -0.073534, 0.997058, -0.021613, -0.00012, -0.000362, 0.001275)
+shape = SubResource("CapsuleShape3D_mhrc1")
+disabled = true
+
+[node name="fleg1_R" type="BoneAttachment3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D" parent_id_path=PackedInt32Array(200896535, 19401669) index="23" unique_id=187921451]
+bone_name = "fleg1_R"
+bone_idx = 15
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/fleg1_R" unique_id=1188697373]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/fleg1_R/Collider" unique_id=2071352883]
+transform = Transform3D(-0.997105, 0.076001, 0.002309, 0.003943, 0.021368, 0.999764, 0.075934, 0.996879, -0.021606, 0.000122, -0.000362, 0.001275)
+shape = SubResource("CapsuleShape3D_6ebuo")
+disabled = true
+
+[node name="picsahat" type="BoneAttachment3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D" parent_id_path=PackedInt32Array(200896535, 19401669) index="24" unique_id=1066937927]
+bone_name = "picsahat"
+bone_idx = 1
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsahat" unique_id=646609094]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsahat/Collider" unique_id=1810910466]
+transform = Transform3D(-1, 0, 0, 0, 0.977953, -0.208827, 0, -0.208827, -0.977952, 0, 0.000723, -0.002513)
+shape = SubResource("CapsuleShape3D_jq2vy")
+disabled = true
+
+[node name="BodyCollider" type="Node3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsahat" unique_id=1087529924 groups=["Flesh"]]
+transform = Transform3D(0.01, 0, 0, 0, 0.009958, 0.000918, 0, -0.000918, 0.009958, 0, 0.001012, -0.002595)
+metadata/unity_name = "BodyCollider"
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsahat/BodyCollider" unique_id=556116330]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsahat/BodyCollider/Collider" unique_id=608487284]
+shape = SubResource("CapsuleShape3D_litnh")
+
+[node name="Trigger" type="Area3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsahat/BodyCollider" unique_id=1754614945]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsahat/BodyCollider/Trigger" unique_id=316697337]
+shape = SubResource("CapsuleShape3D_02q0x")
+
+[node name="picsafej" type="BoneAttachment3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D" parent_id_path=PackedInt32Array(200896535, 19401669) index="25" unique_id=2133292262]
+bone_name = "picsafej"
+bone_idx = 2
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej" unique_id=1408299966]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej/Collider" unique_id=400456252]
+transform = Transform3D(-1, 0, 0, 0, 0.99436, 0.106053, 0, 0.106052, -0.99436, 0, -0.001633, -0.001411)
+shape = SubResource("CapsuleShape3D_comxd")
+disabled = true
+
+[node name="HeadCollider" type="Node3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej" unique_id=338142107 groups=["Flesh"]]
+transform = Transform3D(-0.01, 0, 0, 0, 0.009744, -0.002249, 0, -0.002249, -0.009744, 0, 5.4e-05, -0.001663)
+metadata/unity_name = "HeadCollider"
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej/HeadCollider" unique_id=555645008]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej/HeadCollider/Collider" unique_id=1244867861]
+shape = SubResource("CapsuleShape3D_7upmc")
+
+[node name="Trigger" type="Area3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej/HeadCollider" unique_id=1468416238]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej/HeadCollider/Trigger" unique_id=126974792]
+shape = SubResource("CapsuleShape3D_3njgi")
+
+[node name="Eye" type="Node3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej" unique_id=374482783]
+transform = Transform3D(1, 0, 0, 0, 0.263581, -0.964637, 0, 0.964637, 0.263581, 0, 0.001238, -0.001738)
+metadata/unity_name = "Eye"
+
+[node name="PlayerDeathTrigger" type="Node3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej" unique_id=314626373]
+transform = Transform3D(-0.01, 0, 0, 0, 0.009744, -0.002249, 0, -0.002249, -0.009744, 0, 5.4e-05, -0.001663)
+visible = false
+metadata/unity_name = "PlayerDeathTrigger"
+metadata/unity_layer = "playerdeath"
+
+[node name="Trigger" type="Area3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej/PlayerDeathTrigger" unique_id=1420793057]
+collision_layer = 134217728
+collision_mask = 4026537160
+
+[node name="Sphere" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/picsafej/PlayerDeathTrigger/Trigger" unique_id=373538387]
+shape = SubResource("SphereShape3D_5n7dg")
+
+[node name="rleg1_L" type="BoneAttachment3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D" parent_id_path=PackedInt32Array(200896535, 19401669) index="26" unique_id=241672168]
+bone_name = "rleg1_L"
+bone_idx = 9
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/rleg1_L" unique_id=1661112020]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/rleg1_L/Collider" unique_id=1905089698]
+transform = Transform3D(-0.994652, -0.069335, 0.07655, -0.099621, 0.83966, -0.533897, -0.027258, -0.538668, -0.842077, -8.5e-05, 0.001027, -0.000349)
+shape = SubResource("CapsuleShape3D_h4wgw")
+disabled = true
+
+[node name="rleg1_R" type="BoneAttachment3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D" parent_id_path=PackedInt32Array(200896535, 19401669) index="27" unique_id=62369241]
+bone_name = "rleg1_R"
+bone_idx = 13
+
+[node name="Collider" type="StaticBody3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/rleg1_R" unique_id=285733893]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="rabbirig-alap-animalva2 (2)/Armature/Skeleton3D/rleg1_R/Collider" unique_id=1081133623]
+transform = Transform3D(-0.995765, 0.053134, -0.075033, 0.086572, 0.816669, -0.570576, 0.03096, -0.574655, -0.81781, 6.6e-05, 0.00102, -0.00032)
+shape = SubResource("CapsuleShape3D_jwi80")
+disabled = true
+
+[editable path="rabbirig-alap-animalva2 (2)"]

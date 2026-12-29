@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_bumper_rear_chrome.res" id="1"]
+
+[node name="Car12RearBumper" type="Node3D" unique_id=1866562916]
+
+[node name="car 12 rear bumper chrome" type="MeshInstance3D" parent="." unique_id=531837385]
+mesh = ExtResource("1")
+metadata/tld_cond = ["car 12 rear bumper chrome", "metals", false, []]

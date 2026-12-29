@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cd3pototaqdb1"]
+
+[ext_resource type="Script" uid="uid://b8kqxxfhu0lli" path="res://addons/tld_items/make_tld_scatter.gd" id="1"]
+
+[node name="MakeTldScatter" type="Node" unique_id=1512976210]
+script = ExtResource("1")

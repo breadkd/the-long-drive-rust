@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://t64vtjynoe01"]
+
+[ext_resource type="Script" uid="uid://bcepirr24jecd" path="res://addons/tld_items/tld_csatornakert.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ca2kyqcpuo8hu" path="res://assets/items/buildings/buildings_road_desert/csatornakert/csatornakert.glb" id="2"]
+
+[node name="csatornakert" type="Node3D" unique_id=210222885]
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=1869378573 instance=ExtResource("2")]
+
+[node name="Spawn" type="Node3D" parent="." unique_id=808803507]
+
+[node name="Loot1" type="Node3D" parent="Spawn" unique_id=113546356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 1.7, 4)
+
+[node name="Loot2" type="Node3D" parent="Spawn" unique_id=1667372489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.92, 1.7, 4)

@@ -1,0 +1,202 @@
+[gd_scene format=3 uid="uid://bbdp2qv31i417"]
+
+[ext_resource type="ArrayMesh" uid="uid://cridc5iwwymvp" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/kmh_meter_21_2.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://beis0sou81m01" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/kmh_meter_21_2_szamlap.res" id="3"]
+[ext_resource type="Material" uid="uid://dr26ylrsekuu3" path="res://assets/items/pickupable/parts/car06/car06_kmh/car06kmh.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://bgr1om8p5kwxx" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/kmh_meter_mutato_kozep.res" id="5"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://cq8boa1kup4l5" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/kmh_napi_nullazo.res" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://ct0qsy6raxbk8" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/mkh_meter_mutato_bot.res" id="8"]
+[ext_resource type="Material" uid="uid://bt0hi5mibeep3" path="res://assets/shared/materials/mutato_white.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://ceb7la8dr3kt" path="res://assets/shared/meshes/kmszamlalo_meshes/0.res" id="10"]
+[ext_resource type="Material" uid="uid://ctq8k8w08miel" path="res://assets/shared/materials/kmh_szamlalo_off.tres" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://dtfnbktm53sup" path="res://assets/shared/meshes/kmszamlalo_meshes/1.res" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://cy3yx5uxuflek" path="res://assets/shared/meshes/kmszamlalo_meshes/2.res" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://bghgybft6s4q1" path="res://assets/shared/meshes/kmszamlalo_meshes/3.res" id="14"]
+[ext_resource type="ArrayMesh" uid="uid://bn3vdffq3e6s5" path="res://assets/shared/meshes/kmszamlalo_meshes/4.res" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://b0lri3o4lw14j" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/kmh_meter_plexi.res" id="16"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://b1j6ig36sfq5r" path="res://assets/items/pickupable/parts/_shared/tarbanckmh_meshes/0_001.res" id="18"]
+[ext_resource type="Material" uid="uid://bxj6r014wqefw" path="res://assets/shared/materials/kmh_szamlalo_doff.tres" id="19"]
+[ext_resource type="ArrayMesh" uid="uid://c0nx2xgvccraf" path="res://assets/items/pickupable/parts/_shared/tarbanckmh_meshes/1_001.res" id="20"]
+[ext_resource type="ArrayMesh" uid="uid://b1sfeyp10g4e5" path="res://assets/items/pickupable/parts/_shared/tarbanckmh_meshes/2_001.res" id="21"]
+[ext_resource type="ArrayMesh" uid="uid://dfs18n2nesxxs" path="res://assets/items/pickupable/parts/_shared/tarbanckmh_meshes/3_001.res" id="22"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ofkj2"]
+size = Vector3(0.12016931, 0.120186046, 0.040061228)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pot7i"]
+size = Vector3(0.03, 0.03, 0.076913685)
+
+[node name="Car06Kmh" type="Node3D" unique_id=1981704958]
+metadata/unity_name = "Car06Kmh"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car06/Car06Kmh.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1039213773]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1237551853]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=975602832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002002, 0.002136, -0.007525)
+shape = SubResource("BoxShape3D_ofkj2")
+
+[node name="kmh meter 21,2" type="MeshInstance3D" parent="." unique_id=310786936]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.002127, 0.001628, -0.009418)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "kmh meter 21,2"
+
+[node name="kmh meter 21,2 szamlap" type="MeshInstance3D" parent="." unique_id=848576727]
+transform = Transform3D(-1, 0, 1e-06, 0, 1, 0, -1e-06, 0, -1, -0.002127, 0.001628, -0.009418)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "kmh meter 21,2 szamlap"
+metadata/lit_mat = "res://assets/shared/materials/lit/car06kmhon__car06kmh.tres"
+
+[node name="kmh meter mutato kozep" type="MeshInstance3D" parent="." unique_id=596029396]
+transform = Transform3D(-1, 0, 1e-06, 0, 1, 0, -1e-06, 0, -1, -0.002127, 0.001628, -0.009418)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "kmh meter mutato kozep"
+
+[node name="kmh napi nullazo" type="MeshInstance3D" parent="." unique_id=354982027]
+transform = Transform3D(-1, 0, 1e-06, 0, 1, 0, -1e-06, 0, -1, -0.002128, -0.043134, 0.012951)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "kmh napi nullazo"
+
+[node name="Mutato" type="Node3D" parent="." unique_id=1241738510]
+transform = Transform3D(1, 0, -1e-06, 0, 1, 0, 1e-06, 0, 1, -0.002127, 0.001628, -0.009418)
+metadata/unity_name = "Mutato"
+
+[node name="mkh meter mutato bot" type="MeshInstance3D" parent="Mutato" unique_id=603669586]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "mkh meter mutato bot"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="kmszamlalo" type="Node3D" parent="." unique_id=1210569266]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.0026, 0.01778, -0.0055)
+metadata/unity_name = "kmszamlalo"
+
+[node name="GameObject" type="Node3D" parent="kmszamlalo" unique_id=1682868211]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="0" type="MeshInstance3D" parent="kmszamlalo/GameObject" unique_id=1597715700]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "0"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlalodon__kmh_szamlalo_off.tres"
+
+[node name="GameObject2" type="Node3D" parent="kmszamlalo" unique_id=1896825511]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="1" type="MeshInstance3D" parent="kmszamlalo/GameObject2" unique_id=39352255]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "1"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="GameObject3" type="Node3D" parent="kmszamlalo" unique_id=1325411387]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="2" type="MeshInstance3D" parent="kmszamlalo/GameObject3" unique_id=1159714693]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "2"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="GameObject4" type="Node3D" parent="kmszamlalo" unique_id=324383544]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="3" type="MeshInstance3D" parent="kmszamlalo/GameObject4" unique_id=1572511037]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "3"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="GameObject5" type="Node3D" parent="kmszamlalo" unique_id=1454851819]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="4" type="MeshInstance3D" parent="kmszamlalo/GameObject5" unique_id=1132695572]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("15")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "4"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="kmh meter plexi" type="MeshInstance3D" parent="." unique_id=1351560135]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.002127, 0.001054, -0.007938)
+mesh = ExtResource("16")
+surface_material_override/0 = ExtResource("17")
+metadata/unity_name = "kmh meter plexi"
+
+[node name="TripReset" type="Node3D" parent="." unique_id=1268795183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0026, -0.0433, 0.0284)
+metadata/unity_name = "TripReset"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="TripReset" unique_id=940155227]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="TripReset/Collider" unique_id=1967805081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.023457)
+shape = SubResource("BoxShape3D_pot7i")
+
+[node name="20" type="Node3D" parent="." unique_id=2121019139]
+transform = Transform3D(-99.99999, 0, 0, 0, 40.44904, -91.45422, 0, -91.45422, -40.449036, 0.00704, -0.0144, -0.00515)
+metadata/unity_name = "20"
+
+[node name="0_001" type="MeshInstance3D" parent="20" unique_id=464877971]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("19")
+metadata/unity_name = "0.001"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlalodon__kmh_szamlalo_doff.tres"
+
+[node name="21" type="Node3D" parent="." unique_id=176465315]
+transform = Transform3D(-99.99999, 0, 0, 0, 40.44904, -91.45422, 0, -91.45422, -40.449036, 0.00704, -0.0144, -0.00515)
+metadata/unity_name = "21"
+
+[node name="1_001" type="MeshInstance3D" parent="21" unique_id=444412356]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("20")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "1.001"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="22" type="Node3D" parent="." unique_id=1442548434]
+transform = Transform3D(-99.99999, 0, 0, 0, 40.44904, -91.45422, 0, -91.45422, -40.449036, 0.00704, -0.0144, -0.00515)
+metadata/unity_name = "22"
+
+[node name="2_001" type="MeshInstance3D" parent="22" unique_id=1716414938]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("21")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "2.001"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="23" type="Node3D" parent="." unique_id=645989420]
+transform = Transform3D(-99.99999, 0, 0, 0, 40.44904, -91.45422, 0, -91.45422, -40.449036, 0.00704, -0.0144, -0.00515)
+metadata/unity_name = "23"
+
+[node name="3_001" type="MeshInstance3D" parent="23" unique_id=1260028040]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("22")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "3.001"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"

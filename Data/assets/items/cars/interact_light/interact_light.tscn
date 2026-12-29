@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cyjpeqf78ea51"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hnhmw"]
+size = Vector3(0.1, 0.1, 0.1)
+
+[node name="InteractLight" type="Node3D" unique_id=1085823611]
+metadata/unity_name = "InteractLight"
+metadata/unity_source = "Assets/prefabs/cars/InteractLight.prefab"
+
+[node name="Trigger" type="Area3D" parent="." unique_id=1603583429]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Trigger" unique_id=1370837450]
+shape = SubResource("BoxShape3D_hnhmw")
+
+[node name="LightHandObj" type="Node3D" parent="." unique_id=945473840]
+metadata/unity_name = "LightHandObj"

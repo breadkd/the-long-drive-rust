@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://vedkqpyu4efh"]
+
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://cp3da1rokhi4d" path="res://assets/shared/meshes/car01_engine2_meshes/cooler_cap.res" id="2"]
+[ext_resource type="Material" uid="uid://866orchaaq06" path="res://assets/shared/materials/goldmetal.tres" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://dk0xc8hh26hnc" path="res://assets/shared/meshes/car01_engine2_meshes/cooler.res" id="4"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://b7euo0p1d2sjt" path="res://assets/shared/meshes/car01_engine2_meshes/cooler_fan.res" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://dvdxtofkqaxvm" path="res://assets/shared/meshes/car01_engine2_meshes/tarcsa_1.res" id="7"]
+[ext_resource type="Material" uid="uid://bsqx0d47kblfx" path="res://assets/shared/materials/feketefem.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://v5rreswvh0cv" path="res://assets/shared/meshes/car01_engine2_meshes/cooler_frame.res" id="9"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://cw7eo6v13qb4b" path="res://assets/shared/meshes/car01_engine2_meshes/cooler_hole_object.res" id="11"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://dbk7s17ko2bwe" path="res://assets/shared/meshes/car01_engine2_meshes/ekszijj_1.res" id="13"]
+[ext_resource type="Material" uid="uid://dh8hi2m2myw11" path="res://assets/shared/materials/leather1_used_4.tres" id="14"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x2ww0"]
+size = Vector3(0.091601476, 0.3176257, 0.34450024)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4qm7h"]
+size = Vector3(0.076728895, 0.2354953, 0.23883268)
+
+[node name="Car01Coolant" type="Node3D" unique_id=369610348]
+metadata/unity_name = "Car01Coolant"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car01/Car01Coolant.prefab"
+
+[node name="TankCap (1)" parent="." unique_id=1874327601 instance=ExtResource("1")]
+transform = Transform3D(0, -1, 0, 0, 0, -1, 1, 0, 0, -0.1302, 0.1697, 0.062)
+metadata/unity_name = "TankCap (1)"
+
+[node name="TankCap1Closed" type="Node3D" parent="." unique_id=1539824937]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.129653, 0.161078, 0.062287)
+metadata/unity_name = "TankCap1Closed"
+
+[node name="TankCap1Open" type="Node3D" parent="." unique_id=975005851]
+transform = Transform3D(0.991119, -0.131716, 0.018291, 0.131739, 0.991285, 0, -0.018131, 0.00241, 0.999833, -0.0565, 0.16161, 0.0636)
+metadata/unity_name = "TankCap1Open"
+
+[node name="cooler cap1" type="MeshInstance3D" parent="." unique_id=921314395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.129653, 0.161078, 0.062288)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "cooler cap1"
+
+[node name="TankCap2Closed" type="Node3D" parent="." unique_id=2093655712]
+transform = Transform3D(1, 0, 0, 0, -1, 0, 0, 0, -1, -0.129653, -0.19105, 0.062287)
+metadata/unity_name = "TankCap2Closed"
+
+[node name="TankCap2Open" type="Node3D" parent="." unique_id=274716859]
+transform = Transform3D(0.12621, 0.991417, 0.034099, 0.175779, -0.056181, 0.982825, 0.976306, -0.118048, -0.181361, -0.0522, -0.1904, 0.0641)
+metadata/unity_name = "TankCap2Open"
+
+[node name="cooler cap2" type="MeshInstance3D" parent="." unique_id=99352893]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, -0.129653, -0.19105, 0.062288)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "cooler cap2"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1146730784 groups=["Metal"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=946957031]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1878704085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.043183, -0.013771, 0.012493)
+shape = SubResource("BoxShape3D_x2ww0")
+
+[node name="Collider (1)" type="Node3D" parent="Collider" unique_id=395671486 groups=["Metal"]]
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider/Collider (1)" unique_id=1185227915]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider (1)/Collider" unique_id=1853730245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.038616, -0.013771, 0.012493)
+shape = SubResource("BoxShape3D_4qm7h")
+
+[node name="TankCap (2)" parent="." unique_id=591377986 instance=ExtResource("1")]
+transform = Transform3D(0, 1, 0, 0, 0, 1, 1, 0, 0, -0.1312, -0.1984, 0.0616)
+metadata/unity_name = "TankCap (2)"
+
+[node name="cooler" type="MeshInstance3D" parent="." unique_id=442835473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007538, -0.016185, -0.050118)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "cooler"
+
+[node name="cooler fan" type="Node3D" parent="." unique_id=993354679]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.007538, -0.015976, -0.062719)
+metadata/unity_name = "cooler fan"
+
+[node name="mesh" type="MeshInstance3D" parent="cooler fan" unique_id=633333615]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("5")
+metadata/mesh_part = true
+
+[node name="tarcsa 1" type="MeshInstance3D" parent="cooler fan" unique_id=1936451902]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.0003, 0.000461, 0.099769)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "tarcsa 1"
+
+[node name="cooler frame" type="MeshInstance3D" parent="." unique_id=255868029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007538, -0.016185, -0.050118)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "cooler frame"
+
+[node name="cooler hole object" type="MeshInstance3D" parent="." unique_id=382190025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007538, -0.016185, -0.050118)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "cooler hole object"
+
+[node name="PartConDarkmetal" type="Node3D" parent="." unique_id=495530005]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0, 0)
+metadata/unity_name = "PartConDarkmetal"
+
+[node name="ekszijj 1" type="MeshInstance3D" parent="." unique_id=1606547829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046333, -0.086192, -0.162488)
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("14")
+metadata/unity_name = "ekszijj 1"
+
+[node name="PartConLeather" type="Node3D" parent="." unique_id=222724465]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0, 0)
+metadata/unity_name = "PartConLeather"

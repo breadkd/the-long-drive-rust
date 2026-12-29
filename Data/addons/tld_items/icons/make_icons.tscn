@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cyyro3slbxwbk" path="res://addons/tld_items/icons/make_icons.gd" id="1"]
+
+[node name="MakeIcons" type="Node" unique_id=164286738]
+script = ExtResource("1")

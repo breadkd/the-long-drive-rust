@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://b645hingm4uxv"]
+
+[ext_resource type="ArrayMesh" uid="uid://bfx2i1t7b7vqw" path="res://assets/shared/meshes/car07_meshes/glove_store_knob.res" id="1"]
+[ext_resource type="Material" uid="uid://chsrq5aufrc73" path="res://assets/shared/materials/metal2_0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://doh6x0m40i5y7" path="res://assets/shared/meshes/car07_meshes/glove_store.res" id="3"]
+[ext_resource type="Material" uid="uid://38ush0ei5wqn" path="res://assets/shared/materials/car071_used.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pqqgk"]
+size = Vector3(0.31500942, 0.0125003755, 0.10188831)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lih6l"]
+size = Vector3(0.3111512, 0.011303684, 0.057251245)
+
+[node name="Car07Kesztyutarto" type="Node3D" unique_id=1717836589]
+metadata/unity_name = "Car07Kesztyutarto"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car07/Car07Kesztyutarto.prefab"
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=2033007390]
+metadata/unity_name = "PartConMetal"
+
+[node name="Car06Kesztyutarto" type="Node3D" parent="." unique_id=1047711089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.032954, 0.001702, 0.005039)
+metadata/unity_name = "Car06Kesztyutarto"
+
+[node name="glove store knob" type="MeshInstance3D" parent="Car06Kesztyutarto" unique_id=429769111]
+transform = Transform3D(1, 1e-06, 0, 0, 0, -1, -1e-06, 1, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "glove store knob"
+
+[node name="glove store" type="MeshInstance3D" parent="Car06Kesztyutarto" unique_id=294160031]
+transform = Transform3D(1, 1e-06, 0, 0, 0, -1, -1e-06, 1, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "glove store"
+
+[node name="Collider (1)" type="Node3D" parent="Car06Kesztyutarto" unique_id=1134444015 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.588928, 0.808186, 0, -0.808186, 0.588928, 0, 0.0184, 0.0197)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Car06Kesztyutarto/Collider (1)" unique_id=1698290033]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Car06Kesztyutarto/Collider (1)/Collider" unique_id=1785274781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001297, 0.025944)
+shape = SubResource("BoxShape3D_pqqgk")
+
+[node name="Collider (2)" type="Node3D" parent="Car06Kesztyutarto/Collider (1)" unique_id=532375726 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.533937, -0.845525, 0, 0.845525, 0.533937, 0, -0.0244, 0.0866)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Car06Kesztyutarto/Collider (1)/Collider (2)" unique_id=799317267]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Car06Kesztyutarto/Collider (1)/Collider (2)/Collider" unique_id=806117916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001433, 0)
+shape = SubResource("BoxShape3D_lih6l")
+
+[node name="glove store knob black" type="MeshInstance3D" parent="Car06Kesztyutarto" unique_id=1479828281]
+transform = Transform3D(1, 1e-06, 0, 0, 0, -1, -1e-06, 1, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "glove store knob black"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=1374418482]
+metadata/unity_name = "PartConDarkMetal"

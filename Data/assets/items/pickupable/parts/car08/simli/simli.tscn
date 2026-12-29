@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://brghslwiudvf0"]
+
+[ext_resource type="ArrayMesh" uid="uid://byu5chp14lrv6" path="res://assets/shared/meshes/car08_meshes/simlis.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3tqjw"]
+size = Vector3(0.07659833, 0.007260874, 0.04534953)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6l56v"]
+size = Vector3(0.07308255, 0.007260874, 0.04534953)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k2srq"]
+size = Vector3(0.07308255, 0.007260874, 0.04534953)
+
+[node name="Simli" type="Node3D" unique_id=257024276]
+metadata/unity_name = "Simli"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car08/Simli.prefab"
+
+[node name="simlis" type="Node3D" parent="." unique_id=109745651]
+metadata/unity_name = "simlis"
+
+[node name="mesh" type="MeshInstance3D" parent="simlis" unique_id=1406296798]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="Collider" type="Node3D" parent="simlis" unique_id=880089972 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0248, -0.0092)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="simlis/Collider" unique_id=628405187]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="simlis/Collider/Collider" unique_id=1902877338]
+shape = SubResource("BoxShape3D_3tqjw")
+
+[node name="Collider (1)" type="Node3D" parent="simlis" unique_id=1262401385 groups=["Metal"]]
+transform = Transform3D(0.608604, 0.793474, 0, -0.793474, 0.608604, 0, 0, 0, 1, 0.0604, -0.0022, -0.0092)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="simlis/Collider (1)" unique_id=1619326080]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="simlis/Collider (1)/Collider" unique_id=780494085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001758, 0, 0)
+shape = SubResource("BoxShape3D_6l56v")
+
+[node name="Collider (2)" type="Node3D" parent="simlis" unique_id=438428396 groups=["Metal"]]
+transform = Transform3D(0.608609, -0.79347, 0, 0.79347, 0.608609, 0, 0, 0, 1, -0.0604, -0.0022, -0.0092)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="simlis/Collider (2)" unique_id=1793589089]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="simlis/Collider (2)/Collider" unique_id=972389757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001758, 0, 0)
+shape = SubResource("BoxShape3D_k2srq")

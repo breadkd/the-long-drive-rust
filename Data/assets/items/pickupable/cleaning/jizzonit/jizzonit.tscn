@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://bhqofpki36t42"]
+
+[ext_resource type="ArrayMesh" uid="uid://nkrbfta2ddlp" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonit_meshes/ravasz.res" id="1"]
+[ext_resource type="Material" uid="uid://dl7px3uxluyw3" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonitflakon.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://c88hqvk0eluq4" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonit_meshes/flakon.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://s0hjp2qnde1g" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonit_meshes/kep.res" id="4"]
+[ext_resource type="Material" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonit01.tres" id="5"]
+[ext_resource type="Script" uid="uid://c1rqd2cb8qvxp" path="res://addons/tld_items/tld_random_look.gd" id="6"]
+[ext_resource type="Material" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonit02.tres" id="7"]
+[ext_resource type="Material" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonit03.tres" id="8"]
+[ext_resource type="Material" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonit04.tres" id="9"]
+[ext_resource type="Material" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonit05.tres" id="10"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_crges"]
+size = Vector3(0.106656455, 0.22386602, 0.109288014)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t67ow"]
+size = Vector3(0.047956113, 0.098424524, 0.15779935)
+
+[node name="Jizzonit" type="Node3D" unique_id=1999675741]
+metadata/unity_name = "Jizzonit"
+metadata/unity_source = "Assets/prefabs/pickupable/cleaning/Jizzonit.prefab"
+
+[node name="ravasz" type="Node3D" parent="." unique_id=1888241332]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.000155, 0.186238, -0.058014)
+metadata/unity_name = "ravasz"
+
+[node name="ravasz" type="MeshInstance3D" parent="ravasz" unique_id=1035016690]
+transform = Transform3D(-100, 0, 0, 0, 100, 7e-06, 0, 7e-06, -100, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "ravasz"
+
+[node name="jizzonit" type="Node3D" parent="." unique_id=993718166]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "jizzonit"
+
+[node name="Flakon" type="MeshInstance3D" parent="jizzonit" unique_id=594799594]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99999, 0, 99.99999, 1.2e-05, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Flakon"
+
+[node name="Kep" type="MeshInstance3D" parent="jizzonit" unique_id=1675542965]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99999, 0, 99.99999, 1.2e-05, 0, 0, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+script = ExtResource("6")
+looks = [ExtResource("5"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10")]
+metadata/unity_name = "Kep"
+
+[node name="Collider" type="Node3D" parent="." unique_id=532602198]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=784961420]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=486702849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.00245, 0.001222)
+shape = SubResource("BoxShape3D_crges")
+
+[node name="Hole" type="Node3D" parent="." unique_id=183620160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1941, -0.1067)
+metadata/unity_name = "Hole"
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=786541817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1931, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=221152589]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1262576196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.033996, -0.018697)
+shape = SubResource("BoxShape3D_t67ow")
+
+[node name="RH" type="Node3D" parent="." unique_id=673869738]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.119, 0)
+metadata/unity_name = "RH"
+
+[node name="LH" type="Node3D" parent="." unique_id=1388946927]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0.119, 0)
+metadata/unity_name = "LH"

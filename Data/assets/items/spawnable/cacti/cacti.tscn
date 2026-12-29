@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://c7ulipfugb5s8"]
+
+[ext_resource type="PackedScene" uid="uid://dj41op3an4vbe" path="res://assets/items/spawnable/cacti/cacti2.glb" id="1"]
+[ext_resource type="Material" uid="uid://bci6ngg5n523j" path="res://assets/shared/materials/cacti.tres" id="2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sfnx5"]
+radius = 0.25
+height = 3.4
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iyvje"]
+size = Vector3(0.6, 1.5, 1.2)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_udqhl"]
+radius = 0.14892578
+height = 3.263616
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qqmgj"]
+radius = 0.13531494
+height = 1.0955915
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_i2i5y"]
+radius = 0.095718384
+height = 0.93380535
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_uvk1r"]
+radius = 0.12820944
+height = 0.62728196
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_e5rgn"]
+radius = 0.091463335
+height = 0.62304026
+
+[node name="Cacti" type="Node3D" unique_id=67979134 groups=["Plant"]]
+metadata/unity_name = "Cacti"
+metadata/unity_source = "Assets/prefabs/spawnable/Cacti.prefab"
+
+[node name="Trigger" type="Area3D" parent="." unique_id=514579060]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Trigger" unique_id=273585809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+shape = SubResource("CapsuleShape3D_sfnx5")
+
+[node name="Box" type="CollisionShape3D" parent="Trigger" unique_id=1553567573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 1.6, 0.05)
+shape = SubResource("BoxShape3D_iyvje")
+
+[node name="CACTI2" parent="." unique_id=1385276097 groups=["Plant"] instance=ExtResource("1")]
+transform = Transform3D(-0.15, 0, 0, 0, 0.15, 0, 0, 0, -0.15, 0, 1.493, -0.007)
+metadata/unity_name = "CACTI2"
+
+[node name="Cylinder_002" parent="CACTI2" index="0" unique_id=1755209219]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Impostor" type="Node3D" parent="." unique_id=436198534]
+metadata/unity_name = "Impostor"
+
+[node name="Collider" type="Node3D" parent="." unique_id=2031790972 groups=["Plant"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.686, 0)
+visible = false
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=388692352]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=857287603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.133083, -0.003296)
+shape = SubResource("CapsuleShape3D_udqhl")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1114719668 groups=["Plant"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.686, 0.485)
+visible = false
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1078493]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=368143173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.073915, -0.00058)
+shape = SubResource("CapsuleShape3D_qqmgj")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=1267145611 groups=["Plant"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.165, 1.483, -0.362)
+visible = false
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=757244347]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1362352195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.079078, -0.002304)
+shape = SubResource("CapsuleShape3D_i2i5y")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=748263480 groups=["Plant"]]
+transform = Transform3D(1, 0, 0, 0, 0.606874, -0.794798, 0, 0.794798, 0.606874, 0.001, 1.115, 0.28)
+visible = false
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=781753328]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=1633224671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.036152, -0.023912)
+shape = SubResource("CapsuleShape3D_uvk1r")
+
+[node name="Collider (4)" type="Node3D" parent="." unique_id=180552691 groups=["Plant"]]
+transform = Transform3D(0.911026, 0.264028, -0.316735, 0, 0.768123, 0.640302, 0.41235, -0.583331, 0.69978, 0.108, 1.031, -0.232)
+visible = false
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (4)" unique_id=528880032]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (4)/Collider" unique_id=1014135367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.031812, -0.012065)
+shape = SubResource("CapsuleShape3D_e5rgn")
+
+[editable path="CACTI2"]

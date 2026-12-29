@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bvd6l4ccktrcd"]
+
+[ext_resource type="ArrayMesh" uid="uid://bb8pnyatrx86c" path="res://assets/shared/meshes/gold_meshes/cube.res" id="1"]
+[ext_resource type="Material" uid="uid://eqoycghhqeso" path="res://assets/shared/materials/gold.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0lp2i"]
+size = Vector3(0.10499999, 0.27999997, 0.052499995)
+
+[node name="gold" type="Node3D" unique_id=384288990 groups=["Metal"]]
+metadata/unity_name = "gold"
+metadata/unity_source = "Assets/prefabs/pickupable/gold.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=2118319801]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=1213066674]
+shape = SubResource("BoxShape3D_0lp2i")
+
+[node name="mesh" type="MeshInstance3D" parent="." unique_id=381497218]
+transform = Transform3D(-100, 0, 0, 0, 100, 0, 0, 0, -100, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true

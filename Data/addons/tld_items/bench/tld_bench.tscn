@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c4ejynw1pg1m6"]
+
+[ext_resource type="Script" uid="uid://lyj88thw4dla" path="res://addons/tld_items/bench/tld_bench.gd" id="1"]
+
+[node name="TldBench" type="Node" unique_id=1302075652]
+script = ExtResource("1")

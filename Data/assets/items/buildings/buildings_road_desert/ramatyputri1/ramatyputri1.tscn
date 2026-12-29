@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://s1k0lou2rd0k"]
+
+[ext_resource type="Script" uid="uid://bae55ou5xv2k3" path="res://addons/tld_items/tld_shack.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://badtyheviuyg0" path="res://assets/items/buildings/buildings_road_desert/ramatyputri1/ramatyputri1.glb" id="2"]
+
+[node name="ramatyputri1" type="Node3D" unique_id=410339700]
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=1481175932 instance=ExtResource("2")]
+
+[node name="Spawn" type="Node3D" parent="." unique_id=625335904]
+
+[node name="Loot1" type="Node3D" parent="Spawn" unique_id=2038221033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0.1, -1.5)
+
+[node name="Loot2" type="Node3D" parent="Spawn" unique_id=1242456296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.1, -1.5)
+
+[node name="Loot3" type="Node3D" parent="Spawn" unique_id=1840528453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -1.6)
+
+[node name="Loot4" type="Node3D" parent="Spawn" unique_id=1242024586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 0.1, 0.3)
+
+[node name="Loot5" type="Node3D" parent="Spawn" unique_id=1522999499]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 0.1, -0.3)

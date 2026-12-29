@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dc26w42pv2lj6" path="res://addons/tld_items/house_merge/bake_houses.gd" id="1"]
+
+[node name="BakeHouses" type="Node" unique_id=1081527854]
+script = ExtResource("1")

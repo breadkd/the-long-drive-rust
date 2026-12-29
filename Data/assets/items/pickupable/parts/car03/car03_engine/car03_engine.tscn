@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bqqhjpuet04cj"]
+
+[ext_resource type="ArrayMesh" uid="uid://bctvfajrrcnv2" path="res://assets/shared/meshes/car03_meshes/car03_engine.res" id="1"]
+[ext_resource type="Material" uid="uid://bsqx0d47kblfx" path="res://assets/shared/materials/feketefem.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_upa34"]
+size = Vector3(0.4, 0.3, 0.3)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_rfqap"]
+radius = 0.2
+
+[node name="Car03Engine" type="Node3D" unique_id=1121136423]
+metadata/unity_name = "Car03Engine"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car03/Car03Engine.prefab"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=209181048]
+metadata/unity_name = "GameObject"
+
+[node name="Cylinder_001" type="MeshInstance3D" parent="GameObject" unique_id=303504058]
+transform = Transform3D(7.189322, 10.697907, 99.165855, 99.66402, -4.681742, -6.720391, -3.923765, -99.315834, 10.998559, -0.014954, 0.200983, 0.436682)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cylinder.001"
+
+[node name="Collider" type="Node3D" parent="GameObject" unique_id=127863771 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0214, 0.0349, -0.0222)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider" unique_id=126876183]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider" unique_id=2104626712]
+shape = SubResource("BoxShape3D_upa34")
+
+[node name="soundStimul" type="Node3D" parent="." unique_id=569429332]
+metadata/unity_name = "soundStimul"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="soundStimul" unique_id=902429844]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="soundStimul/Trigger" unique_id=194610157]
+shape = SubResource("SphereShape3D_rfqap")

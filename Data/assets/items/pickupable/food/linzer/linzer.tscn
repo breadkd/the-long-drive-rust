@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://di33a7spd5m02"]
+
+[ext_resource type="PackedScene" uid="uid://fhhv7nbgihoa" path="res://assets/items/pickupable/food/linzer/linzer.glb" id="1"]
+[ext_resource type="Material" uid="uid://dnwiv374xcagw" path="res://assets/items/pickupable/food/linzer/linzertex.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pn2uh"]
+size = Vector3(0.1, 0.02938539, 0.1)
+
+[node name="Linzer" type="Node3D" unique_id=1995950068]
+metadata/unity_name = "Linzer"
+metadata/unity_source = "Assets/prefabs/pickupable/food/Linzer.prefab"
+
+[node name="LINZER" parent="." unique_id=1084795965 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "LINZER"
+
+[node name="Linzer0" parent="LINZER" index="0" unique_id=221934181]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Linzer1" parent="LINZER" index="1" unique_id=83695326]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=761772720]
+transform = Transform3D(0.998995, 0.044831, 0, -0.044831, 0.998995, 0, 0, 0, 1, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=2029642125]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1564997332]
+shape = SubResource("BoxShape3D_pn2uh")
+
+[editable path="LINZER"]

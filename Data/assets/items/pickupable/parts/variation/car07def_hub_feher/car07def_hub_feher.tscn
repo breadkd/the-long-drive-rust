@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://3b6157qnktdu"]
+
+[ext_resource type="PackedScene" uid="uid://e86fky5hlec3" path="res://assets/items/pickupable/parts/variation/car07felnitire/car07felnitire.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cm76cas1pwyc2" path="res://assets/items/pickupable/parts/tire_disztarcsa/tire_disztarcsa.tscn" id="2"]
+
+[node name="Car07defHubFeher" unique_id=785055569 instance=ExtResource("1")]
+metadata/unity_name = "Car07defHubFeher"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/variation/Car07defHubFeher.prefab"
+
+[node name="TireDisztarcsa" parent="DisztarcsaSlot" parent_id_path=PackedInt32Array(1658213500) index="2" unique_id=887644221 instance=ExtResource("2")]

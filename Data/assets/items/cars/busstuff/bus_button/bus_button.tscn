@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://civtosjngxu3o"]
+
+[ext_resource type="ArrayMesh" uid="uid://dyngfop36w6q6" path="res://assets/shared/meshes/busz01_meshes/doorbuttonopen0_001.res" id="1"]
+[ext_resource type="Material" uid="uid://dle14yfs3et6k" path="res://assets/shared/materials/light_small_green_off.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dbtiptg3j4sqm" path="res://assets/shared/meshes/busz01_meshes/doorbuttontarto_001.res" id="3"]
+[ext_resource type="Material" uid="uid://bsqx0d47kblfx" path="res://assets/shared/materials/feketefem.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v33s0"]
+size = Vector3(0.024214119, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0co6t"]
+size = Vector3(0.012368305, 0.028709292, 0.02)
+
+[node name="BusButton" type="Node3D" unique_id=1849661063]
+metadata/unity_name = "BusButton"
+metadata/unity_layer = "ray"
+metadata/unity_source = "Assets/prefabs/cars/busstuff/BusButton.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=1290495990]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=487263570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002894, 0, 0)
+shape = SubResource("BoxShape3D_v33s0")
+
+[node name="doorbuttonopen0_001" type="MeshInstance3D" parent="." unique_id=1473616652]
+transform = Transform3D(-31.801287, -84.09539, -43.779522, -36.156693, -31.929451, 87.59684, -87.64344, 43.68616, -20.252129, -0.0017, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "doorbuttonopen0.001"
+
+[node name="doorbuttontarto_001" type="MeshInstance3D" parent="." unique_id=217609768]
+transform = Transform3D(-24.679125, -76.86779, -59.010887, -41.346947, -46.72113, 78.150925, -87.64343, 43.686176, -20.252121, 0.000455, -0.001091, -0.001417)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "doorbuttontarto.001"
+
+[node name="VRTrigger" type="Node3D" parent="." unique_id=1963542679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.00238, -0.00152)
+metadata/unity_name = "VRTrigger"
+metadata/unity_layer = "player"
+
+[node name="Trigger" type="Area3D" parent="VRTrigger" unique_id=8800740]
+collision_layer = 4096
+collision_mask = 4172190207
+
+[node name="Box" type="CollisionShape3D" parent="VRTrigger/Trigger" unique_id=2130758316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001256, 0)
+shape = SubResource("BoxShape3D_0co6t")

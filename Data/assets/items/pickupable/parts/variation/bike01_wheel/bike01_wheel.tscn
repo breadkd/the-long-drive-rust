@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bnfvdimlbeq88"]
+
+[ext_resource type="PackedScene" uid="uid://htksrqwx2j42" path="res://assets/items/pickupable/parts/bike01/bike01_rim/bike01_rim.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bkbd6537v0ytg" path="res://assets/items/pickupable/parts/bike01/bike01_tire/bike01_tire.tscn" id="2"]
+
+[node name="Bike01Wheel" unique_id=1219588499 instance=ExtResource("1")]
+metadata/unity_name = "Bike01Wheel"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/variation/Bike01Wheel.prefab"
+
+[node name="Bike01Tire" parent="GumiSlot" parent_id_path=PackedInt32Array(238634700) index="1" unique_id=1493642037 instance=ExtResource("2")]

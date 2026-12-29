@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dv5gr5y1qbxh7"]
+
+[ext_resource type="PackedScene" uid="uid://bke8cs4egmvq5" path="res://assets/items/pickupable/sulyzo1/dumbbell.glb" id="1"]
+[ext_resource type="Material" uid="uid://bcjfflxsuu5ex" path="res://assets/shared/materials/metal.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y0ix4"]
+size = Vector3(0.2, 0.03, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_miucx"]
+size = Vector3(0.1, 0.12, 0.14)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gi6nk"]
+size = Vector3(0.1, 0.12, 0.14)
+
+[node name="sulyzo1" type="Node3D" unique_id=890394797 groups=["Metal"]]
+metadata/unity_name = "sulyzo1"
+metadata/unity_source = "Assets/prefabs/pickupable/sulyzo1.prefab"
+
+[node name="dumbbell" parent="." unique_id=1902913687 groups=["Metal"] instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "dumbbell"
+
+[node name="Cylinder" parent="dumbbell" index="0" unique_id=1692147662]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1836761357 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=2026846982]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=882348070]
+shape = SubResource("BoxShape3D_y0ix4")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=296473391 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1424, 0, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=58367421]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=869569629]
+shape = SubResource("BoxShape3D_miucx")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=359744752 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1424, 0, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=190402225]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1578339849]
+shape = SubResource("BoxShape3D_gi6nk")
+
+[editable path="dumbbell"]

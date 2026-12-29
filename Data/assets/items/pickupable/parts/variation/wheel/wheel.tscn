@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ttlbn5mhhc1x"]
+
+[ext_resource type="PackedScene" uid="uid://bf6ndhbk1ebjs" path="res://assets/items/pickupable/parts/tire_felni/tire_felni.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cm76cas1pwyc2" path="res://assets/items/pickupable/parts/tire_disztarcsa/tire_disztarcsa.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://cd7ajtq7s4o2v" path="res://assets/items/pickupable/parts/tire_gumi/tire_gumi.tscn" id="3"]
+
+[node name="Wheel" unique_id=785055569 instance=ExtResource("1")]
+metadata/unity_name = "Wheel"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/variation/Wheel.prefab"
+
+[node name="TireDisztarcsa" parent="DisztarcsaSlot" parent_id_path=PackedInt32Array(1658213500) index="2" unique_id=887644221 instance=ExtResource("2")]
+
+[node name="TireGumi" parent="GumiSlot" parent_id_path=PackedInt32Array(242832764) index="1" unique_id=2134894069 instance=ExtResource("3")]

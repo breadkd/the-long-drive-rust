@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://j265p2ohjx74"]
+
+[ext_resource type="Script" uid="uid://ochkyngxr8wu" path="res://addons/alapok_xr/demo/xr_demo.gd" id="1"]
+
+[node name="XRDemo" type="Node3D" unique_id=75946779]
+script = ExtResource("1")

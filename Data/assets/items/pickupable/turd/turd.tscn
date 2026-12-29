@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://2qkyrxvb4cxx"]
+
+[ext_resource type="PackedScene" uid="uid://dvp3cv5vtmjsf" path="res://assets/items/pickupable/turd/turd1.glb" id="1"]
+[ext_resource type="Material" uid="uid://dm6w81l088to8" path="res://assets/items/pickupable/_shared/turd03.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://c5a8c400b0y6n" path="res://assets/items/pickupable/turd/turd1uj.glb" id="3"]
+[ext_resource type="PackedScene" uid="uid://btgi80yufr8jo" path="res://assets/shared/meshes/turd2.glb" id="4"]
+[ext_resource type="Material" uid="uid://besl1r6lewkww" path="res://assets/items/pickupable/_shared/turd04.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://dsgq8d41ue0lb" path="res://assets/items/pickupable/turd/turd2uj.glb" id="6"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_td6fy"]
+radius = 0.02
+height = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6nwof"]
+size = Vector3(0.08232045, 0.03988191, 0.09697096)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gwhut"]
+radius = 0.02
+height = 0.1
+
+[node name="Turd" type="Node3D" unique_id=177669529]
+metadata/unity_name = "Turd"
+metadata/unity_source = "Assets/prefabs/pickupable/Turd.prefab"
+
+[node name="Turd01" type="Node3D" parent="." unique_id=1958847360]
+metadata/unity_name = "Turd01"
+
+[node name="TURD1" parent="Turd01" unique_id=109360417 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+visible = false
+metadata/unity_name = "TURD1"
+
+[node name="turd01" parent="Turd01/TURD1" index="0" unique_id=1678437859]
+surface_material_override/0 = ExtResource("2")
+
+[node name="TURD1uj" parent="Turd01" unique_id=1849927049 instance=ExtResource("3")]
+transform = Transform3D(-0.76, 0, 0, 0, 0.76, 0, 0, 0, -0.76, 0, 0, 0)
+metadata/unity_name = "TURD1uj"
+
+[node name="Collider" type="Node3D" parent="Turd01" unique_id=1397561227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0154, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Turd01/Collider" unique_id=141645728]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Turd01/Collider/Collider" unique_id=1216690718]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_td6fy")
+
+[node name="Turd02" type="Node3D" parent="." unique_id=1556325264]
+metadata/unity_name = "Turd02"
+
+[node name="TURD2" parent="Turd02" unique_id=1486335533 instance=ExtResource("4")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+visible = false
+metadata/unity_name = "TURD2"
+
+[node name="Turd02" parent="Turd02/TURD2" index="0" unique_id=778446920]
+surface_material_override/0 = ExtResource("5")
+
+[node name="Collider" type="Node3D" parent="Turd02" unique_id=1226156877]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Turd02/Collider" unique_id=663297257]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Turd02/Collider/Collider" unique_id=230977706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002743, -0.010059, -0.035664)
+shape = SubResource("BoxShape3D_6nwof")
+
+[node name="TURD2uj" parent="Turd02" unique_id=140489953 instance=ExtResource("6")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "TURD2uj"
+
+[node name="Collider (1)" type="Node3D" parent="Turd02" unique_id=555867029]
+transform = Transform3D(0.635424, -0.772163, 0, 0.15352, 0.126334, -0.980036, 0.756748, 0.622739, 0.198818, 0.0006, 0.014, 0.0402)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Turd02/Collider (1)" unique_id=264841717]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Turd02/Collider (1)/Collider" unique_id=599397004]
+shape = SubResource("CapsuleShape3D_gwhut")
+
+[editable path="Turd01/TURD1"]
+[editable path="Turd01/TURD1uj"]
+[editable path="Turd02/TURD2"]
+[editable path="Turd02/TURD2uj"]

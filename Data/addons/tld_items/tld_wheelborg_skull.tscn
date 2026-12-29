@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cclbyll4ts540"]
+
+[ext_resource type="Script" uid="uid://dehv8prn0admw" path="res://addons/tld_items/tld_wheelborg_piece.gd" id="1"]
+
+[node name="WheelborgSkull" type="RigidBody3D" unique_id=2138016823]
+script = ExtResource("1")
+kind = "skull"

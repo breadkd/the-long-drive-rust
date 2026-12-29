@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://bwxly08wf0q26"]
+
+[ext_resource type="PackedScene" uid="uid://b3d2y6bsf6j0n" path="res://assets/items/pickupable/trophy/trophy_hoer_fuchs/trophy.glb" id="1"]
+[ext_resource type="Material" uid="uid://eqoycghhqeso" path="res://assets/shared/materials/gold.tres" id="2"]
+[ext_resource type="Material" uid="uid://cxvy4nn4rrq6t" path="res://assets/shared/materials/tavccso03.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k1rbk"]
+size = Vector3(0.07, 0.057675153, 0.07)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qaaa4"]
+radius = 0.05
+height = 0.24
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4ok4m"]
+size = Vector3(0.07, 0.057675153, 0.07)
+
+[node name="Trophy_HoerFuchs" type="Node3D" unique_id=501684447 groups=["Metal"]]
+metadata/unity_name = "Trophy_HoerFuchs"
+metadata/unity_source = "Assets/prefabs/pickupable/Trophy/Trophy_HoerFuchs.prefab"
+
+[node name="Trophy" parent="." unique_id=1686011157 groups=["Metal"] instance=ExtResource("1")]
+metadata/unity_name = "Trophy"
+
+[node name="Cylinder" parent="Trophy" index="0" unique_id=1168740017 groups=["Metal"]]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Text_001" parent="Trophy" index="1" unique_id=2048809107 groups=["Metal"]]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1746288269 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0156, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1306923028]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1282235874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.095416, 0)
+shape = SubResource("BoxShape3D_k1rbk")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1286098226 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0156, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1197350038]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=872851683]
+shape = SubResource("CapsuleShape3D_qaaa4")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=1258377749 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2067, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1300284916]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1787427559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.095416, 0)
+shape = SubResource("BoxShape3D_4ok4m")
+
+[node name="CenterOfMass" type="Node3D" parent="." unique_id=1730725117 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0458, 0)
+metadata/unity_name = "CenterOfMass"
+
+[editable path="Trophy"]

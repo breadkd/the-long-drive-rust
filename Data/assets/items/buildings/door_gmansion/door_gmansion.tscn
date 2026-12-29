@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://ct45rf6bfjrln"]
+
+[ext_resource type="Shape3D" uid="uid://chd8ro70uk1fi" path="res://assets/shared/meshes/mansion_meshes/collision/door_with_glass_002_concave.res" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://b11ygbi3kstth" path="res://assets/shared/meshes/mansion_meshes/door_with_glass_002.res" id="2"]
+[ext_resource type="Material" uid="uid://cnymjeojgvf2a" path="res://assets/shared/materials/old_door_wood.tres" id="3"]
+[ext_resource type="Shape3D" uid="uid://cawmf3isvn5o" path="res://assets/shared/meshes/mansion_meshes/collision/door_glas_002_concave.res" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://bhvxl8fj8cg58" path="res://assets/shared/meshes/mansion_meshes/door_glas_002.res" id="5"]
+[ext_resource type="Material" uid="uid://cvw2n2io2jtjk" path="res://assets/items/buildings/_shared/new_glass_door2.tres" id="6"]
+[ext_resource type="Shape3D" uid="uid://1isc5p5t2ujh" path="res://assets/shared/meshes/mansion_meshes/collision/door_glass_metal_002_concave.res" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://b35dvxnc33p3k" path="res://assets/shared/meshes/mansion_meshes/door_glass_metal_002.res" id="8"]
+[ext_resource type="Material" uid="uid://b8gj668bhibus" path="res://assets/shared/materials/femgolmetal.tres" id="9"]
+
+[node name="DoorGMansion" type="Node3D" unique_id=994136459]
+metadata/unity_name = "DoorGMansion"
+metadata/unity_source = "Assets/prefabs/buildings/DoorGMansion.prefab"
+
+[node name="DoorRot" type="Node3D" parent="." unique_id=1900164332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001, 0.0369, 0)
+metadata/unity_name = "DoorRot"
+
+[node name="door with glass_002" type="Node3D" parent="DoorRot" unique_id=605819029 groups=["Wood"]]
+transform = Transform3D(-3e-06, -1e-06, -1, 1, 1e-06, -3e-06, 1e-06, -1, 1e-06, 0.0001, -0.0369, 0)
+metadata/unity_name = "door with glass.002"
+
+[node name="Collider" type="StaticBody3D" parent="DoorRot/door with glass_002" unique_id=933760410]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="DoorRot/door with glass_002/Collider" unique_id=32219446]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("1")
+
+[node name="mesh" type="MeshInstance3D" parent="DoorRot/door with glass_002" unique_id=539106354]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/mesh_part = true
+
+[node name="door glas_002" type="Node3D" parent="DoorRot" unique_id=1482836369]
+transform = Transform3D(-3e-06, -1e-06, -1, 1, 1e-06, -3e-06, 1e-06, -1, 1e-06, 0.0001, -0.0369, 0)
+metadata/unity_name = "door glas.002"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="DoorRot/door glas_002" unique_id=556092007]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="DoorRot/door glas_002/Collider" unique_id=554284841]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("4")
+
+[node name="mesh" type="MeshInstance3D" parent="DoorRot/door glas_002" unique_id=1235023722]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/mesh_part = true
+
+[node name="door glass metal_002" type="Node3D" parent="DoorRot" unique_id=904948876 groups=["Metal"]]
+transform = Transform3D(-3e-06, -1e-06, -1, 1, 1e-06, -3e-06, 1e-06, -1, 1e-06, 0.0001, -0.0369, 0)
+metadata/unity_name = "door glass metal.002"
+
+[node name="Collider" type="StaticBody3D" parent="DoorRot/door glass metal_002" unique_id=1568678428]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="DoorRot/door glass metal_002/Collider" unique_id=1331372297]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("7")
+
+[node name="mesh" type="MeshInstance3D" parent="DoorRot/door glass metal_002" unique_id=1547094061]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/mesh_part = true

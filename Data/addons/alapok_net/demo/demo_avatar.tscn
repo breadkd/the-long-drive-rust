@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cqtu4d03kuibq"]
+
+[ext_resource type="Script" uid="uid://c6q8bp0uwfj8u" path="res://addons/alapok_net/demo/demo_avatar.gd" id="1"]
+
+[node name="DemoAvatar" type="CharacterBody3D" unique_id=1829575178]
+script = ExtResource("1")

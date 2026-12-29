@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://6xkvu7wk1rxo"]
+
+[ext_resource type="PackedScene" uid="uid://eysmy3p0igdr" path="res://assets/items/pickupable/lights/ujlamp/ujlamp.glb" id="1"]
+[ext_resource type="Material" uid="uid://dr246cjqnd5yj" path="res://assets/shared/surfaces/lesz03off/lesz03off.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rpuub"]
+size = Vector3(0.0005, 0.003, 0.0023)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m8pjf"]
+size = Vector3(0.0005, 0.002, 0.0025)
+
+[node name="ujlamp" type="Node3D" unique_id=2113492802 groups=["Metal"]]
+metadata/unity_name = "ujlamp"
+metadata/unity_source = "Assets/prefabs/pickupable/Lights/ujlamp.prefab"
+
+[node name="ujlamp (1)" parent="." unique_id=682022730 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 0)
+metadata/unity_name = "ujlamp (1)"
+
+[node name="Body" parent="ujlamp (1)" index="0" unique_id=702398803]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Light" parent="ujlamp (1)" index="1" unique_id=949822691]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1651358427 groups=["Metal"]]
+transform = Transform3D(-3e-06, -50.000027, 0, -50.000034, -3e-06, 0, 0, 0, -50.000046, 0, -0.0809, -0.01685)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1899494926]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=516626156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00015, 0, -0.0002)
+shape = SubResource("BoxShape3D_rpuub")
+
+[node name="Collider2" type="Node3D" parent="." unique_id=1291753391 groups=["Metal"]]
+transform = Transform3D(0, -50, 0, 0, 0, -50, 50, 0, 0, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider2" unique_id=647786922]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider2/Collider" unique_id=2063404332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00015, 0, -0.0002)
+shape = SubResource("BoxShape3D_m8pjf")
+
+[node name="Spot Light" type="Node3D" parent="." unique_id=265804247 groups=["Metal"]]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.043)
+metadata/unity_name = "Spot Light"
+
+[node name="RHPos" type="Node3D" parent="." unique_id=1453056980 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.073, 0.0059)
+metadata/unity_name = "RHPos"
+
+[editable path="ujlamp (1)"]

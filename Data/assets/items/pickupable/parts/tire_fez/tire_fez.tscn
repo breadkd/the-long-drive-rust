@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://b0pt4ictltosf"]
+
+[ext_resource type="ArrayMesh" uid="uid://c8f1s7tgrot1h" path="res://assets/items/pickupable/parts/_shared/tire03_meshes/fez.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wy4nq"]
+size = Vector3(0.028923824, 0.090707645, 0.09025918)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_04a8u"]
+size = Vector3(0.06371866, 0.05, 0.05)
+
+[node name="TireFez" type="Node3D" unique_id=445056008]
+metadata/unity_name = "TireFez"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/TireFez.prefab"
+
+[node name="Col" type="Node3D" parent="." unique_id=818724293 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0785, 0.0015, 0)
+metadata/unity_name = "Col"
+
+[node name="Collider" type="StaticBody3D" parent="Col" unique_id=715353798]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Col/Collider" unique_id=1948652815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008593, 0, 0)
+shape = SubResource("BoxShape3D_wy4nq")
+
+[node name="Col (1)" type="Node3D" parent="." unique_id=1284279143 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, -0.083, 0, 0)
+metadata/unity_name = "Col (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Col (1)" unique_id=1455084483]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Col (1)/Collider" unique_id=220224248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021327, 0, 0)
+shape = SubResource("BoxShape3D_04a8u")
+
+[node name="fez" type="MeshInstance3D" parent="." unique_id=1693931422]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "fez"

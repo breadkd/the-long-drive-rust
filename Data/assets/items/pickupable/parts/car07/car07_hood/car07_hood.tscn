@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://c3nyo64001py3"]
+
+[ext_resource type="ArrayMesh" uid="uid://bk4nwd43adhlo" path="res://assets/shared/meshes/car07_meshes/hood_001.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cfwv0g7l43a0" path="res://assets/shared/meshes/car07_meshes/hood.res" id="3"]
+[ext_resource type="Material" uid="uid://38ush0ei5wqn" path="res://assets/shared/materials/car071_used.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ss64"]
+size = Vector3(0.070975654, 0.95549524, 1.0773181)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0coyh"]
+size = Vector3(0.113975525, 1, 0.25000435)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_87lbu"]
+size = Vector3(0.07978459, 0.34725365, 1.1407266)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qq21a"]
+size = Vector3(0.07978459, 0.34725365, 1.1407266)
+
+[node name="Car07Hood" type="Node3D" unique_id=1781667938]
+metadata/unity_name = "Car07Hood"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car07/Car07Hood.prefab"
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=759734488]
+metadata/unity_name = "PartConMetal"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=1498891618]
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="HoodRot" type="Node3D" parent="." unique_id=1251663057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.046458, 0.009, 0.089723)
+metadata/unity_name = "HoodRot"
+
+[node name="hood_001" type="MeshInstance3D" parent="HoodRot" unique_id=1298992092]
+transform = Transform3D(0, 0.998131, 0.061118, 1, 0, 0, 0, 0.061118, -0.998131, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "hood.001"
+
+[node name="hood" type="MeshInstance3D" parent="HoodRot" unique_id=1207350772]
+transform = Transform3D(0, 0.998131, 0.061118, 1, 0, 0, 0, 0.061118, -0.998131, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "hood"
+
+[node name="Collider" type="Node3D" parent="HoodRot" unique_id=1142029218 groups=["Metal"]]
+transform = Transform3D(0.999994, 0, 0.003345, 0, 1, 0, -0.003345, 0, 0.999994, 0.042, -0.004, -0.483)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="HoodRot/Collider" unique_id=1684411705]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="HoodRot/Collider/Collider" unique_id=822788405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01377, 0, -0.127662)
+shape = SubResource("BoxShape3D_5ss64")
+
+[node name="GameObject" type="Node3D" parent="HoodRot/Collider" unique_id=1018817610 groups=["Metal"]]
+transform = Transform3D(0.828596, 0, 0.559847, 0, 1, 0, -0.559847, 0, 0.828596, -0.109, 0, -0.67)
+metadata/unity_name = "GameObject"
+
+[node name="Collider" type="StaticBody3D" parent="HoodRot/Collider/GameObject" unique_id=182231379]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="HoodRot/Collider/GameObject/Collider" unique_id=1383346261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.019416)
+shape = SubResource("BoxShape3D_0coyh")
+
+[node name="GameObject (1)" type="Node3D" parent="HoodRot/Collider" unique_id=1754927441 groups=["Metal"]]
+transform = Transform3D(0.995183, -0.098039, 0, 0.095239, 0.96676, 0.237287, -0.023263, -0.236144, 0.971439, -0.029, 0.129, -0.052)
+metadata/unity_name = "GameObject (1)"
+
+[node name="Collider" type="StaticBody3D" parent="HoodRot/Collider/GameObject (1)" unique_id=1354431145]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="HoodRot/Collider/GameObject (1)/Collider" unique_id=917997579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017095, 0.326374, 0.01985)
+shape = SubResource("BoxShape3D_87lbu")
+
+[node name="GameObject (2)" type="Node3D" parent="HoodRot/Collider" unique_id=377743491 groups=["Metal"]]
+transform = Transform3D(0.995183, 0.098035, 0, -0.095235, 0.966758, -0.237296, -0.023263, 0.236153, 0.971437, -0.029, -0.129, -0.052)
+metadata/unity_name = "GameObject (2)"
+
+[node name="Collider" type="StaticBody3D" parent="HoodRot/Collider/GameObject (2)" unique_id=963282130]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="HoodRot/Collider/GameObject (2)/Collider" unique_id=98639862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017095, -0.326374, 0.01985)
+shape = SubResource("BoxShape3D_qq21a")
+
+[node name="hood_001 Black" type="MeshInstance3D" parent="HoodRot" unique_id=2096651281]
+transform = Transform3D(0, 0.998131, 0.061118, 1, 0, 0, 0, 0.061118, -0.998131, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "hood.001 Black"

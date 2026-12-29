@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dn4f7sjsb5xpu"]
+
+[ext_resource type="ArrayMesh" uid="uid://b20d7pamrrspd" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02oilplexi.res" id="1"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cll3doullyqoc" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02oilszamlap.res" id="3"]
+[ext_resource type="Material" uid="uid://83lv4xx8lhcv" path="res://assets/items/pickupable/parts/bus02/bus02_oil/bus02_oil.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://c1p7knny5ao6f" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02oiltok.res" id="5"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="6"]
+
+[node name="Bus02Oil" type="Node3D" unique_id=1878314321]
+metadata/unity_name = "Bus02Oil"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/Bus02Oil.prefab"
+
+[node name="Bus02OilPlexi" type="MeshInstance3D" parent="." unique_id=624854162]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Bus02OilPlexi"
+
+[node name="Bus02OilSzamlap" type="MeshInstance3D" parent="." unique_id=1247210681]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Bus02OilSzamlap"
+metadata/lit_mat = "res://assets/shared/materials/lit/bus02oilon__bus02_oil.tres"
+
+[node name="Bus02OilTok" type="MeshInstance3D" parent="." unique_id=1122767813]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Bus02OilTok"

@@ -1,0 +1,134 @@
+[gd_scene format=3 uid="uid://dwydh74phsey6"]
+
+[ext_resource type="PackedScene" uid="uid://coletvpx8all8" path="res://assets/items/cars/car07/car07.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://id3jh1kxc166" path="res://assets/items/pickupable/parts/variation/feher_wheel/feher_wheel.tscn" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bs4e6iox4ik6p" path="res://assets/shared/meshes/oldcar01_meshes/interiorlight.res" id="3"]
+[ext_resource type="Material" uid="uid://byxs1gvu42500" path="res://assets/shared/surfaces/kapcsolo_interior_light/kapcsolo_interior_light.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://bkdxqhnas7thc" path="res://assets/items/pickupable/parts/car07/car07_frdoor/car07_frdoor.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://crfytfmpasxl8" path="res://assets/items/pickupable/parts/car07/car07_fldoor/car07_fldoor.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://c3nyo64001py3" path="res://assets/items/pickupable/parts/car07/car07_hood/car07_hood.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://dvpmfuv5w7ri0" path="res://assets/items/pickupable/parts/car07/car07_trunk/car07_trunk.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://b645hingm4uxv" path="res://assets/items/pickupable/parts/car07/car07_kesztyutarto/car07_kesztyutarto.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://mcbg6mr4miqa" path="res://assets/items/pickupable/parts/mirrors/front_mirror/front_mirror.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://ubfaym7hgelm" path="res://assets/items/pickupable/parts/radio02/radio02.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://bumj2peqqa84t" path="res://assets/items/pickupable/parts/napellenzo_left/napellenzo_left.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://dmj557m5k425s" path="res://assets/items/pickupable/parts/napellenzo_right/napellenzo_right.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://d3fey4rr7dsvq" path="res://assets/items/pickupable/parts/car07/car07_front_bumper/car07_front_bumper.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://cmbdctobhfnjn" path="res://assets/items/pickupable/parts/car07/car07_rear_bumper/car07_rear_bumper.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://c6g1o4p3hct5b" path="res://assets/items/pickupable/parts/car11/car11_coolant/car11_coolant.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://c7qcy8g0sw2gr" path="res://assets/items/pickupable/parts/plate/plate.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://bbp8gmycaeg08" path="res://assets/items/pickupable/parts/head_lights/head_light/head_light.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://bfmlpsw4pmph1" path="res://assets/items/pickupable/parts/car07/car07_engine_1/car07_engine_1.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://bo6gftgj0ax6x" path="res://assets/items/pickupable/parts/mirrors/car07_left_mirror/car07_left_mirror.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://b32soti6k4aae" path="res://assets/items/pickupable/parts/mirrors/car07_right_mirror/car07_right_mirror.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://bkjbxmkosb6tp" path="res://assets/items/pickupable/parts/car07/car07_kmh/car07_kmh.tscn" id="22"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tefvn"]
+size = Vector3(0.40519732, 0.028936148, 0.36408967)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0rc2h"]
+size = Vector3(0.0017663548, 0.0013415061, 0.0006488605)
+
+[node name="Car07 Full" unique_id=337804704 instance=ExtResource("1")]
+metadata/unity_name = "Car07 Full"
+metadata/unity_source = "Assets/prefabs/cars/full/Car07 Full.prefab"
+
+[node name="Box2" type="CollisionShape3D" parent="Trigger" parent_id_path=PackedInt32Array(512458848) index="1" unique_id=65131380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.858825, -0.131983)
+shape = SubResource("BoxShape3D_tefvn")
+
+[node name="FeherWheel" parent="CarStuff/TRRROT/TRR" parent_id_path=PackedInt32Array(220262896) index="2" unique_id=785055569 instance=ExtResource("2")]
+
+[node name="FeherWheel" parent="CarStuff/TFRROT/TFR" parent_id_path=PackedInt32Array(2005845378) index="2" unique_id=1306073125 instance=ExtResource("2")]
+
+[node name="FeherWheel" parent="CarStuff/TRLROT/TRL" parent_id_path=PackedInt32Array(311532877) index="2" unique_id=1462248442 instance=ExtResource("2")]
+
+[node name="FeherWheel" parent="CarStuff/TFLROT/TFL" parent_id_path=PackedInt32Array(159607771) index="2" unique_id=1032137946 instance=ExtResource("2")]
+
+[node name="InteriorLight (1)2" type="Node3D" parent="CarStuff/InteriorLight" parent_id_path=PackedInt32Array(1406923374) index="4" unique_id=510333323]
+transform = Transform3D(-99.84669, -3.038058, -14.572409, 5.467519, 18.86174, -176.8395, 7.764306, -52.350708, -62.868896, 0.061838, 1.500849, 1.065618)
+metadata/unity_name = "InteriorLight (1)"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="CarStuff/InteriorLight/InteriorLight (1)2" index="0" unique_id=399982881]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="CarStuff/InteriorLight/InteriorLight (1)2/Collider" index="0" unique_id=1073462068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7e-05, 0, -7e-06)
+shape = SubResource("BoxShape3D_0rc2h")
+
+[node name="mesh" type="MeshInstance3D" parent="CarStuff/InteriorLight/InteriorLight (1)2" index="1" unique_id=1129334252]
+transform = Transform3D(-0.01, 0, 0, 0, 0, -0.01, 0, -0.01, 0, 0, -0.001526, 0.007088)
+layers = 8
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/mesh_part = true
+
+[node name="cockpitlight" type="Node3D" parent="CarStuff/InteriorLight/InteriorLight (1)2" index="2" unique_id=1471795433]
+transform = Transform3D(0.01, 0, 0, 0, 0, 0.01, 0, -0.01, 0, 0, 0, 0.000325)
+metadata/unity_name = "cockpitlight"
+
+[node name="Car07FRDoor" parent="Slots/FRDoorSlot" parent_id_path=PackedInt32Array(1960978773) index="2" unique_id=1730634215 instance=ExtResource("5")]
+
+[node name="Car07FLDoor" parent="Slots/FLDoorSlot" parent_id_path=PackedInt32Array(752915213) index="2" unique_id=124623960 instance=ExtResource("6")]
+
+[node name="Car07Hood" parent="Slots/HoodSlot" parent_id_path=PackedInt32Array(1538744590) index="2" unique_id=1781667938 instance=ExtResource("7")]
+
+[node name="Car07Trunk" parent="Slots/TrunkSlot" parent_id_path=PackedInt32Array(989988987) index="2" unique_id=1800972095 instance=ExtResource("8")]
+
+[node name="Car07Kesztyutarto" parent="Slots/KesztyutartoRot" parent_id_path=PackedInt32Array(513695500) index="2" unique_id=1717836589 instance=ExtResource("9")]
+
+[node name="FrontMirror" parent="Slots/FrontMirrorCraft" parent_id_path=PackedInt32Array(1980390411) index="2" unique_id=1840100497 instance=ExtResource("10")]
+
+[node name="Radio02" parent="Slots/RadioSlot" parent_id_path=PackedInt32Array(1982165596) index="2" unique_id=696193292 instance=ExtResource("11")]
+
+[node name="NapellenzoLeft" parent="Slots/NapellenzoLeftSlot" parent_id_path=PackedInt32Array(548940584) index="1" unique_id=325910583 instance=ExtResource("12")]
+
+[node name="NapellenzoRight" parent="Slots/NapellenzoRightSlot" parent_id_path=PackedInt32Array(720521665) index="1" unique_id=1176662831 instance=ExtResource("13")]
+
+[node name="Car07FrontBumper" parent="Slots/FrontBumperSlot" parent_id_path=PackedInt32Array(523823349) index="2" unique_id=885243929 instance=ExtResource("14")]
+
+[node name="Car07RearBumper" parent="Slots/RearBumperSlot" parent_id_path=PackedInt32Array(391881388) index="2" unique_id=33367593 instance=ExtResource("15")]
+
+[node name="Car07Coolant" parent="Slots/CoolantSlot" parent_id_path=PackedInt32Array(1262202691) index="2" unique_id=50077279 instance=ExtResource("16")]
+metadata/unity_name = "Car07Coolant"
+
+[node name="plate" parent="Slots/RearLicensePlate" parent_id_path=PackedInt32Array(384226103) index="1" unique_id=417702430 instance=ExtResource("17")]
+
+[node name="HeadLight" parent="Slots/RightHeadLightSlot" parent_id_path=PackedInt32Array(2055494714) index="2" unique_id=1028679812 instance=ExtResource("18")]
+transform = Transform3D(100.00008, 0, 0, 0, 100.000046, 0, 0, 0, 100.000046, 0, 0, 0)
+
+[node name="HeadLight" parent="Slots/RightHeadLightSlot (1)" parent_id_path=PackedInt32Array(2128384957) index="2" unique_id=433121927 instance=ExtResource("18")]
+transform = Transform3D(100.00008, 0, 0, 0, 100.000046, 0, 0, 0, 100.000046, 0, 0, 0)
+
+[node name="HeadLight" parent="Slots/RightHeadLightSlot (2)" parent_id_path=PackedInt32Array(529360205) index="2" unique_id=30310330 instance=ExtResource("18")]
+transform = Transform3D(100.00008, 0, 0, 0, 100.000046, 0, 0, 0, 100.000046, 0, 0, 0)
+
+[node name="HeadLight" parent="Slots/RightHeadLightSlot (3)" parent_id_path=PackedInt32Array(1680296654) index="2" unique_id=1999156159 instance=ExtResource("18")]
+transform = Transform3D(100.00008, 0, 0, 0, 100.000046, 0, 0, 0, 100.000046, 0, 0, 0)
+
+[node name="Car07Engine 1" parent="Slots/EngineSlot" parent_id_path=PackedInt32Array(1439447865) index="2" unique_id=728914634 instance=ExtResource("19")]
+
+[node name="GameObject" parent="Slots/EngineSlot/Car07Engine 1/TMove" parent_id_path=PackedInt32Array(728914634, 412237285) index="16" unique_id=127538340]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.102502, -0.186207, -0.393271)
+
+[node name="Car07LeftMirror" parent="Slots/LeftMirrorSlot" parent_id_path=PackedInt32Array(1974926151) index="1" unique_id=746763723 instance=ExtResource("20")]
+
+[node name="Car07RightMirror" parent="Slots/RightMirrorSlot" parent_id_path=PackedInt32Array(1079148145) index="1" unique_id=1426090444 instance=ExtResource("21")]
+
+[node name="plate" parent="Slots/FrontLicensePlate" parent_id_path=PackedInt32Array(634751616) index="1" unique_id=1156472247 instance=ExtResource("17")]
+
+[node name="Car07Kmh" parent="Slots/KMHSlotKmh" parent_id_path=PackedInt32Array(1985992037) index="2" unique_id=991140732 instance=ExtResource("22")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[editable path="CarStuff/TRRROT/tire2kerekagyblend"]
+[editable path="CarStuff/TFRROT/tire2kerekagyblend"]
+[editable path="CarStuff/TRLROT/tire2kerekagyblend"]
+[editable path="CarStuff/TFLROT/tire2kerekagyblend"]
+[editable path="CarStuff/InteriorLight"]
+[editable path="CarStuff/InteractLight"]
+[editable path="Slots/EngineSlot/Car07Engine 1"]
+[editable path="Slots/EngineSlot/Car07Engine 1/TMove/cap"]
+[editable path="Slots/EngineSlot/Car07Engine 1/TMove/cap (1)"]
+[editable path="VonoHorog"]

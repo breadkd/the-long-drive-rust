@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://db4wshdb6mcy4"]
+
+[ext_resource type="PackedScene" uid="uid://dl3rkd234a8xd" path="res://assets/items/buildings/towers/nagy_antenna/nagyantenna.glb" id="1"]
+[ext_resource type="Material" uid="uid://dr246cjqnd5yj" path="res://assets/shared/surfaces/lesz03off/lesz03off.tres" id="2"]
+[ext_resource type="Shape3D" uid="uid://b6bbwg5dtpd8h" path="res://assets/items/buildings/towers/nagy_antenna/nagyantenna_meshes/collision/cube_001_concave.res" id="3"]
+[ext_resource type="Material" uid="uid://brvij6gtv3sdu" path="res://assets/shared/materials/house_concrete.tres" id="4"]
+[ext_resource type="Material" uid="uid://d375tycuu000r" path="res://assets/shared/materials/light_red.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://bp46b6t6ebgia" path="res://assets/items/buildings/buildings_road_desert/1_underground/1_underground.tscn" id="6"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_ungwu"]
+
+[node name="NagyAntenna" type="Node3D" unique_id=832563384]
+metadata/unity_name = "NagyAntenna"
+metadata/unity_source = "Assets/prefabs/buildings/towers/NagyAntenna.prefab"
+
+[node name="nagyantenna" parent="." unique_id=1704788617 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1.02, 0)
+metadata/unity_name = "nagyantenna"
+
+[node name="Cube_001" parent="nagyantenna" index="1" unique_id=211161933 groups=["Metal"]]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="StaticBody3D" parent="nagyantenna/Cube_001" index="0" unique_id=1334347594]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="nagyantenna/Cube_001/Collider" unique_id=1574967786]
+shape = ExtResource("3")
+
+[node name="battery" parent="nagyantenna" index="2" unique_id=825683346]
+surface_material_override/0 = ExtResource("4")
+
+[node name="Light" type="MeshInstance3D" parent="." unique_id=1091126591]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 37.1628, -0.375702)
+mesh = SubResource("SphereMesh_ungwu")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Light"
+
+[node name="Impostor" type="Node3D" parent="." unique_id=943341938]
+metadata/unity_name = "Impostor"
+
+[node name="1Underground" parent="." unique_id=1631008291 instance=ExtResource("6")]
+
+[editable path="nagyantenna"]

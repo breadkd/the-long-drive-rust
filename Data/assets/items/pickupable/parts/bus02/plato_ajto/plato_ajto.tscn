@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://b0igeu1looxer"]
+
+[ext_resource type="ArrayMesh" uid="uid://pjb45avrqpe" path="res://assets/shared/meshes/bus02_meshes/cylinder_010.res" id="1"]
+[ext_resource type="Material" uid="uid://c41abuqmmbnth" path="res://assets/shared/materials/fem4.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://hr1dkucl7iba" path="res://assets/shared/meshes/bus02_meshes/plato_001.res" id="3"]
+[ext_resource type="Material" uid="uid://cvd7mgw1887sy" path="res://assets/shared/materials/wood0_new.tres" id="4"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lhh5c"]
+size = Vector3(2.0378323, 0.63279307, 0.030916134)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lv7r2"]
+
+[node name="PlatoAjto" type="Node3D" unique_id=635711008]
+metadata/unity_name = "PlatoAjto"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/PlatoAjto.prefab"
+
+[node name="Rot" type="Node3D" parent="." unique_id=1819869721]
+metadata/unity_name = "Rot"
+
+[node name="Cylinder_010" type="MeshInstance3D" parent="Rot" unique_id=1835247968]
+transform = Transform3D(0, 0, -1, 1, 0, 0, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cylinder.010"
+
+[node name="plato_001" type="MeshInstance3D" parent="Rot" unique_id=2006912428]
+transform = Transform3D(0, 0, -1, 1, 0, 0, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "plato.001"
+
+[node name="Collider" type="Node3D" parent="Rot" unique_id=2025526159 groups=["Wood"]]
+transform = Transform3D(0, 0, 1, -1, 0, 0, 0, -1, 0, 0.012, 0, -0.32)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Rot/Collider" unique_id=1480672375]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Rot/Collider/Collider" unique_id=1079384567]
+shape = SubResource("BoxShape3D_lhh5c")
+
+[node name="Cube (1)" type="MeshInstance3D" parent="Rot" unique_id=400224688]
+transform = Transform3D(0.024271, 0, 0, 0, 2.026129, 0.000738, 0, -0.002419, 0.617915, 0.0099, -0.0005, -0.3195)
+layers = 128
+cast_shadow = 0
+mesh = SubResource("BoxMesh_lv7r2")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Cube (1)"
+metadata/unity_layer = "displacement"
+
+[node name="PartConMetals2" type="Node3D" parent="." unique_id=339592340]
+metadata/unity_name = "PartConMetals2"

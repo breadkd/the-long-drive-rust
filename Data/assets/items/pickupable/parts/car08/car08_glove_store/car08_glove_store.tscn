@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://i8dhlsteo8ss"]
+
+[ext_resource type="ArrayMesh" uid="uid://cqqvt14nustgp" path="res://assets/shared/meshes/car08_meshes/glove_store_chrome.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cp1msxyvriqw8" path="res://assets/shared/meshes/car08_meshes/glove_store_door.res" id="3"]
+[ext_resource type="Material" uid="uid://chmoym7jf4mlm" path="res://assets/shared/materials/car081_used.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://bfgvlxa0ktb0v" path="res://assets/shared/meshes/car08_meshes/glove_store_door_back.res" id="5"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8d38o"]
+size = Vector3(0.0036407467, 0.00010392484, 0.0012342187)
+
+[node name="Car08GloveStore" type="Node3D" unique_id=987863295]
+metadata/unity_name = "Car08GloveStore"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car08/Car08GloveStore.prefab"
+
+[node name="KesztyutartoRot" type="Node3D" parent="." unique_id=94977216]
+transform = Transform3D(100, 0, 0, 0, 100, 4e-06, 0, -4e-06, 100, -0.042043, 0.005454, -0.003366)
+metadata/unity_name = "KesztyutartoRot"
+
+[node name="glove store chrome" type="MeshInstance3D" parent="KesztyutartoRot" unique_id=597680955]
+transform = Transform3D(-0.01, 5.6e-05, -5.9e-05, 4.7e-05, 0.0099, 0.001408, 6.6e-05, 0.001407, -0.0099, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "glove store chrome"
+
+[node name="glove store door" type="MeshInstance3D" parent="KesztyutartoRot" unique_id=2016021543]
+transform = Transform3D(-0.01, 5.6e-05, -5.9e-05, 4.7e-05, 0.0099, 0.001408, 6.6e-05, 0.001407, -0.0099, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "glove store door"
+
+[node name="glove store door back" type="MeshInstance3D" parent="KesztyutartoRot" unique_id=169900900]
+transform = Transform3D(-0.01, 5.6e-05, -5.9e-05, 4.7e-05, 0.0099, 0.001408, 6.6e-05, 0.001407, -0.0099, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "glove store door back"
+
+[node name="Collider" type="Node3D" parent="KesztyutartoRot" unique_id=104510456 groups=["Metal"]]
+transform = Transform3D(0.99996, 0, -0.008966, -0.008966, 0, -0.99996, 0, 1, 0, 0.000415, 0.000691, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="KesztyutartoRot/Collider" unique_id=444509112]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KesztyutartoRot/Collider/Collider" unique_id=1118039002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9e-05, 2.8e-05, 8.3e-05)
+shape = SubResource("BoxShape3D_8d38o")
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=499215025]
+metadata/unity_name = "PartConMetal"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=179149798]
+metadata/unity_name = "PartConDarkMetal"

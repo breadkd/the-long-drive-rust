@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://w8mrij1edavv"]
+
+[ext_resource type="ArrayMesh" uid="uid://2q1gpy7ha64s" path="res://assets/shared/meshes/car05_meshes/front_index_right.res" id="1"]
+[ext_resource type="Material" uid="uid://b77ws87o7xilg" path="res://assets/shared/materials/index.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://ofrdw7cw42ya" path="res://assets/shared/meshes/car05_meshes/headlight_frame_right.res" id="3"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://du0hjb3o4jlbf" path="res://assets/shared/meshes/car05_meshes/headlight_right.res" id="5"]
+[ext_resource type="Material" uid="uid://ccr838gck78y" path="res://assets/shared/materials/lamp_off2.tres" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_38r1e"]
+size = Vector3(0.33902663, 0.16948159, 0.14505127)
+
+[node name="Car05HeadlightR" type="Node3D" unique_id=1490449205]
+metadata/unity_name = "Car05HeadlightR"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/HeadLights/Car05HeadlightR.prefab"
+
+[node name="front index right" type="MeshInstance3D" parent="." unique_id=788718687]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99993, 0, 99.99993, 1.2e-05, 0.134645, -0.005335, -0.030716)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "front index right"
+
+[node name="headlight frame right" type="MeshInstance3D" parent="." unique_id=1526302119]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99993, 0, 99.99993, 1.2e-05, 0.004605, 0.004048, 0.023261)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "headlight frame right"
+
+[node name="headlight right" type="MeshInstance3D" parent="." unique_id=1770338844]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99987, 0, 99.99987, 1.2e-05, 0.011351, -0.003135, -0.032666)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "headlight right"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1320647269 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0174)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=808659531]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=2039596032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001636, -0.002075, 0.024954)
+shape = SubResource("BoxShape3D_38r1e")
+
+[node name="Tompitott" type="Node3D" parent="." unique_id=1021058236]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.0064, -0.038787, -0.092478)
+metadata/unity_name = "Tompitott"
+
+[node name="Fenyszoro" type="Node3D" parent="." unique_id=2038383144]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.0064, -0.038787, -0.092478)
+metadata/unity_name = "Fenyszoro"

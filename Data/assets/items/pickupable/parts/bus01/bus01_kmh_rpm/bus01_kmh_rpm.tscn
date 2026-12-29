@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://1rivmihdsplk"]
+
+[ext_resource type="ArrayMesh" uid="uid://btrlh5yv7lf2c" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/bus01kmhrpm.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/bus01kmhrpmkijelzo.res" id="3"]
+[ext_resource type="Material" uid="uid://dxetdyqiehu6n" path="res://assets/items/pickupable/parts/bus01/bus01_kmh_rpm/bus01kmhrpmoff.tres" id="4"]
+[ext_resource type="ArrayMesh" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/bus01kmhrpmplexi.res" id="5"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://ckbcnf8x7f733" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/rpmmutato.res" id="7"]
+[ext_resource type="Material" uid="uid://bt0hi5mibeep3" path="res://assets/shared/materials/mutato_white.tres" id="8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_suq2n"]
+size = Vector3(0.08, 0.08, 0.07)
+
+[node name="Bus01KmhRpm" type="Node3D" unique_id=1369984594]
+metadata/unity_name = "Bus01KmhRpm"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus01/Bus01KmhRpm.prefab"
+
+[node name="Bus01KmhRpm" type="MeshInstance3D" parent="." unique_id=797719735]
+transform = Transform3D(-100, 0, 0, 0, -3e-06, 100.00007, 0, 100.00007, -1e-06, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Bus01KmhRpm"
+
+[node name="Bus01KmhRpmKijelzo" type="MeshInstance3D" parent="." unique_id=1689902173]
+transform = Transform3D(-100, 0, 0, 0, -3e-06, 100.00007, 0, 100.00007, -1e-06, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Bus01KmhRpmKijelzo"
+metadata/lit_mat = "res://assets/shared/materials/lit/bus01kmhrpmon__bus01kmhrpmoff.tres"
+
+[node name="Bus01KmhRpmPlexi" type="MeshInstance3D" parent="." unique_id=1484920384]
+transform = Transform3D(-100, 0, 0, 0, -3e-06, 100.00007, 0, 100.00007, -1e-06, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Bus01KmhRpmPlexi"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=810353404]
+transform = Transform3D(-100.00017, 3.9e-05, 0, 0, -5e-06, -100.00013, -3.9e-05, -100.00013, -5e-06, 0, 0, 0.027687)
+metadata/unity_name = "GameObject"
+
+[node name="RpmMutato" type="MeshInstance3D" parent="GameObject" unique_id=554544031]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "RpmMutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="Collider" type="Node3D" parent="." unique_id=580758957]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1322291947]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1492290548]
+shape = SubResource("BoxShape3D_suq2n")

@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://d3wrhbi2vt7y5"]
+
+[ext_resource type="PackedScene" uid="uid://d0bb6m4gk8quq" path="res://assets/items/obj_remove_quad/obj_remove_quad.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bcv1q57rpnv52" path="res://assets/items/buildings/_shared/0viztorony_papa.glb" id="2"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="3"]
+[ext_resource type="Shape3D" uid="uid://bgv0llgrsks1y" path="res://assets/items/buildings/_shared/0viztorony_papa_meshes/collision/viztoronypapaantenna_concave.res" id="4"]
+[ext_resource type="Material" uid="uid://bgc48l821gtyg" path="res://assets/shared/materials/house_wall.tres" id="5"]
+[ext_resource type="Shape3D" uid="uid://cy05sors12ipk" path="res://assets/items/buildings/_shared/0viztorony_papa_meshes/collision/viztoronypapa_concave.res" id="6"]
+[ext_resource type="Material" uid="uid://d375tycuu000r" path="res://assets/shared/materials/light_red.tres" id="7"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="8"]
+[ext_resource type="Material" uid="uid://dcsgc4v1baqhb" path="res://assets/shared/materials/izzo.tres" id="9"]
+[ext_resource type="PackedScene" uid="uid://c6o0b8uvvr17t" path="res://assets/items/buildings/csap/csap.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://bp46b6t6ebgia" path="res://assets/items/buildings/buildings_road_desert/1_underground/1_underground.tscn" id="11"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_5086m"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_0mn4c"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_q63u6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d60c3"]
+
+[node name="ViztoronyPapa" type="Node3D" unique_id=678095106]
+metadata/unity_name = "ViztoronyPapa"
+metadata/unity_source = "Assets/prefabs/buildings/towers/ViztoronyPapa.prefab"
+
+[node name="ObjRemoveQuad" parent="." unique_id=497703908 instance=ExtResource("1")]
+transform = Transform3D(550, 0, 0, 0, 100, 0, 0, 0, 550, 0, 0, 0)
+visible = false
+
+[node name="0viztoronyPapa" parent="." unique_id=1646577931 instance=ExtResource("2")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "0viztoronyPapa"
+
+[node name="ViztoronyPapaAntenna" parent="0viztoronyPapa" index="0" unique_id=1485779222 groups=["Metal"]]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Collider" type="StaticBody3D" parent="0viztoronyPapa/ViztoronyPapaAntenna" index="0" unique_id=719683180]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="0viztoronyPapa/ViztoronyPapaAntenna/Collider" unique_id=102944583]
+shape = ExtResource("4")
+
+[node name="ViztoronyPapa" parent="0viztoronyPapa" index="1" unique_id=1641992002]
+surface_material_override/0 = ExtResource("5")
+
+[node name="Collider" type="StaticBody3D" parent="0viztoronyPapa/ViztoronyPapa" index="0" unique_id=1565830731]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="0viztoronyPapa/ViztoronyPapa/Collider" unique_id=1151991810]
+shape = ExtResource("6")
+
+[node name="Light" type="MeshInstance3D" parent="." unique_id=829402218]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -3.67, 49.848, 7.338)
+mesh = SubResource("SphereMesh_5086m")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "Light"
+
+[node name="GrassDisplacement" type="MeshInstance3D" parent="." unique_id=2052227228]
+transform = Transform3D(9, 0, 0, 0, 1, 0, 0, 0, 9, 0, 0.55, 0)
+layers = 128
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_0mn4c")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "GrassDisplacement"
+metadata/unity_layer = "displacement"
+
+[node name="Point Light" type="Node3D" parent="." unique_id=1658432403]
+transform = Transform3D(0, 0.1, 0, -0.1, 0, 0, 0, 0, 0.1, 0, 2.658, 5.709002)
+metadata/unity_name = "Point Light"
+
+[node name="Cube" type="MeshInstance3D" parent="Point Light" unique_id=1899112346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.01)
+mesh = SubResource("BoxMesh_q63u6")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="Point Light/Cube" unique_id=1738999905]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Point Light/Cube/Collider" unique_id=1298342444]
+shape = SubResource("BoxShape3D_d60c3")
+
+[node name="Csap" parent="." unique_id=178804396 instance=ExtResource("10")]
+transform = Transform3D(-0.995892, 0, -0.090555, 0, 1, 0, 0.090555, 0, -0.995892, 0.002, 2.5, 4.5225)
+
+[node name="Impostor" type="Node3D" parent="." unique_id=1616864657]
+metadata/unity_name = "Impostor"
+
+[node name="1Underground" parent="." unique_id=1631008291 instance=ExtResource("11")]
+
+[editable path="0viztoronyPapa"]

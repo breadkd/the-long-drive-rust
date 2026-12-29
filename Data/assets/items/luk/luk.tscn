@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://df8tpw54ifa8h"]
+
+[ext_resource type="ArrayMesh" uid="uid://b6tywakaur7og" path="res://assets/shared/meshes/luk_meshes/plane.res" id="1"]
+
+[node name="Luk" type="Node3D" unique_id=844822503]
+metadata/unity_name = "Luk"
+metadata/unity_source = "Assets/prefabs/Luk.prefab"
+
+[node name="mesh" type="MeshInstance3D" parent="." unique_id=1014129436]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+metadata/mesh_part = true

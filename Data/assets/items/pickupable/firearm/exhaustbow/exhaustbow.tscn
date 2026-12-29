@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://c6ox206dgedrc"]
+
+[ext_resource type="Script" uid="uid://c4uy53fk3lg6f" path="res://addons/tld_items/tld_exhaustbow_look.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bx435s81d1vjl" path="res://assets/items/pickupable/firearm/exhaustbow/exhaustbow.glb" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(0.19, 0.12, 0.76)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_grip"]
+size = Vector3(0.055, 0.14, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_arms"]
+size = Vector3(0.79, 0.05, 0.15)
+
+[node name="ExhaustBow" type="Node3D" unique_id=301569757]
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=822706321 instance=ExtResource("2")]
+
+[node name="Body" type="CollisionShape3D" parent="." unique_id=46794054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.036)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Grip" type="CollisionShape3D" parent="." unique_id=1845158606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1035, 0.175)
+shape = SubResource("BoxShape3D_grip")
+
+[node name="Arms" type="CollisionShape3D" parent="." unique_id=1811093053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, -0.378)
+shape = SubResource("BoxShape3D_arms")
+
+[node name="RHPos" type="Node3D" parent="." unique_id=691996511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.09, 0.175)
+
+[node name="LHPos" type="Node3D" parent="." unique_id=1901075397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.045, -0.17)
+
+[node name="LHPosR" type="Node3D" parent="." unique_id=1524491297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.135, 0.0122, 0.0532)

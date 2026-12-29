@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b8q0t8xu30qgu"]
+
+[ext_resource type="Script" uid="uid://1xdhcgxxp13l" path="res://addons/alapok_menu/dev_prop.gd" id="1"]
+
+[node name="DevProp" type="RigidBody3D" unique_id=165608227]
+script = ExtResource("1")

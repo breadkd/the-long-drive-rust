@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://lkwq0bsjn8uj"]
+
+[ext_resource type="ArrayMesh" uid="uid://da2vuett6wo61" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/rpm_meter_21_2_szamlap.res" id="1"]
+[ext_resource type="Material" uid="uid://ddr1hug6uwdr8" path="res://assets/items/pickupable/parts/car06/car06rpm/car06rpm.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dxq38j6rmxm5y" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/rpm_mutato_kozep.res" id="3"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://b8r3gj03jggx" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/rpm_meter_21_2_mutato.res" id="5"]
+[ext_resource type="Material" uid="uid://bt0hi5mibeep3" path="res://assets/shared/materials/mutato_white.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://creeo61fqu4g1" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/rpm_meter_21_2_mutato_001.res" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://dqbjyo38sbe62" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/rpm_meter_21_2_mutato_002.res" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://gqkmj0xfvpu3" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/rpm_meter_21_2.res" id="9"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://ctnr3olujnln5" path="res://assets/items/pickupable/parts/car06/_shared/car06kmh_meshes/rpm_meter_plexi.res" id="11"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="12"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rnu1t"]
+size = Vector3(0.11990127, 0.118161805, 0.041554634)
+
+[node name="Car06rpm" type="Node3D" unique_id=1639984375]
+metadata/unity_name = "Car06rpm"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car06/Car06rpm.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1029693534]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1738629263]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=617370793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001924, 0.002244, -0.007855)
+shape = SubResource("BoxShape3D_rnu1t")
+
+[node name="rpm meter 21,2 szamlap" type="MeshInstance3D" parent="." unique_id=412987369]
+transform = Transform3D(-1, 0, 1e-06, 0, 1, 0, -1e-06, 0, -1, -0.00204, 0.001628, -0.009418)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "rpm meter 21,2 szamlap"
+metadata/lit_mat = "res://assets/shared/materials/lit/car06rpmon__car06rpm.tres"
+
+[node name="rpm mutato kozep" type="MeshInstance3D" parent="." unique_id=1768256157]
+transform = Transform3D(-1, 0, 1e-06, 0, 1, 0, -1e-06, 0, -1, -0.00204, 0.001628, -0.009418)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "rpm mutato kozep"
+
+[node name="RpmMutato" type="Node3D" parent="." unique_id=982035343]
+transform = Transform3D(1, 0, -1e-06, 0, 1, 0, 1e-06, 0, 1, -0.00204, 0.001628, -0.009418)
+metadata/unity_name = "RpmMutato"
+
+[node name="rpm meter 21,2 mutato" type="MeshInstance3D" parent="RpmMutato" unique_id=578534043]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "rpm meter 21,2 mutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="TempMutato" type="Node3D" parent="." unique_id=154079547]
+transform = Transform3D(1, 0, -1e-06, 0, 1, 0, 1e-06, 0, 1, -0.013681, -0.00722, -0.011964)
+metadata/unity_name = "TempMutato"
+
+[node name="rpm meter 21,2 mutato_001" type="MeshInstance3D" parent="TempMutato" unique_id=258925093]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "rpm meter 21,2 mutato.001"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="TankMutato" type="Node3D" parent="." unique_id=1826127549]
+transform = Transform3D(1, 0, -1e-06, 0, 1, 0, 1e-06, 0, 1, 0.0096, -0.00722, -0.011964)
+metadata/unity_name = "TankMutato"
+
+[node name="rpm meter 21,2 mutato_002" type="MeshInstance3D" parent="TankMutato" unique_id=1944780449]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "rpm meter 21,2 mutato.002"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="rpm meter 21,2 (1)" type="MeshInstance3D" parent="." unique_id=516805860]
+transform = Transform3D(-1, 0, 1e-06, 0, 1, 0, -1e-06, 0, -1, -0.00204, 0.001628, -0.009418)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "rpm meter 21,2 (1)"
+
+[node name="rpm meter plexi" type="MeshInstance3D" parent="." unique_id=231006540]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.00204, 0.001054, -0.007938)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "rpm meter plexi"

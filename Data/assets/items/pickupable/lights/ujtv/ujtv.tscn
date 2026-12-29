@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://ctq1i3wr16hgn"]
+
+[ext_resource type="PackedScene" uid="uid://b404mmhufqa4c" path="res://assets/items/pickupable/lights/ujtv/ujtv.glb" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="3"]
+[ext_resource type="Material" uid="uid://cx4ykflwfqka3" path="res://assets/shared/materials/bus_fa0_new.tres" id="4"]
+[ext_resource type="Material" uid="uid://difnx8ht8uu1r" path="res://assets/shared/materials/leather0_new_3.tres" id="5"]
+[ext_resource type="Material" uid="uid://qj8dd7ebrcie" path="res://assets/items/pickupable/lights/ujtv/tvscreen.tres" id="6"]
+[ext_resource type="PackedScene" uid="uid://tnxqmvljdbsm" path="res://assets/items/reflection_probe/reflection_probe.tscn" id="7"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gw1t1"]
+size = Vector3(0.7, 0.4507836, 0.44888502)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xmwua"]
+size = Vector3(0.47224885, 0.25504583, 0.08942962)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wcxpa"]
+size = Vector3(0.13232915, 0.20069194, 0.037858427)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hkvi6"]
+
+[node name="ujtv" type="Node3D" unique_id=2062425869]
+metadata/unity_name = "ujtv"
+metadata/unity_source = "Assets/prefabs/pickupable/Lights/ujtv.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=2041731398 groups=["Wood"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.028, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=753186419]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=890181569]
+shape = SubResource("BoxShape3D_gw1t1")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1687059607 groups=["Metal"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.028, 0, -0.2625)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1222191784]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1705751751]
+shape = SubResource("BoxShape3D_xmwua")
+
+[node name="ujtv" parent="." unique_id=1309832893 instance=ExtResource("1")]
+metadata/unity_name = "ujtv"
+
+[node name="Tekero2" parent="ujtv" index="0" unique_id=446536261]
+surface_material_override/0 = ExtResource("2")
+
+[node name="AntennaTarto" parent="ujtv" index="1" unique_id=2035410777]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Antenna" parent="ujtv" index="2" unique_id=167472936]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Doboz" parent="ujtv" index="3" unique_id=196630378]
+surface_material_override/0 = ExtResource("4")
+
+[node name="Hangszoro" parent="ujtv" index="4" unique_id=323471069]
+surface_material_override/0 = ExtResource("5")
+
+[node name="Kepernyo" parent="ujtv" index="5" unique_id=863444051]
+surface_material_override/0 = ExtResource("6")
+
+[node name="Fem" parent="ujtv" index="6" unique_id=1225087652]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Hatulja" parent="ujtv" index="7" unique_id=1400557186]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Tekero" parent="ujtv" index="8" unique_id=1432364487]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Kepernyokeret" parent="ujtv" index="9" unique_id=2097919111]
+surface_material_override/0 = ExtResource("2")
+
+[node name="ReflectionProbe" parent="." unique_id=675066811 instance=ExtResource("7")]
+
+[node name="RH" type="Node3D" parent="." unique_id=1222512672]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.33, 0, 0.183)
+metadata/unity_name = "RH"
+
+[node name="LH" type="Node3D" parent="." unique_id=897492079]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -0.397, 0, 0.183)
+metadata/unity_name = "LH"
+
+[node name="Switch" type="Node3D" parent="." unique_id=559079443]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.2269, 0.1332, 0.2319)
+metadata/unity_name = "Switch"
+
+[node name="Collider" type="StaticBody3D" parent="Switch" unique_id=1655828728]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Switch/Collider" unique_id=1724024367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.044073, -0.008144)
+shape = SubResource("BoxShape3D_wcxpa")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=9280937]
+transform = Transform3D(0.702629, 0, 0, 0, 0.4409, 0, 0, 0, 0.498998, -0.0323, 0, -0.021)
+layers = 128
+mesh = SubResource("BoxMesh_hkvi6")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "Cube"
+metadata/unity_layer = "displacement"
+
+[node name="Spot Light" type="Node3D" parent="." unique_id=309061656]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.096, 0.012, 0.193)
+metadata/unity_name = "Spot Light"
+
+[editable path="ujtv"]

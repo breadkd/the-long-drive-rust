@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://f57e81olnoar"]
+
+[ext_resource type="ArrayMesh" uid="uid://b26uc7csw7enr" path="res://assets/items/pickupable/cans/oil_can/oilcan_meshes/circle.res" id="1"]
+[ext_resource type="Material" uid="uid://b8l43bdcm6073" path="res://assets/items/pickupable/cans/oil_can/yellowrusty111111111.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://c6mahnogyt3pv" path="res://assets/items/pickupable/cans/oil_can/oilcan_meshes/circle_001.res" id="3"]
+[ext_resource type="Material" uid="uid://c41abuqmmbnth" path="res://assets/shared/materials/fem4.tres" id="4"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://0m1dy08jnapw" path="res://assets/items/pickupable/cans/oil_can/oilcan_meshes/cube.res" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://b72ydtmhflw3m" path="res://assets/items/pickupable/cans/oil_can/oilcan_meshes/cube_001.res" id="7"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://c35t6qyh5pmmr" path="res://assets/items/pickupable/cans/oil_can/oilcan_meshes/cube_002.res" id="9"]
+[ext_resource type="Material" uid="uid://c2gw32n6pqpeu" path="res://assets/items/pickupable/cans/oil_can/oilllltextureee.tres" id="10"]
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="11"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6f3fo"]
+size = Vector3(0.1, 0.3, 0.2)
+
+[node name="OilCan" type="Node3D" unique_id=368037761]
+metadata/unity_name = "OilCan"
+metadata/unity_source = "Assets/prefabs/pickupable/cans/OilCan.prefab"
+
+[node name="OILCAN" type="Node3D" parent="." unique_id=1712844316]
+metadata/unity_name = "OILCAN"
+
+[node name="Cap" type="Node3D" parent="OILCAN" unique_id=2096353256]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99993, 0, 99.99993, -5e-06, 0, -0.009094, -0.007096)
+metadata/unity_name = "Cap"
+
+[node name="mesh" type="MeshInstance3D" parent="OILCAN/Cap" unique_id=1819850701]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="Circle_001" type="MeshInstance3D" parent="OILCAN/Cap" unique_id=1127347936]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.000615, -0.001781)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Circle.001"
+
+[node name="CapClosed" type="Node3D" parent="OILCAN" unique_id=908146693]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -99.99996, 0, 99.99996, -5e-06, 0, -0.009094, -0.007096)
+metadata/unity_name = "CapClosed"
+
+[node name="CapOpen" type="Node3D" parent="OILCAN" unique_id=1411132987]
+transform = Transform3D(84.96325, -52.737534, 8e-06, -8e-06, -3.5e-05, -100.00007, 52.737526, 84.96327, -3.5e-05, -0.028107, -0.009094, 0.0177)
+metadata/unity_name = "CapOpen"
+
+[node name="Hole" type="MeshInstance3D" parent="OILCAN" unique_id=1100308015]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99999, 0, 99.99999, 1.2e-05, 0, 0.1467, -0.068555)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Hole"
+
+[node name="Cube" type="MeshInstance3D" parent="OILCAN" unique_id=163418715]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99999, 0, 99.99999, 1.2e-05, 0, -0.009107, -0.007096)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube"
+
+[node name="Cube_001" type="MeshInstance3D" parent="OILCAN" unique_id=1106921119]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99999, 0, 99.99999, 1.2e-05, 0, 0.172455, 0.048629)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "Cube.001"
+
+[node name="Cube_002" type="MeshInstance3D" parent="OILCAN" unique_id=1600864302]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99999, 0, 99.99999, 1.2e-05, 0, -0.009107, -0.007096)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "Cube.002"
+
+[node name="Collider" type="Node3D" parent="." unique_id=221992331 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0073)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=180713672]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=417903528]
+shape = SubResource("BoxShape3D_6f3fo")
+
+[node name="TankCap" parent="." unique_id=1874327601 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.009308, 0.1738, -0.0724)

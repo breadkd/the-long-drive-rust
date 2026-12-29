@@ -1,0 +1,47 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b3s0xjm4m41hp"]
+
+[ext_resource type="Shader" uid="uid://cboy1qpvolh23" path="res://assets/shared/shaders/unity_standard_opaque.gdshader" id="1"]
+[ext_resource type="Texture2D" uid="uid://dyjjcubvr4jms" path="res://assets/shared/textures/kanna.jpg" id="2"]
+[ext_resource type="Texture2D" uid="uid://bncxm7fh5cv4j" path="res://assets/shared/textures/yellowrusty111111111.jpg" id="3"]
+[ext_resource type="Texture2D" uid="uid://b7b88fsfnc6qa" path="res://assets/shared/textures/detailmask.png" id="4"]
+
+[resource]
+resource_name = "wireRed"
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/albedo_color = Color(0.768627, 0.195914, 0.152941, 1)
+shader_parameter/albedo_texture = ExtResource("2")
+shader_parameter/main_uv_scale = Vector2(1, 1)
+shader_parameter/main_uv_offset = Vector2(0, 0)
+shader_parameter/alpha_cutoff = 0.5
+shader_parameter/metallic = 0.0
+shader_parameter/smoothness = 0.326
+shader_parameter/use_metallic_gloss_map = false
+shader_parameter/metallic_gloss_map = null
+shader_parameter/gloss_map_scale = 1.0
+shader_parameter/smoothness_from_albedo_alpha = false
+shader_parameter/use_normal_map = false
+shader_parameter/normal_map = null
+shader_parameter/normal_scale = 1.0
+shader_parameter/occlusion_map = null
+shader_parameter/occlusion_strength = 0.0
+shader_parameter/use_emission = false
+shader_parameter/emission_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 1.0
+shader_parameter/emission_map = null
+shader_parameter/use_parallax = false
+shader_parameter/parallax_map = null
+shader_parameter/parallax_height = 0.02
+shader_parameter/use_detail = true
+shader_parameter/detail_mask = ExtResource("4")
+shader_parameter/use_detail_albedo = true
+shader_parameter/detail_albedo = ExtResource("3")
+shader_parameter/use_detail_normal = false
+shader_parameter/detail_normal = null
+shader_parameter/detail_normal_scale = 1.0
+shader_parameter/detail_uv_scale = Vector2(0.5, 0.5)
+shader_parameter/detail_uv_offset = Vector2(0, 0.5)
+shader_parameter/detail_uses_uv2 = false
+metadata/unity_source = "Assets/textures/oldpetrolstation/Materials/wireRed.mat"
+metadata/unity_shader = "Standard"

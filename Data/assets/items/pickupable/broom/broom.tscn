@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://cgfnr0ynq16xa"]
+
+[ext_resource type="PackedScene" uid="uid://cfw1r6g70ddxp" path="res://assets/items/pickupable/broom/sepru.glb" id="1"]
+[ext_resource type="Material" uid="uid://degtrogw74cdt" path="res://assets/items/pickupable/broom/hay.tres" id="2"]
+[ext_resource type="Material" uid="uid://dw2c4xw1lnsbc" path="res://assets/shared/materials/fawoodvillanyoszlop.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://bx0kughml28ub" path="res://assets/items/seat/seat.tscn" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6gnt8"]
+size = Vector3(0.2666552, 0.35736716, 0.05672939)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_klq0n"]
+radius = 0.02
+height = 1.1
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yyel0"]
+size = Vector3(0.08823396, 0.95473874, 0.07496253)
+
+[node name="Broom" type="Node3D" unique_id=1874476048]
+metadata/unity_name = "Broom"
+metadata/unity_source = "Assets/prefabs/pickupable/Broom.prefab"
+
+[node name="sepru" parent="." unique_id=840535383 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.033, 0)
+metadata/unity_name = "sepru"
+
+[node name="sepru" parent="sepru" index="0" unique_id=22212086]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="RH" type="Node3D" parent="." unique_id=1235543256]
+transform = Transform3D(0, 1, 0, -1, 0, -0.000349, -0.000349, 0, 1, 0, -0.1, -2.3e-05)
+metadata/unity_name = "RH"
+
+[node name="LH" type="Node3D" parent="." unique_id=810267922]
+transform = Transform3D(0, -1, 0, 0.865851, 0, -0.500302, 0.500302, 0, 0.865851, 0, 0, 1.2e-05)
+metadata/unity_name = "LH"
+
+[node name="Collider" type="Node3D" parent="." unique_id=699340095 groups=["Wood"]]
+transform = Transform3D(-1, 0, -1e-06, 0, 1, 0.000349, 1e-06, 0.000349, -1, 0, -0.862, -0.000289)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=259476051]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=327709005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.011448)
+shape = SubResource("BoxShape3D_6gnt8")
+
+[node name="Collider2" type="Node3D" parent="." unique_id=1672927405 groups=["Wood"]]
+transform = Transform3D(-1, 0, -1e-06, 0, 1, 0.000349, 1e-06, 0.000349, -1, 0, -0.183, -5.2e-05)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider2" unique_id=866672878]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider2/Collider" unique_id=604197687]
+shape = SubResource("CapsuleShape3D_klq0n")
+
+[node name="Seat" parent="." unique_id=342055690 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.474, 0)
+
+[node name="SitPos" parent="Seat" index="0" unique_id=285010829]
+transform = Transform3D(1, 0, 0, 0, 0.766045, -0.642788, 0, 0.642788, 0.766045, 0, -0.1, 0.05)
+
+[node name="Collider" type="StaticBody3D" parent="Seat" unique_id=770067039]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Seat/Collider" unique_id=1830752058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.291904, 0)
+shape = SubResource("BoxShape3D_yyel0")
+
+[editable path="sepru"]
+[editable path="Seat"]

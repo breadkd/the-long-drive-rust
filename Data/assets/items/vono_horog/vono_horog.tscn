@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://drxh1xugyic6l"]
+
+[ext_resource type="Material" uid="uid://lwtg885sl8ue" path="res://assets/items/vono_horog/test_mat.tres" id="1"]
+[ext_resource type="Material" uid="uid://4l7rjq0ytyq5" path="res://assets/shared/materials/fem3.tres" id="2"]
+[ext_resource type="Material" uid="uid://cj4hjpm7tu5v3" path="res://assets/shared/surfaces/csernobilfal/csernobilfal.tres" id="3"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_sgk2c"]
+radius = 0.1
+
+[sub_resource type="BoxMesh" id="BoxMesh_krtss"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6bowt"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_yrto2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1b11q"]
+radius = 0.5000001
+
+[sub_resource type="SphereMesh" id="SphereMesh_2b0ws"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1t35k"]
+
+[node name="VonoHorog" type="Node3D" unique_id=2057082336]
+metadata/unity_name = "VonoHorog"
+metadata/unity_source = "Assets/prefabs/VonoHorog.prefab"
+
+[node name="VonoHorogCollider" type="Node3D" parent="." unique_id=1544909941]
+metadata/unity_name = "VonoHorogCollider"
+
+[node name="Trigger" type="Area3D" parent="VonoHorogCollider" unique_id=8267766]
+collision_mask = 4039039487
+
+[node name="Sphere" type="CollisionShape3D" parent="VonoHorogCollider/Trigger" unique_id=720778481]
+shape = SubResource("SphereShape3D_sgk2c")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1724340055]
+transform = Transform3D(0.05, 0, 0, 0, 0.03697, 0, 0, 0, 0.262626, 0, -0.0267, -0.0969)
+mesh = SubResource("BoxMesh_krtss")
+surface_material_override/0 = ExtResource("1")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="Cube" unique_id=526534339]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Cube/Collider" unique_id=1434774560]
+shape = SubResource("BoxShape3D_6bowt")
+
+[node name="Cylinder" type="MeshInstance3D" parent="." unique_id=835105011]
+transform = Transform3D(0.04, 0, 0, 0, 0.04, 0, 0, 0, 0.04, 0, 0.0054, 0.0056)
+mesh = SubResource("CylinderMesh_yrto2")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cylinder"
+
+[node name="Collider" type="StaticBody3D" parent="Cylinder" unique_id=498201752]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Cylinder/Collider" unique_id=2135281583]
+shape = SubResource("CapsuleShape3D_1b11q")
+
+[node name="Sphere" type="MeshInstance3D" parent="Cylinder" unique_id=1880651035]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 1.067498, 0)
+mesh = SubResource("SphereMesh_2b0ws")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "Sphere"
+
+[node name="Collider" type="StaticBody3D" parent="Cylinder/Sphere" unique_id=1563680600]
+collision_mask = 4039039487
+
+[node name="Sphere" type="CollisionShape3D" parent="Cylinder/Sphere/Collider" unique_id=372272642]
+shape = SubResource("SphereShape3D_1t35k")
+
+[node name="VonoHorogTarget" type="Node3D" parent="." unique_id=458098003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008, 0.0056)
+metadata/unity_name = "VonoHorogTarget"

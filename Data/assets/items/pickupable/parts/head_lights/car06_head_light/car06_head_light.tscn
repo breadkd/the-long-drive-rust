@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bhsun1trcrv2g"]
+
+[ext_resource type="ArrayMesh" uid="uid://cmvko1llyt4oj" path="res://assets/items/pickupable/parts/head_lights/_shared/car06lamp_meshes/lamp1.res" id="1"]
+[ext_resource type="Material" uid="uid://bb8kfjrhph3mk" path="res://assets/items/pickupable/_shared/car06_lamp.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://b3fqjj8uku2xv" path="res://assets/items/pickupable/parts/head_lights/_shared/car06lamp_meshes/lamp2.res" id="3"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v5v23"]
+size = Vector3(0.0015, 0.0005, 0.0015)
+
+[node name="Car06HeadLight" type="Node3D" unique_id=1984778138]
+metadata/unity_name = "Car06HeadLight"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/HeadLights/Car06HeadLight.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1202508673 groups=["Metal"]]
+transform = Transform3D(-1e-06, 0, 1, 1, -1e-06, 1e-06, 1e-06, 1, 0, 0, 0, -2e-06)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1852049830]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=2137095069]
+shape = SubResource("BoxShape3D_v5v23")
+
+[node name="Tompitott" type="Node3D" parent="." unique_id=1935049109]
+transform = Transform3D(0.01, 0, 0, 0, 0.009962, 0.000872, 0, -0.000872, 0.009962, 6.4e-05, -0.000388, -0.000925)
+metadata/unity_name = "Tompitott"
+
+[node name="Fenyszoro" type="Node3D" parent="." unique_id=1602535935]
+transform = Transform3D(0.01, 0, 0, 0, 0.009962, 0.000872, 0, -0.000872, 0.009962, 6.4e-05, -0.000388, -0.000925)
+metadata/unity_name = "Fenyszoro"
+
+[node name="Lamp1" type="MeshInstance3D" parent="." unique_id=388937749]
+transform = Transform3D(-1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Lamp1"
+
+[node name="Lamp2" type="MeshInstance3D" parent="." unique_id=1403375393]
+transform = Transform3D(-1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Lamp2"

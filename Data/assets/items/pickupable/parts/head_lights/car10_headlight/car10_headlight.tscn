@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://uqg47ng41302"]
+
+[ext_resource type="ArrayMesh" uid="uid://bvtslkph8vrc" path="res://assets/shared/meshes/car10_meshes/headlight_frame.res" id="1"]
+[ext_resource type="Material" uid="uid://bsqx0d47kblfx" path="res://assets/shared/materials/feketefem.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cqqs44pt3i47s" path="res://assets/shared/meshes/car10_meshes/headlight_001.res" id="3"]
+[ext_resource type="Material" uid="uid://ccr838gck78y" path="res://assets/shared/materials/lamp_off2.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8l73q"]
+size = Vector3(0.22952573, 0.15872657, 0.10034542)
+
+[node name="Car10Headlight" type="Node3D" unique_id=768252991]
+metadata/unity_name = "Car10Headlight"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/HeadLights/Car10Headlight.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1631371365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0174)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=535754905]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1963032269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.002602)
+shape = SubResource("BoxShape3D_8l73q")
+
+[node name="Tompitott" type="Node3D" parent="." unique_id=1964865973]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.0064, -0.038787, -0.092478)
+metadata/unity_name = "Tompitott"
+
+[node name="Fenyszoro" type="Node3D" parent="." unique_id=1237025300]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.0064, -0.038787, -0.092478)
+metadata/unity_name = "Fenyszoro"
+
+[node name="headlight frame" type="MeshInstance3D" parent="." unique_id=1200491523]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, -0.0635)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "headlight frame"
+
+[node name="headlight_001" type="MeshInstance3D" parent="." unique_id=1300940913]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, -0.0635)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "headlight.001"

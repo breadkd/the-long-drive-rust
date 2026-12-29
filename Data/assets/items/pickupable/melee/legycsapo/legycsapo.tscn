@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://bxn4pphsyqo6a"]
+
+[ext_resource type="PackedScene" uid="uid://bto5ngx1roysq" path="res://assets/items/pickupable/melee/legycsapo/legycsapo.glb" id="1"]
+[ext_resource type="Material" uid="uid://b5dtdcrsc8hiw" path="res://assets/shared/materials/darkrubber_2.tres" id="2"]
+[ext_resource type="Material" uid="uid://d3nude1lkl16c" path="res://assets/items/pickupable/melee/legycsapo/lilamuanyag.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4tduh"]
+size = Vector3(0.01, 0.35, 0.01)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0ffd0"]
+size = Vector3(0.01, 0.07, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ptxj3"]
+
+[node name="Legycsapo" type="Node3D" unique_id=1787157608]
+metadata/unity_name = "Legycsapo"
+metadata/unity_source = "Assets/prefabs/pickupable/melee/Legycsapo.prefab"
+
+[node name="LEGYCSAPO" parent="." unique_id=1522760938 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 0)
+metadata/unity_name = "LEGYCSAPO"
+
+[node name="Cube" parent="LEGYCSAPO" index="0" unique_id=84094390]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube_001" parent="LEGYCSAPO" index="1" unique_id=799093226]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1256032298]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.032, 0.0022)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=667652704]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=697140808]
+shape = SubResource("BoxShape3D_4tduh")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=466897194]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.2431, 0.0022)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=655986108]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1099454268]
+shape = SubResource("BoxShape3D_0ffd0")
+
+[node name="AttackTrigger" type="MeshInstance3D" parent="." unique_id=646163035 groups=["Metal"]]
+transform = Transform3D(0, 0, -0.234092, 0, 0.483697, 0, 0.18055, 0, 0, 0, 0.0837, 0)
+layers = 0
+cast_shadow = 0
+mesh = SubResource("BoxMesh_ptxj3")
+metadata/unity_name = "AttackTrigger"
+
+[node name="AttackMoveObj" type="Node3D" parent="." unique_id=2065636157 groups=["Metal"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.244, 0)
+metadata/unity_name = "AttackMoveObj"
+
+[node name="RHPos" type="Node3D" parent="." unique_id=2094831365]
+transform = Transform3D(-1e-06, 1, 0, -1, -1e-06, 0, 0, 0, 1, 0.003, -0.088, 0)
+metadata/unity_name = "RHPos"
+
+[editable path="LEGYCSAPO"]

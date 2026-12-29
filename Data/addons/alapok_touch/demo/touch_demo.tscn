@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://boclar0xc54kq"]
+
+[ext_resource type="Script" uid="uid://bfmyq0lda0tgv" path="res://addons/alapok_touch/demo/touch_demo.gd" id="1"]
+
+[node name="TouchDemo" type="Node3D" unique_id=249738573]
+script = ExtResource("1")

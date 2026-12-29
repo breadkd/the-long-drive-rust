@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://bfqb2sd26d44g"]
+
+[ext_resource type="PackedScene" uid="uid://uwyo5x7jwm6l" path="res://assets/items/pickupable/melee/leg/labszar.glb" id="1"]
+[ext_resource type="Material" uid="uid://c5u8kdigdr8t6" path="res://assets/items/pickupable/melee/leg/legmaterial.tres" id="2"]
+[ext_resource type="Material" uid="uid://bcv5yckkgcj5b" path="res://assets/items/pickupable/melee/leg/legmaterial2.tres" id="3"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_8172m"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_pej5w"]
+radius = 0.037
+height = 0.48
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cregh"]
+size = Vector3(0.08496215, 0.06084972, 0.23636138)
+
+[node name="leg" type="Node3D" unique_id=845970042]
+metadata/unity_name = "leg"
+metadata/unity_source = "Assets/prefabs/pickupable/melee/leg.prefab"
+
+[node name="RHPos" type="Node3D" parent="." unique_id=663596496 groups=["Metal"]]
+transform = Transform3D(0, 1, 0, -1, 0, 1e-06, 1e-06, 0, 1, 0, 0.04, 0.0044)
+metadata/unity_name = "RHPos"
+
+[node name="LHPos" type="Node3D" parent="." unique_id=990491422 groups=["Metal"]]
+transform = Transform3D(0, -1, 0, 0.999999, 0, -0.001167, 0.001167, 0, 0.999999, 0, 0.027, 0.0044)
+metadata/unity_name = "LHPos"
+
+[node name="AttackTrigger" type="MeshInstance3D" parent="." unique_id=2055093159 groups=["Metal"]]
+transform = Transform3D(0.09533, 0, 0, 0, 0.473077, 0, 0, 0, 0.241351, 0, 0.2164, -0.0725)
+layers = 0
+cast_shadow = 0
+mesh = SubResource("BoxMesh_8172m")
+metadata/unity_name = "AttackTrigger"
+
+[node name="AttackMoveObj" type="Node3D" parent="." unique_id=273940970 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1207, -0.0006)
+metadata/unity_name = "AttackMoveObj"
+
+[node name="labszar" parent="." unique_id=1711799791 instance=ExtResource("1")]
+transform = Transform3D(0.125, 0, 0, 0, -0.125, 0, 0, 0, -0.125, 0, 0.421, -0.073)
+metadata/unity_name = "labszar"
+
+[node name="Foot" parent="labszar" index="0" unique_id=1136183344]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Meat" parent="labszar" index="1" unique_id=1652705143]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Collider" type="Node3D" parent="." unique_id=977552043 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2175, -0.0075)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=343966569]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=954934355]
+shape = SubResource("CapsuleShape3D_pej5w")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=323624427 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004, 0.4279, -0.0723)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=297668713]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=81757952]
+shape = SubResource("BoxShape3D_cregh")
+
+[editable path="labszar"]

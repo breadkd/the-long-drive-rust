@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cwmu4nrsar18p"]
+
+[ext_resource type="ArrayMesh" uid="uid://dbysvgjw4rgou" path="res://assets/items/air_plane/plane_meshes/lightl.res" id="1"]
+[ext_resource type="Material" uid="uid://d375tycuu000r" path="res://assets/shared/materials/light_red.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://fmbat2lmhuw8" path="res://assets/items/air_plane/plane_meshes/lightr.res" id="3"]
+[ext_resource type="Material" uid="uid://bni72ijy4xba" path="res://assets/items/air_plane/light_green.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://dye0dmbk4qr1i" path="res://assets/items/air_plane/plane_meshes/plane.res" id="5"]
+[ext_resource type="Material" uid="uid://dflyw4gukexy" path="res://assets/shared/surfaces/air_plane_material/air_plane_material.tres" id="6"]
+
+[node name="AirPlane" type="Node3D" unique_id=382565838]
+metadata/unity_name = "AirPlane"
+metadata/unity_source = "Assets/prefabs/AirPlane.prefab"
+
+[node name="LightL" type="MeshInstance3D" parent="." unique_id=1282610136]
+transform = Transform3D(-100, 0, 0, 0, 100, 7e-06, 0, 7e-06, -100, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "LightL"
+
+[node name="LightR" type="MeshInstance3D" parent="." unique_id=826284177]
+transform = Transform3D(-100, 0, 0, 0, 100, 7e-06, 0, 7e-06, -100, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "LightR"
+
+[node name="Plane" type="MeshInstance3D" parent="." unique_id=1561845190]
+transform = Transform3D(-100, 0, 0, 0, 100, 7e-06, 0, 7e-06, -100, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Plane"
+
+[node name="planetrail" type="Node3D" parent="." unique_id=1394092679]
+metadata/unity_name = "planetrail"
+
+[node name="AudioSource" type="Node3D" parent="." unique_id=1370491568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 300)
+metadata/unity_name = "AudioSource"

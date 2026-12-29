@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://uvgxbagkd01t"]
+
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://cutiu16ig5qk6" path="res://assets/items/pickupable/cans/barrel/hordo_meshes/ass_hole.res" id="2"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="3"]
+[ext_resource type="Shape3D" uid="uid://b0hrxydfb7jtw" path="res://assets/items/pickupable/cans/barrel/hordo_meshes/collision/barell_convex.res" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://dv2f5xu6chw3x" path="res://assets/items/pickupable/cans/barrel/hordo_meshes/barell.res" id="5"]
+[ext_resource type="Material" uid="uid://dmy5vdmrr07cn" path="res://assets/items/pickupable/cans/barrel/hordo_material.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://dsn5hy5e7pls0" path="res://assets/items/pickupable/cans/barrel/hordo_meshes/cup.res" id="7"]
+[ext_resource type="Material" uid="uid://c6k07x2djtf3a" path="res://assets/items/pickupable/cans/barrel/hordokupak_material.tres" id="8"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="9"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_u1ys2"]
+
+[node name="BARREL" type="Node3D" unique_id=1942131321]
+metadata/unity_name = "BARREL"
+metadata/unity_source = "Assets/prefabs/pickupable/cans/BARREL.prefab"
+
+[node name="TankCap (1)" parent="." unique_id=1874327601 instance=ExtResource("1")]
+transform = Transform3D(0.35, 0, 0, 0, 0, -0.35, 0, 0.35, 0, 0.1683, 0.4179, 0.0131)
+metadata/unity_name = "TankCap (1)"
+
+[node name="Closed" type="Node3D" parent="." unique_id=1155646205]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.171411, 0.401, 0.013497)
+metadata/unity_name = "Closed"
+
+[node name="Open" type="Node3D" parent="." unique_id=56401258]
+transform = Transform3D(0.604634, -0.796504, 0, 0, 0, 1, -0.796504, -0.604634, 0, 0.156, 0.401, -0.0249)
+metadata/unity_name = "Open"
+
+[node name="ass hole" type="MeshInstance3D" parent="." unique_id=135201428]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.171411, 0.40041, 0.013497)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "ass hole"
+
+[node name="barell" type="Node3D" parent="." unique_id=1048782055 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "barell"
+
+[node name="Collider" type="StaticBody3D" parent="barell" unique_id=1565940606]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="barell/Collider" unique_id=1291460167]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("4")
+
+[node name="mesh" type="MeshInstance3D" parent="barell" unique_id=650082600]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/mesh_part = true
+
+[node name="cup" type="MeshInstance3D" parent="." unique_id=539066396]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.171411, 0.401, 0.013497)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "cup"
+
+[node name="Grass" type="MeshInstance3D" parent="." unique_id=152459830]
+transform = Transform3D(0.47, 0, 0, 0, 0.4, 0, 0, 0, 0.47, 0, 0, 0)
+layers = 128
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_u1ys2")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "Grass"
+metadata/unity_layer = "displacement"

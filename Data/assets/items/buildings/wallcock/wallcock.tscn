@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bwrucvl5g6plw"]
+
+[ext_resource type="PackedScene" uid="uid://c2dr440gpupai" path="res://assets/items/buildings/wallcock/wallcock.glb" id="1"]
+[ext_resource type="Material" uid="uid://c0tcpuqtc7f6f" path="res://assets/items/buildings/wallcock/wallcocktexture.tres" id="2"]
+[ext_resource type="Material" uid="uid://c2bbo5madcf8h" path="res://assets/items/buildings/wallcock/wallcockmutato.tres" id="3"]
+
+[node name="Wallcock" type="Node3D" unique_id=1405310871]
+metadata/unity_name = "Wallcock"
+metadata/unity_source = "Assets/prefabs/buildings/Wallcock.prefab"
+
+[node name="wallcock" parent="." unique_id=1036421685 instance=ExtResource("1")]
+transform = Transform3D(-1.5, 0, 0, 0, 1.5, 0, 0, 0, -1.5, 0, 0, 2.591408)
+metadata/unity_name = "wallcock"
+
+[node name="masp mutato" parent="wallcock" index="0" unique_id=416125946]
+visible = false
+surface_material_override/0 = ExtResource("2")
+
+[node name="kismutato" parent="wallcock" index="1" unique_id=1392756749 groups=["Metal"]]
+surface_material_override/0 = ExtResource("3")
+
+[node name="nagymutato" parent="wallcock" index="2" unique_id=2062251893 groups=["Metal"]]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Plane" parent="wallcock" index="3" unique_id=2026242975 groups=["Wood"]]
+surface_material_override/0 = ExtResource("2")
+
+[editable path="wallcock"]

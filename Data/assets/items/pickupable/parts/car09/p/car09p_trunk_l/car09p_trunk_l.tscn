@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://oq3h7nefqmqv"]
+
+[ext_resource type="ArrayMesh" uid="uid://c8wxd2kobc5ex" path="res://assets/shared/meshes/car09p_meshes/left_metal.res" id="1"]
+[ext_resource type="Material" uid="uid://cxa4alw5g5yoq" path="res://assets/shared/materials/metal2_middle.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://njc4ypl51ogt" path="res://assets/shared/meshes/car09p_meshes/left_wood.res" id="3"]
+[ext_resource type="Material" uid="uid://c3bxn17l2vlmj" path="res://assets/shared/materials/wood4_old.tres" id="4"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lsr4f"]
+size = Vector3(0.019073367, 2.8282688, 0.4940399)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6kwf1"]
+
+[node name="Car09pTrunkL" type="Node3D" unique_id=411943950]
+metadata/unity_name = "Car09pTrunkL"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car09/P/Car09pTrunkL.prefab"
+
+[node name="PartConMetals" type="Node3D" parent="." unique_id=952155627]
+metadata/unity_name = "PartConMetals"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=682811603]
+transform = Transform3D(0, 0, -1, 1, 0, 0, 0, -1, 0, -0.586621, 0, 0.179501)
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="Rot" type="Node3D" parent="." unique_id=1536534096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046647, 0.027971, -0.002026)
+metadata/unity_name = "Rot"
+
+[node name="Collider" type="Node3D" parent="Rot" unique_id=1989525013 groups=["Wood"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Rot/Collider" unique_id=1827838050]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Rot/Collider/Collider" unique_id=1154747874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03741, -0.038582, -0.257173)
+shape = SubResource("BoxShape3D_lsr4f")
+
+[node name="left metal" type="MeshInstance3D" parent="Rot" unique_id=239419045]
+transform = Transform3D(1, 0, 0, 0, -1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "left metal"
+
+[node name="left wood" type="MeshInstance3D" parent="Rot" unique_id=703530160]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.919647, 0.836734, 0.745026)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "left wood"
+
+[node name="left metal DarkMetal" type="MeshInstance3D" parent="Rot" unique_id=2084769634]
+transform = Transform3D(1, 0, 0, 0, -1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "left metal DarkMetal"
+
+[node name="Cube (1)" type="MeshInstance3D" parent="Rot" unique_id=1794135771]
+transform = Transform3D(0.01808, 0, 0, 0, 2.271741, 0.000592, 0, -0.002712, 0.49572, -0.037769, 0.2362, -0.256)
+layers = 128
+cast_shadow = 0
+mesh = SubResource("BoxMesh_6kwf1")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Cube (1)"
+metadata/unity_layer = "displacement"

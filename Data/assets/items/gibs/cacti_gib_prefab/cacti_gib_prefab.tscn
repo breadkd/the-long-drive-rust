@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cdb8e45xh71ly"]
+
+[ext_resource type="PackedScene" uid="uid://cgolnag2fhlqp" path="res://assets/items/gibs/gibs/cactigib/cactigib.tscn" id="1"]
+
+[node name="CactiGibPrefab" type="Node3D" unique_id=1453080406]
+metadata/unity_name = "CactiGibPrefab"
+metadata/unity_source = "Assets/prefabs/gibs/CactiGibPrefab.prefab"
+
+[node name="cactigib" parent="." unique_id=1261744548 instance=ExtResource("1")]
+transform = Transform3D(0.910176, 0.412922, -0.032794, -0.012986, -0.050686, -0.99863, -0.414019, 0.909355, -0.040771, 0, 2.379, 0.013)
+
+[node name="cactigib (1)" parent="." unique_id=601652017 instance=ExtResource("1")]
+transform = Transform3D(0.704323, -0.709447, -0.02477, -0.035146, 1e-06, -0.999382, 0.709009, 0.704759, -0.024934, 0, 1.847, -0.004)
+metadata/unity_name = "cactigib (1)"
+
+[node name="cactigib (2)" parent="." unique_id=264926781 instance=ExtResource("1")]
+transform = Transform3D(0.79732, 0.602534, 0.035134, 1.7e-05, 0.05819, -0.998306, -0.603557, 0.795969, 0.046386, 0, 0.777, 0.018005)
+metadata/unity_name = "cactigib (2)"
+
+[node name="cactigib (3)" parent="." unique_id=87191818 instance=ExtResource("1")]
+transform = Transform3D(0.509651, -0.860381, 0, 0, 0, -1, 0.860381, 0.509651, 0, 0, 0.25, 0)
+metadata/unity_name = "cactigib (3)"
+
+[node name="cactigib (4)" parent="." unique_id=554088051 instance=ExtResource("1")]
+transform = Transform3D(0.717487, 0.696381, 0.016339, -0.16654, 0.19427, -0.966708, -0.676371, 0.690879, 0.255362, 0.128, 1.277, -0.237)
+metadata/unity_name = "cactigib (4)"
+
+[node name="cactigib (5)" parent="." unique_id=9246341 instance=ExtResource("1")]
+transform = Transform3D(0.212287, 0.968054, -0.133438, 0.495596, -0.224341, -0.83908, -0.842211, 0.111994, -0.527388, 0.059, 1.181, 0.315)
+metadata/unity_name = "cactigib (5)"
+
+[node name="cactigib (6)" parent="." unique_id=1278700442 instance=ExtResource("1")]
+transform = Transform3D(0.717487, 0.69638, 0.016339, 0.013129, 0.009932, -0.999865, -0.696448, 0.717604, -0.002017, 0.127, 1.8, -0.313)
+metadata/unity_name = "cactigib (6)"
+
+[node name="cactigib (7)" parent="." unique_id=80814741 instance=ExtResource("1")]
+transform = Transform3D(0.351826, 0.934479, 0.054476, 1.7e-05, 0.05819, -0.998306, -0.936065, 0.351231, 0.020457, 0, 1.313, 0.018005)
+metadata/unity_name = "cactigib (7)"

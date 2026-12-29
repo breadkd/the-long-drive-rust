@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://e71bsa0o5ap2"]
+
+[ext_resource type="PackedScene" uid="uid://dexxl8um0sjrd" path="res://assets/items/buildings/ramp/ramp.glb" id="1"]
+[ext_resource type="Material" uid="uid://y2h3wxxhr1kv" path="res://assets/items/buildings/_shared/padlo_wood.tres" id="2"]
+[ext_resource type="Shape3D" uid="uid://cje0l2k4os287" path="res://assets/items/buildings/ramp/ramp_meshes/collision/ramplegs_concave.res" id="3"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="4"]
+[ext_resource type="Shape3D" uid="uid://ecinmhd2pmoj" path="res://assets/items/buildings/ramp/ramp_meshes/collision/rampcollider_concave.res" id="5"]
+[ext_resource type="Material" uid="uid://curp7k40iq5q8" path="res://assets/items/buildings/ramp/wood.tres" id="6"]
+[ext_resource type="Shape3D" uid="uid://bl7xl57yo7p35" path="res://assets/items/buildings/ramp/ramp_meshes/collision/ramp_concave.res" id="7"]
+
+[node name="Ramp" type="Node3D" unique_id=1607126508]
+metadata/unity_name = "Ramp"
+metadata/unity_source = "Assets/prefabs/buildings/Ramp.prefab"
+
+[node name="ramp" parent="." unique_id=1270312669 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 0.996917, -0.078459, 0, -0.078459, -0.996917, -0.000743, 0, -2.508074)
+metadata/unity_name = "ramp"
+
+[node name="RampLegs" parent="ramp" index="0" unique_id=836908313 groups=["Wood"]]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="StaticBody3D" parent="ramp/RampLegs" index="0" unique_id=257959045]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="ramp/RampLegs/Collider" unique_id=1213209460]
+shape = ExtResource("3")
+
+[node name="RampCollider" parent="ramp" index="1" unique_id=2144641475 groups=["Wood"]]
+layers = 128
+surface_material_override/0 = ExtResource("4")
+
+[node name="Collider" type="StaticBody3D" parent="ramp/RampCollider" index="0" unique_id=1328645971]
+collision_layer = 262144
+collision_mask = 4029152767
+
+[node name="Mesh" type="CollisionShape3D" parent="ramp/RampCollider/Collider" unique_id=1791564410]
+shape = ExtResource("5")
+
+[node name="Ramp" parent="ramp" index="2" unique_id=752190930 groups=["Wood"]]
+surface_material_override/0 = ExtResource("6")
+
+[node name="Collider" type="StaticBody3D" parent="ramp/Ramp" index="0" unique_id=192169668]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="ramp/Ramp/Collider" unique_id=335868543]
+shape = ExtResource("7")
+
+[editable path="ramp"]

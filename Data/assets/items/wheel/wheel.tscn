@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://di82dwv1ltcj5"]
+
+[node name="Wheel" type="Node3D" unique_id=1995907458]
+metadata/unity_name = "Wheel"
+metadata/unity_layer = "wheel"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.6,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+metadata/unity_source = "Assets/prefabs/Wheel.prefab"

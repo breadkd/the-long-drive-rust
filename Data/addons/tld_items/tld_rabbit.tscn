@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://i3ijpivjcmq1"]
+
+[ext_resource type="Script" uid="uid://cnmfo8cd5fan" path="res://addons/tld_items/tld_rabbit.gd" id="1"]
+
+[node name="Rabbit" type="CharacterBody3D" unique_id=1379206947]
+script = ExtResource("1")

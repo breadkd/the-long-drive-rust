@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_bonnet_chrome.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_bonnet_paint_body.res" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_bonnet_headlight_glass.res" id="3"]
+
+[node name="Car12Hood" type="Node3D" unique_id=238650791]
+
+[node name="HoodRot" type="Node3D" parent="." unique_id=2090841994]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="car 12 hood chrome" type="MeshInstance3D" parent="HoodRot" unique_id=33621569]
+mesh = ExtResource("1")
+metadata/tld_cond = ["car 12 hood chrome", "metals", false, []]
+
+[node name="car 12 hood paint body" type="MeshInstance3D" parent="HoodRot" unique_id=1696956065]
+mesh = ExtResource("2")
+metadata/tld_cond = ["car 12 hood paint body", "car12paint", true, []]
+
+[node name="car 12 hood headlight glass" type="MeshInstance3D" parent="HoodRot" unique_id=296681353]
+mesh = ExtResource("3")

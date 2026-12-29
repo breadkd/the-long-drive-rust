@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://d31ehijapufjg"]
+
+[ext_resource type="ArrayMesh" uid="uid://livk6ijtapsp" path="res://assets/shared/meshes/bus02_meshes/front_door.res" id="1"]
+[ext_resource type="Material" uid="uid://c6osytjoajye2" path="res://assets/shared/materials/lada2_middle.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iypvq"]
+size = Vector3(0.10352415, 1.0216674, 0.99189043)
+
+[node name="FrontDoor" type="Node3D" unique_id=724320282]
+metadata/unity_name = "FrontDoor"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/FrontDoor.prefab"
+
+[node name="GameObject" type="MeshInstance3D" parent="." unique_id=703353890]
+transform = Transform3D(0, 0.192217, 0.981353, 1, 0, 0, 0, 0.981353, -0.192217, -0.050637, 0, -0.432874)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "GameObject"
+
+[node name="Collider" type="Node3D" parent="." unique_id=733487723 groups=["Metal"]]
+transform = Transform3D(0.992344, 0, 0.123506, 0, 1, 0, -0.123506, 0, 0.992344, -0.044, 0, -0.453)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1616111923]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1143109751]
+shape = SubResource("BoxShape3D_iypvq")

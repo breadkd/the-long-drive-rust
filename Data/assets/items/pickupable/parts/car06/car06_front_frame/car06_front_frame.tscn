@@ -1,0 +1,331 @@
+[gd_scene format=3 uid="uid://wqhr2ikx0m2w"]
+
+[ext_resource type="ArrayMesh" uid="uid://c7e2qiwy3jceu" path="res://assets/shared/meshes/car06_meshes/grill_01.res" id="1"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://gymccskupx8a" path="res://assets/shared/meshes/car06_meshes/grill_02.res" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0l1fj"]
+size = Vector3(1.3873541, 0.20026433, 0.070856914)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xnf7o"]
+size = Vector3(0.15, 0.15, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7epic"]
+size = Vector3(0.15, 0.15, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ulnfi"]
+size = Vector3(0.15, 0.022078387, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0r7jf"]
+size = Vector3(0.15, 0.022078387, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b1q07"]
+size = Vector3(0.15, 0.15, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d38kx"]
+size = Vector3(0.15, 0.15, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ru50v"]
+size = Vector3(0.15, 0.15, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w0lad"]
+size = Vector3(0.15, 0.15, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pahp4"]
+size = Vector3(0.15, 0.022078387, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i33qw"]
+size = Vector3(0.15, 0.022078387, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2aegt"]
+size = Vector3(0.15, 0.022078387, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mgeif"]
+size = Vector3(0.15, 0.022078387, 0.05)
+
+[node name="Car06FrontFrame" type="Node3D" unique_id=506017399]
+metadata/unity_name = "Car06FrontFrame"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car06/Car06FrontFrame.prefab"
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=2084826820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.024, -0.027)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=849765510]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1847437847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.005263, 0.031858)
+shape = SubResource("BoxShape3D_0l1fj")
+
+[node name="Simple" type="Node3D" parent="." unique_id=1894769685]
+visible = false
+metadata/unity_name = "Simple"
+
+[node name="grill 01" type="MeshInstance3D" parent="Simple" unique_id=1674161785]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.009316, 1.781061)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "grill 01"
+
+[node name="HeadLightSlotLeft2 (1)" type="Node3D" parent="Simple" unique_id=1338547360]
+transform = Transform3D(1, 0, 0, 0, 0.997847, 0.065577, 0, -0.065577, 0.997847, -0.5665, 0.0149, 0.0117)
+metadata/unity_name = "HeadLightSlotLeft2 (1)"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="Simple/HeadLightSlotLeft2 (1)" unique_id=994978917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Simple/HeadLightSlotLeft2 (1)/HeadLightSlotCollider" unique_id=1763271240]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Simple/HeadLightSlotLeft2 (1)/HeadLightSlotCollider/Collider" unique_id=1802559898]
+shape = SubResource("BoxShape3D_xnf7o")
+
+[node name="DT" type="Node3D" parent="Simple/HeadLightSlotLeft2 (1)" unique_id=1495703048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="HeadLightSlotRight2 (1)" type="Node3D" parent="Simple" unique_id=442919264]
+transform = Transform3D(1, 0, 0, 0, 0.997847, 0.065577, 0, -0.065577, 0.997847, 0.5665, 0.0149, 0.0117)
+metadata/unity_name = "HeadLightSlotRight2 (1)"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="Simple/HeadLightSlotRight2 (1)" unique_id=526000365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Simple/HeadLightSlotRight2 (1)/HeadLightSlotCollider" unique_id=922646125]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Simple/HeadLightSlotRight2 (1)/HeadLightSlotCollider/Collider" unique_id=1182366873]
+shape = SubResource("BoxShape3D_7epic")
+
+[node name="DT" type="Node3D" parent="Simple/HeadLightSlotRight2 (1)" unique_id=1630983562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="SimliSlotParent" type="Node3D" parent="Simple" unique_id=1124663786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5665, 0.0149, 0.0117)
+metadata/unity_name = "SimliSlotParent"
+
+[node name="SimliSlot" type="Node3D" parent="Simple/SimliSlotParent" unique_id=150186400]
+transform = Transform3D(0.999903, 0, -0.013913, 0, 1, 0, 0.013913, 0, 0.999903, 0, 0.0675, -0.0314)
+metadata/unity_name = "SimliSlot"
+
+[node name="DT" type="Node3D" parent="Simple/SimliSlotParent/SimliSlot" unique_id=586894339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="SimliRightSlotCollider" type="Node3D" parent="Simple/SimliSlotParent/SimliSlot" unique_id=1244227764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0334, -0.0105)
+metadata/unity_name = "SimliRightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Simple/SimliSlotParent/SimliSlot/SimliRightSlotCollider" unique_id=1348679721]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Simple/SimliSlotParent/SimliSlot/SimliRightSlotCollider/Collider" unique_id=213063112]
+shape = SubResource("BoxShape3D_ulnfi")
+
+[node name="SimliSlotParent (1)" type="Node3D" parent="Simple" unique_id=356783558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5665, 0.0149, 0.0117)
+metadata/unity_name = "SimliSlotParent (1)"
+
+[node name="SimliSlot" type="Node3D" parent="Simple/SimliSlotParent (1)" unique_id=732799795]
+transform = Transform3D(0.999903, 0, 0.01391, 0, 1, 0, -0.01391, 0, 0.999903, 0, 0.0675, -0.0314)
+metadata/unity_name = "SimliSlot"
+
+[node name="DT" type="Node3D" parent="Simple/SimliSlotParent (1)/SimliSlot" unique_id=458153891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="SimliRightSlotCollider" type="Node3D" parent="Simple/SimliSlotParent (1)/SimliSlot" unique_id=523838379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0334, -0.0105)
+metadata/unity_name = "SimliRightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Simple/SimliSlotParent (1)/SimliSlot/SimliRightSlotCollider" unique_id=377129039]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Simple/SimliSlotParent (1)/SimliSlot/SimliRightSlotCollider/Collider" unique_id=1436769533]
+shape = SubResource("BoxShape3D_0r7jf")
+
+[node name="Double" type="Node3D" parent="." unique_id=1614911959]
+visible = false
+metadata/unity_name = "Double"
+
+[node name="grill 02" type="MeshInstance3D" parent="Double" unique_id=1283463461]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.009316, 1.781061)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "grill 02"
+
+[node name="HeadLightSlotLeft2" type="Node3D" parent="Double" unique_id=1426192129]
+transform = Transform3D(1, 0, 0, 0, 0.997847, 0.065577, 0, -0.065577, 0.997847, -0.5665, 0.0149, 0.0117)
+metadata/unity_name = "HeadLightSlotLeft2"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="Double/HeadLightSlotLeft2" unique_id=747615875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Double/HeadLightSlotLeft2/HeadLightSlotCollider" unique_id=82420322]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Double/HeadLightSlotLeft2/HeadLightSlotCollider/Collider" unique_id=433270656]
+shape = SubResource("BoxShape3D_b1q07")
+
+[node name="DT" type="Node3D" parent="Double/HeadLightSlotLeft2" unique_id=347024513]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="HeadLightSlotLeft1" type="Node3D" parent="Double" unique_id=120667276]
+transform = Transform3D(1, 0, 0, 0, 0.997106, 0.076023, 0, -0.076023, 0.997106, -0.365, 0.0288, 0.0096)
+metadata/unity_name = "HeadLightSlotLeft1"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="Double/HeadLightSlotLeft1" unique_id=715493199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Double/HeadLightSlotLeft1/HeadLightSlotCollider" unique_id=1832515754]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Double/HeadLightSlotLeft1/HeadLightSlotCollider/Collider" unique_id=1416859337]
+shape = SubResource("BoxShape3D_d38kx")
+
+[node name="DT" type="Node3D" parent="Double/HeadLightSlotLeft1" unique_id=1531815316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="HeadLightSlotRight2" type="Node3D" parent="Double" unique_id=290230094]
+transform = Transform3D(1, 0, 0, 0, 0.997847, 0.065577, 0, -0.065577, 0.997847, 0.5665, 0.0149, 0.0117)
+metadata/unity_name = "HeadLightSlotRight2"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="Double/HeadLightSlotRight2" unique_id=786952195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Double/HeadLightSlotRight2/HeadLightSlotCollider" unique_id=1878125755]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Double/HeadLightSlotRight2/HeadLightSlotCollider/Collider" unique_id=159426463]
+shape = SubResource("BoxShape3D_ru50v")
+
+[node name="DT" type="Node3D" parent="Double/HeadLightSlotRight2" unique_id=1776342314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="HeadLightSlotRight1" type="Node3D" parent="Double" unique_id=792213148]
+transform = Transform3D(1, 0, 0, 0, 0.997106, 0.076023, 0, -0.076023, 0.997106, 0.365, 0.0288, 0.0096)
+metadata/unity_name = "HeadLightSlotRight1"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="Double/HeadLightSlotRight1" unique_id=867127082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Double/HeadLightSlotRight1/HeadLightSlotCollider" unique_id=128805838]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Double/HeadLightSlotRight1/HeadLightSlotCollider/Collider" unique_id=1924413083]
+shape = SubResource("BoxShape3D_w0lad")
+
+[node name="DT" type="Node3D" parent="Double/HeadLightSlotRight1" unique_id=1988940029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="SimliSlotParent" type="Node3D" parent="Double" unique_id=791715192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5665, 0.0149, 0.0117)
+metadata/unity_name = "SimliSlotParent"
+
+[node name="SimliSlot" type="Node3D" parent="Double/SimliSlotParent" unique_id=1772080156]
+transform = Transform3D(0.999903, 0, -0.013913, 0, 1, 0, 0.013913, 0, 0.999903, 0, 0.0675, -0.0314)
+metadata/unity_name = "SimliSlot"
+
+[node name="DT" type="Node3D" parent="Double/SimliSlotParent/SimliSlot" unique_id=378643643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="SimliRightSlotCollider" type="Node3D" parent="Double/SimliSlotParent/SimliSlot" unique_id=310330710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0334, -0.0105)
+metadata/unity_name = "SimliRightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Double/SimliSlotParent/SimliSlot/SimliRightSlotCollider" unique_id=1691820869]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Double/SimliSlotParent/SimliSlot/SimliRightSlotCollider/Collider" unique_id=62949661]
+shape = SubResource("BoxShape3D_pahp4")
+
+[node name="SimliSlotParent (1)" type="Node3D" parent="Double" unique_id=1760925179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5665, 0.0149, 0.0117)
+metadata/unity_name = "SimliSlotParent (1)"
+
+[node name="SimliSlot" type="Node3D" parent="Double/SimliSlotParent (1)" unique_id=1240768534]
+transform = Transform3D(0.999903, 0, 0.01391, 0, 1, 0, -0.01391, 0, 0.999903, 0, 0.0675, -0.0314)
+metadata/unity_name = "SimliSlot"
+
+[node name="DT" type="Node3D" parent="Double/SimliSlotParent (1)/SimliSlot" unique_id=38725664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="SimliRightSlotCollider" type="Node3D" parent="Double/SimliSlotParent (1)/SimliSlot" unique_id=584062779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0334, -0.0105)
+metadata/unity_name = "SimliRightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Double/SimliSlotParent (1)/SimliSlot/SimliRightSlotCollider" unique_id=545705029]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Double/SimliSlotParent (1)/SimliSlot/SimliRightSlotCollider/Collider" unique_id=1569294629]
+shape = SubResource("BoxShape3D_i33qw")
+
+[node name="SimliSlotParent (2)" type="Node3D" parent="Double" unique_id=1979131246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5665, 0.0149, 0.0117)
+metadata/unity_name = "SimliSlotParent (2)"
+
+[node name="SimliSlot" type="Node3D" parent="Double/SimliSlotParent (2)" unique_id=1315132032]
+transform = Transform3D(0.999903, 0, -0.013913, 0, 1, 0, 0.013913, 0, 0.999903, -0.2014, 0.0662, -0.0404)
+metadata/unity_name = "SimliSlot"
+
+[node name="DT" type="Node3D" parent="Double/SimliSlotParent (2)/SimliSlot" unique_id=1330461259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="SimliRightSlotCollider" type="Node3D" parent="Double/SimliSlotParent (2)/SimliSlot" unique_id=1998093050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0334, -0.0105)
+metadata/unity_name = "SimliRightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Double/SimliSlotParent (2)/SimliSlot/SimliRightSlotCollider" unique_id=354624215]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Double/SimliSlotParent (2)/SimliSlot/SimliRightSlotCollider/Collider" unique_id=1442235395]
+shape = SubResource("BoxShape3D_2aegt")
+
+[node name="SimliSlotParent (3)" type="Node3D" parent="Double" unique_id=1105635255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5665, 0.0149, 0.0117)
+metadata/unity_name = "SimliSlotParent (3)"
+
+[node name="SimliSlot" type="Node3D" parent="Double/SimliSlotParent (3)" unique_id=1510708866]
+transform = Transform3D(0.999903, 0, 0.01391, 0, 1, 0, -0.01391, 0, 0.999903, 0.2014, 0.0662, -0.0404)
+metadata/unity_name = "SimliSlot"
+
+[node name="DT" type="Node3D" parent="Double/SimliSlotParent (3)/SimliSlot" unique_id=1540783011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="SimliRightSlotCollider" type="Node3D" parent="Double/SimliSlotParent (3)/SimliSlot" unique_id=936867409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0334, -0.0105)
+metadata/unity_name = "SimliRightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Double/SimliSlotParent (3)/SimliSlot/SimliRightSlotCollider" unique_id=669371007]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Double/SimliSlotParent (3)/SimliSlot/SimliRightSlotCollider/Collider" unique_id=660669355]
+shape = SubResource("BoxShape3D_mgeif")

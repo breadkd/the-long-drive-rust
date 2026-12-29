@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b8glamvpir0tu"]
+
+[ext_resource type="Script" uid="uid://ck2fccmwkap56" path="res://addons/tld_items/hulls/bake_hulls.gd" id="1"]
+
+[node name="BakeHulls" type="Node3D" unique_id=1091941511]
+script = ExtResource("1")

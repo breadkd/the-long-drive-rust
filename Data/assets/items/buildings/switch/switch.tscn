@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://1b4k8uvb6vaj"]
+
+[ext_resource type="ArrayMesh" uid="uid://d2htoaqukrntw" path="res://assets/shared/meshes/mansion_meshes/light_switch.res" id="1"]
+[ext_resource type="Material" uid="uid://buxm3o24o8kuy" path="res://assets/shared/materials/kapcsolo_feher.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dphatkpmmw7h" path="res://assets/shared/meshes/mansion_meshes/light_switch_button.res" id="3"]
+[ext_resource type="Material" uid="uid://dofjhdpnkrkkq" path="res://assets/items/buildings/switch/kapcsolo_fekete2.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_35d5s"]
+size = Vector3(0.13458878, 0.1021622, 0.02314948)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t5j4r"]
+size = Vector3(0.075, 0.02, 0.025)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xmvr0"]
+size = Vector3(0.075, 0.02, 0.025)
+
+[node name="Switch" type="Node3D" unique_id=654351330]
+metadata/unity_name = "Switch"
+metadata/unity_source = "Assets/prefabs/buildings/Switch.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=156285980]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=2098430705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.001369)
+shape = SubResource("BoxShape3D_35d5s")
+
+[node name="light switch" type="MeshInstance3D" parent="." unique_id=1861365794]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "light switch"
+
+[node name="light switch button (1)" type="MeshInstance3D" parent="." unique_id=1161589761]
+transform = Transform3D(0, -1, 0, -0.743145, 0, 0.669131, -0.669131, 0, -0.743145, 0, -1e-06, 0.031)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "light switch button (1)"
+
+[node name="Off" type="Node3D" parent="." unique_id=1231883452]
+transform = Transform3D(0, -1, 0, 0.997564, 0, -0.069757, 0.069757, 0, 0.997564, 0, 0, 0.030994)
+metadata/unity_name = "Off"
+
+[node name="On" type="Node3D" parent="." unique_id=280027565]
+transform = Transform3D(0, -1, 0, 0.743145, 0, -0.669131, 0.669131, 0, 0.743145, 0, 0, 0.030994)
+metadata/unity_name = "On"
+
+[node name="TriggerOn" type="Node3D" parent="." unique_id=1179824778]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.0641, -0.011499)
+metadata/unity_name = "TriggerOn"
+metadata/unity_layer = "player"
+
+[node name="Trigger" type="Area3D" parent="TriggerOn" unique_id=1426239722]
+collision_layer = 4096
+collision_mask = 4172190207
+
+[node name="Box" type="CollisionShape3D" parent="TriggerOn/Trigger" unique_id=1736589820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+shape = SubResource("BoxShape3D_t5j4r")
+
+[node name="TriggerOff" type="Node3D" parent="." unique_id=103229276]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.0669, -0.011499)
+metadata/unity_name = "TriggerOff"
+metadata/unity_layer = "player"
+
+[node name="Trigger" type="Area3D" parent="TriggerOff" unique_id=2046273134]
+collision_layer = 4096
+collision_mask = 4172190207
+
+[node name="Box" type="CollisionShape3D" parent="TriggerOff/Trigger" unique_id=149391391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.04, 0)
+shape = SubResource("BoxShape3D_xmvr0")

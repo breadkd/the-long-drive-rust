@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bwods37l3hqen"]
+
+[ext_resource type="ArrayMesh" uid="uid://1igpktps78td" path="res://assets/shared/meshes/bus02_meshes/glovestore.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bw7u0faruc4hl" path="res://assets/shared/meshes/bus02_meshes/glovestore_handler.res" id="3"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xcb7e"]
+size = Vector3(0.328894, 0.009999626, 0.14775468)
+
+[node name="GloveStore" type="Node3D" unique_id=1498804340]
+metadata/unity_name = "GloveStore"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/GloveStore.prefab"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=1417933250]
+transform = Transform3D(-1, 0, 0, 0, -0.544639, 0.838671, 0, 0.838671, 0.544639, 0, 0, 0)
+metadata/unity_name = "GameObject"
+
+[node name="glovestore" type="Node3D" parent="GameObject" unique_id=1983675299]
+metadata/unity_name = "glovestore"
+
+[node name="mesh" type="MeshInstance3D" parent="GameObject/glovestore" unique_id=1213707327]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="glovestore handler" type="MeshInstance3D" parent="GameObject/glovestore" unique_id=582187684]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "glovestore handler"
+
+[node name="Collider" type="Node3D" parent="GameObject/glovestore" unique_id=321059549]
+transform = Transform3D(1, 0, 0, 0, 0.848048, -0.529919, 0, 0.529919, 0.848048, 0, -0.0403, 0.0621)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/glovestore/Collider" unique_id=70472443]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/glovestore/Collider/Collider" unique_id=1468242942]
+shape = SubResource("BoxShape3D_xcb7e")

@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://c1ahworri0qpv"]
+
+[ext_resource type="PackedScene" uid="uid://cqw6eum0bgow8" path="res://assets/items/pickupable/food/kiflike/kiflike.glb" id="1"]
+[ext_resource type="Material" uid="uid://cqr4yopioc7e7" path="res://assets/items/pickupable/food/kiflike/kiflike.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x5vld"]
+size = Vector3(0.12266611, 0.32207915, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uw04w"]
+size = Vector3(0.1, 0.24424985, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0vkvl"]
+size = Vector3(0.07241547, 0.15768659, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jp151"]
+size = Vector3(0.05295697, 0.05303801, 0.08935756)
+
+[node name="Kiflike" type="Node3D" unique_id=653894330]
+metadata/unity_name = "Kiflike"
+metadata/unity_source = "Assets/prefabs/pickupable/food/Kiflike.prefab"
+
+[node name="kiflike" parent="." unique_id=863713789 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 0)
+metadata/unity_name = "kiflike"
+
+[node name="Cylinder_002" parent="kiflike" index="0" unique_id=824376809]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="kiflike/Cylinder_002" index="0" unique_id=84236395]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="kiflike/Cylinder_002/Collider" unique_id=1562664577]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="kiflike/Cylinder_002/Collider/Collider" unique_id=1759337415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.007292, 0, 0)
+shape = SubResource("BoxShape3D_x5vld")
+
+[node name="Cylinder_001" parent="kiflike" index="1" unique_id=654992315]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="kiflike/Cylinder_001" index="0" unique_id=542946491]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.0172, -0.037, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="kiflike/Cylinder_001/Collider" unique_id=2138434191]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="kiflike/Cylinder_001/Collider/Collider" unique_id=100710551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.072125, 0)
+shape = SubResource("BoxShape3D_uw04w")
+
+[node name="Cylinder_003" parent="kiflike" index="2" unique_id=1327497940]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="kiflike/Cylinder_003" index="0" unique_id=708689263]
+transform = Transform3D(-0.883139, 0.469112, 0, 0.469112, 0.883139, 0, 0, 0, -1, -0.012, 0.0831, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="kiflike/Cylinder_003/Collider" unique_id=738774380]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="kiflike/Cylinder_003/Collider/Collider" unique_id=126542769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008325, 0)
+shape = SubResource("BoxShape3D_0vkvl")
+
+[node name="Cylinder_004" parent="kiflike" index="3" unique_id=797812146]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="kiflike/Cylinder_004" index="0" unique_id=1800872582]
+transform = Transform3D(-0.868267, 0.496098, 0, 0.496098, 0.868267, 0, 0, 0, -1, 0.0287, 0.1327, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="kiflike/Cylinder_004/Collider" unique_id=1106665927]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="kiflike/Cylinder_004/Collider/Collider" unique_id=1858297672]
+shape = SubResource("BoxShape3D_jp151")
+
+[editable path="kiflike"]

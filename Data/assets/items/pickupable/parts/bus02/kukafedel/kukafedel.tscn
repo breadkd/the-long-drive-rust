@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://ir2rra28vjjt"]
+
+[ext_resource type="ArrayMesh" uid="uid://dtibtble1616w" path="res://assets/shared/meshes/bus02_meshes/kukafedel.res" id="1"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oypqw"]
+size = Vector3(0.10300595, 0.69378203, 0.75727296)
+
+[node name="Kukafedel" type="Node3D" unique_id=2141074038]
+metadata/unity_name = "Kukafedel"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/Kukafedel.prefab"
+
+[node name="Rot" type="Node3D" parent="." unique_id=1399420123]
+transform = Transform3D(0, -1, 0, -1, 0, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Rot"
+
+[node name="Collider" type="Node3D" parent="Rot" unique_id=2145399093]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Rot/Collider" unique_id=1114201531]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Rot/Collider/Collider" unique_id=786847730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035333, 0.01414, -0.332611)
+shape = SubResource("BoxShape3D_oypqw")
+
+[node name="Model" type="MeshInstance3D" parent="Rot/Collider" unique_id=305969747]
+transform = Transform3D(0, -1, 0, -1, 0, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Model"

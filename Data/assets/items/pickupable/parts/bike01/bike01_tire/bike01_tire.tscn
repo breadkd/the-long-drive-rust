@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://bkbd6537v0ytg"]
+
+[ext_resource type="ArrayMesh" uid="uid://matbccitouj0" path="res://assets/items/pickupable/parts/bike01/_shared/bike01tire_meshes/wheel_rubber_001.res" id="1"]
+[ext_resource type="Material" uid="uid://k0tg6sjud3ve" path="res://assets/shared/materials/tire0_new_2.tres" id="2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1lcy3"]
+radius = 0.04
+height = 0.63
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wp2j3"]
+radius = 0.04
+height = 0.63
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_e54qq"]
+radius = 0.04
+height = 0.63
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v0e7r"]
+radius = 0.04
+height = 0.63
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_l8h1i"]
+radius = 0.04
+height = 0.63
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ehix2"]
+radius = 0.04
+height = 0.63
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xl1fo"]
+radius = 0.04
+height = 0.63
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2sxxn"]
+radius = 0.04
+height = 0.63
+
+[node name="Bike01Tire" type="Node3D" unique_id=1493642037]
+metadata/unity_name = "Bike01Tire"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bike01/Bike01Tire.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1819231314]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1082863857]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=263648321]
+shape = SubResource("CapsuleShape3D_1lcy3")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=515929217]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1424038326]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1004504400]
+shape = SubResource("CapsuleShape3D_wp2j3")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=446689312]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1136939046]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=777399083]
+shape = SubResource("CapsuleShape3D_e54qq")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1864852197]
+transform = Transform3D(1, 0, 0, 0, -0.707107, 0.707107, 0, -0.707107, -0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=1893647556]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=614070263]
+shape = SubResource("CapsuleShape3D_v0e7r")
+
+[node name="tire_001" type="MeshInstance3D" parent="." unique_id=1130896779]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "tire.001"
+
+[node name="Collider (5)" type="Node3D" parent="." unique_id=623270287]
+transform = Transform3D(1, 0, 0, 0, 0.382684, 0.92388, 0, -0.92388, 0.382684, 0, 0, 0)
+metadata/unity_name = "Collider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (5)" unique_id=367537346]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (5)/Collider" unique_id=1909911363]
+shape = SubResource("CapsuleShape3D_l8h1i")
+
+[node name="Collider (6)" type="Node3D" parent="." unique_id=979098578]
+transform = Transform3D(1, 0, 0, 0, -0.382683, 0.92388, 0, -0.92388, -0.382683, 0, 0, 0)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (6)" unique_id=1187694608]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (6)/Collider" unique_id=1863983057]
+shape = SubResource("CapsuleShape3D_ehix2")
+
+[node name="Collider (7)" type="Node3D" parent="." unique_id=1558473645]
+transform = Transform3D(1, 0, 0, 0, -0.92388, 0.382684, 0, -0.382684, -0.92388, 0, 0, 0)
+metadata/unity_name = "Collider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (7)" unique_id=1951786107]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (7)/Collider" unique_id=954685236]
+shape = SubResource("CapsuleShape3D_xl1fo")
+
+[node name="Collider (4)" type="Node3D" parent="." unique_id=488938118]
+transform = Transform3D(1, 0, 0, 0, 0.92388, 0.382683, 0, -0.382683, 0.92388, 0, 0, 0)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (4)" unique_id=1666234615]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (4)/Collider" unique_id=364148844]
+shape = SubResource("CapsuleShape3D_2sxxn")

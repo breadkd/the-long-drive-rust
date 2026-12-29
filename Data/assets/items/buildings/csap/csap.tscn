@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://c6o0b8uvvr17t"]
+
+[ext_resource type="ArrayMesh" uid="uid://c574olb6tnowb" path="res://assets/items/buildings/csap/csap_meshes/cso.res" id="1"]
+[ext_resource type="Material" uid="uid://cxa4alw5g5yoq" path="res://assets/shared/materials/metal2_middle.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bekt344bov2pa" path="res://assets/items/buildings/csap/csap_meshes/tekero.res" id="3"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://dca7ygj73xcit" path="res://assets/items/buildings/csap/csap_meshes/szin.res" id="5"]
+[ext_resource type="Material" uid="uid://fsj8cjdfxu4q" path="res://assets/items/buildings/csap/csap.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://6dxyvs8qtx53" path="res://assets/items/buildings/csap/csap_meshes/telep.res" id="7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kib68"]
+size = Vector3(0.15, 0.15, 0.15)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8muyd"]
+radius = 0.016
+height = 0.125
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_otnf5"]
+radius = 0.016
+height = 0.149
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fya02"]
+radius = 0.016
+height = 0.311
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j1j0g"]
+size = Vector3(0.087934434, 0.087934434, 0.16133401)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w5deg"]
+size = Vector3(0.2, 0.07, 0.2)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_melkv"]
+radius = 0.043
+height = 0.185
+
+[node name="Csap" type="Node3D" unique_id=178804396]
+metadata/unity_name = "Csap"
+metadata/unity_source = "Assets/prefabs/buildings/Csap.prefab"
+
+[node name="TankCap" type="Node3D" parent="." unique_id=1191513258]
+transform = Transform3D(0, -1, 0, 0, 0, 1, -1, 0, 0, 0, -0.001, -0.2)
+metadata/unity_name = "TankCap"
+metadata/unity_layer = "tankcap"
+
+[node name="Collider" type="StaticBody3D" parent="TankCap" unique_id=1971257762]
+collision_layer = 4194304
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="TankCap/Collider" unique_id=349627200]
+shape = SubResource("BoxShape3D_kib68")
+
+[node name="Cso" type="Node3D" parent="." unique_id=1773204279 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035304, -0.074394)
+metadata/unity_name = "Cso"
+
+[node name="mesh" type="MeshInstance3D" parent="Cso" unique_id=2123639055]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="Particle System" type="Node3D" parent="Cso" unique_id=151763141]
+transform = Transform3D(0, -1, 0, 0, 0, 1, -1, 0, 0, 0, -0.286, -0.3703)
+metadata/unity_name = "Particle System"
+metadata/unity_layer = "Water"
+
+[node name="SubEmitter0" type="Node3D" parent="Cso/Particle System" unique_id=1227655304]
+visible = false
+metadata/unity_name = "SubEmitter0"
+metadata/unity_layer = "Water"
+
+[node name="Collider" type="Node3D" parent="Cso" unique_id=1869947768 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.931879, -0.36277, 0, 0.36277, 0.931879, 0, -0.068, -0.014)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Cso/Collider" unique_id=138608963]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Cso/Collider/Collider" unique_id=1210890759]
+shape = SubResource("CapsuleShape3D_8muyd")
+
+[node name="Collider (1)" type="Node3D" parent="Cso" unique_id=747571515 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.957573, -0.288192, 0, 0.288192, 0.957573, 0, -0.195, -0.351)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Cso/Collider (1)" unique_id=1167282699]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Cso/Collider (1)/Collider" unique_id=1084729355]
+shape = SubResource("CapsuleShape3D_otnf5")
+
+[node name="Collider (2)" type="Node3D" parent="Cso" unique_id=1298470326 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.999383, 0.035125, 0, -0.035125, 0.999383, 0, -0.128, -0.184)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Cso/Collider (2)" unique_id=1720027159]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Cso/Collider (2)/Collider" unique_id=1206184213]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_fya02")
+
+[node name="Tekero" type="Node3D" parent="." unique_id=928120998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.152702)
+metadata/unity_name = "Tekero"
+
+[node name="Collider" type="StaticBody3D" parent="Tekero" unique_id=2040537364]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Tekero/Collider" unique_id=1563577936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.034476)
+shape = SubResource("BoxShape3D_j1j0g")
+
+[node name="mesh" type="MeshInstance3D" parent="Tekero" unique_id=142941224]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/mesh_part = true
+
+[node name="Szin" type="MeshInstance3D" parent="Tekero" unique_id=135180435]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0, 0, -0.03997)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Szin"
+
+[node name="Telep" type="Node3D" parent="." unique_id=76503398 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "Telep"
+
+[node name="Collider" type="StaticBody3D" parent="Telep" unique_id=971636484]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Telep/Collider" unique_id=2082205727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_w5deg")
+
+[node name="Capsule" type="CollisionShape3D" parent="Telep/Collider" unique_id=1369450838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03804, 0)
+shape = SubResource("CapsuleShape3D_melkv")
+
+[node name="mesh" type="MeshInstance3D" parent="Telep" unique_id=2141954319]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true

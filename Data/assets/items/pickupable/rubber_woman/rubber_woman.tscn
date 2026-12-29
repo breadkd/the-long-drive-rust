@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://b3x6ci5gpypko"]
+
+[ext_resource type="PackedScene" uid="uid://bxsil5xmvu0s0" path="res://assets/shared/meshes/rubberwoman_1.glb" id="1"]
+[ext_resource type="Material" uid="uid://m5kofvj6c5pn" path="res://assets/shared/materials/rubberw02.tres" id="2"]
+[ext_resource type="Material" uid="uid://cmw7nhiaojqaw" path="res://assets/shared/materials/rubberw01.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y0r70"]
+size = Vector3(0.15, 0.2, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ksxtf"]
+size = Vector3(0.25, 0.2, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6i0hi"]
+size = Vector3(0.1, 0.18, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e1dsd"]
+size = Vector3(0.04, 0.05, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_58ym1"]
+size = Vector3(0.04, 0.05, 0.2)
+
+[node name="RubberWoman" type="Node3D" unique_id=986909437]
+metadata/unity_name = "RubberWoman"
+metadata/unity_source = "Assets/prefabs/pickupable/RubberWoman.prefab"
+
+[node name="rubberwoman (1)" parent="." unique_id=1444558284 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "rubberwoman (1)"
+
+[node name="Plane" parent="rubberwoman (1)" index="0" unique_id=1371431997]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder" parent="rubberwoman (1)" index="1" unique_id=652947762]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Cylinder_001" parent="rubberwoman (1)" index="2" unique_id=1020273087]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Sphere" parent="rubberwoman (1)" index="3" unique_id=149353512]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Sphere_001" parent="rubberwoman (1)" index="4" unique_id=1688918123]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Collider" type="Node3D" parent="." unique_id=747824239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.167, -0.05)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1645484434]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=451149521]
+shape = SubResource("BoxShape3D_y0r70")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=590745876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003, 0.04, -0.05)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=414249153]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1033290146]
+shape = SubResource("BoxShape3D_ksxtf")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=621499724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003, 0.211, -0.05)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=13580010]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=579488686]
+shape = SubResource("BoxShape3D_6i0hi")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=371327227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.098, -0.122, -0.117)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=1102566921]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=854311530]
+shape = SubResource("BoxShape3D_e1dsd")
+
+[node name="Collider (4)" type="Node3D" parent="." unique_id=372585180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.111, -0.122, -0.117)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (4)" unique_id=547115036]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (4)/Collider" unique_id=828936653]
+shape = SubResource("BoxShape3D_58ym1")
+
+[editable path="rubberwoman (1)"]

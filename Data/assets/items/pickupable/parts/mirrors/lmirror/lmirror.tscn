@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://c03qv8dyykyop"]
+
+[ext_resource type="ArrayMesh" uid="uid://b2kq75xnduqax" path="res://assets/shared/meshes/bus02_meshes/fl_mirror.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://u77j38oa1vq0" path="res://assets/shared/meshes/bus02_meshes/fl_mirror_cam.res" id="3"]
+[ext_resource type="Material" uid="uid://cs815cc26qqgd" path="res://assets/shared/materials/no_mirror.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://0lpl1g3wmei8" path="res://assets/shared/meshes/bus02_meshes/fl_mirror_bot.res" id="5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b2q6t"]
+size = Vector3(0.15348212, 0.06529079, 0.25647345)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ftafj"]
+radius = 0.008
+height = 0.1
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_hltys"]
+radius = 0.008
+height = 0.3738059
+
+[node name="LMirror" type="Node3D" unique_id=814635918]
+metadata/unity_name = "LMirror"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Mirrors/LMirror.prefab"
+
+[node name="RotY" type="Node3D" parent="." unique_id=1546383276]
+metadata/unity_name = "RotY"
+
+[node name="RotX" type="Node3D" parent="RotY" unique_id=1488026143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.097601, 0.034794, -0.400216)
+metadata/unity_name = "RotX"
+
+[node name="fl mirror" type="Node3D" parent="RotY/RotX" unique_id=1198968022]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "fl mirror"
+
+[node name="mesh" type="MeshInstance3D" parent="RotY/RotX/fl mirror" unique_id=481364398]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="fl mirror cam" type="MeshInstance3D" parent="RotY/RotX/fl mirror" unique_id=1310565290]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "fl mirror cam"
+
+[node name="Plane" type="Node3D" parent="RotY/RotX/fl mirror" unique_id=526020861]
+transform = Transform3D(100, 0, 0, 0, -5e-06, -100.0001, 0, 100.0001, -5e-06, 0, 0, 0.056)
+metadata/unity_name = "Plane"
+
+[node name="Collider" type="Node3D" parent="RotY/RotX/fl mirror" unique_id=1604989890 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.0038, 0, 0.0209)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="RotY/RotX/fl mirror/Collider" unique_id=907703090]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="RotY/RotX/fl mirror/Collider/Collider" unique_id=2013921817]
+shape = SubResource("BoxShape3D_b2q6t")
+
+[node name="Camera" type="Node3D" parent="RotY/RotX/fl mirror" unique_id=303780419]
+transform = Transform3D(100.00003, 0, 0, 0, -100.00003, 0, 0, 0, -100.00005, 0, 0, 0)
+metadata/unity_name = "Camera"
+
+[node name="Collider (1)" type="Node3D" parent="RotY" unique_id=775818633 groups=["Metal"]]
+transform = Transform3D(0.568529, -0.776782, 0.270898, 0, 0.329293, 0.944228, -0.822664, -0.536821, 0.187213, -0.034, 0.022, -0.38)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="RotY/Collider (1)" unique_id=627322474]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="RotY/Collider (1)/Collider" unique_id=2033657511]
+shape = SubResource("CapsuleShape3D_ftafj")
+
+[node name="Collider" type="Node3D" parent="RotY" unique_id=458942629 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, -0.1403)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="RotY/Collider" unique_id=16394637]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="RotY/Collider/Collider" unique_id=1848236923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.036903, 0)
+shape = SubResource("CapsuleShape3D_hltys")
+
+[node name="fl mirror bot" type="MeshInstance3D" parent="RotY" unique_id=415350834]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "fl mirror bot"

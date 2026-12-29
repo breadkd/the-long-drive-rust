@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://f48bxudws4e2"]
+
+[ext_resource type="PackedScene" uid="uid://be7sc1gb7yu27" path="res://assets/items/pickupable/jimmy/dog.glb" id="1"]
+[ext_resource type="Material" uid="uid://bjwbejeh8j1ca" path="res://assets/items/pickupable/jimmy/dog.tres" id="2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bfvpu"]
+radius = 0.045
+height = 0.22
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_o7qra"]
+radius = 0.015
+height = 0.15
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cb8jo"]
+radius = 0.015
+height = 0.15
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kjr58"]
+radius = 0.035
+height = 0.18
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fcqbx"]
+radius = 0.011
+height = 0.15
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ykcpb"]
+radius = 0.015
+height = 0.15
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_21dka"]
+radius = 0.015
+height = 0.15
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3hbpa"]
+radius = 0.012
+height = 0.07
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_m0b54"]
+radius = 0.012
+height = 0.07
+
+[node name="jimmy" type="Node3D" unique_id=1629102551]
+metadata/unity_name = "jimmy"
+metadata/unity_source = "Assets/prefabs/pickupable/jimmy.prefab"
+
+[node name="dog" parent="." unique_id=309366017 instance=ExtResource("1")]
+transform = Transform3D(-0.11, 0, 0, 0, 0.11, 0, 0, 0, -0.11, 0, -0.0044, -0.0445)
+metadata/unity_name = "dog"
+
+[node name="Plane" parent="dog" index="0" unique_id=627441729]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=912074844 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, -0.154728, 0.987957, 0, -0.987957, -0.154728, 0, -0.008, -0.0075)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=653336337]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=225200753]
+shape = SubResource("CapsuleShape3D_bfvpu")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1433058310 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 0.960621, -0.277862, 0, 0.277862, 0.960621, -0.0333, -0.0783, -0.0681)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1960327879]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=676220217]
+shape = SubResource("CapsuleShape3D_o7qra")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=609940557 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 0.99014, 0.14008, 0, -0.14008, 0.99014, -0.0329, -0.0779, 0.0917)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1758796995]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1133773034]
+shape = SubResource("CapsuleShape3D_cb8jo")
+
+[node name="Collider (5)" type="Node3D" parent="." unique_id=1360992230 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 0.836058, 0.548641, 0, -0.548641, 0.836058, 0, 0.0269, -0.1038)
+metadata/unity_name = "Collider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (5)" unique_id=58016178]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (5)/Collider" unique_id=1945452496]
+shape = SubResource("CapsuleShape3D_kjr58")
+
+[node name="Collider (6)" type="Node3D" parent="." unique_id=179778885 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 0.936347, -0.351075, 0, 0.351075, 0.936347, 0, 0.064, 0.0987)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (6)" unique_id=84082516]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (6)/Collider" unique_id=1873590521]
+shape = SubResource("CapsuleShape3D_fcqbx")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1016217749 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 0.960621, -0.277862, 0, 0.277862, 0.960621, 0.0333, -0.0783, -0.0681)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=1668974396]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=2071295123]
+shape = SubResource("CapsuleShape3D_ykcpb")
+
+[node name="Collider (4)" type="Node3D" parent="." unique_id=554456099 groups=["Flesh"]]
+transform = Transform3D(1, 0, 0, 0, 0.99014, 0.14008, 0, -0.14008, 0.99014, 0.0329, -0.0779, 0.0917)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (4)" unique_id=259760336]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (4)/Collider" unique_id=1986581545]
+shape = SubResource("CapsuleShape3D_21dka")
+
+[node name="Collider (7)" type="Node3D" parent="." unique_id=745846 groups=["Flesh"]]
+transform = Transform3D(0.910448, 0.413624, 0, -0.400893, 0.882424, 0.246197, 0.101833, -0.22415, 0.96922, 0.0372, 0.1142, -0.1195)
+metadata/unity_name = "Collider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (7)" unique_id=1162772931]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (7)/Collider" unique_id=1021962489]
+shape = SubResource("CapsuleShape3D_3hbpa")
+
+[node name="Collider (8)" type="Node3D" parent="." unique_id=1104626887 groups=["Flesh"]]
+transform = Transform3D(0.910446, -0.413629, 0, 0.400896, 0.88242, 0.246204, -0.101837, -0.224155, 0.969218, -0.0372, 0.1142, -0.1195)
+metadata/unity_name = "Collider (8)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (8)" unique_id=2069438681]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (8)/Collider" unique_id=826958946]
+shape = SubResource("CapsuleShape3D_m0b54")
+
+[editable path="dog"]

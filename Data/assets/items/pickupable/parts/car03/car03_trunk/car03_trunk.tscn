@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dshvcjxp7dtky"]
+
+[ext_resource type="ArrayMesh" uid="uid://en3aoad1t314" path="res://assets/shared/meshes/car03_meshes/trunk.res" id="1"]
+[ext_resource type="Material" uid="uid://cpcthys4rjjic" path="res://assets/shared/materials/def_tarbanc.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://d4fal3de5qw7h" path="res://assets/shared/meshes/car03_meshes/trunklock.res" id="3"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_js2cj"]
+size = Vector3(1.2, 0.05, 0.50183946)
+
+[node name="Car03Trunk" type="Node3D" unique_id=1772278295]
+metadata/unity_name = "Car03Trunk"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car03/Car03Trunk.prefab"
+
+[node name="TrunkRot" type="Node3D" parent="." unique_id=408772752]
+metadata/unity_name = "TrunkRot"
+
+[node name="trunk" type="MeshInstance3D" parent="TrunkRot" unique_id=793079680]
+transform = Transform3D(0, 2.2e-05, 99.999954, 100, 0, 0, 0, 99.999954, -2.2e-05, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "trunk"
+
+[node name="Collider" type="Node3D" parent="TrunkRot" unique_id=1088924158]
+transform = Transform3D(0, 0.964446, 0.264279, -1, 0, 0, 0, -0.264279, 0.964446, -0.055, 0, -0.344)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider" unique_id=1090259879]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/Collider" unique_id=282588625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.02912)
+shape = SubResource("BoxShape3D_js2cj")
+
+[node name="trunklock" type="MeshInstance3D" parent="TrunkRot" unique_id=1919074258]
+transform = Transform3D(1.8e-05, 93.96933, 34.20204, 100.0001, -1.8e-05, 0, 0, 34.202034, -93.96933, 0, -0.596465, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "trunklock"

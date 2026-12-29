@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://djr38maic2t7m"]
+
+[ext_resource type="ArrayMesh" uid="uid://c6urvswh4cf26" path="res://assets/shared/meshes/bike03_meshes/hole_object.res" id="1"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://d2fwvmwrqqjer" path="res://assets/shared/meshes/bike03_meshes/tank_02.res" id="3"]
+[ext_resource type="Material" uid="uid://cw1bktf2yi8ew" path="res://assets/shared/materials/def_jawa_mat.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://deafgqqdemgqw" path="res://assets/shared/meshes/bike03_meshes/tank_cap_01.res" id="5"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="6"]
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vqfii"]
+size = Vector3(0.06755154, 0.0887609, 0.2753501)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7y5gp"]
+size = Vector3(0.06755154, 0.0887609, 0.2753501)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_61hpi"]
+radius = 0.1
+height = 0.45419437
+
+[node name="Bike03Tank1" type="Node3D" unique_id=350866244]
+metadata/unity_name = "Bike03Tank1"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bike03/Bike03Tank1.prefab"
+
+[node name="hole object" type="MeshInstance3D" parent="." unique_id=176935664]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.112433, -0.078206)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "hole object"
+
+[node name="tank 02" type="MeshInstance3D" parent="." unique_id=592300699]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "tank 02"
+
+[node name="tank cap 01" type="MeshInstance3D" parent="." unique_id=593357718]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.112433, -0.078206)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "tank cap 01"
+
+[node name="CapClosed" type="Node3D" parent="." unique_id=1875969327]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.112433, -0.078206)
+metadata/unity_name = "CapClosed"
+
+[node name="CapOpen" type="Node3D" parent="." unique_id=1348037156]
+transform = Transform3D(-0.858502, -0.211311, 0.46725, -0.239006, 0.971018, 0, -0.453708, -0.111676, -0.884125, -0.0443, 0.1124, -0.1172)
+metadata/unity_name = "CapOpen"
+
+[node name="TankCap" parent="." unique_id=1874327601 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.1715, -0.0768)
+
+[node name="PartConMetals" type="Node3D" parent="." unique_id=2080809925]
+metadata/unity_name = "PartConMetals"
+
+[node name="Collider" type="Node3D" parent="." unique_id=558275567 groups=["Metal"]]
+transform = Transform3D(0.971574, 0.236398, 0.012616, -0.234417, 0.968135, -0.088111, -0.033043, 0.082649, 0.996031, -0.0596, -0.0674, 0.0056)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1257049462]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1887751810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000948, 0.00293, -0.019192)
+shape = SubResource("BoxShape3D_vqfii")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1201701398 groups=["Metal"]]
+transform = Transform3D(0.971575, -0.236395, -0.012621, 0.234413, 0.968136, -0.088112, 0.033048, 0.082649, 0.996031, 0.0596, -0.0674, 0.0056)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1878325339]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=5762484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.000948, 0.00293, -0.019192)
+shape = SubResource("BoxShape3D_7y5gp")
+
+[node name="CapsuleCollider" type="Node3D" parent="." unique_id=1248724302 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.143627, 0.989632, 0, -0.989632, 0.143627, 0, -0.0124, -0.0067)
+metadata/unity_name = "CapsuleCollider"
+
+[node name="Collider" type="StaticBody3D" parent="CapsuleCollider" unique_id=1622743443]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="CapsuleCollider/Collider" unique_id=1024882940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.002459, 0)
+shape = SubResource("CapsuleShape3D_61hpi")

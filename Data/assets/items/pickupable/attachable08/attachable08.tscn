@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dgb7ljanj3n3n"]
+
+[ext_resource type="PackedScene" uid="uid://cjl2arnc2iiw6" path="res://assets/items/pickupable/attachable08/skapegoat.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_goat"]
+size = Vector3(0.137, 0.12, 0.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cord"]
+
+[node name="Attachable08" type="Node3D" unique_id=204250883]
+metadata/unity_name = "Attachable08"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1243864124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.16, 0)
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1121699296]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=838486166]
+shape = SubResource("BoxShape3D_goat")
+
+[node name="SkapeGoat" parent="." unique_id=1165216510 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1218484401]
+transform = Transform3D(0.0014, 0, 0, 0, 0.1, 0, 0, 0, 0.002, 0, -0.05, 0)
+mesh = SubResource("BoxMesh_cord")

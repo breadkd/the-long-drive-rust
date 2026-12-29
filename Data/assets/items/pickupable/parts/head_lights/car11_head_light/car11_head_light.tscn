@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://c0k0ag7cnws5q"]
+
+[ext_resource type="ArrayMesh" uid="uid://b3fqjj8uku2xv" path="res://assets/items/pickupable/parts/head_lights/_shared/car06lamp_meshes/lamp2.res" id="1"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cmvko1llyt4oj" path="res://assets/items/pickupable/parts/head_lights/_shared/car06lamp_meshes/lamp1.res" id="3"]
+[ext_resource type="Material" uid="uid://bb8kfjrhph3mk" path="res://assets/items/pickupable/_shared/car06_lamp.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xkgh1"]
+size = Vector3(0.12901008, 0.03917642, 0.125281)
+
+[node name="Car11HeadLight" type="Node3D" unique_id=1645917579]
+metadata/unity_name = "Car11HeadLight"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/HeadLights/Car11HeadLight.prefab"
+
+[node name="Lamp2" type="MeshInstance3D" parent="." unique_id=1575974283]
+transform = Transform3D(-79.00006, 0, 0, 0, -9e-06, 79.000015, 0, 79.000015, 9e-06, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Lamp2"
+
+[node name="Lamp1" type="MeshInstance3D" parent="." unique_id=573298158]
+transform = Transform3D(-79.00006, 0, 0, 0, -9e-06, 79.000015, 0, 79.000015, 9e-06, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Lamp1"
+
+[node name="Fenyszoro" type="Node3D" parent="." unique_id=373700423]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.005056, -0.030641, -0.073057)
+metadata/unity_name = "Fenyszoro"
+
+[node name="Tompitott" type="Node3D" parent="." unique_id=1927272310]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.005056, -0.030641, -0.073057)
+metadata/unity_name = "Tompitott"
+
+[node name="Collider" type="Node3D" parent="." unique_id=877660056 groups=["Metal"]]
+transform = Transform3D(-1e-06, 0, 1, 1, -1e-06, 1e-06, 1e-06, 1, 0, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=614057028]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=215527049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004639, 0.007577, 0)
+shape = SubResource("BoxShape3D_xkgh1")

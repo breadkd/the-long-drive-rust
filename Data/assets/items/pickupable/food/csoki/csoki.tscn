@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://pc5364xcldpt"]
+
+[ext_resource type="ArrayMesh" uid="uid://wylvt1d0rw8e" path="res://assets/items/pickupable/food/csoki/csoki_meshes/chocolate_paper.res" id="1"]
+[ext_resource type="Material" uid="uid://ds4j4o0e6hid" path="res://assets/items/pickupable/food/csoki/csoki_fosci.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bvmdxr4lyipbh" path="res://assets/items/pickupable/food/csoki/csoki_meshes/chocolate.res" id="3"]
+[ext_resource type="Material" uid="uid://cy8uedrvxx517" path="res://assets/items/pickupable/food/csoki/chocolate.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://csen71k5yxk7q" path="res://assets/items/pickupable/food/csoki/csoki_meshes/chocolate_bite_01.res" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://dptgx1nsq726s" path="res://assets/items/pickupable/food/csoki/csoki_meshes/chokolate_bite_02.res" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pmmfd"]
+size = Vector3(0.12130117, 0.02, 0.23818563)
+
+[node name="Csoki" type="Node3D" unique_id=315370040]
+metadata/unity_name = "Csoki"
+metadata/unity_source = "Assets/prefabs/pickupable/food/Csoki.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=2070046359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0083, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=369148543]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1105881479]
+shape = SubResource("BoxShape3D_pmmfd")
+
+[node name="chocolate paper" type="MeshInstance3D" parent="." unique_id=1281097893]
+transform = Transform3D(0, 0, 1.500001, 0, 1.5, 0, -1.500001, 0, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "chocolate paper"
+
+[node name="chocolate" type="MeshInstance3D" parent="." unique_id=570285439]
+transform = Transform3D(0, 0, 1.500001, 0, 1.5, 0, -1.500001, 0, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "chocolate"
+
+[node name="chocolate bite 01" type="MeshInstance3D" parent="." unique_id=744530148]
+transform = Transform3D(0, 0, 1.500001, 0, 1.5, 0, -1.500001, 0, 0, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "chocolate bite 01"
+
+[node name="chokolate bite 02" type="MeshInstance3D" parent="." unique_id=771278006]
+transform = Transform3D(0, 0, 1.500001, 0, 1.5, 0, -1.500001, 0, 0, 0, 0, 0)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "chokolate bite 02"

@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://b7r0wgxfw1guj"]
+
+[ext_resource type="ArrayMesh" uid="uid://mphyp5n2qcma" path="res://assets/shared/meshes/car04_meshes/trunk.res" id="1"]
+[ext_resource type="Material" uid="uid://dc62oqdgtioqv" path="res://assets/shared/materials/lada0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://b8qbh6qrmbsnj" path="res://assets/shared/meshes/car04_meshes/trunk_spoiler.res" id="3"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_11bnw"]
+size = Vector3(1.2641366, 0.08253854, 0.71296996)
+
+[node name="Trunk" type="Node3D" unique_id=1523991156]
+metadata/unity_name = "Trunk"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car04/Trunk.prefab"
+
+[node name="TrunkRot" type="Node3D" parent="." unique_id=238459808]
+transform = Transform3D(0.984613, 1e-06, -0.174747, -1e-06, 1, 0, 0.174747, 0, 0.984613, 0.029428, 0, 0.000145)
+metadata/unity_name = "TrunkRot"
+
+[node name="Trunk" type="Node3D" parent="TrunkRot" unique_id=1035324311]
+metadata/unity_name = "Trunk"
+
+[node name="trunk" type="MeshInstance3D" parent="TrunkRot/Trunk" unique_id=211876070]
+transform = Transform3D(9e-05, -0.000167, 100.0002, -100.00014, 1.1e-05, 9.1e-05, -1.1e-05, -100.0002, -0.000168, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "trunk"
+
+[node name="trunk spoiler" type="MeshInstance3D" parent="TrunkRot/Trunk" unique_id=2099336619]
+transform = Transform3D(9e-05, -0.000167, 100.0002, -100.00014, 1.1e-05, 9.1e-05, -1.1e-05, -100.0002, -0.000168, -0.170821, 0, -0.673318)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "trunk spoiler"
+
+[node name="Collider" type="Node3D" parent="TrunkRot/Trunk" unique_id=1852765535 groups=["Metal"]]
+transform = Transform3D(-1e-06, 0.959416, -0.281995, 1, 1e-06, 0, 0, -0.281995, -0.959416, -0.131, 0, -0.327)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Trunk/Collider" unique_id=920658995]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Trunk/Collider/Collider" unique_id=1817160212]
+shape = SubResource("BoxShape3D_11bnw")
+
+[node name="DartConDarkMetal" type="Node3D" parent="." unique_id=10473665]
+metadata/unity_name = "DartConDarkMetal"

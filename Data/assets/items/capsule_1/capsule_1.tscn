@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dr56ko6vhb3mv"]
+
+[ext_resource type="Material" uid="uid://crskyboy1g4h3" path="res://assets/items/capsule_1/feher_izzo.tres" id="1"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_tmy5p"]
+
+[node name="Capsule 1" type="MeshInstance3D" unique_id=897858732]
+mesh = SubResource("SphereMesh_tmy5p")
+surface_material_override/0 = ExtResource("1")
+metadata/unity_name = "Capsule 1"
+metadata/unity_source = "Assets/prefabs/Capsule 1.prefab"

@@ -1,0 +1,173 @@
+[gd_scene format=3 uid="uid://djcpi3uvaa4f8"]
+
+[ext_resource type="PackedScene" uid="uid://ubcr3y61qn5r" path="res://assets/items/pickupable/food/kolbasz/kolbasz.glb" id="1"]
+[ext_resource type="Material" uid="uid://cjp62vuposlqs" path="res://assets/items/pickupable/food/kolbasz/kolbaszflag.tres" id="2"]
+[ext_resource type="Material" uid="uid://d050sg3gdexd8" path="res://assets/items/pickupable/food/kolbasz/kolbasz.tres" id="3"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f7q3g"]
+radius = 0.015
+height = 0.35997993
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_61bce"]
+radius = 0.015
+height = 0.35997993
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_731qg"]
+radius = 0.015
+height = 0.35997993
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ldp0a"]
+radius = 0.015
+height = 0.23693891
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4ujsb"]
+radius = 0.015
+height = 0.35997993
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ya82f"]
+radius = 0.015
+height = 0.10245666
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4uiky"]
+radius = 0.015
+height = 0.35997993
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_rxu8n"]
+radius = 0.015
+height = 0.25680542
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_b4dfe"]
+radius = 0.015
+height = 0.11453247
+
+[node name="Kolbasz" type="Node3D" unique_id=1909540858 groups=["Flesh"]]
+metadata/unity_name = "Kolbasz"
+metadata/unity_source = "Assets/prefabs/pickupable/food/Kolbasz.prefab"
+
+[node name="kolbasz" parent="." unique_id=646779119 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.1769, -0.0199)
+metadata/unity_name = "kolbasz"
+
+[node name="Kolbasz0" parent="kolbasz" index="0" unique_id=1877000184]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collider" type="Node3D" parent="kolbasz/Kolbasz0" index="0" unique_id=295145919 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="kolbasz/Kolbasz0/Collider" unique_id=1634725506]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="kolbasz/Kolbasz0/Collider/Collider" unique_id=26817510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008207, 0)
+shape = SubResource("CapsuleShape3D_f7q3g")
+
+[node name="Collider (1)" type="Node3D" parent="kolbasz/Kolbasz0" index="1" unique_id=213232592 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 0.996204, 0.087044, 0, 0.087044, -0.996204, 0, 0.0011, -0.0473)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="kolbasz/Kolbasz0/Collider (1)" unique_id=1316862877]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="kolbasz/Kolbasz0/Collider (1)/Collider" unique_id=1755810719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008207, 0)
+shape = SubResource("CapsuleShape3D_61bce")
+
+[node name="Kolbasz1" parent="kolbasz" index="1" unique_id=939548438]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collider (2)" type="Node3D" parent="kolbasz/Kolbasz1" index="0" unique_id=1375631020 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="kolbasz/Kolbasz1/Collider (2)" unique_id=412649795]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="kolbasz/Kolbasz1/Collider (2)/Collider" unique_id=1643810985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008207, 0)
+shape = SubResource("CapsuleShape3D_731qg")
+
+[node name="Collider (3)" type="Node3D" parent="kolbasz/Kolbasz1" index="1" unique_id=1973847821 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 0.996204, 0.087044, 0, 0.087044, -0.996204, 0, 0.001099, -0.047302)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="kolbasz/Kolbasz1/Collider (3)" unique_id=1396495484]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="kolbasz/Kolbasz1/Collider (3)/Collider" unique_id=656555269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.069727, 0)
+shape = SubResource("CapsuleShape3D_ldp0a")
+
+[node name="Kolbasz2" parent="kolbasz" index="2" unique_id=1028044443]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collider (4)" type="Node3D" parent="kolbasz/Kolbasz2" index="0" unique_id=1578757678 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="kolbasz/Kolbasz2/Collider (4)" unique_id=405063542]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="kolbasz/Kolbasz2/Collider (4)/Collider" unique_id=10888396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008207, 0)
+shape = SubResource("CapsuleShape3D_4ujsb")
+
+[node name="Collider (5)" type="Node3D" parent="kolbasz/Kolbasz2" index="1" unique_id=942928487 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 0.996204, 0.087044, 0, 0.087044, -0.996204, 0, 0.001099, -0.047302)
+metadata/unity_name = "Collider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="kolbasz/Kolbasz2/Collider (5)" unique_id=515134386]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="kolbasz/Kolbasz2/Collider (5)/Collider" unique_id=147744329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.136968, 0)
+shape = SubResource("CapsuleShape3D_ya82f")
+
+[node name="Kolbasz3" parent="kolbasz" index="3" unique_id=808023863]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collider (6)" type="Node3D" parent="kolbasz/Kolbasz3" index="0" unique_id=2008106704 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="kolbasz/Kolbasz3/Collider (6)" unique_id=733560488]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="kolbasz/Kolbasz3/Collider (6)/Collider" unique_id=308116091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008207, 0)
+shape = SubResource("CapsuleShape3D_4uiky")
+
+[node name="Kolbasz4" parent="kolbasz" index="4" unique_id=2003678479]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collider (7)" type="Node3D" parent="kolbasz/Kolbasz4" index="0" unique_id=1096718402 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="kolbasz/Kolbasz4/Collider (7)" unique_id=387898840]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="kolbasz/Kolbasz4/Collider (7)/Collider" unique_id=247498078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.043381, 0)
+shape = SubResource("CapsuleShape3D_rxu8n")
+
+[node name="Kolbasz5" parent="kolbasz" index="5" unique_id=2142539916]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Collider (8)" type="Node3D" parent="kolbasz/Kolbasz5" index="0" unique_id=962509557 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider (8)"
+
+[node name="Collider" type="StaticBody3D" parent="kolbasz/Kolbasz5/Collider (8)" unique_id=1681496866]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="kolbasz/Kolbasz5/Collider (8)/Collider" unique_id=641201968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.114517, 0)
+shape = SubResource("CapsuleShape3D_b4dfe")
+
+[editable path="kolbasz"]

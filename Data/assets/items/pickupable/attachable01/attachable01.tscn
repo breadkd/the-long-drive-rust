@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://c3n8ic7i388ut"]
+
+[ext_resource type="PackedScene" uid="uid://d1l0jsl1io22q" path="res://assets/items/pickupable/attachable01/attachable01.glb" id="1"]
+[ext_resource type="Material" uid="uid://dvlsmgvpaeqgx" path="res://assets/shared/surfaces/attachable01material/attachable01material.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8mk33"]
+size = Vector3(0.08, 0.23254822, 0.02)
+
+[node name="Attachable01" type="Node3D" unique_id=1969265950]
+metadata/unity_name = "Attachable01"
+metadata/unity_source = "Assets/prefabs/pickupable/Attachable01.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=831582762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.121, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=643995106]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1051502595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.011274, 0)
+shape = SubResource("BoxShape3D_8mk33")
+
+[node name="WUNDERBAUM (2)" parent="." unique_id=2017799774 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.0934, 0)
+metadata/unity_name = "WUNDERBAUM (2)"
+
+[node name="Plane" parent="WUNDERBAUM (2)" index="0" unique_id=1315682369]
+surface_material_override/0 = ExtResource("2")
+
+[editable path="WUNDERBAUM (2)"]

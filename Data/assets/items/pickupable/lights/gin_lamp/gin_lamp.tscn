@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://cxutn4xwg4nv8"]
+
+[ext_resource type="ArrayMesh" uid="uid://bw385qgit5qoj" path="res://assets/items/pickupable/lights/gin_lamp/jinn_meshes/plane.res" id="1"]
+[ext_resource type="Material" uid="uid://bddmniw4pbisi" path="res://assets/items/pickupable/lights/gin_lamp/ginlamp.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lqb58"]
+size = Vector3(0.11194636, 0.037946805, 0.12308401)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1ido4"]
+radius = 0.015
+height = 0.13891427
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3gycb"]
+size = Vector3(0.024324208, 0.048301846, 0.11271374)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_a8nr6"]
+radius = 0.06
+height = 0.23
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4c5p0"]
+radius = 0.02
+height = 0.24943672
+
+[node name="GinLamp" type="Node3D" unique_id=1315703061]
+metadata/unity_name = "GinLamp"
+metadata/unity_source = "Assets/prefabs/pickupable/Lights/GinLamp.prefab"
+
+[node name="CenterOfMass" type="Node3D" parent="." unique_id=2100401633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0527, 0.0362)
+metadata/unity_name = "CenterOfMass"
+
+[node name="jinn" type="MeshInstance3D" parent="." unique_id=1273016427]
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "jinn"
+
+[node name="Collider" type="Node3D" parent="." unique_id=25620942 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.092, 0.0329)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=2123921669]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=304693556]
+shape = SubResource("BoxShape3D_lqb58")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=2054236432 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.880826, 0.47344, 0, -0.47344, 0.880826, 0, 0.0578, 0.1587)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=420621915]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=114108222]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_1ido4")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=1018436483 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.898998, 0.437953, 0, -0.437953, 0.898998, 0, 0.048, 0.1851)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=945250435]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1502640253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.015183, 0)
+shape = SubResource("BoxShape3D_3gycb")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=413709221 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001, 0.0019, 0.0241)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=2031873373]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=1392213626]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_a8nr6")
+
+[node name="Collider (4)" type="Node3D" parent="." unique_id=1270272611 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.94307, -0.332594, 0, 0.332594, 0.94307, -0.0001, 0.0085, -0.046)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (4)" unique_id=1054831227]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (4)/Collider" unique_id=2131418594]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, -0.075282)
+shape = SubResource("CapsuleShape3D_4c5p0")
+
+[node name="RHPos" type="Node3D" parent="." unique_id=1847561921]
+transform = Transform3D(0.051967, 0.998619, 0.007717, -0.945428, 0.046707, 0.322467, 0.321661, -0.024053, 0.946549, 0.008, 0.041, 0.2178)
+metadata/unity_name = "RHPos"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=1927591336]
+metadata/unity_name = "GameObject"
+
+[node name="Point Light" type="Node3D" parent="GameObject" unique_id=1855785993]
+metadata/unity_name = "Point Light"

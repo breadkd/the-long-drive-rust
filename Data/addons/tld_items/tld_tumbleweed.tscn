@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cvkgv5n2udqnv"]
+
+[ext_resource type="Script" uid="uid://d0dhbobwl0i4g" path="res://addons/tld_items/tld_tumbleweed.gd" id="1"]
+
+[node name="Tumbleweed" type="RigidBody3D" unique_id=2069347335]
+script = ExtResource("1")

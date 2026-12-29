@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cebjkawm2e111"]
+
+[ext_resource type="PackedScene" uid="uid://crf5ghv7kv8c6" path="res://assets/items/other/materials/mansion_paintings/frame/frame.glb" id="1"]
+[ext_resource type="Material" uid="uid://c5ffjojufqg4v" path="res://assets/items/other/materials/mansion_paintings/frame/frame_panel.tres" id="2"]
+[ext_resource type="Material" uid="uid://kr1syrydh0go" path="res://assets/items/other/materials/mansion_paintings/frame/painting01.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gjwre"]
+size = Vector3(0.05, 2, 2)
+
+[node name="Frame" type="Node3D" unique_id=1529752205 groups=["Wood"]]
+metadata/unity_name = "Frame"
+metadata/unity_source = "Assets/materials/MansionPaintings/Frame.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=1988133432]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=511853988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+shape = SubResource("BoxShape3D_gjwre")
+
+[node name="frame" parent="." unique_id=1733800339 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 2, 0, 0, 0, -2, 0, -1, 0)
+metadata/unity_name = "frame"
+
+[node name="Frame" parent="frame" index="0" unique_id=1342421689]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Canvas" parent="frame" index="1" unique_id=155296759]
+surface_material_override/0 = ExtResource("3")
+
+[editable path="frame"]

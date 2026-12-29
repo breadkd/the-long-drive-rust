@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cfs8jep8prlyk"]
+
+[ext_resource type="ArrayMesh" uid="uid://cwc0w3gx1qrph" path="res://assets/shared/meshes/car01_meshes/trunk.res" id="1"]
+[ext_resource type="Material" uid="uid://dmxclyv0lqhn4" path="res://assets/shared/materials/lada1_used.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c05at"]
+size = Vector3(0.011725052, 0.00644657, 0.0005)
+
+[node name="Car01Trunk" type="Node3D" unique_id=650591477]
+metadata/unity_name = "Car01Trunk"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car01/Car01Trunk.prefab"
+
+[node name="TrunkRot" type="Node3D" parent="." unique_id=1798296470]
+transform = Transform3D(1, 1e-06, -1e-06, 1e-06, 1e-06, 1, 1e-06, -1, 1e-06, 0, 0, 0)
+metadata/unity_name = "TrunkRot"
+
+[node name="Trunk" type="Node3D" parent="TrunkRot" unique_id=1819273793]
+metadata/unity_name = "Trunk"
+
+[node name="trunk" type="MeshInstance3D" parent="TrunkRot/Trunk" unique_id=453174229]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "trunk"
+
+[node name="Collider" type="Node3D" parent="TrunkRot/Trunk" unique_id=597891783 groups=["Metal"]]
+transform = Transform3D(0, -0.127196, -0.991878, 0, 0.991878, -0.127196, 1, 0, 0, -0.00022, 0.00279, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Trunk/Collider" unique_id=1530825715]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Trunk/Collider/Collider" unique_id=1919246115]
+shape = SubResource("BoxShape3D_c05at")

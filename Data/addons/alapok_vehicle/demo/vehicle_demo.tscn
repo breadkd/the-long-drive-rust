@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cjb4i72yr6qww"]
+
+[ext_resource type="Script" uid="uid://36p1tp42s4w3" path="res://addons/alapok_vehicle/demo/vehicle_demo.gd" id="1"]
+
+[node name="VehicleDemo" type="Node3D" unique_id=783596067]
+editor_description = "Three cars on a field with ramps, bumps, a slalom and crates. Open a door, sit in, drive."
+script = ExtResource("1")

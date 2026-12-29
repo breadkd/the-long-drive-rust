@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_engine_car_12_engine.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_oil_cap_car_12_engine.res" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_drain_cap_car_12_engine.res" id="3"]
+
+[node name="Car12Engine" type="Node3D" unique_id=1006382856]
+
+[node name="TMove" type="Node3D" parent="." unique_id=1920154585]
+
+[node name="engine" type="MeshInstance3D" parent="TMove" unique_id=241184519]
+mesh = ExtResource("1")
+metadata/tld_cond = ["engine car 12 engine", "car12engine", false, []]
+
+[node name="oil cap" type="MeshInstance3D" parent="TMove" unique_id=363917771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0019961996, 0.1030744, 0.15973139)
+mesh = ExtResource("2")
+metadata/tld_cond = ["oil cap car 12 engine", "car12engine", false, []]
+
+[node name="OilCapClosed" type="Node3D" parent="TMove" unique_id=784275150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0019961996, 0.1030744, 0.15973139)
+
+[node name="OilCapOpen" type="Node3D" parent="TMove" unique_id=14492522]
+transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, 0.0139962, 0.0940744, 0.09773139)
+
+[node name="drain cap" type="MeshInstance3D" parent="TMove" unique_id=828006524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0019961996, -0.10109219, 0.15973139)
+mesh = ExtResource("3")
+metadata/tld_cond = ["drain cap car 12 engine", "car12engine", false, []]
+
+[node name="DrainCapClosed" type="Node3D" parent="TMove" unique_id=904060980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0019961996, -0.10109219, 0.15973139)
+
+[node name="DrainCapOpen" type="Node3D" parent="TMove" unique_id=1859809720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0019961996, -0.09709219, 0.09773139)

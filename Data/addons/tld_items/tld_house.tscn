@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://4aaw53p5emvm"]
+
+[ext_resource type="Script" uid="uid://c2dq7x0vk8dlf" path="res://addons/tld_items/tld_house.gd" id="1"]
+
+[node name="TldHouse" type="Node3D" unique_id=1210007658]
+script = ExtResource("1")

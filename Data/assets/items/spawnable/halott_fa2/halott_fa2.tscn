@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://n2vnc6b5briw"]
+
+[ext_resource type="PackedScene" uid="uid://buskeyy68mrbj" path="res://assets/items/spawnable/halott_fa2/fa.glb" id="1"]
+[ext_resource type="Material" uid="uid://0qc7qkc4sk06" path="res://assets/shared/materials/halottfa.tres" id="2"]
+[ext_resource type="Shape3D" uid="uid://dajjx0e7n1jgf" path="res://assets/items/spawnable/halott_fa2/fa_meshes/collision/cylinder_concave.res" id="3"]
+
+[node name="HalottFa2" type="Node3D" unique_id=561879765 groups=["Wood"]]
+metadata/unity_name = "HalottFa2"
+metadata/unity_source = "Assets/prefabs/spawnable/HalottFa2.prefab"
+
+[node name="fa" parent="." unique_id=27495140 groups=["Wood"] instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "fa"
+
+[node name="Cylinder" parent="fa" index="0" unique_id=1341995870]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="StaticBody3D" parent="fa" unique_id=1058081074]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="fa/Collider" unique_id=371423590]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("3")
+
+[node name="Impostor" type="Node3D" parent="." unique_id=820122012]
+metadata/unity_name = "Impostor"
+
+[editable path="fa"]

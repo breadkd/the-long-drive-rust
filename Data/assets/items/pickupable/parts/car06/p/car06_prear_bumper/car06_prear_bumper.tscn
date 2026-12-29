@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://ds0nvxlsb4gay"]
+
+[ext_resource type="ArrayMesh" uid="uid://d0emw7yl8dt5e" path="res://assets/shared/meshes/car06p_meshes/bumper_front_002.res" id="1"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wohv1"]
+size = Vector3(0.43182495, 0.13817695, 0.14781198)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6v1od"]
+size = Vector3(0.43182495, 0.13817695, 0.14781198)
+
+[node name="Car06PRearBumper" type="Node3D" unique_id=371406868]
+metadata/unity_name = "Car06PRearBumper"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car06/P/Car06PRearBumper.prefab"
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=1999744602]
+transform = Transform3D(0.994224, 0, 0.107323, 0, 1, 0, -0.107323, 0, 0.994224, -0.622, -0.064, 0.041)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=423592137]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=917733281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.073407, 0.005374, 0.014111)
+shape = SubResource("BoxShape3D_wohv1")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1575025634]
+transform = Transform3D(0.994225, 0, -0.107318, 0, 1, 0, 0.107318, 0, 0.994225, 0.622, -0.064, 0.041)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=1080142437]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=1139354965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.073407, 0.005374, 0.014111)
+shape = SubResource("BoxShape3D_6v1od")
+
+[node name="bumper front_002" type="MeshInstance3D" parent="." unique_id=1103970533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.069388, -0.056823)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "bumper front.002"

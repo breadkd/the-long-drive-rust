@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://ccoyten1gy7ej"]
+
+[node name="Smoke" type="Node3D" unique_id=961359398]
+metadata/unity_name = "Smoke"
+metadata/unity_source = "Assets/prefabs/cars/Smoke.prefab"

@@ -1,0 +1,255 @@
+[gd_scene format=3 uid="uid://bj38u5dxfhvln"]
+
+[ext_resource type="ArrayMesh" uid="uid://25lbsgbxq276" path="res://assets/shared/meshes/haz02_meshes/agylab.res" id="1"]
+[ext_resource type="Material" uid="uid://bg8y1027nx3ua" path="res://assets/shared/surfaces/fa/fa.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dbr44nl48q4m6" path="res://assets/shared/meshes/haz02_meshes/agytarto.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://clwkboedjxi5d" path="res://assets/shared/meshes/haz02_meshes/matrac.res" id="4"]
+[ext_resource type="Material" uid="uid://cxrehcqcc66rh" path="res://assets/items/pickupable/_shared/house_carpet.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://bx0kughml28ub" path="res://assets/items/seat/seat.tscn" id="6"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_36erv"]
+size = Vector3(0.04, 0.6, 0.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t823t"]
+size = Vector3(0.04, 0.6, 0.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vkg6k"]
+size = Vector3(0.04, 0.6, 0.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_25r1c"]
+size = Vector3(0.04, 0.6, 0.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wokaf"]
+size = Vector3(1, 0.4, 0.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vsebw"]
+size = Vector3(1, 0.4, 0.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wh117"]
+size = Vector3(2.2, 0.21147782, 0.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ndruf"]
+size = Vector3(2.2, 0.21147782, 0.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5utqn"]
+size = Vector3(0.73333335, 0.2009765, 0.525)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kos1w"]
+size = Vector3(0.73333335, 0.2009765, 0.525)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_61xpa"]
+size = Vector3(0.73333335, 0.2009765, 0.525)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fpf2q"]
+size = Vector3(0.73333335, 0.2009765, 0.525)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vktkx"]
+size = Vector3(0.73333335, 0.2009765, 0.525)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k37hc"]
+size = Vector3(0.73333335, 0.2009765, 0.525)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qamqc"]
+
+[node name="Bed" type="Node3D" unique_id=1027068621]
+metadata/unity_name = "Bed"
+metadata/unity_source = "Assets/prefabs/pickupable/bigger/Bed.prefab"
+
+[node name="AgyLab" type="MeshInstance3D" parent="." unique_id=1048022661]
+transform = Transform3D(2e-06, 100.00017, 1.1e-05, 1.1e-05, -2.4e-05, 100.00011, 100.00021, 1.1e-05, 2e-06, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "AgyLab"
+
+[node name="AgyTarto" type="MeshInstance3D" parent="." unique_id=653465199]
+transform = Transform3D(100.00031, -5.1e-05, 0, 0, 6e-06, 100.00023, -5.1e-05, -100.00025, 5.4e-05, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "AgyTarto"
+
+[node name="Matrac" type="MeshInstance3D" parent="." unique_id=457246017]
+transform = Transform3D(8e-06, 100.00007, 8e-06, 8e-06, -2.4e-05, 100.00003, 100.00007, 8e-06, 8e-06, 0.01, 0.1, -0.010001)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Matrac"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1735071202 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5148, 0.102, -1.1141)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1079119075]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=208593199]
+shape = SubResource("BoxShape3D_36erv")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=2120302910 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5148, 0.102, -1.1141)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=227708423]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=942625688]
+shape = SubResource("BoxShape3D_t823t")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=338020819 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5148, 0.102, 1.1141)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=732825907]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1952349468]
+shape = SubResource("BoxShape3D_vkg6k")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1141442074 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5148, 0.102, 1.1141)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=56508557]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=799932947]
+shape = SubResource("BoxShape3D_25r1c")
+
+[node name="Collider (4)" type="Node3D" parent="." unique_id=859076494 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.097, -1.1141)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (4)" unique_id=1924333960]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (4)/Collider" unique_id=1807810708]
+shape = SubResource("BoxShape3D_wokaf")
+
+[node name="Collider (5)" type="Node3D" parent="." unique_id=1833214971 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.097, 1.1141)
+metadata/unity_name = "Collider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (5)" unique_id=1741922669]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (5)/Collider" unique_id=521023220]
+shape = SubResource("BoxShape3D_vsebw")
+
+[node name="Collider (6)" type="Node3D" parent="." unique_id=1204209700 groups=["Wood"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.5131, 0.097, 0)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (6)" unique_id=1036013229]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (6)/Collider" unique_id=812982643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.098875, 0)
+shape = SubResource("BoxShape3D_wh117")
+
+[node name="Collider (7)" type="Node3D" parent="." unique_id=52107452 groups=["Wood"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.5131, 0.097, 0)
+metadata/unity_name = "Collider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (7)" unique_id=1512199869]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (7)/Collider" unique_id=701822767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.098875, 0)
+shape = SubResource("BoxShape3D_ndruf")
+
+[node name="Seat" parent="." unique_id=342055690 instance=ExtResource("6")]
+transform = Transform3D(0.000324, 2e-06, -1, -1e-06, 1, 2e-06, 1, 1e-06, 0.000324, 0.2575, 0.1, -0.724)
+
+[node name="SitPos" parent="Seat" index="0" unique_id=285010829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 0)
+
+[node name="Collider" type="StaticBody3D" parent="Seat" unique_id=1241119220]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Seat/Collider" unique_id=1955070976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001, -0.0001, 0)
+shape = SubResource("BoxShape3D_5utqn")
+
+[node name="Seat (1)" parent="." unique_id=614670578 instance=ExtResource("6")]
+transform = Transform3D(0.000324, 2e-06, -1, -1e-06, 1, 2e-06, 1, 1e-06, 0.000324, 0.2575, 0.1, 0.003)
+metadata/unity_name = "Seat (1)"
+
+[node name="SitPos" parent="Seat (1)" index="0" unique_id=285010829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 0)
+
+[node name="Collider" type="StaticBody3D" parent="Seat (1)" unique_id=1521173430]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Seat (1)/Collider" unique_id=586221607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001, -0.0001, 0)
+shape = SubResource("BoxShape3D_kos1w")
+
+[node name="Seat (2)" parent="." unique_id=1459569973 instance=ExtResource("6")]
+transform = Transform3D(0.000324, 2e-06, -1, -1e-06, 1, 2e-06, 1, 1e-06, 0.000324, 0.2575, 0.1, 0.729)
+metadata/unity_name = "Seat (2)"
+
+[node name="SitPos" parent="Seat (2)" index="0" unique_id=285010829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 0)
+
+[node name="Collider" type="StaticBody3D" parent="Seat (2)" unique_id=539564270]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Seat (2)/Collider" unique_id=797511878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001, -0.0001, 0)
+shape = SubResource("BoxShape3D_61xpa")
+
+[node name="Seat (3)" parent="." unique_id=537054035 instance=ExtResource("6")]
+transform = Transform3D(-0.000323, 2e-06, 1, 1e-06, 1, -2e-06, -1, 1e-06, -0.000323, -0.259, 0.1, 0.729)
+metadata/unity_name = "Seat (3)"
+
+[node name="SitPos" parent="Seat (3)" index="0" unique_id=285010829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 0)
+
+[node name="Collider" type="StaticBody3D" parent="Seat (3)" unique_id=542507943]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Seat (3)/Collider" unique_id=2108286281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001, -0.0001, 0)
+shape = SubResource("BoxShape3D_fpf2q")
+
+[node name="Seat (4)" parent="." unique_id=1012946808 instance=ExtResource("6")]
+transform = Transform3D(-0.000323, 2e-06, 1, 1e-06, 1, -2e-06, -1, 1e-06, -0.000323, -0.259, 0.100001, 0.002)
+metadata/unity_name = "Seat (4)"
+
+[node name="SitPos" parent="Seat (4)" index="0" unique_id=285010829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 0)
+
+[node name="Collider" type="StaticBody3D" parent="Seat (4)" unique_id=1655966860]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Seat (4)/Collider" unique_id=1581728098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001, -0.0001, 0)
+shape = SubResource("BoxShape3D_vktkx")
+
+[node name="Seat (5)" parent="." unique_id=994140375 instance=ExtResource("6")]
+transform = Transform3D(-0.000323, 2e-06, 1, 1e-06, 1, -2e-06, -1, 1e-06, -0.000323, -0.259, 0.100002, -0.724)
+metadata/unity_name = "Seat (5)"
+
+[node name="SitPos" parent="Seat (5)" index="0" unique_id=285010829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 0)
+
+[node name="Collider" type="StaticBody3D" parent="Seat (5)" unique_id=1360742409]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Seat (5)/Collider" unique_id=553649614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001, -0.0001, 0)
+shape = SubResource("BoxShape3D_k37hc")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1744198226]
+transform = Transform3D(1.006372, 0, 0, 0, 0.296276, 0, 0, 0, 2.20197, 0.0033, 0.0247, 0.0008)
+layers = 128
+mesh = SubResource("BoxMesh_qamqc")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "Cube"
+metadata/unity_layer = "displacement"
+
+[editable path="Seat"]
+[editable path="Seat (1)"]
+[editable path="Seat (2)"]
+[editable path="Seat (3)"]
+[editable path="Seat (4)"]
+[editable path="Seat (5)"]

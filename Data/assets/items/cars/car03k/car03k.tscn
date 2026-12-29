@@ -1,0 +1,2270 @@
+[gd_scene format=3 uid="uid://b7by1hfh2j0jo"]
+
+[ext_resource type="PackedScene" uid="uid://ccoyten1gy7ej" path="res://assets/items/cars/smoke/smoke.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://de53t1m1dvxrn" path="res://assets/items/cars/car_canvas/car_canvas.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://b2o6uulx623v7" path="res://assets/shared/meshes/tire2kerekagyblend.glb" id="3"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="4"]
+[ext_resource type="Material" uid="uid://cov505ob3wq0v" path="res://assets/shared/materials/fem5.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://ddoyvv24v4sgt" path="res://assets/items/horn_sound/horn_sound.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://c7qxkfr8nwvgb" path="res://assets/items/cars/interior_light/interior_light.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://tnxqmvljdbsm" path="res://assets/items/reflection_probe/reflection_probe.tscn" id="8"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://c2078i7po0krn" path="res://assets/shared/meshes/car03k_meshes/transmission.res" id="10"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://ddly3olmvtheg" path="res://assets/shared/meshes/car03k_meshes/transmission_001.res" id="12"]
+[ext_resource type="Material" uid="uid://es5adei3ffww" path="res://assets/shared/materials/karpit0_new_3.tres" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://diybs0s3518oq" path="res://assets/shared/meshes/car03k_meshes/steering_wheel.res" id="14"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="15"]
+[ext_resource type="PackedScene" uid="uid://by271uvngkbeu" path="res://assets/items/cars/interact_horn/interact_horn.tscn" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://7fu20m7nabvx" path="res://assets/shared/meshes/car03k_meshes/hand_brake.res" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://b045ctuxnhaay" path="res://assets/shared/meshes/car03k_meshes/brake_pedal.res" id="18"]
+[ext_resource type="ArrayMesh" uid="uid://ck11hryvu7v5d" path="res://assets/shared/meshes/car03k_meshes/clutch.res" id="19"]
+[ext_resource type="ArrayMesh" uid="uid://djqfmsvl15kcx" path="res://assets/shared/meshes/car03k_meshes/gas_pedal.res" id="20"]
+[ext_resource type="PackedScene" uid="uid://dh42d51a1c2n6" path="res://assets/items/cars/interact_ignition/interact_ignition.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://cyjpeqf78ea51" path="res://assets/items/cars/interact_light/interact_light.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://bcp25e3jcpmkl" path="res://assets/items/cars/interact_handbrake/interact_handbrake.tscn" id="23"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="24"]
+[ext_resource type="ArrayMesh" uid="uid://d2emlre0ayqkq" path="res://assets/shared/meshes/car03k_meshes/muffler.res" id="25"]
+[ext_resource type="ArrayMesh" uid="uid://c2meepevn53lc" path="res://assets/shared/meshes/car03k_meshes/ashtray.res" id="26"]
+[ext_resource type="ArrayMesh" uid="uid://cwdqp1xo015yb" path="res://assets/shared/meshes/car03k_meshes/brake_light.res" id="27"]
+[ext_resource type="ArrayMesh" uid="uid://p68b2pg3s2ly" path="res://assets/shared/meshes/car03k_meshes/engine_cage.res" id="28"]
+[ext_resource type="ArrayMesh" uid="uid://ck3l3cgak4pol" path="res://assets/shared/meshes/car03k_meshes/front_index.res" id="29"]
+[ext_resource type="Material" uid="uid://b77ws87o7xilg" path="res://assets/shared/materials/index.tres" id="30"]
+[ext_resource type="ArrayMesh" uid="uid://b15tafr2hm262" path="res://assets/shared/meshes/car03k_meshes/kaszni.res" id="31"]
+[ext_resource type="Material" uid="uid://cpcthys4rjjic" path="res://assets/shared/materials/def_tarbanc.tres" id="32"]
+[ext_resource type="ArrayMesh" uid="uid://cpqytk5glcqqj" path="res://assets/shared/meshes/car03k_meshes/kesztyutarto.res" id="33"]
+[ext_resource type="Material" uid="uid://besoekojmuumj" path="res://assets/shared/materials/karpit0_new.tres" id="34"]
+[ext_resource type="ArrayMesh" uid="uid://brd4whj41wwiq" path="res://assets/shared/meshes/car03k_meshes/majr.res" id="35"]
+[ext_resource type="Material" uid="uid://difnx8ht8uu1r" path="res://assets/shared/materials/leather0_new_3.tres" id="36"]
+[ext_resource type="ArrayMesh" uid="uid://cv4cn4lfkx6cp" path="res://assets/shared/meshes/car03k_meshes/plafon_karpit.res" id="37"]
+[ext_resource type="ArrayMesh" uid="uid://x6ldib45ejtl" path="res://assets/shared/meshes/car03k_meshes/rear_seats.res" id="38"]
+[ext_resource type="Material" uid="uid://bphdihqkdyp5o" path="res://assets/shared/materials/leather0_new_2.tres" id="39"]
+[ext_resource type="ArrayMesh" uid="uid://d330ojqwcotyk" path="res://assets/shared/meshes/car03k_meshes/rear_window_1.res" id="40"]
+[ext_resource type="Material" uid="uid://84ydts07eflq" path="res://assets/shared/materials/glass_no_reflection.tres" id="41"]
+[ext_resource type="ArrayMesh" uid="uid://mm20bloyrlok" path="res://assets/shared/meshes/car03k_meshes/rear_window_1_001.res" id="42"]
+[ext_resource type="ArrayMesh" uid="uid://lbnv6s4q3okf" path="res://assets/shared/meshes/car03k_meshes/rear_window_2_000.res" id="43"]
+[ext_resource type="Material" uid="uid://drisgk2dn8pos" path="res://assets/shared/materials/glass.tres" id="44"]
+[ext_resource type="ArrayMesh" uid="uid://d2oiognpxpkrx" path="res://assets/shared/meshes/car03k_meshes/rear_window_2_001.res" id="45"]
+[ext_resource type="ArrayMesh" uid="uid://da2gq3b082phb" path="res://assets/shared/meshes/car03k_meshes/reverse_light.res" id="46"]
+[ext_resource type="ArrayMesh" uid="uid://b8tj77wi17cxo" path="res://assets/shared/meshes/car03k_meshes/steering_wheel_alja.res" id="47"]
+[ext_resource type="ArrayMesh" uid="uid://j4rynul875mw" path="res://assets/shared/meshes/car03k_meshes/tail_light.res" id="48"]
+[ext_resource type="PackedScene" uid="uid://bdn6nvyfsxiyy" path="res://assets/items/pickupable/parts/car03/car03_consumption/car03_consumption.tscn" id="49"]
+[ext_resource type="PackedScene" uid="uid://drxh1xugyic6l" path="res://assets/items/vono_horog/vono_horog.tscn" id="50"]
+[ext_resource type="PackedScene" uid="uid://se70ith5x08c" path="res://assets/items/plus_wheel_to_keep_awake/plus_wheel_to_keep_awake.tscn" id="51"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ql3af"]
+size = Vector3(0.40519732, 0.028936148, 0.46296883)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j28rd"]
+size = Vector3(0.7248715, 0.44237056, 0.039559647)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pvyqh"]
+size = Vector3(0.73361874, 0.44237056, 0.04473705)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bqle8"]
+size = Vector3(1.3, 0.24237995, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ph11w"]
+size = Vector3(1.0204612, 0.35621536, 0.102046125)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6bphc"]
+size = Vector3(1.0204612, 0.35621536, 0.102046125)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_47yor"]
+size = Vector3(0.6359227, 0.3659805, 0.0715255)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ky1x3"]
+size = Vector3(0.59782, 0.34141034, 0.09301105)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5y6yp"]
+size = Vector3(0.75, 0.07508149, 1.7889246)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ntka4"]
+size = Vector3(0.22329664, 0.07508149, 1.7887366)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fhxgf"]
+size = Vector3(0.22329664, 0.07508149, 1.7164272)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_02set"]
+size = Vector3(0.4, 0.05, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3o6ts"]
+size = Vector3(0.41280115, 0.05, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b50d7"]
+size = Vector3(0.4049165, 0.05, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xkmf1"]
+size = Vector3(0.047756854, 0.5494854, 0.18193236)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0v3hf"]
+size = Vector3(0.054489188, 0.5494854, 0.18193236)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sin5c"]
+size = Vector3(0.3, 0.20046681, 0.42330706)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_67q7v"]
+size = Vector3(0.3, 0.1, 0.57114583)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aik35"]
+size = Vector3(0.6, 0.20046681, 0.42330706)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rsqfx"]
+size = Vector3(0.6, 0.06093778, 0.57114583)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4ea6p"]
+size = Vector3(0.6, 0.20046681, 0.42330706)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ohqbh"]
+size = Vector3(0.6, 0.06178017, 0.57114583)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4888l"]
+size = Vector3(0.5, 0.20046681, 0.42330706)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_405wk"]
+size = Vector3(0.5, 0.1, 0.57114583)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tfm5e"]
+size = Vector3(0.5, 0.20046681, 0.42330706)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uvx2e"]
+size = Vector3(0.5, 0.1, 0.57114583)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wi16v"]
+size = Vector3(0.24794698, 0.26226953, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jgduh"]
+size = Vector3(0.2539945, 0.2733169, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tv4sc"]
+size = Vector3(0.20765701, 0.52199, 0.078313276)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k4pup"]
+size = Vector3(0.25368515, 0.5568594, 0.090225674)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8hynh"]
+size = Vector3(0.043948114, 0.58337766, 0.3039742)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5473e"]
+size = Vector3(0.043948114, 0.5570179, 0.3039742)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1cnkr"]
+size = Vector3(0.0030640948, 0.0006454902, 0.0074083093)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sucid"]
+size = Vector3(0.002859074, 0.0006454902, 0.007184051)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yafq6"]
+size = Vector3(0.09254557, 0.6053674, 0.4019377)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p8y6a"]
+size = Vector3(0.03, 0.39, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vqosj"]
+size = Vector3(0.09254557, 0.6053674, 0.35912672)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iucqy"]
+size = Vector3(0.03, 0.39, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_el188"]
+size = Vector3(1.231218, 0.29222187, 0.3328422)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_74ry2"]
+size = Vector3(1.231218, 0.14439876, 0.10464301)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1xglc"]
+size = Vector3(1.231218, 0.33832788, 0.032106537)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_brmkv"]
+size = Vector3(1.231218, 0.3070733, 0.03210654)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4t4pv"]
+size = Vector3(1.231218, 0.13090058, 0.032106545)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m5irc"]
+size = Vector3(0.7436673, 0.09636918, 0.032106545)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ogrvx"]
+size = Vector3(0.18794039, 0.09636918, 0.032106545)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3psqd"]
+radius = 0.015
+height = 0.3189281
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uho06"]
+size = Vector3(0.1, 0.103355706, 0.120373294)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bib0r"]
+size = Vector3(0.4049202, 0.015388953, 0.9812584)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v4oot"]
+size = Vector3(0.40491927, 0.017849276, 1.021194)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_56qik"]
+size = Vector3(1.4361991, 0.05, 1.4151255)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5lxo0"]
+size = Vector3(1.4361991, 0.055827074, 0.6320385)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0oip0"]
+size = Vector3(0.9905921, 0.05, 0.74553967)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7y7jd"]
+size = Vector3(0.22485745, 0.32745722, 0.050000053)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8vc7a"]
+size = Vector3(0.23193619, 0.34155294, 0.050000064)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8hcxq"]
+size = Vector3(0.14133918, 0.050435618, 0.21411437)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yopek"]
+size = Vector3(0.48191816, 0.46656454, 0.0715255)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ao33f"]
+size = Vector3(0.4381977, 0.4603564, 0.09301105)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7tyg7"]
+size = Vector3(0.2, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lrs4c"]
+size = Vector3(0.2, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0ff8v"]
+size = Vector3(0.2, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qaigv"]
+size = Vector3(0.2, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g0hxl"]
+size = Vector3(1.15, 0.5511248, 2.367025)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rkvof"]
+size = Vector3(1.15, 0.51426935, 1.9893893)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rl2oc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yqgnw"]
+size = Vector3(0.29353893, 0.10901427, 0.08279991)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f0kib"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6wq2o"]
+size = Vector3(0.5, 0.10751214, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aulwd"]
+size = Vector3(0.0060341028, 0.0013211998, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yta1s"]
+size = Vector3(0.1, 0.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_306o8"]
+size = Vector3(0.2, 0.02, 0.13108967)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bcpuq"]
+size = Vector3(0.002, 0.001, 0.001)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_10k50"]
+size = Vector3(0.3, 0.02, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d3rpd"]
+size = Vector3(0.3, 0.02, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v6mj8"]
+size = Vector3(0.15, 0.15, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s1hag"]
+size = Vector3(0.15, 0.15, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2g1bi"]
+size = Vector3(0.3, 0.3, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7iyxx"]
+size = Vector3(1.6, 0.23691559, 0.15248442)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ejpow"]
+size = Vector3(1.6, 0.23691559, 0.19636512)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pg87i"]
+size = Vector3(0.00096828776, 0.0013108714, 0.014)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ktfys"]
+size = Vector3(0.001668432, 0.001775316, 0.01)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_apq2v"]
+size = Vector3(1, 0.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dxri1"]
+size = Vector3(0.44228375, 0.10848169, 0.0745704)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vqo0b"]
+size = Vector3(0.15, 0.022078387, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nceae"]
+size = Vector3(0.15, 0.022078387, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x4ifv"]
+size = Vector3(0.1, 0.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cxpm5"]
+size = Vector3(0.1, 0.01, 0.065)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2u4ce"]
+size = Vector3(0.4, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q8lei"]
+size = Vector3(0.19560245, 0.06549521, 0.055643998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jyjba"]
+size = Vector3(1.1612931, 0.071312055, 0.25816727)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m8tub"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tdhwd"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_esg5m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e0ra8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7ptu2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e7ghn"]
+
+[node name="Car03k" type="Node3D" unique_id=1075872068]
+metadata/unity_name = "Car03k"
+metadata/unity_source = "Assets/prefabs/cars/Car03k.prefab"
+
+[node name="Trigger" type="Area3D" parent="." unique_id=2141667490]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Trigger" unique_id=686910718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.858825, 0.268516)
+shape = SubResource("BoxShape3D_ql3af")
+
+[node name="RLPos" type="Node3D" parent="." unique_id=1491443353]
+transform = Transform3D(100.00055, 0, 0, 0, 72.46719, -68.90995, 0, 68.9099, 72.46725, 0.0151, -0.0869, -0.7238)
+metadata/unity_name = "RLPos"
+
+[node name="LLPos" type="Node3D" parent="." unique_id=268619833]
+transform = Transform3D(100.00002, 0, 0, 0, 72.46693, -68.90964, 0, 68.90964, 72.46693, -0.2454, -0.0883, -0.7081)
+metadata/unity_name = "LLPos"
+
+[node name="centerofmass" type="Node3D" parent="." unique_id=1649090688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.201, -0.407)
+metadata/unity_name = "centerofmass"
+
+[node name="Colliders" type="Node3D" parent="." unique_id=326998709]
+metadata/unity_name = "Colliders"
+
+[node name="FronCollider" type="Node3D" parent="Colliders" unique_id=1468568053]
+transform = Transform3D(0.9965, 0, -0.083592, 0, 1, 0, 0.083592, 0, 0.9965, 0.331, 0.137, -1.496)
+metadata/unity_name = "FronCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FronCollider" unique_id=1387822970]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FronCollider/Collider" unique_id=1640799883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.012436, -0.071185, -0.054682)
+shape = SubResource("BoxShape3D_j28rd")
+
+[node name="FronCollider (1)" type="Node3D" parent="Colliders" unique_id=745359724]
+transform = Transform3D(0.9965, 0, 0.083591, 0, 1, 0, -0.083591, 0, 0.9965, -0.302, 0.137, -1.496)
+metadata/unity_name = "FronCollider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FronCollider (1)" unique_id=2042016632]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FronCollider (1)/Collider" unique_id=1529822462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.016809, -0.071185, -0.052093)
+shape = SubResource("BoxShape3D_pvyqh")
+
+[node name="RearCollider" type="Node3D" parent="Colliders" unique_id=1424559296]
+transform = Transform3D(1, 0, 0, 0, 0.971536, -0.236894, 0, 0.236894, 0.971536, 0, 0.227, 1.753)
+metadata/unity_name = "RearCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearCollider" unique_id=175771526]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearCollider/Collider" unique_id=1464636744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002029, -0.258147, 0)
+shape = SubResource("BoxShape3D_bqle8")
+
+[node name="FrontFenderCollider" type="Node3D" parent="Colliders" unique_id=1455635734]
+transform = Transform3D(0, 0, -1, 0.058299, 0.998299, 0, 0.998299, -0.058299, 0, 0.639, 0.26011, -1.043668)
+metadata/unity_name = "FrontFenderCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FrontFenderCollider" unique_id=1528385172]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FrontFenderCollider/Collider" unique_id=1390937362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.028108, 0)
+shape = SubResource("BoxShape3D_ph11w")
+
+[node name="FrontFenderCollider (1)" type="Node3D" parent="Colliders" unique_id=1644800981]
+transform = Transform3D(0, 0, -1, 0.058296, 0.998299, 0, 0.998299, -0.058296, 0, -0.617, 0.26011, -1.043668)
+metadata/unity_name = "FrontFenderCollider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FrontFenderCollider (1)" unique_id=185440425]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FrontFenderCollider (1)/Collider" unique_id=371431503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.028108, 0)
+shape = SubResource("BoxShape3D_6bphc")
+
+[node name="RearFenderCollider" type="Node3D" parent="Colliders" unique_id=1348323011]
+transform = Transform3D(-0.03323, 0.0003, -0.999448, -0.049835, 0.998756, 0.001957, 0.998205, 0.049872, -0.033173, 0.651, 0.259, 1.269)
+metadata/unity_name = "RearFenderCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearFenderCollider" unique_id=1182401576]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearFenderCollider/Collider" unique_id=1133971435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.278065, -0.032991, -0.014238)
+shape = SubResource("BoxShape3D_47yor")
+
+[node name="RearFenderCollider (1)" type="Node3D" parent="Colliders" unique_id=1028741258]
+transform = Transform3D(-0.032664, -0.006062, 0.999448, 0.063205, 0.997968, 0.008118, -0.997466, 0.063436, -0.032214, -0.651, 0.258, 1.221)
+metadata/unity_name = "RearFenderCollider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearFenderCollider (1)" unique_id=1088314032]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearFenderCollider (1)/Collider" unique_id=870266853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.217896, -0.020705, -0.003494)
+shape = SubResource("BoxShape3D_ky1x3")
+
+[node name="RoofCollider" type="Node3D" parent="Colliders" unique_id=1383397569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01, 0.857, 0.426)
+metadata/unity_name = "RoofCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RoofCollider" unique_id=1947315917]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RoofCollider/Collider" unique_id=1098576798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012541, 0.144462)
+shape = SubResource("BoxShape3D_5y6yp")
+
+[node name="RoofCollider (1)" type="Node3D" parent="Colliders" unique_id=1363878971]
+transform = Transform3D(0.904253, -0.426998, 0, 0.426998, 0.904253, 0, 0, 0, 1, -0.418, 0.83, 0.422)
+metadata/unity_name = "RoofCollider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RoofCollider (1)" unique_id=211849308]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RoofCollider (1)/Collider" unique_id=1958566540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.143437)
+shape = SubResource("BoxShape3D_ntka4")
+
+[node name="RoofCollider (2)" type="Node3D" parent="Colliders" unique_id=1386781143]
+transform = Transform3D(0.904254, 0.426995, 0, -0.426995, 0.904254, 0, 0, 0, 1, 0.427, 0.839, 0.426)
+metadata/unity_name = "RoofCollider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RoofCollider (2)" unique_id=127424194]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RoofCollider (2)/Collider" unique_id=550849487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.173572)
+shape = SubResource("BoxShape3D_fhxgf")
+
+[node name="FrontWindowCol" type="Node3D" parent="Colliders" unique_id=695211022]
+transform = Transform3D(1, 0, 0, 0, 0.638496, 0.769625, 0, -0.769625, 0.638496, -0.006, 0.657, -0.49)
+metadata/unity_name = "FrontWindowCol"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FrontWindowCol" unique_id=1827443998]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FrontWindowCol/Collider" unique_id=503890994]
+shape = SubResource("BoxShape3D_02set")
+
+[node name="FrontWindowCol2" type="Node3D" parent="Colliders" unique_id=1736433165]
+transform = Transform3D(0.959629, -0.216471, 0.179589, 0, 0.638496, 0.769625, -0.281269, -0.738555, 0.612719, -0.357, 0.634, -0.448)
+metadata/unity_name = "FrontWindowCol"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FrontWindowCol2" unique_id=1302748911]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FrontWindowCol2/Collider" unique_id=1209357370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0064, 0, 0)
+shape = SubResource("BoxShape3D_3o6ts")
+
+[node name="FrontWindowCol3" type="Node3D" parent="Colliders" unique_id=1587238848]
+transform = Transform3D(0.959629, 0.216472, -0.179591, 0, 0.638499, 0.769622, 0.28127, -0.738552, 0.612722, 0.357, 0.632, -0.439)
+metadata/unity_name = "FrontWindowCol"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FrontWindowCol3" unique_id=1644672249]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FrontWindowCol3/Collider" unique_id=674023264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002458, 0, 0)
+shape = SubResource("BoxShape3D_b50d7")
+
+[node name="windowcol (6)" type="Node3D" parent="Colliders" unique_id=1013440035]
+transform = Transform3D(0.969543, 0.210606, 0.125027, -0.243669, 0.881006, 0.405529, -0.024743, -0.423643, 0.905491, -0.55, 0.606, 1.43)
+metadata/unity_name = "windowcol (6)"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/windowcol (6)" unique_id=1041044159]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/windowcol (6)/Collider" unique_id=375741011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00202, -0.025512, 0.003755)
+shape = SubResource("BoxShape3D_xkmf1")
+
+[node name="windowcol (7)" type="Node3D" parent="Colliders" unique_id=1978554047]
+transform = Transform3D(0.969544, -0.210596, -0.125035, 0.243663, 0.88101, 0.405524, 0.024756, -0.42364, 0.905492, 0.55, 0.606, 1.43)
+metadata/unity_name = "windowcol (7)"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/windowcol (7)" unique_id=2020063330]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/windowcol (7)/Collider" unique_id=994870483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.016547, -0.025512, 0.003755)
+shape = SubResource("BoxShape3D_0v3hf")
+
+[node name="RearSeat (2)" type="Node3D" parent="Colliders" unique_id=1480138397]
+transform = Transform3D(1, 0, 0, 0, 0.984563, -0.175028, 0, 0.175028, 0.984563, 0, 0.017, 0.583)
+visible = false
+metadata/unity_name = "RearSeat (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearSeat (2)" unique_id=1211111023]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearSeat (2)/Collider" unique_id=409687240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004654, 0)
+shape = SubResource("BoxShape3D_sin5c")
+
+[node name="Seat" type="Node3D" parent="Colliders/RearSeat (2)" unique_id=896775720]
+transform = Transform3D(1, 0, 0, 0, 0.984563, 0.175028, 0, -0.175028, 0.984563, 0, 0, 0)
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+
+[node name="SitPos" type="Node3D" parent="Colliders/RearSeat (2)/Seat" unique_id=1138056432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0126, 0.1541)
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"
+
+[node name="seatcol (3)" type="Node3D" parent="Colliders/RearSeat (2)" unique_id=507447443]
+transform = Transform3D(1, 0, 0, 0, 0.236986, 0.971513, 0, -0.971513, 0.236986, 0, 0.275851, 0.271916)
+metadata/unity_name = "seatcol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearSeat (2)/seatcol (3)" unique_id=1976941124]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearSeat (2)/seatcol (3)/Collider" unique_id=1810516097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.032624)
+shape = SubResource("BoxShape3D_67q7v")
+
+[node name="RearSeat" type="Node3D" parent="Colliders" unique_id=1887826292]
+transform = Transform3D(1, 0, 0, 0, 0.984563, -0.175028, 0, 0.175028, 0.984563, 0.3, -0.0206, 0.6061)
+visible = false
+metadata/unity_name = "RearSeat"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearSeat" unique_id=246532597]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearSeat/Collider" unique_id=57724460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004654, 0)
+shape = SubResource("BoxShape3D_aik35")
+
+[node name="Seat" type="Node3D" parent="Colliders/RearSeat" unique_id=1432288807]
+transform = Transform3D(1, 0, 0, 0, 0.984563, 0.175028, 0, -0.175028, 0.984563, 0, 0, 0)
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+
+[node name="SitPos" type="Node3D" parent="Colliders/RearSeat/Seat" unique_id=99496624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0.131)
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"
+
+[node name="seatcol (3)" type="Node3D" parent="Colliders/RearSeat" unique_id=1508917044]
+transform = Transform3D(1, 0, 0, 0, 0.236986, 0.971513, 0, -0.971513, 0.236986, 0, 0.275851, 0.271916)
+metadata/unity_name = "seatcol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearSeat/seatcol (3)" unique_id=164836371]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearSeat/seatcol (3)/Collider" unique_id=731393455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.019531, -0.032624)
+shape = SubResource("BoxShape3D_rsqfx")
+
+[node name="RearSeat (1)" type="Node3D" parent="Colliders" unique_id=53393899]
+transform = Transform3D(1, 0, 0, 0, 0.984563, -0.175028, 0, 0.175028, 0.984563, -0.3, -0.0206, 0.6061)
+visible = false
+metadata/unity_name = "RearSeat (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearSeat (1)" unique_id=395070610]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearSeat (1)/Collider" unique_id=153518264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004654, 0)
+shape = SubResource("BoxShape3D_4ea6p")
+
+[node name="Seat" type="Node3D" parent="Colliders/RearSeat (1)" unique_id=1249369499]
+transform = Transform3D(1, 0, 0, 0, 0.984563, 0.175028, 0, -0.175028, 0.984563, 0, 0, 0)
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+
+[node name="SitPos" type="Node3D" parent="Colliders/RearSeat (1)/Seat" unique_id=1077797594]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0.131)
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"
+
+[node name="seatcol (3)" type="Node3D" parent="Colliders/RearSeat (1)" unique_id=1939870987]
+transform = Transform3D(1, 0, 0, 0, 0.236986, 0.971513, 0, -0.971513, 0.236986, 0, 0.275851, 0.271916)
+metadata/unity_name = "seatcol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearSeat (1)/seatcol (3)" unique_id=2034056453]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearSeat (1)/seatcol (3)/Collider" unique_id=816499449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01911, -0.032624)
+shape = SubResource("BoxShape3D_ohqbh")
+
+[node name="FrontSeat" type="Node3D" parent="Colliders" unique_id=1330497494]
+transform = Transform3D(1, 0, 0, 0, 0.993279, -0.11574, 0, 0.11574, 0.993279, -0.338, -0.037, -0.099)
+metadata/unity_name = "FrontSeat"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FrontSeat" unique_id=428224994]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FrontSeat/Collider" unique_id=115905503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001713, -0.004654, 0)
+shape = SubResource("BoxShape3D_4888l")
+
+[node name="Seat" type="Node3D" parent="Colliders/FrontSeat" unique_id=1969926142]
+transform = Transform3D(1, 0, 0, 0, 0.99328, 0.115735, 0, -0.115735, 0.99328, 0, 0, 0)
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+
+[node name="SitPos" type="Node3D" parent="Colliders/FrontSeat/Seat" unique_id=1144103548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07, 0.037, 0.086)
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"
+
+[node name="seatcol (3)" type="Node3D" parent="Colliders/FrontSeat" unique_id=422980259]
+transform = Transform3D(1, 0, 0, 0, 0.290585, 0.956849, 0, -0.956849, 0.290585, 0, 0.291, 0.31)
+metadata/unity_name = "seatcol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FrontSeat/seatcol (3)" unique_id=1027475336]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FrontSeat/seatcol (3)/Collider" unique_id=236407164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000237, 0, -0.032624)
+shape = SubResource("BoxShape3D_405wk")
+
+[node name="FrontSeat (1)" type="Node3D" parent="Colliders" unique_id=2049770700]
+transform = Transform3D(1, 0, 0, 0, 0.993279, -0.11574, 0, 0.11574, 0.993279, 0.359, -0.037, -0.099)
+metadata/unity_name = "FrontSeat (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FrontSeat (1)" unique_id=1370248714]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FrontSeat (1)/Collider" unique_id=1958437420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001713, -0.004654, 0)
+shape = SubResource("BoxShape3D_tfm5e")
+
+[node name="Seat" type="Node3D" parent="Colliders/FrontSeat (1)" unique_id=2077854305]
+transform = Transform3D(1, 0, 0, 0, 0.99328, 0.115735, 0, -0.115735, 0.99328, 0, 0, 0)
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+
+[node name="SitPos" type="Node3D" parent="Colliders/FrontSeat (1)/Seat" unique_id=997807438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.061, 0.046)
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"
+
+[node name="seatcol (3)" type="Node3D" parent="Colliders/FrontSeat (1)" unique_id=287421641]
+transform = Transform3D(1, 0, 0, 0, 0.290585, 0.956849, 0, -0.956849, 0.290585, 0, 0.291, 0.31)
+metadata/unity_name = "seatcol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/FrontSeat (1)/seatcol (3)" unique_id=1701909709]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/FrontSeat (1)/seatcol (3)/Collider" unique_id=1096808093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000237, 0, -0.032624)
+shape = SubResource("BoxShape3D_uvx2e")
+
+[node name="RearCollider (4)" type="Node3D" parent="Colliders" unique_id=135583576]
+transform = Transform3D(1, 0, 0, 0, 0.94737, 0.320141, 0, -0.320141, 0.94737, -0.53, 0.002, 1.245)
+metadata/unity_name = "RearCollider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearCollider (4)" unique_id=892578331]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearCollider (4)/Collider" unique_id=1451931538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.016958, -0.01079, 0)
+shape = SubResource("BoxShape3D_wi16v")
+
+[node name="RearCollider (5)" type="Node3D" parent="Colliders" unique_id=1400180518]
+transform = Transform3D(1, 0, 0, 0, 0.94737, 0.320141, 0, -0.320141, 0.94737, 0.551, -0.002, 1.245)
+metadata/unity_name = "RearCollider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearCollider (5)" unique_id=642144034]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearCollider (5)/Collider" unique_id=275902128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004854, -0.016313, 0)
+shape = SubResource("BoxShape3D_jgduh")
+
+[node name="RearCollider (6)" type="Node3D" parent="Colliders" unique_id=999237550]
+transform = Transform3D(1, 0, 0, 0, -0.029045, 0.999578, 0, -0.999578, -0.029045, -0.53, 0.134, 1.074)
+metadata/unity_name = "RearCollider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearCollider (6)" unique_id=478567075]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearCollider (6)/Collider" unique_id=1946914842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004122, 0.105678, 0.014157)
+shape = SubResource("BoxShape3D_tv4sc")
+
+[node name="RearCollider (7)" type="Node3D" parent="Colliders" unique_id=1935648987]
+transform = Transform3D(1, 0, 0, 0, 0.004781, 0.999989, 0, -0.999989, 0.004781, 0.551, 0.108, 1.049)
+metadata/unity_name = "RearCollider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearCollider (7)" unique_id=471485974]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearCollider (7)/Collider" unique_id=741796892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014151, 0.072137, 0.020113)
+shape = SubResource("BoxShape3D_k4pup")
+
+[node name="RearCollider (10)" type="Node3D" parent="Colliders" unique_id=222977688]
+transform = Transform3D(1, 0, 0, 0, 0.0104, 0.999946, 0, -0.999946, 0.0104, 0.4693, -0.152, 0.928)
+metadata/unity_name = "RearCollider (10)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearCollider (10)" unique_id=1208221439]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearCollider (10)/Collider" unique_id=698149875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020887, -0.015622, 0.126987)
+shape = SubResource("BoxShape3D_8hynh")
+
+[node name="RearCollider (11)" type="Node3D" parent="Colliders" unique_id=689322166]
+transform = Transform3D(1, 0, 0, 0, 0.0104, 0.999946, 0, -0.999946, 0.0104, -0.405, -0.136, 0.978)
+metadata/unity_name = "RearCollider (11)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearCollider (11)" unique_id=933055645]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearCollider (11)/Collider" unique_id=2012723237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020887, 0.000408, 0.126987)
+shape = SubResource("BoxShape3D_5473e")
+
+[node name="EngineCol (1)" type="Node3D" parent="Colliders" unique_id=889377025]
+transform = Transform3D(100, 0, 0, 0, 100.00009, 0, 0, 0, 100.00009, 0.58, 0.086, -1.022)
+metadata/unity_name = "EngineCol (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/EngineCol (1)" unique_id=1061200314]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/EngineCol (1)/Collider" unique_id=26143244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.000165, 0, -0.000889)
+shape = SubResource("BoxShape3D_1cnkr")
+
+[node name="EngineCol (2)" type="Node3D" parent="Colliders" unique_id=1781275130]
+transform = Transform3D(100, 0, 0, 0, 100.00009, 0, 0, 0, 100.00009, -0.559, 0.086, -1.022)
+metadata/unity_name = "EngineCol (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/EngineCol (2)" unique_id=1322476865]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/EngineCol (2)/Collider" unique_id=748768762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000268, 0, -0.001001)
+shape = SubResource("BoxShape3D_sucid")
+
+[node name="SideCol" type="Node3D" parent="Colliders" unique_id=381046772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.644, 0.1127, 0.367)
+metadata/unity_name = "SideCol"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/SideCol" unique_id=29603110]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/SideCol/Collider" unique_id=1867003131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.172791)
+shape = SubResource("BoxShape3D_yafq6")
+
+[node name="SideCol (1)" type="Node3D" parent="Colliders" unique_id=1519055922]
+transform = Transform3D(0.975755, 0.218866, 0, -0.218866, 0.975755, 0, 0, 0, 1, -0.5783, 0.6006, 0.367)
+metadata/unity_name = "SideCol (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/SideCol (1)" unique_id=873476345]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/SideCol (1)/Collider" unique_id=382967951]
+shape = SubResource("BoxShape3D_p8y6a")
+
+[node name="SideCol (2)" type="Node3D" parent="Colliders" unique_id=1274046887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.654, 0.1127, 0.367)
+metadata/unity_name = "SideCol (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/SideCol (2)" unique_id=785982355]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/SideCol (2)/Collider" unique_id=1453939857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.151386)
+shape = SubResource("BoxShape3D_vqosj")
+
+[node name="SideCol (3)" type="Node3D" parent="Colliders" unique_id=439437077]
+transform = Transform3D(0.975757, -0.218859, 0, 0.218859, 0.975757, 0, 0, 0, 1, 0.5883, 0.6006, 0.367)
+metadata/unity_name = "SideCol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/SideCol (3)" unique_id=1953991411]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/SideCol (3)/Collider" unique_id=599383779]
+shape = SubResource("BoxShape3D_iucqy")
+
+[node name="MűszerfalCol" type="Node3D" parent="Colliders" unique_id=873114831]
+transform = Transform3D(1, 0, 0, 0, -0.015062, 0.999887, 0, -0.999887, -0.015062, 0.002, -0.039, -0.717)
+metadata/unity_name = "MűszerfalCol"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol" unique_id=1510097718]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/MűszerfalCol/Collider" unique_id=537563337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.094994, 0.058827)
+shape = SubResource("BoxShape3D_el188")
+
+[node name="MűszerfalCol (1)" type="Node3D" parent="Colliders" unique_id=656789821]
+transform = Transform3D(1, 0, 0, 0, -0.015062, 0.999887, 0, -0.999887, -0.015062, 0.002, 0.3137, -0.8285)
+metadata/unity_name = "MűszerfalCol (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol (1)" unique_id=1420777669]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/MűszerfalCol (1)/Collider" unique_id=186725945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.021082, -0.055273)
+shape = SubResource("BoxShape3D_74ry2")
+
+[node name="MűszerfalCol (2)" type="Node3D" parent="Colliders" unique_id=1675426292]
+transform = Transform3D(1, 0, 0, 0, -0.607096, 0.794628, 0, -0.794628, -0.607096, 0.002, 0.5156, -0.6501)
+metadata/unity_name = "MűszerfalCol (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol (2)" unique_id=1793475881]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/MűszerfalCol (2)/Collider" unique_id=1746622157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.118047, -0.091542)
+shape = SubResource("BoxShape3D_1xglc")
+
+[node name="MűszerfalCol (3)" type="Node3D" parent="Colliders" unique_id=628742861]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.002, 0.291, -0.565)
+metadata/unity_name = "MűszerfalCol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol (3)" unique_id=186657298]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/MűszerfalCol (3)/Collider" unique_id=677139574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.102419, -0.091542)
+shape = SubResource("BoxShape3D_brmkv")
+
+[node name="MűszerfalCol (4)" type="Node3D" parent="Colliders" unique_id=479497652]
+transform = Transform3D(1, 0, 0, 0, 0.520819, 0.853667, 0, -0.853667, 0.520819, 0.002, 0.4004, -0.3368)
+metadata/unity_name = "MűszerfalCol (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol (4)" unique_id=1260608400]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/MűszerfalCol (4)/Collider" unique_id=32878236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.190506, -0.091542)
+shape = SubResource("BoxShape3D_4t4pv")
+
+[node name="MűszerfalCol (5)" type="Node3D" parent="Colliders" unique_id=192006876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002528, 0.338152, -0.494737)
+metadata/unity_name = "MűszerfalCol (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol (5)" unique_id=688605502]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/MűszerfalCol (5)/Collider" unique_id=1448784414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.243775, 0.017266, 0)
+shape = SubResource("BoxShape3D_m5irc")
+
+[node name="MűszerfalCol (6)" type="Node3D" parent="Colliders" unique_id=1295269884]
+transform = Transform3D(0.99804, 0.062573, 0, -0.062573, 0.99804, 0, 0, 0, 1, -0.0053, 0.3629, -0.494737)
+metadata/unity_name = "MűszerfalCol (6)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol (6)" unique_id=1076209082]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/MűszerfalCol (6)/Collider" unique_id=1248271593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.521639, 0.017266, 0)
+shape = SubResource("BoxShape3D_ogrvx")
+
+[node name="MűszerfalCol (7)" type="Node3D" parent="Colliders" unique_id=1892878188]
+transform = Transform3D(-0.027054, 0.999634, 0, -0.999634, -0.027054, 0, 0, 0, 1, 0.29101, 0.315274, -0.494737)
+metadata/unity_name = "MűszerfalCol (7)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol (7)" unique_id=1099625599]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Colliders/MűszerfalCol (7)/Collider" unique_id=1658752939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.01432, 0)
+shape = SubResource("CapsuleShape3D_3psqd")
+
+[node name="MűszerfalCol (8)" type="Node3D" parent="Colliders" unique_id=801786026]
+transform = Transform3D(0.706112, 0.7081, 0, -0.7081, 0.706112, 0, 0, 0, 1, -0.2345, 0.3966, -0.4923)
+metadata/unity_name = "MűszerfalCol (8)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol (8)" unique_id=1782313392]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/MűszerfalCol (8)/Collider" unique_id=1375956265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013772, -0.044133)
+shape = SubResource("BoxShape3D_uho06")
+
+[node name="sidewindow" type="Node3D" parent="Colliders" unique_id=1516113092]
+transform = Transform3D(0.221004, -0.975273, 0, 0.975273, 0.221004, 0, 0, 0, 1, -0.5636, 0.6297, 0.657)
+metadata/unity_name = "sidewindow"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/sidewindow" unique_id=1096613121]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/sidewindow/Collider" unique_id=566979415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002306, 0.231594)
+shape = SubResource("BoxShape3D_bib0r")
+
+[node name="sidewindow (1)" type="Node3D" parent="Colliders" unique_id=1704986699]
+transform = Transform3D(0.221004, 0.975273, 0, -0.975273, 0.221004, 0, 0, 0, 1, 0.5658, 0.6302, 0.657)
+metadata/unity_name = "sidewindow (1)"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/sidewindow (1)" unique_id=2132906150]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/sidewindow (1)/Collider" unique_id=190926217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001075, 0.251561)
+shape = SubResource("BoxShape3D_v4oot")
+
+[node name="TalajCollider" type="Node3D" parent="Colliders" unique_id=1123377539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.176, 0.691)
+metadata/unity_name = "TalajCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/TalajCollider" unique_id=867860412]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/TalajCollider/Collider" unique_id=648537589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00362, 0, -0.672049)
+shape = SubResource("BoxShape3D_56qik")
+
+[node name="TalajCollider (2)" type="Node3D" parent="Colliders" unique_id=977507305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.176, 0.691)
+metadata/unity_name = "TalajCollider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/TalajCollider (2)" unique_id=502965697]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/TalajCollider (2)/Collider" unique_id=1511716406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00362, 0.002914, 0.735663)
+shape = SubResource("BoxShape3D_5lxo0")
+
+[node name="TalajCollider (3)" type="Node3D" parent="Colliders" unique_id=2087205154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.176, 0.691)
+metadata/unity_name = "TalajCollider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/TalajCollider (3)" unique_id=401935368]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/TalajCollider (3)/Collider" unique_id=51733433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002313, 0, 0.25016)
+shape = SubResource("BoxShape3D_0oip0")
+
+[node name="RearCollider (8)" type="Node3D" parent="Colliders" unique_id=1773648746]
+transform = Transform3D(1, 0, 0, 0, 0.948229, -0.317587, 0, 0.317587, 0.948229, -0.53, -0.029, 0.682)
+metadata/unity_name = "RearCollider (8)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearCollider (8)" unique_id=182034]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearCollider (8)/Collider" unique_id=1165272425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.028503, -0.011638, 0)
+shape = SubResource("BoxShape3D_7y7jd")
+
+[node name="RearCollider (9)" type="Node3D" parent="Colliders" unique_id=980044180]
+transform = Transform3D(1, 0, 0, 0, 0.948229, -0.317587, 0, 0.317587, 0.948229, 0.551, -0.033, 0.682)
+metadata/unity_name = "RearCollider (9)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearCollider (9)" unique_id=1732103026]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearCollider (9)/Collider" unique_id=189110100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006176, 0.020113, 0)
+shape = SubResource("BoxShape3D_8vc7a")
+
+[node name="MűszerfalCol (9)" type="Node3D" parent="Colliders" unique_id=650800510]
+transform = Transform3D(1, 0, 0, 0, 0.864243, 0.503075, 0, -0.503075, 0.864243, -0.2408, 0.3103, -0.4585)
+metadata/unity_name = "MűszerfalCol (9)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/MűszerfalCol (9)" unique_id=1338995027]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/MűszerfalCol (9)/Collider" unique_id=1628213405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.006373)
+shape = SubResource("BoxShape3D_8hcxq")
+
+[node name="RearFenderCollider (2)" type="Node3D" parent="Colliders" unique_id=1285860770]
+transform = Transform3D(-0.03323, 0.0003, -0.999448, -0.049835, 0.998756, 0.001957, 0.998205, 0.049872, -0.033173, 0.651, 0.259, 1.269)
+metadata/unity_name = "RearFenderCollider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearFenderCollider (2)" unique_id=72722356]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearFenderCollider (2)/Collider" unique_id=1168007684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.275848, -0.083283, -0.014237)
+shape = SubResource("BoxShape3D_yopek")
+
+[node name="RearFenderCollider (3)" type="Node3D" parent="Colliders" unique_id=1760562995]
+transform = Transform3D(-0.032664, -0.006062, 0.999448, 0.063205, 0.997968, 0.008118, -0.997466, 0.063436, -0.032214, -0.651, 0.258, 1.221)
+metadata/unity_name = "RearFenderCollider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Colliders/RearFenderCollider (3)" unique_id=1615216112]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Colliders/RearFenderCollider (3)/Collider" unique_id=144457541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.309671, -0.080178, -0.003494)
+shape = SubResource("BoxShape3D_ao33f")
+
+[node name="CarStuff" type="Node3D" parent="." unique_id=1164020651]
+metadata/unity_name = "CarStuff"
+
+[node name="particles" type="Node3D" parent="CarStuff" unique_id=196411063]
+metadata/unity_name = "particles"
+metadata/unity_layer = "skystuff"
+
+[node name="Smoke" parent="CarStuff/particles" unique_id=961359398 instance=ExtResource("1")]
+transform = Transform3D(-0.918477, 0, 0.395474, 0, 1, 0, -0.395474, 0, -0.918477, -0.526, -0.191, 1.879)
+
+[node name="dust" type="Node3D" parent="CarStuff/particles" unique_id=912021913]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.7031, -0.177, 0.973)
+metadata/unity_name = "dust"
+
+[node name="GrassTrailLada" type="Node3D" parent="CarStuff/particles/dust" unique_id=915316260]
+metadata/unity_name = "GrassTrailLada"
+metadata/unity_layer = "displacement"
+
+[node name="SpringSource" type="Node3D" parent="CarStuff/particles/dust" unique_id=812737377]
+metadata/unity_name = "SpringSource"
+metadata/unity_layer = "skystuff"
+
+[node name="slideSource" type="Node3D" parent="CarStuff/particles/dust" unique_id=1905311894]
+metadata/unity_name = "slideSource"
+metadata/unity_layer = "skystuff"
+
+[node name="dust (1)" type="Node3D" parent="CarStuff/particles" unique_id=1406214848]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.69, -0.179, 0.973)
+metadata/unity_name = "dust (1)"
+
+[node name="GrassTrailLada" type="Node3D" parent="CarStuff/particles/dust (1)" unique_id=253810971]
+metadata/unity_name = "GrassTrailLada"
+metadata/unity_layer = "displacement"
+
+[node name="SpringSource" type="Node3D" parent="CarStuff/particles/dust (1)" unique_id=1165148330]
+metadata/unity_name = "SpringSource"
+metadata/unity_layer = "skystuff"
+
+[node name="slideSource" type="Node3D" parent="CarStuff/particles/dust (1)" unique_id=298285216]
+metadata/unity_name = "slideSource"
+metadata/unity_layer = "skystuff"
+
+[node name="dust (2)" type="Node3D" parent="CarStuff/particles" unique_id=1624859533]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.701, -0.178, -1.023)
+metadata/unity_name = "dust (2)"
+
+[node name="GrassTrailLada" type="Node3D" parent="CarStuff/particles/dust (2)" unique_id=127783042]
+metadata/unity_name = "GrassTrailLada"
+metadata/unity_layer = "displacement"
+
+[node name="SpringSource" type="Node3D" parent="CarStuff/particles/dust (2)" unique_id=1578398826]
+metadata/unity_name = "SpringSource"
+metadata/unity_layer = "skystuff"
+
+[node name="slideSource" type="Node3D" parent="CarStuff/particles/dust (2)" unique_id=1934980392]
+metadata/unity_name = "slideSource"
+metadata/unity_layer = "skystuff"
+
+[node name="dust (3)" type="Node3D" parent="CarStuff/particles" unique_id=579463994]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.697, -0.188, -1.005)
+metadata/unity_name = "dust (3)"
+
+[node name="GrassTrailLada" type="Node3D" parent="CarStuff/particles/dust (3)" unique_id=395684130]
+metadata/unity_name = "GrassTrailLada"
+metadata/unity_layer = "displacement"
+
+[node name="SpringSource" type="Node3D" parent="CarStuff/particles/dust (3)" unique_id=325928567]
+metadata/unity_name = "SpringSource"
+metadata/unity_layer = "skystuff"
+
+[node name="slideSource" type="Node3D" parent="CarStuff/particles/dust (3)" unique_id=693809990]
+metadata/unity_name = "slideSource"
+metadata/unity_layer = "skystuff"
+
+[node name="CarCanvas" parent="CarStuff" unique_id=391217420 instance=ExtResource("2")]
+transform = Transform3D(0.0005, 0, 0, 0, 0.0005, 0.043534, 0, -2.2e-05, 0.999052, -0.0351, 0.3355, -0.3627)
+visible = false
+
+[node name="TRRROT" type="Node3D" parent="CarStuff" unique_id=1899422720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.576, -0.179, 0.97)
+metadata/unity_name = "TRRROT"
+
+[node name="TRR" type="Node3D" parent="CarStuff/TRRROT" unique_id=818057636]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "TRR"
+
+[node name="RRWheelSlotScript" type="Node3D" parent="CarStuff/TRRROT/TRR" unique_id=269081269]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+metadata/unity_name = "RRWheelSlotScript"
+
+[node name="Trigger" type="Area3D" parent="CarStuff/TRRROT/TRR/RRWheelSlotScript" unique_id=1674292296]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="CarStuff/TRRROT/TRR/RRWheelSlotScript/Trigger" unique_id=351502198]
+shape = SubResource("BoxShape3D_7tyg7")
+
+[node name="DT" type="Node3D" parent="CarStuff/TRRROT/TRR" unique_id=1759480812]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, -0.167, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="tire2kerekagyblend" parent="CarStuff/TRRROT" unique_id=189662802 instance=ExtResource("3")]
+metadata/unity_name = "tire2kerekagyblend"
+
+[node name="kerekagy" parent="CarStuff/TRRROT/tire2kerekagyblend" index="0" unique_id=817368627]
+surface_material_override/0 = ExtResource("4")
+
+[node name="screw" parent="CarStuff/TRRROT/tire2kerekagyblend" index="1" unique_id=1704833646]
+surface_material_override/0 = ExtResource("5")
+
+[node name="TFRROT" type="Node3D" parent="CarStuff" unique_id=1079609728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.576, -0.179, -1.013)
+metadata/unity_name = "TFRROT"
+
+[node name="TFR" type="Node3D" parent="CarStuff/TFRROT" unique_id=1085674672]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "TFR"
+
+[node name="FRWheelSlotScript" type="Node3D" parent="CarStuff/TFRROT/TFR" unique_id=1443195095]
+metadata/unity_name = "FRWheelSlotScript"
+
+[node name="Trigger" type="Area3D" parent="CarStuff/TFRROT/TFR/FRWheelSlotScript" unique_id=304118632]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="CarStuff/TFRROT/TFR/FRWheelSlotScript/Trigger" unique_id=1527633507]
+shape = SubResource("BoxShape3D_lrs4c")
+
+[node name="DT" type="Node3D" parent="CarStuff/TFRROT/TFR" unique_id=244939847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.228, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="tire2kerekagyblend" parent="CarStuff/TFRROT" unique_id=673160620 instance=ExtResource("3")]
+metadata/unity_name = "tire2kerekagyblend"
+
+[node name="kerekagy" parent="CarStuff/TFRROT/tire2kerekagyblend" index="0" unique_id=817368627]
+surface_material_override/0 = ExtResource("4")
+
+[node name="screw" parent="CarStuff/TFRROT/tire2kerekagyblend" index="1" unique_id=1704833646]
+surface_material_override/0 = ExtResource("5")
+
+[node name="TRLROT" type="Node3D" parent="CarStuff" unique_id=80568341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.576, -0.179, 0.97)
+metadata/unity_name = "TRLROT"
+
+[node name="TRL" type="Node3D" parent="CarStuff/TRLROT" unique_id=1719610524]
+metadata/unity_name = "TRL"
+
+[node name="RLWheelSlotScript" type="Node3D" parent="CarStuff/TRLROT/TRL" unique_id=827983349]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+metadata/unity_name = "RLWheelSlotScript"
+
+[node name="Trigger" type="Area3D" parent="CarStuff/TRLROT/TRL/RLWheelSlotScript" unique_id=220759631]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="CarStuff/TRLROT/TRL/RLWheelSlotScript/Trigger" unique_id=474260829]
+shape = SubResource("BoxShape3D_0ff8v")
+
+[node name="DT" type="Node3D" parent="CarStuff/TRLROT/TRL" unique_id=1216445591]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, -0.281, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="tire2kerekagyblend" parent="CarStuff/TRLROT" unique_id=610739400 instance=ExtResource("3")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "tire2kerekagyblend"
+
+[node name="kerekagy" parent="CarStuff/TRLROT/tire2kerekagyblend" index="0" unique_id=817368627]
+surface_material_override/0 = ExtResource("4")
+
+[node name="screw" parent="CarStuff/TRLROT/tire2kerekagyblend" index="1" unique_id=1704833646]
+surface_material_override/0 = ExtResource("5")
+
+[node name="TFLROT" type="Node3D" parent="CarStuff" unique_id=1980429386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.576, -0.179, -1.013)
+metadata/unity_name = "TFLROT"
+
+[node name="TFL" type="Node3D" parent="CarStuff/TFLROT" unique_id=1303725717]
+metadata/unity_name = "TFL"
+
+[node name="FLWheelSlotScript" type="Node3D" parent="CarStuff/TFLROT/TFL" unique_id=841630989]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+metadata/unity_name = "FLWheelSlotScript"
+
+[node name="Trigger" type="Area3D" parent="CarStuff/TFLROT/TFL/FLWheelSlotScript" unique_id=1438445161]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="CarStuff/TFLROT/TFL/FLWheelSlotScript/Trigger" unique_id=1270429440]
+shape = SubResource("BoxShape3D_qaigv")
+
+[node name="DT" type="Node3D" parent="CarStuff/TFLROT/TFL" unique_id=1480196480]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, -0.298, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="tire2kerekagyblend" parent="CarStuff/TFLROT" unique_id=1818294615 instance=ExtResource("3")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "tire2kerekagyblend"
+
+[node name="kerekagy" parent="CarStuff/TFLROT/tire2kerekagyblend" index="0" unique_id=817368627]
+surface_material_override/0 = ExtResource("4")
+
+[node name="screw" parent="CarStuff/TFLROT/tire2kerekagyblend" index="1" unique_id=1704833646]
+surface_material_override/0 = ExtResource("5")
+
+[node name="RR" type="Node3D" parent="CarStuff" unique_id=1407407425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.576, 0.024, 0.97)
+metadata/unity_name = "RR"
+metadata/unity_layer = "wheel"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.3,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+
+[node name="FR" type="Node3D" parent="CarStuff" unique_id=671604892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.576, 0.024, -1.013)
+metadata/unity_name = "FR"
+metadata/unity_layer = "wheel"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.3,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+
+[node name="RL" type="Node3D" parent="CarStuff" unique_id=217304753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.576, 0.024, 0.97)
+metadata/unity_name = "RL"
+metadata/unity_layer = "wheel"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.3,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+
+[node name="FL" type="Node3D" parent="CarStuff" unique_id=2095007908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.576, 0.024, -1.013)
+metadata/unity_name = "FL"
+metadata/unity_layer = "wheel"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.3,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+
+[node name="Sounds" type="Node3D" parent="CarStuff" unique_id=544270295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.056, -1.328)
+metadata/unity_name = "Sounds"
+
+[node name="HornSound" parent="CarStuff" unique_id=719649033 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.118, -1.438)
+
+[node name="valtoSOund" type="Node3D" parent="CarStuff" unique_id=707869267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.224, -0.834)
+metadata/unity_name = "valtoSOund"
+
+[node name="CamRot" type="Node3D" parent="CarStuff" unique_id=2118826431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+metadata/unity_name = "CamRot"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="CarCamera" type="Node3D" parent="CarStuff/CamRot" unique_id=924080880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+visible = false
+metadata/unity_name = "CarCamera"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Camera" type="Node3D" parent="CarStuff/CamRot/CarCamera" unique_id=630890962]
+metadata/unity_name = "Camera"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="interior" type="Node3D" parent="CarStuff" unique_id=1211698957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0034, 0.274, 1.308)
+metadata/unity_name = "interior"
+metadata/unity_layer = "interior"
+
+[node name="Collider" type="StaticBody3D" parent="CarStuff/interior" unique_id=272305797]
+collision_layer = 8192
+collision_mask = 4028899528
+
+[node name="Box" type="CollisionShape3D" parent="CarStuff/interior/Collider" unique_id=1710534997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.224438, -0.713743)
+shape = SubResource("BoxShape3D_g0hxl")
+
+[node name="interior (1)" type="Node3D" parent="CarStuff" unique_id=90905274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0034, 0.828, 0.026)
+metadata/unity_name = "interior (1)"
+metadata/unity_layer = "interior"
+
+[node name="Collider" type="StaticBody3D" parent="CarStuff/interior (1)" unique_id=446941115]
+collision_layer = 8192
+collision_mask = 4028899528
+
+[node name="Box" type="CollisionShape3D" parent="CarStuff/interior (1)/Collider" unique_id=567412691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.242865, 0.512724)
+shape = SubResource("BoxShape3D_rkvof")
+
+[node name="InteriorLight" parent="CarStuff" unique_id=1406923374 instance=ExtResource("7")]
+transform = Transform3D(0.19555, -0.000846, 0.980693, 0.98069, 0.002913, -0.195547, -0.002691, 0.999995, 0.001399, -0.5027, 0.7348, 0.363955)
+
+[node name="brakeSound" type="Node3D" parent="CarStuff" unique_id=1719402200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.189, -1.467)
+metadata/unity_name = "brakeSound"
+
+[node name="ReverseSound" type="Node3D" parent="CarStuff" unique_id=2113761554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.176, 0.959)
+metadata/unity_name = "ReverseSound"
+
+[node name="RLamp" type="Node3D" parent="CarStuff" unique_id=1525502741]
+transform = Transform3D(-1, 0, 0, 0, 0.998676, 0.051433, 0, 0.051433, -0.998677, 0.632, 0.037, 1.805)
+visible = false
+metadata/unity_name = "RLamp"
+
+[node name="RLamp2" type="Node3D" parent="CarStuff" unique_id=343988083]
+transform = Transform3D(-1, 0, 0, 0, 0.998676, 0.051433, 0, 0.051433, -0.998677, -0.612, 0.029, 1.804)
+visible = false
+metadata/unity_name = "RLamp"
+
+[node name="FLamp (1)" type="Node3D" parent="CarStuff" unique_id=588813104]
+transform = Transform3D(-1, 0, 0, 0, 0.999958, -0.009182, 0, -0.009182, -0.999958, 0.64, 0.136, 1.851)
+visible = false
+metadata/unity_name = "FLamp (1)"
+
+[node name="FLamp (2)" type="Node3D" parent="CarStuff" unique_id=1550530472]
+transform = Transform3D(-1, 0, 0, 0, 0.999958, -0.009182, 0, -0.009182, -0.999958, -0.609, 0.143, 1.851)
+visible = false
+metadata/unity_name = "FLamp (2)"
+
+[node name="ReflectionProbe" parent="CarStuff" unique_id=675066811 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.278, -0.028)
+
+[node name="Cube" type="MeshInstance3D" parent="CarStuff" unique_id=1747487622]
+transform = Transform3D(1.365248, 0, 0, 0, 1.149392, 0, 0, 0, 3.318095, 0.013, 0.3511, 0.107)
+layers = 128
+cast_shadow = 0
+mesh = SubResource("BoxMesh_rl2oc")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "Cube"
+metadata/unity_layer = "displacement"
+
+[node name="HelpText" type="Node3D" parent="CarStuff" unique_id=1908946064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2457, 0.2555, -0.4298)
+metadata/unity_name = "HelpText"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="CarStuff/HelpText" unique_id=2055059596]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="CarStuff/HelpText/Collider" unique_id=24946043]
+shape = SubResource("BoxShape3D_yqgnw")
+
+[node name="InteriorSens" type="Node3D" parent="CarStuff" unique_id=2139417491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.153, -1.518)
+metadata/unity_name = "InteriorSens"
+metadata/unity_layer = "interior"
+
+[node name="Trigger" type="Area3D" parent="CarStuff/InteriorSens" unique_id=1215501993]
+collision_layer = 8192
+collision_mask = 4028899528
+
+[node name="Box" type="CollisionShape3D" parent="CarStuff/InteriorSens/Trigger" unique_id=785992710]
+shape = SubResource("BoxShape3D_f0kib")
+
+[node name="Transmission" type="Node3D" parent="CarStuff" unique_id=560420275]
+transform = Transform3D(-100.00001, 0, 0, 0, 83.86706, -54.463936, 0, -54.463905, -83.8671, -0.192322, 0.326734, -0.42402)
+metadata/unity_name = "Transmission"
+
+[node name="transmission" type="MeshInstance3D" parent="CarStuff/Transmission" unique_id=554343918]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "transmission"
+
+[node name="transmission_001" type="MeshInstance3D" parent="CarStuff/Transmission" unique_id=1320920924]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("13")
+metadata/unity_name = "transmission.001"
+
+[node name="TransMissionHandPos" type="Node3D" parent="CarStuff/Transmission" unique_id=439500530]
+transform = Transform3D(-0.01, 0, 0, 0, 0.01, 0, 0, 0, -0.01, -0.000794, -1e-05, -0.000403)
+metadata/unity_name = "TransMissionHandPos"
+
+[node name="TransmissionPaths" type="Node3D" parent="CarStuff" unique_id=343816778]
+transform = Transform3D(-1, 0, 0, 0, 0.838671, -0.544639, 0, -0.544639, -0.838671, -0.192322, 0.326734, -0.42402)
+metadata/unity_name = "TransmissionPaths"
+
+[node name="TransmissionPath12" type="Node3D" parent="CarStuff/TransmissionPaths" unique_id=961309447]
+transform = Transform3D(99.98251, 1.826521, -0.405717, -1.82802, 99.98261, -0.368973, 0.398907, 0.376325, 99.99855, 0, 0, 0.007655)
+metadata/unity_name = "TransmissionPath12"
+
+[node name="TransmissionPath34" type="Node3D" parent="CarStuff/TransmissionPaths" unique_id=6580964]
+transform = Transform3D(99.98256, 1.825762, -0.404914, -1.827256, 99.98263, -0.368249, 0.39812, 0.375583, 99.99861, 0, 0, -0.008737)
+metadata/unity_name = "TransmissionPath34"
+
+[node name="TransmissionPathR" type="Node3D" parent="CarStuff/TransmissionPaths" unique_id=1484502582]
+transform = Transform3D(99.98256, 1.825762, -0.404914, -1.827256, 99.98263, -0.368249, 0.39812, 0.375583, 99.99861, 0, 0, 0.016614)
+metadata/unity_name = "TransmissionPathR"
+
+[node name="TransmissionR" type="Node3D" parent="CarStuff" unique_id=1373760596]
+transform = Transform3D(-20.550264, 97.7486, 4.786329, 68.550446, 17.867779, -70.580414, -69.846504, -11.223398, -70.67897, -0.192522, 0.316696, -0.440395)
+metadata/unity_name = "TransmissionR"
+
+[node name="TransmissionN" type="Node3D" parent="CarStuff" unique_id=1394021309]
+transform = Transform3D(-100.00001, 0, 0, 0, 83.86706, -54.46395, 0, -54.463905, -83.867134, -0.192322, 0.326734, -0.42402)
+metadata/unity_name = "TransmissionN"
+
+[node name="Transmission1" type="Node3D" parent="CarStuff" unique_id=1795716638]
+transform = Transform3D(-87.59356, 48.241207, 0.405719, 40.166965, 73.39337, -54.772602, -26.720716, -47.814213, -83.664955, -0.19446, 0.32232, -0.43439)
+metadata/unity_name = "Transmission1"
+
+[node name="Transmission2" type="Node3D" parent="CarStuff" unique_id=865386187]
+transform = Transform3D(-84.12917, -54.05682, 0.405724, -45.414314, 70.267456, -54.772625, 29.323238, -46.26387, -83.664986, -0.19446, 0.31743, -0.433599)
+metadata/unity_name = "Transmission2"
+
+[node name="Transmission3" type="Node3D" parent="CarStuff" unique_id=721136055]
+transform = Transform3D(-87.59356, 48.241207, 0.405719, 40.166965, 73.39337, -54.772602, -26.720716, -47.814213, -83.664955, -0.1923, 0.3323, -0.4154)
+metadata/unity_name = "Transmission3"
+
+[node name="Transmission4" type="Node3D" parent="CarStuff" unique_id=875217077]
+transform = Transform3D(-84.12917, -54.05682, 0.405724, -45.414314, 70.267456, -54.772625, 29.323238, -46.26387, -83.664986, -0.1923, 0.332843, -0.414563)
+metadata/unity_name = "Transmission4"
+
+[node name="SteeringWheelRot" type="Node3D" parent="CarStuff" unique_id=57639762]
+transform = Transform3D(-1, 0, 0, 0, 0.838671, -0.544639, 0, -0.544639, -0.838671, -0.241384, 0.383369, -0.336419)
+metadata/unity_name = "SteeringWheelRot"
+
+[node name="SteeringWheel" type="Node3D" parent="CarStuff/SteeringWheelRot" unique_id=1838052239]
+metadata/unity_name = "SteeringWheel"
+
+[node name="steering wheel" type="MeshInstance3D" parent="CarStuff/SteeringWheelRot/SteeringWheel" unique_id=2015444464]
+transform = Transform3D(-100, 0, 0, 0, 100.00001, 4e-06, 0, 4e-06, -100.00002, 0, 0, 0)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "steering wheel"
+
+[node name="CockpitBlood (1)" type="Node3D" parent="CarStuff/SteeringWheelRot/SteeringWheel" unique_id=909381484]
+transform = Transform3D(-0.829644, 0.558293, 0, 0.558088, 0.82934, -0.027088, -0.015123, -0.022473, -0.999633, 0, -0.0058, -0.2151)
+visible = false
+metadata/unity_name = "CockpitBlood (1)"
+
+[node name="LH" type="Node3D" parent="CarStuff/SteeringWheelRot/SteeringWheel" unique_id=1507377111]
+transform = Transform3D(2.6e-05, 100.000015, 2e-05, 94.86383, -1.5e-05, -31.636278, -31.636269, 2.6e-05, -94.86385, 0.1761, 0.01, 0.012)
+metadata/unity_name = "LH"
+
+[node name="RH" type="Node3D" parent="CarStuff/SteeringWheelRot/SteeringWheel" unique_id=1699935750]
+transform = Transform3D(5e-06, -100.000015, -3.8e-05, -94.8639, 5e-06, -31.636082, 31.636072, 3.8e-05, -94.86393, -0.1761, 0.01, 0.012)
+metadata/unity_name = "RH"
+
+[node name="PushGripHandPos" type="Node3D" parent="CarStuff/SteeringWheelRot/SteeringWheel" unique_id=639313433]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.173, 0)
+metadata/unity_name = "PushGripHandPos"
+
+[node name="InteractHorn" parent="CarStuff/SteeringWheelRot/SteeringWheel" unique_id=1298936327 instance=ExtResource("16")]
+transform = Transform3D(-1, -1e-06, 0, -1e-06, 0.999848, -0.017452, 0, -0.017452, -0.999848, 0, -0.0264, 0.0483)
+
+[node name="HandBrakeRot" type="Node3D" parent="CarStuff" unique_id=683491054]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.018855, -0.128945, 0.082537)
+metadata/unity_name = "HandBrakeRot"
+
+[node name="HandBrake" type="Node3D" parent="CarStuff/HandBrakeRot" unique_id=118533019]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+metadata/unity_name = "HandBrake"
+
+[node name="hand brake" type="MeshInstance3D" parent="CarStuff/HandBrakeRot/HandBrake" unique_id=128628065]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("17")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "hand brake"
+
+[node name="HandBrakeHandPos" type="Node3D" parent="CarStuff/HandBrakeRot/HandBrake" unique_id=1118784997]
+transform = Transform3D(0, 0.01, 0, 0.01, 0, 0, 0, 0, -0.01, 0, -0.002225, -0.000167)
+metadata/unity_name = "HandBrakeHandPos"
+
+[node name="BrakeRot" type="Node3D" parent="CarStuff" unique_id=490955375]
+transform = Transform3D(-1, 0, 0, 0, 0.666704, -0.745323, 0, -0.745323, -0.666704, -0.125354, -0.089195, -0.706073)
+metadata/unity_name = "BrakeRot"
+
+[node name="Brake" type="Node3D" parent="CarStuff/BrakeRot" unique_id=1198855937]
+transform = Transform3D(100, 0, 0, 0, 99.99997, 0, 0, 0, 99.99997, 0, 0.084, 0.0426)
+metadata/unity_name = "Brake"
+
+[node name="brake pedal" type="MeshInstance3D" parent="CarStuff/BrakeRot/Brake" unique_id=502292935]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.00084, -0.000426)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "brake pedal"
+
+[node name="BrakePos" type="Node3D" parent="CarStuff/BrakeRot/Brake" unique_id=2027054746]
+transform = Transform3D(-1, 0, 0, 0, -0.03046, -0.999536, 0, -0.999536, 0.03046, 2.9e-05, -0.000819, -0.000419)
+metadata/unity_name = "BrakePos"
+
+[node name="ClutchRot" type="Node3D" parent="CarStuff" unique_id=2041498849]
+transform = Transform3D(-1, 0, 0, 0, 0.666704, -0.745323, 0, -0.745323, -0.666704, -0.24701, -0.089195, -0.706073)
+metadata/unity_name = "ClutchRot"
+
+[node name="Clutch" type="Node3D" parent="CarStuff/ClutchRot" unique_id=2106226021]
+transform = Transform3D(100, 0, 0, 0, 99.99997, 0, 0, 0, 99.99997, 0, 0.08266, 0.03776)
+metadata/unity_name = "Clutch"
+
+[node name="clutch" type="MeshInstance3D" parent="CarStuff/ClutchRot/Clutch" unique_id=506181374]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.000827, -0.000378)
+mesh = ExtResource("19")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "clutch"
+
+[node name="ClutchPos" type="Node3D" parent="CarStuff/ClutchRot/Clutch" unique_id=1812059438]
+transform = Transform3D(-1, 0, 0, 0, -0.03046, -0.999536, 0, -0.999536, 0.03046, -1.6e-05, -0.000806, -0.000371)
+metadata/unity_name = "ClutchPos"
+
+[node name="GasRot" type="Node3D" parent="CarStuff" unique_id=170838371]
+transform = Transform3D(-1, 0, 0, 0, -0.737801, 0.675019, 0, 0.675019, 0.7378, 0.016696, -0.07316, -0.756101)
+metadata/unity_name = "GasRot"
+
+[node name="Gas" type="Node3D" parent="CarStuff/GasRot" unique_id=2103690361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0649, -0.0055)
+metadata/unity_name = "Gas"
+
+[node name="gas pedal" type="MeshInstance3D" parent="CarStuff/GasRot/Gas" unique_id=1887852788]
+transform = Transform3D(-100.00007, 0, 0, 0, 100.00008, -1e-06, 0, -1e-06, -100.000046, 0, 0.0649, 0.0055)
+mesh = ExtResource("20")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "gas pedal"
+
+[node name="GasPos" type="Node3D" parent="CarStuff/GasRot/Gas" unique_id=556223462]
+transform = Transform3D(-100.00053, 0, 0, 0, -6.950873, 99.75851, 0, 99.75844, 6.950834, 0.001596, 0.096842, 0.020057)
+metadata/unity_name = "GasPos"
+
+[node name="InteractIgnition" parent="CarStuff" unique_id=584450033 instance=ExtResource("21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1404, 0.2981, -0.482)
+
+[node name="InteractLight" parent="CarStuff" unique_id=1085823611 instance=ExtResource("22")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4677, 0.3405, -0.482)
+
+[node name="InteractHandbrake" parent="CarStuff" unique_id=1098923357 instance=ExtResource("23")]
+transform = Transform3D(1, 0, 0, 0, -0.291655, -0.956524, 0, 0.956524, -0.291655, 0, -0.12, 0.0352)
+
+[node name="Slots" type="Node3D" parent="." unique_id=237535624]
+metadata/unity_name = "Slots"
+
+[node name="FRDoorSlot" type="Node3D" parent="Slots" unique_id=1313962685]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.725139, 0.218053, -0.531235)
+metadata/unity_name = "FRDoorSlot"
+
+[node name="FRDoorCollider" type="Node3D" parent="Slots/FRDoorSlot" unique_id=282771438]
+transform = Transform3D(0.17398, -0.984749, 0, 0.984749, 0.17398, 0, 0, 0, 1, 0.045, -0.031, -0.036)
+metadata/unity_name = "FRDoorCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/FRDoorSlot/FRDoorCollider" unique_id=678568711]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Slots/FRDoorSlot/FRDoorCollider/Collider" unique_id=618899493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.003756, 0)
+shape = SubResource("BoxShape3D_6wq2o")
+
+[node name="DT" type="Node3D" parent="Slots/FRDoorSlot" unique_id=1537058771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.169, 0, 0.081)
+metadata/unity_name = "DT"
+
+[node name="FLDoorSlot" type="Node3D" parent="Slots" unique_id=432960008]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.714317, 0.218053, -0.531235)
+metadata/unity_name = "FLDoorSlot"
+
+[node name="FLDoorSlotCollider" type="Node3D" parent="Slots/FLDoorSlot" unique_id=616326159]
+transform = Transform3D(-7.328149, -99.73124, 0, 99.73123, -7.32815, 0, 0, 0, 100.00014, -0.024, 0.114, -0.03)
+metadata/unity_name = "FLDoorSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/FLDoorSlot/FLDoorSlotCollider" unique_id=41135045]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/FLDoorSlot/FLDoorSlotCollider/Collider" unique_id=1566790245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001925, 0.000161, 0)
+shape = SubResource("BoxShape3D_aulwd")
+
+[node name="DT" type="Node3D" parent="Slots/FLDoorSlot" unique_id=2082471194]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0.123, 0, -0.123)
+metadata/unity_name = "DT"
+
+[node name="KMHSlot" type="Node3D" parent="Slots" unique_id=2132120474]
+transform = Transform3D(-1, 0, 0, 0, 0.998766, 0.049669, 0, 0.049669, -0.998766, -0.2413, 0.3871, -0.4821)
+metadata/unity_name = "KMHSlot"
+
+[node name="KMHSlotCollider" type="Node3D" parent="Slots/KMHSlot" unique_id=1976288209]
+transform = Transform3D(1, 0, 0, 0, 0.990609, 0.136725, 0, -0.136725, 0.990609, 0, 0.0126, 0.0329)
+metadata/unity_name = "KMHSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/KMHSlot/KMHSlotCollider" unique_id=824825457]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/KMHSlot/KMHSlotCollider/Collider" unique_id=1913445276]
+shape = SubResource("BoxShape3D_yta1s")
+
+[node name="DT" type="Node3D" parent="Slots/KMHSlot" unique_id=1647848085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1098)
+metadata/unity_name = "DT"
+
+[node name="FrontMirrorCraft" type="Node3D" parent="Slots" unique_id=291181667]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.807, -0.31)
+metadata/unity_name = "FrontMirrorCraft"
+
+[node name="FrontMirrorCraftCollider" type="Node3D" parent="Slots/FrontMirrorCraft" unique_id=359919447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0322, -0.0287)
+metadata/unity_name = "FrontMirrorCraftCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/FrontMirrorCraft/FrontMirrorCraftCollider" unique_id=2145256560]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/FrontMirrorCraft/FrontMirrorCraftCollider/Collider" unique_id=1309406709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.015545)
+shape = SubResource("BoxShape3D_306o8")
+
+[node name="Cube" type="MeshInstance3D" parent="Slots/FrontMirrorCraft" unique_id=338228691]
+transform = Transform3D(0.009192, 0, 0.009192, 0.000309, 0.002998, -0.000309, -0.009187, 0.000101, 0.009187, 0, -0.00102, 0.00146)
+mesh = SubResource("BoxMesh_rl2oc")
+surface_material_override/0 = ExtResource("24")
+metadata/unity_name = "Cube"
+
+[node name="RadioSlot" type="Node3D" parent="Slots" unique_id=46240004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0073, 0.3616, -0.5298)
+metadata/unity_name = "RadioSlot"
+
+[node name="DT" type="Node3D" parent="Slots/RadioSlot" unique_id=1371565652]
+transform = Transform3D(100, 0, 0, 0, 99.99997, 0, 0, 0, 99.99997, 0, 0, 0.1384)
+metadata/unity_name = "DT"
+
+[node name="RadioSlotCollider" type="Node3D" parent="Slots/RadioSlot" unique_id=347305171]
+transform = Transform3D(100, 0, 0, 0, 99.99997, 0, 0, 0, 99.99997, 0, -0.011, 0.0042)
+metadata/unity_name = "RadioSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/RadioSlot/RadioSlotCollider" unique_id=1717719879]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/RadioSlot/RadioSlotCollider/Collider" unique_id=1534566985]
+shape = SubResource("BoxShape3D_bcpuq")
+
+[node name="NapellenzoLeftSlot" type="Node3D" parent="Slots" unique_id=180161582]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.4622, 0.8041, -0.2882)
+metadata/unity_name = "NapellenzoLeftSlot"
+
+[node name="NapellenzoLeftSlotCollider" type="Node3D" parent="Slots/NapellenzoLeftSlot" unique_id=971980505]
+transform = Transform3D(1, 0, 0, 0, 0.877734, -0.479149, 0, 0.479149, 0.877734, -0.0847, -0.0181, -0.05)
+metadata/unity_name = "NapellenzoLeftSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/NapellenzoLeftSlot/NapellenzoLeftSlotCollider" unique_id=392694457]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/NapellenzoLeftSlot/NapellenzoLeftSlotCollider/Collider" unique_id=1403804911]
+shape = SubResource("BoxShape3D_10k50")
+
+[node name="NapellenzoRightSlot" type="Node3D" parent="Slots" unique_id=1157554746]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.4622, 0.8041, -0.2882)
+metadata/unity_name = "NapellenzoRightSlot"
+
+[node name="NapellenzoRightSlotCollider" type="Node3D" parent="Slots/NapellenzoRightSlot" unique_id=1091073758]
+transform = Transform3D(1, 0, 0, 0, 0.877734, -0.479149, 0, 0.479149, 0.877734, 0.0847, -0.0181, -0.05)
+metadata/unity_name = "NapellenzoRightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/NapellenzoRightSlot/NapellenzoRightSlotCollider" unique_id=1202075260]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/NapellenzoRightSlot/NapellenzoRightSlotCollider/Collider" unique_id=308198404]
+shape = SubResource("BoxShape3D_d3rpd")
+
+[node name="RightHeadLightSlot" type="Node3D" parent="Slots" unique_id=1797011581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5945, 0.2534, -1.5191)
+metadata/unity_name = "RightHeadLightSlot"
+
+[node name="DT" type="Node3D" parent="Slots/RightHeadLightSlot" unique_id=510420592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="RightHeadLightSlotCollider" type="Node3D" parent="Slots/RightHeadLightSlot" unique_id=2075225616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0353)
+metadata/unity_name = "RightHeadLightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/RightHeadLightSlot/RightHeadLightSlotCollider" unique_id=345260462]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/RightHeadLightSlot/RightHeadLightSlotCollider/Collider" unique_id=1647234030]
+shape = SubResource("BoxShape3D_v6mj8")
+
+[node name="LeftHeadLightSlot" type="Node3D" parent="Slots" unique_id=283281015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5945, 0.2534, -1.5191)
+metadata/unity_name = "LeftHeadLightSlot"
+
+[node name="DT" type="Node3D" parent="Slots/LeftHeadLightSlot" unique_id=1635110449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="LeftHeadLightSlotCollider" type="Node3D" parent="Slots/LeftHeadLightSlot" unique_id=1707540071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0353)
+metadata/unity_name = "LeftHeadLightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/LeftHeadLightSlot/LeftHeadLightSlotCollider" unique_id=1896837949]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/LeftHeadLightSlot/LeftHeadLightSlotCollider/Collider" unique_id=1507863695]
+shape = SubResource("BoxShape3D_s1hag")
+
+[node name="EngineSlot" type="Node3D" parent="Slots" unique_id=1153120269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.218, 0.078, -1.273)
+metadata/unity_name = "EngineSlot"
+
+[node name="EngineSlotCollider" type="Node3D" parent="Slots/EngineSlot" unique_id=409056878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.007, 0, -0.015)
+metadata/unity_name = "EngineSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Trigger" type="Area3D" parent="Slots/EngineSlot/EngineSlotCollider" unique_id=1359701654]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/EngineSlot/EngineSlotCollider/Trigger" unique_id=398101336]
+shape = SubResource("BoxShape3D_2g1bi")
+
+[node name="RearBumperSlot" type="Node3D" parent="Slots" unique_id=140351968]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.005271, -0.073, 1.739)
+metadata/unity_name = "RearBumperSlot"
+
+[node name="DT" type="Node3D" parent="Slots/RearBumperSlot" unique_id=1156202004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.254)
+metadata/unity_name = "DT"
+
+[node name="RearBumperSlotCollider" type="Node3D" parent="Slots/RearBumperSlot" unique_id=1250076807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, -0.044)
+metadata/unity_name = "RearBumperSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/RearBumperSlot/RearBumperSlotCollider" unique_id=23268641]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/RearBumperSlot/RearBumperSlotCollider/Collider" unique_id=1410158527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.02194)
+shape = SubResource("BoxShape3D_7iyxx")
+
+[node name="FrontBumperSlot" type="Node3D" parent="Slots" unique_id=1197082515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005315, -0.109, -1.536)
+metadata/unity_name = "FrontBumperSlot"
+
+[node name="DT" type="Node3D" parent="Slots/FrontBumperSlot" unique_id=853341766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.254)
+metadata/unity_name = "DT"
+
+[node name="FrontBumperSlotCollider" type="Node3D" parent="Slots/FrontBumperSlot" unique_id=1592846690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.082, -0.033)
+metadata/unity_name = "FrontBumperSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/FrontBumperSlot/FrontBumperSlotCollider" unique_id=802856719]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/FrontBumperSlot/FrontBumperSlotCollider/Collider" unique_id=1230239648]
+shape = SubResource("BoxShape3D_ejpow")
+
+[node name="HoodSlot" type="Node3D" parent="Slots" unique_id=863251498]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.005185, 0.478388, -0.667654)
+metadata/unity_name = "HoodSlot"
+
+[node name="HoodSlotCollider" type="Node3D" parent="Slots/HoodSlot" unique_id=1001922204]
+transform = Transform3D(100.000275, 0, 0, 0, -5e-06, 100.00031, 0, -100.00013, -5e-06, -0.0462, 0, -0.0247)
+metadata/unity_name = "HoodSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/HoodSlot/HoodSlotCollider" unique_id=586360659]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/HoodSlot/HoodSlotCollider/Collider" unique_id=66544247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000321, -0.000569, 0)
+shape = SubResource("BoxShape3D_pg87i")
+
+[node name="DT" type="Node3D" parent="Slots/HoodSlot" unique_id=896566308]
+transform = Transform3D(100.00018, 0, 0, 0, 100.00018, 0, 0, 0, 100, 0.092, 0, -0.127)
+metadata/unity_name = "DT"
+
+[node name="TrunkSlot" type="Node3D" parent="Slots" unique_id=1629401277]
+transform = Transform3D(1e-06, 1, 3e-06, 0.5, -3e-06, 0.866025, 0.866025, 0, -0.5, 0.005054, 0.828006, 1.43448)
+metadata/unity_name = "TrunkSlot"
+
+[node name="TrunkSlotCollider" type="Node3D" parent="Slots/TrunkSlot" unique_id=2133982169]
+transform = Transform3D(23.174097, 97.27805, -4.6e-05, -1.7e-05, 4.9e-05, 100.00037, 97.27827, -23.174047, 2.6e-05, -0.031, 0.002, 0.011)
+metadata/unity_name = "TrunkSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/TrunkSlot/TrunkSlotCollider" unique_id=1915757869]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/TrunkSlot/TrunkSlotCollider/Collider" unique_id=798903357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6e-05, 9.2e-05, 0)
+shape = SubResource("BoxShape3D_ktfys")
+
+[node name="DT" type="Node3D" parent="Slots/TrunkSlot" unique_id=812453263]
+transform = Transform3D(100.00037, 0, 0, 0, 100.00037, 0, 0, 0, 100.00055, 0.075, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="RearSeatSlot" type="Node3D" parent="Slots" unique_id=2145764737]
+transform = Transform3D(-1, 0, 0, 0, 0.999832, 0.018303, 0, 0.018303, -0.999833, 0.005315, -0.031703, 0.814974)
+metadata/unity_name = "RearSeatSlot"
+
+[node name="RearSeatSlotCollider" type="Node3D" parent="Slots/RearSeatSlot" unique_id=1407962432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0856, 0.1601)
+metadata/unity_name = "RearSeatSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Trigger" type="Area3D" parent="Slots/RearSeatSlot/RearSeatSlotCollider" unique_id=1028759175]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/RearSeatSlot/RearSeatSlotCollider/Trigger" unique_id=502802034]
+shape = SubResource("BoxShape3D_apq2v")
+
+[node name="DT" type="Node3D" parent="Slots/RearSeatSlot" unique_id=1170530019]
+transform = Transform3D(0, -0.400661, 0.916227, 0.159637, 0.904477, 0.395523, -0.987176, 0.146263, 0.06396, 0.013, 0.345, -0.295)
+metadata/unity_name = "DT"
+
+[node name="RearLicensePlate" type="Node3D" parent="Slots" unique_id=1672496604]
+transform = Transform3D(1, 0, 0, 0, 0.997509, 0.07054, 0, -0.07054, 0.997509, 0, 0.0308, 1.7515)
+metadata/unity_name = "RearLicensePlate"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/RearLicensePlate" unique_id=1102432814]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Slots/RearLicensePlate/Collider" unique_id=1039271385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.014983)
+shape = SubResource("BoxShape3D_dxri1")
+
+[node name="SimliSlotParent" type="Node3D" parent="Slots" unique_id=1160543563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5945, 0.2534, -1.5191)
+metadata/unity_name = "SimliSlotParent"
+
+[node name="SimliSlot" type="Node3D" parent="Slots/SimliSlotParent" unique_id=936636272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0015, 0.0587, -0.049)
+metadata/unity_name = "SimliSlot"
+
+[node name="DT" type="Node3D" parent="Slots/SimliSlotParent/SimliSlot" unique_id=1154121205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="SimliRightSlotCollider" type="Node3D" parent="Slots/SimliSlotParent/SimliSlot" unique_id=1613701112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0334, -0.0105)
+metadata/unity_name = "SimliRightSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/SimliSlotParent/SimliSlot/SimliRightSlotCollider" unique_id=2059963168]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/SimliSlotParent/SimliSlot/SimliRightSlotCollider/Collider" unique_id=1318791930]
+shape = SubResource("BoxShape3D_vqo0b")
+
+[node name="SimliSlotParent (1)" type="Node3D" parent="Slots" unique_id=924023805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5945, 0.2534, -1.5191)
+metadata/unity_name = "SimliSlotParent (1)"
+
+[node name="SimliSlot" type="Node3D" parent="Slots/SimliSlotParent (1)" unique_id=138803356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0087, 0.0587, -0.049)
+metadata/unity_name = "SimliSlot"
+
+[node name="DT" type="Node3D" parent="Slots/SimliSlotParent (1)/SimliSlot" unique_id=652795049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.167)
+metadata/unity_name = "DT"
+
+[node name="SimliLeftSlotCollider" type="Node3D" parent="Slots/SimliSlotParent (1)/SimliSlot" unique_id=1277282629]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0334, -0.0105)
+metadata/unity_name = "SimliLeftSlotCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Slots/SimliSlotParent (1)/SimliSlot/SimliLeftSlotCollider" unique_id=1490835773]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/SimliSlotParent (1)/SimliSlot/SimliLeftSlotCollider/Collider" unique_id=431418871]
+shape = SubResource("BoxShape3D_nceae")
+
+[node name="TankSlot" type="Node3D" parent="Slots" unique_id=1881208131]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.1959, 0.279, -0.9957)
+metadata/unity_name = "TankSlot"
+
+[node name="ColliderTankSlot" type="Node3D" parent="Slots/TankSlot" unique_id=196082253]
+metadata/unity_name = "ColliderTankSlot"
+metadata/unity_layer = "ray"
+
+[node name="Trigger" type="Area3D" parent="Slots/TankSlot/ColliderTankSlot" unique_id=525039682]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Slots/TankSlot/ColliderTankSlot/Trigger" unique_id=461190782]
+shape = SubResource("BoxShape3D_x4ifv")
+
+[node name="DT" type="Node3D" parent="Slots/TankSlot" unique_id=1373738142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.074, 0)
+metadata/unity_name = "DT"
+
+[node name="CockpitBlood" type="Node3D" parent="." unique_id=152523456]
+transform = Transform3D(0.02675, -0.98524, -0.169076, 0.975194, -0.011458, 0.221057, -0.219731, -0.170795, 0.960493, -0.3161, 0.4793, -0.179)
+visible = false
+metadata/unity_name = "CockpitBlood"
+
+[node name="PartConMetals" type="Node3D" parent="." unique_id=851205781]
+metadata/unity_name = "PartConMetals"
+
+[node name="PartConKarpit" type="Node3D" parent="." unique_id=1703586103]
+metadata/unity_name = "PartConKarpit"
+
+[node name="PartConLeather" type="Node3D" parent="." unique_id=1703574773]
+metadata/unity_name = "PartConLeather"
+
+[node name="PartConColorLeather" type="Node3D" parent="." unique_id=1369346563]
+metadata/unity_name = "PartConColorLeather"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=1338192330]
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="PartConTarbancCarpit" type="Node3D" parent="." unique_id=1716308865]
+metadata/unity_name = "PartConTarbancCarpit"
+
+[node name="Muffler" type="Node3D" parent="." unique_id=1909089719]
+transform = Transform3D(0.999848, 0, -0.017452, 0, 1, 0, 0.017452, 0, 0.999848, 0.218, 0.078, -1.273)
+metadata/unity_name = "Muffler"
+
+[node name="muffler" type="MeshInstance3D" parent="Muffler" unique_id=517319860]
+transform = Transform3D(99.9848, -1.745245, 0, 0, -4e-06, 99.99999, -1.745246, -99.98475, 6e-06, -0.585728, 0.146078, 0.168739)
+mesh = ExtResource("25")
+metadata/unity_name = "muffler"
+
+[node name="HamutartoRot" type="Node3D" parent="." unique_id=784848259]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, -0.01994, 0.448747, -0.583293)
+metadata/unity_name = "HamutartoRot"
+
+[node name="Hamutarto" type="Node3D" parent="HamutartoRot" unique_id=186231165]
+metadata/unity_name = "Hamutarto"
+
+[node name="ashtray" type="MeshInstance3D" parent="HamutartoRot/Hamutarto" unique_id=1459589799]
+transform = Transform3D(-100, 0, 0, 0, 99.999954, -2.2e-05, 0, -2.2e-05, -99.999954, 0, 0, 0)
+mesh = ExtResource("26")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "ashtray"
+
+[node name="Collider" type="Node3D" parent="HamutartoRot/Hamutarto" unique_id=344773879]
+transform = Transform3D(1, 0, 0, 0, 0.437273, -0.899329, 0, 0.899329, 0.437273, -0.0484, -0.0324, 0.0098)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="HamutartoRot/Hamutarto/Collider" unique_id=1527872505]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="HamutartoRot/Hamutarto/Collider/Collider" unique_id=72289660]
+shape = SubResource("BoxShape3D_cxpm5")
+
+[node name="car03-kombi-3-jo-e" type="Node3D" parent="." unique_id=353498153]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.08, -0.112, -0.048)
+metadata/unity_name = "car03-kombi-3-jo-e"
+
+[node name="brake light" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=684318274]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074685, 0.274573, 0.974708)
+mesh = ExtResource("27")
+metadata/unity_name = "brake light"
+
+[node name="engine cage" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=1960434126]
+transform = Transform3D(-6e-06, -1.2e-05, -100, -100, 0, 9e-06, 0, 100, -1.2e-05, 0.074815, 0.828364, -1.374394)
+mesh = ExtResource("28")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "engine cage"
+
+[node name="front index" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=616527215]
+transform = Transform3D(-100, 0, 0, 0, 100, 1.2e-05, 0, 1.2e-05, -100, 0.074685, 0.741398, 0.586583)
+mesh = ExtResource("29")
+surface_material_override/0 = ExtResource("30")
+metadata/unity_name = "front index"
+
+[node name="kaszni" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=1281255431]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074814, 0.274573, 0.974708)
+mesh = ExtResource("31")
+surface_material_override/0 = ExtResource("32")
+metadata/unity_name = "kaszni"
+
+[node name="kesztyutarto" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=58989398]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074814, 0.274573, 0.974708)
+mesh = ExtResource("33")
+surface_material_override/0 = ExtResource("34")
+metadata/unity_name = "kesztyutarto"
+
+[node name="majré" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=446061799]
+transform = Transform3D(2.585255, 6e-06, -99.96657, -99.96657, 1.6e-05, -2.585266, 2e-06, 99.99999, -4e-06, -0.201145, 0.421801, 0.451097)
+mesh = ExtResource("35")
+surface_material_override/0 = ExtResource("36")
+metadata/unity_name = "majré"
+
+[node name="plafon karpit" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=512589485]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074814, 0.274573, 0.974708)
+mesh = ExtResource("37")
+surface_material_override/0 = ExtResource("13")
+metadata/unity_name = "plafon karpit"
+
+[node name="rear seats" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=152540984]
+transform = Transform3D(-100, 0, 0, 0, 1.6e-05, 99.99998, 0, 99.99998, -1.6e-05, 0.074685, 0.543034, -0.171328)
+mesh = ExtResource("38")
+surface_material_override/0 = ExtResource("39")
+metadata/unity_name = "rear seats"
+
+[node name="rear window 1" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=1697715979]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074946, 0.940006, -1.482481)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("40")
+surface_material_override/0 = ExtResource("41")
+metadata/unity_name = "rear window 1"
+metadata/unity_layer = "Glass"
+
+[node name="rear window 1_001" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=2037633069]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074946, 0.940006, -1.482481)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("42")
+surface_material_override/0 = ExtResource("41")
+metadata/unity_name = "rear window 1.001"
+metadata/unity_layer = "Glass"
+
+[node name="rear window 2_000" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=348911618]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074685, 0.313839, 0.974708)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("43")
+surface_material_override/0 = ExtResource("44")
+metadata/unity_name = "rear window 2.000"
+metadata/unity_layer = "Glass"
+
+[node name="rear window 2_001" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=204725447]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074685, 0.313839, 0.974708)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("45")
+surface_material_override/0 = ExtResource("44")
+metadata/unity_name = "rear window 2.001"
+metadata/unity_layer = "Glass"
+
+[node name="rearID table" type="Node3D" parent="car03-kombi-3-jo-e" unique_id=1385429973]
+transform = Transform3D(100, 0, 0, 0, 100, 4e-06, 0, -4e-06, 100, 0.074685, 0.144692, -1.792947)
+visible = false
+metadata/unity_name = "rearID table"
+
+[node name="reverse light" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=848068019]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074685, 0.274573, 0.974708)
+mesh = ExtResource("46")
+metadata/unity_name = "reverse light"
+
+[node name="steering wheel alja" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=1022973650]
+transform = Transform3D(-100, 0, 0, 0, 83.86706, 54.463917, 0, 54.463917, -83.86706, 0.321384, 0.433858, 0.383139)
+mesh = ExtResource("47")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "steering wheel alja"
+
+[node name="tail light" type="MeshInstance3D" parent="car03-kombi-3-jo-e" unique_id=340421109]
+transform = Transform3D(-0.04157, 2e-06, -99.999985, -99.999985, 2e-06, 0.041561, 0, 100, 1e-06, 0.074685, 0.274573, 0.974708)
+mesh = ExtResource("48")
+metadata/unity_name = "tail light"
+
+[node name="Tarbancconsumption" parent="." unique_id=1696807986 instance=ExtResource("49")]
+transform = Transform3D(-1, 0, 0, 0, 0.997086, 0.076291, 0, 0.076291, -0.997086, -0.1411, 0.3585, -0.49016)
+metadata/unity_name = "Tarbancconsumption"
+
+[node name="VonoHorog" parent="." unique_id=2057082336 instance=ExtResource("50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0613, 1.901)
+
+[node name="Cube" parent="VonoHorog" index="1" unique_id=1724340055]
+transform = Transform3D(0.05, 0, 0, 0, 0.036622, 0.035938, 0, -0.005059, 0.260156, 0, -0.066, -0.1011)
+
+[node name="WashTrigger" type="Node3D" parent="." unique_id=1424795921]
+transform = Transform3D(1, 0, 0, 0, 0.764039, -0.64517, 0, 0.64517, 0.764039, -0.24, 0.3782, -0.3743)
+metadata/unity_name = "WashTrigger"
+metadata/unity_layer = "bloodLayer1"
+
+[node name="Trigger" type="Area3D" parent="WashTrigger" unique_id=858252666]
+collision_layer = 67108864
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="WashTrigger/Trigger" unique_id=1336731009]
+shape = SubResource("BoxShape3D_2u4ce")
+
+[node name="PushGrip" type="Node3D" parent="." unique_id=802746509]
+transform = Transform3D(1, 0, 0, 0, 0.896605, 0.44283, 0, -0.44283, 0.896605, -0.2457, 0.3661, -0.3644)
+metadata/unity_name = "PushGrip"
+
+[node name="Trigger" type="Area3D" parent="PushGrip" unique_id=478009528]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="PushGrip/Trigger" unique_id=2088970425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.022178)
+shape = SubResource("BoxShape3D_q8lei")
+
+[node name="PlusWheelToKeepAwake" parent="." unique_id=244917274 instance=ExtResource("51")]
+
+[node name="GloveStoreMount" type="Node3D" parent="." unique_id=1938304292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2771, -0.6123)
+metadata/unity_name = "GloveStoreMount"
+
+[node name="Collider" type="StaticBody3D" parent="GloveStoreMount" unique_id=1845281004]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GloveStoreMount/Collider" unique_id=246434266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.031641, -0.039218)
+shape = SubResource("BoxShape3D_jyjba")
+disabled = true
+
+[node name="PassengerMount" type="Node3D" parent="." unique_id=1528181750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.268, 0.654)
+metadata/unity_name = "PassengerMount"
+
+[node name="Cube" type="MeshInstance3D" parent="PassengerMount" unique_id=852334190]
+transform = Transform3D(1.276152, 0, 0, 0, 0.37504, 0, 0, 0, 1.536333, 0, -0.23907, -0.52556)
+mesh = SubResource("BoxMesh_rl2oc")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="PassengerMount/Cube" unique_id=1923151649]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="PassengerMount/Cube/Collider" unique_id=1782099786]
+shape = SubResource("BoxShape3D_m8tub")
+disabled = true
+
+[node name="PassengerMount (1)" type="Node3D" parent="." unique_id=823174450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.268, 0.654)
+metadata/unity_name = "PassengerMount (1)"
+
+[node name="Cube" type="MeshInstance3D" parent="PassengerMount (1)" unique_id=1071877226]
+transform = Transform3D(1.019649, 0, 0, 0, 0.603939, 0, 0, 0, 1.184282, 0, 0.2552, -0.3646)
+mesh = SubResource("BoxMesh_rl2oc")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="PassengerMount (1)/Cube" unique_id=1710151956]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="PassengerMount (1)/Cube/Collider" unique_id=668581887]
+shape = SubResource("BoxShape3D_tdhwd")
+disabled = true
+
+[node name="PassengerMount (2)" type="Node3D" parent="." unique_id=536261187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.268, 0.959)
+metadata/unity_name = "PassengerMount (2)"
+
+[node name="Cube" type="MeshInstance3D" parent="PassengerMount (2)" unique_id=132801078]
+transform = Transform3D(1.018973, 0, 0, 0, 0.598213, 0.262778, 0, -0.403032, 0.390037, 0, 0.1426, 0.3736)
+mesh = SubResource("BoxMesh_rl2oc")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="PassengerMount (2)/Cube" unique_id=211981077]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="PassengerMount (2)/Cube/Collider" unique_id=391241730]
+shape = SubResource("BoxShape3D_esg5m")
+disabled = true
+
+[node name="PassengerMount (3)" type="Node3D" parent="." unique_id=635596058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.268, 0.654)
+metadata/unity_name = "PassengerMount (3)"
+
+[node name="Cube" type="MeshInstance3D" parent="PassengerMount (3)" unique_id=1400325524]
+transform = Transform3D(1.099044, 0, 0, 0, 0.388535, -0.151136, 0, 0.299764, 0.195893, 0, 0.269, -0.9678)
+mesh = SubResource("BoxMesh_rl2oc")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="PassengerMount (3)/Cube" unique_id=1776907956]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="PassengerMount (3)/Cube/Collider" unique_id=1020738009]
+shape = SubResource("BoxShape3D_e0ra8")
+disabled = true
+
+[node name="TrunkMount" type="Node3D" parent="." unique_id=1535815462]
+transform = Transform3D(-1, 0, -1e-06, 0, 1, 0, 1e-06, 0, -1, 0, 0.348, 1.512001)
+metadata/unity_name = "TrunkMount"
+
+[node name="Cube" type="MeshInstance3D" parent="TrunkMount" unique_id=1902719548]
+transform = Transform3D(1.35437, 0, 0, 0, 0.395242, 0.068689, 0, -0.030535, 0.889117, 0, -0.258, 0.2077)
+mesh = SubResource("BoxMesh_rl2oc")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkMount/Cube" unique_id=1252477842]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkMount/Cube/Collider" unique_id=979729123]
+shape = SubResource("BoxShape3D_7ptu2")
+disabled = true
+
+[node name="EngineMount" type="Node3D" parent="." unique_id=795097843]
+transform = Transform3D(-1, 0, -1e-06, 0, 1, 0, 1e-06, 0, -1, 0, 0.348, -1.527)
+metadata/unity_name = "EngineMount"
+
+[node name="Cube" type="MeshInstance3D" parent="EngineMount" unique_id=86914881]
+transform = Transform3D(1.237132, 0, 0, 0, 0.416002, -0.041562, 0, 0.021221, 0.814747, 0, -0.17746, -0.4633)
+mesh = SubResource("BoxMesh_rl2oc")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="EngineMount/Cube" unique_id=293390845]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="EngineMount/Cube/Collider" unique_id=1731251898]
+shape = SubResource("BoxShape3D_e7ghn")
+disabled = true
+
+[editable path="CarStuff/TRRROT/tire2kerekagyblend"]
+[editable path="CarStuff/TFRROT/tire2kerekagyblend"]
+[editable path="CarStuff/TRLROT/tire2kerekagyblend"]
+[editable path="CarStuff/TFLROT/tire2kerekagyblend"]
+[editable path="VonoHorog"]

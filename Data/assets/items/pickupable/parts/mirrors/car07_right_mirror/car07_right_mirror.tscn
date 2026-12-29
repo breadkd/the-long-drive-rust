@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://b32soti6k4aae"]
+
+[ext_resource type="ArrayMesh" uid="uid://ch37eo6m1yhej" path="res://assets/shared/meshes/car07_meshes/right_mirror_talp.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://d0nfs06sug7r0" path="res://assets/shared/meshes/car07_meshes/right_mirror.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://7thmlfx24rpo" path="res://assets/shared/meshes/car07_meshes/right_mirror_cam.res" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vk3ad"]
+size = Vector3(0.031295538, 0.14364144, 0.011760612)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_py8bs"]
+size = Vector3(0.0012871347, 0.00080677227, 0.001498507)
+
+[node name="Car07RightMirror" type="Node3D" unique_id=1426090444]
+metadata/unity_name = "Car07RightMirror"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Mirrors/Car07RightMirror.prefab"
+
+[node name="right mirror talp" type="MeshInstance3D" parent="." unique_id=1857165684]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.010806, -0.00048, -0.051989)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "right mirror talp"
+
+[node name="Collider" type="Node3D" parent="." unique_id=909455619 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1011725144]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1655401067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.039115, 0.006649)
+shape = SubResource("BoxShape3D_vk3ad")
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=1129912936]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.000796, -0.001239, 0.003155)
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="SideMirror" type="Node3D" parent="." unique_id=1209911477]
+transform = Transform3D(99.999985, 0, 0, 0, 100.00006, 0, 0, 0, 100.000046, 0.016653, 0.006093, -0.086907)
+metadata/unity_name = "SideMirror"
+
+[node name="Camera" type="Node3D" parent="SideMirror" unique_id=1936727917]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+metadata/unity_name = "Camera"
+
+[node name="Collider" type="Node3D" parent="SideMirror" unique_id=1853557597 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="SideMirror/Collider" unique_id=1309796174]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="SideMirror/Collider/Collider" unique_id=592059071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6e-05, 0.000161)
+shape = SubResource("BoxShape3D_py8bs")
+
+[node name="right mirror" type="MeshInstance3D" parent="SideMirror" unique_id=1501496460]
+transform = Transform3D(-0.01, 0, 0, 0, 0, -0.01, 0, -0.01, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "right mirror"
+
+[node name="right mirror cam" type="MeshInstance3D" parent="SideMirror" unique_id=809873513]
+transform = Transform3D(-0.01, 0, 0, 0, 0, -0.01, 0, -0.01, 0, 0, 0, 0)
+mesh = ExtResource("4")
+metadata/unity_name = "right mirror cam"
+
+[node name="right mirror black" type="MeshInstance3D" parent="SideMirror" unique_id=1641888279]
+transform = Transform3D(-0.01, 0, 0, 0, 0, -0.01, 0, -0.01, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "right mirror black"
+
+[node name="Plane" type="Node3D" parent="SideMirror" unique_id=720312234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000408, 0)
+metadata/unity_name = "Plane"
+
+[node name="right mirror talp black" type="MeshInstance3D" parent="." unique_id=1353458884]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.010806, -0.00048, -0.051989)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "right mirror talp black"

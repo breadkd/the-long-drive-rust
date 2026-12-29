@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cnhreap057dd6"]
+
+[ext_resource type="PackedScene" uid="uid://b33gc6au5kj4b" path="res://assets/shared/meshes/bat2.glb" id="1"]
+[ext_resource type="Material" uid="uid://b1dfuftpuruy2" path="res://assets/shared/surfaces/batext/batext.tres" id="2"]
+[ext_resource type="Material" uid="uid://bm6lscur7l05i" path="res://assets/shared/materials/darkrubber.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d6xgr"]
+size = Vector3(0.16, 0.20704794, 0.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4whyg"]
+
+[node name="Attachable07" type="Node3D" unique_id=1921034684]
+metadata/unity_name = "Attachable07"
+metadata/unity_source = "Assets/prefabs/pickupable/Attachable07.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1244013930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.121, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=791080250]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=357522491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.024024, 0)
+shape = SubResource("BoxShape3D_d6xgr")
+
+[node name="BAT2" parent="." unique_id=913164724 instance=ExtResource("1")]
+transform = Transform3D(0.05, 0, 0, 0, 0, 0.05, 0, -0.05, 0, 0, -0.1419, 0)
+metadata/unity_name = "BAT2"
+
+[node name="Cube" parent="BAT2/Armature/Skeleton3D" parent_id_path=PackedInt32Array(913164724, 503730544) index="6" unique_id=259462154]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1651336617]
+transform = Transform3D(0.002, 0, 0, 0, 0.1, 0, 0, 0, 0.002, 0, -0.0494, 0)
+mesh = SubResource("BoxMesh_4whyg")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "Cube"
+
+[editable path="BAT2"]

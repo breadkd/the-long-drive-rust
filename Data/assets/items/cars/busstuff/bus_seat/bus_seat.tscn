@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://c5vnneljyioxi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q6k2a"]
+size = Vector3(0.41285893, 0.06617719, 0.5817499)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vh3s0"]
+size = Vector3(0.41609722, 0.07994438, 0.6152719)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rav3t"]
+size = Vector3(0.07629603, 0.44723108, 0.10769081)
+
+[node name="BusSeat" type="Node3D" unique_id=1789658433]
+metadata/unity_name = "BusSeat"
+metadata/unity_source = "Assets/prefabs/cars/busstuff/BusSeat.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=2076262432]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=664232941]
+shape = SubResource("BoxShape3D_q6k2a")
+
+[node name="seatcol (3)" type="Node3D" parent="." unique_id=2146892923]
+transform = Transform3D(1, 0, 0, 0, 0.088194, 0.996103, 0, -0.996103, 0.088194, 0, 0.3402, 0.2881)
+metadata/unity_name = "seatcol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="seatcol (3)" unique_id=1698720863]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="seatcol (3)/Collider" unique_id=1376507430]
+shape = SubResource("BoxShape3D_vh3s0")
+
+[node name="Seat" type="Node3D" parent="." unique_id=824539060]
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+
+[node name="SitPos" type="Node3D" parent="Seat" unique_id=624100523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"
+
+[node name="Collider2" type="Node3D" parent="." unique_id=102452543]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider2" unique_id=595368260]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider2/Collider" unique_id=1767829351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007307, -0.249386, -0.007532)
+shape = SubResource("BoxShape3D_rav3t")

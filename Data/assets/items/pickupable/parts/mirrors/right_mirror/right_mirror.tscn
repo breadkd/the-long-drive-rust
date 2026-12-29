@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://0dsn3qjrko2x"]
+
+[ext_resource type="ArrayMesh" uid="uid://ciptoeali341v" path="res://assets/shared/meshes/oldcar01_meshes/sidemirrorscreen_001.res" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://c7oub83osr8he" path="res://assets/shared/meshes/oldcar01_meshes/sidemirror_001.res" id="2"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7reie"]
+size = Vector3(0.0017, 0.0006, 0.001)
+
+[node name="RightMirror" type="Node3D" unique_id=201380134]
+metadata/unity_name = "RightMirror"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Mirrors/RightMirror.prefab"
+
+[node name="SideMirror" type="Node3D" parent="." unique_id=214507549]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+metadata/unity_name = "SideMirror"
+
+[node name="Camera" type="Node3D" parent="SideMirror" unique_id=1543210976]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.00107, -1.2e-05, -0.000762)
+metadata/unity_name = "Camera"
+
+[node name="SideMirrorScreen" type="MeshInstance3D" parent="SideMirror" unique_id=1297721391]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+metadata/unity_name = "SideMirrorScreen"
+
+[node name="Collider" type="Node3D" parent="SideMirror" unique_id=1921967163 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001076, 0.000148, -0.00088)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="SideMirror/Collider" unique_id=2035528183]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="SideMirror/Collider/Collider" unique_id=1880087198]
+shape = SubResource("BoxShape3D_7reie")
+
+[node name="Plane" type="Node3D" parent="SideMirror" unique_id=1336452356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001135, 0.000453, -0.000868)
+metadata/unity_name = "Plane"
+
+[node name="SideMirrorChrome" type="MeshInstance3D" parent="SideMirror" unique_id=749889750]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "SideMirrorChrome"
+
+[node name="SideMirrorDarkMetal" type="MeshInstance3D" parent="SideMirror" unique_id=1379740355]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "SideMirrorDarkMetal"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=36025509]
+metadata/unity_name = "PartConDarkMetal"

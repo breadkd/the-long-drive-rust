@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cta55i7d0xlti"]
+
+[ext_resource type="Script" uid="uid://cmrrnvse0td2f" path="res://addons/tld_items/tld_scorpion.gd" id="1"]
+
+[node name="Scorpion" type="Node3D" unique_id=982957722]
+script = ExtResource("1")

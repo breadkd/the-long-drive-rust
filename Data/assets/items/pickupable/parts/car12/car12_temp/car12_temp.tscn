@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://bswktw5y55jj2" path="res://assets/items/pickupable/parts/bus02/bus02_temp/bus02_temp.tscn" id="1"]
+
+[node name="Car12Temp" type="Node3D" unique_id=2091110175]
+
+[node name="Bus02Temp" parent="." unique_id=834322992 instance=ExtResource("1")]

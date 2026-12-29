@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bqr1m0xudqkok"]
+
+[ext_resource type="ArrayMesh" uid="uid://jn4cm0eioy38" path="res://assets/shared/meshes/car04_meshes/fr_light_1.res" id="1"]
+[ext_resource type="Material" uid="uid://ccr838gck78y" path="res://assets/shared/materials/lamp_off2.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://c5p0ssjhypdkv" path="res://assets/shared/meshes/car04_meshes/fr_light_1_frame.res" id="3"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0gnv2"]
+size = Vector3(0.25418955, 0.14161277, 0.095142394)
+
+[node name="SquareHeadlight" type="Node3D" unique_id=478074740]
+metadata/unity_name = "SquareHeadlight"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/HeadLights/SquareHeadlight.prefab"
+
+[node name="fr light 1" type="MeshInstance3D" parent="." unique_id=897279397]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99993, 0, 99.99993, 1.2e-05, 0, 0, -0.055419)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "fr light 1"
+
+[node name="fr light 1 frame" type="MeshInstance3D" parent="." unique_id=1447444194]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99993, 0, 99.99993, 1.2e-05, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "fr light 1 frame"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1473313200 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0174)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1994971671]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1319064761]
+shape = SubResource("BoxShape3D_0gnv2")
+
+[node name="Tompitott" type="Node3D" parent="." unique_id=1015719514]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.0064, -0.038787, -0.092478)
+metadata/unity_name = "Tompitott"
+
+[node name="Fenyszoro" type="Node3D" parent="." unique_id=61135617]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.0064, -0.038787, -0.092478)
+metadata/unity_name = "Fenyszoro"

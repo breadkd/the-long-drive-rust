@@ -1,0 +1,208 @@
+[gd_scene format=3 uid="uid://ctfjm6qbw4mxv"]
+
+[ext_resource type="ArrayMesh" uid="uid://cc7ubwj8gyqtk" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/bluemetal.res" id="1"]
+[ext_resource type="Material" uid="uid://blx18hsa6fc7i" path="res://assets/items/pickupable/metal_detector/metal_blue_kek.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bdv5b5k14g27x" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/cable.res" id="3"]
+[ext_resource type="Material" uid="uid://b3s0xjm4m41hp" path="res://assets/shared/materials/wire_red.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://btnkxqny87pla" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/darkmetal.res" id="5"]
+[ext_resource type="Material" uid="uid://i8h7kimx28r1" path="res://assets/shared/materials/darkmetal2_middle.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://mey5kj2o3hvi" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/gold.res" id="7"]
+[ext_resource type="Material" uid="uid://866orchaaq06" path="res://assets/shared/materials/goldmetal.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://eqyds5y5kwo5" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/goldracs.res" id="9"]
+[ext_resource type="Material" uid="uid://pfthupj4mxn7" path="res://assets/items/pickupable/metal_detector/gold_bar_fence_racs.tres" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://c7e7deptw6qkb" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/knob.res" id="11"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://dv3elid5eidpj" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/metal.res" id="13"]
+[ext_resource type="Material" uid="uid://clr2uny0ch22o" path="res://assets/items/pickupable/_shared/oh_metalsilverrust.tres" id="14"]
+[ext_resource type="ArrayMesh" uid="uid://ds6c7mmv4j55u" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/plexi.res" id="15"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://5ef52mhjop62" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/szamlap.res" id="17"]
+[ext_resource type="Material" uid="uid://chm3gs1du3lfx" path="res://assets/items/pickupable/metal_detector/metal_detectorkmh.tres" id="18"]
+[ext_resource type="ArrayMesh" uid="uid://vsd6xu1ps33b" path="res://assets/items/pickupable/metal_detector/metal_detector_meshes/cube.res" id="19"]
+[ext_resource type="Material" uid="uid://bt0hi5mibeep3" path="res://assets/shared/materials/mutato_white.tres" id="20"]
+[ext_resource type="PackedScene" uid="uid://bnf7bcuaeygkw" path="res://assets/items/stimul/stimul.tscn" id="21"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tknr7"]
+size = Vector3(0.15, 0.4, 0.125)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gt2uk"]
+radius = 0.015
+height = 1.0035914
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_muuxw"]
+size = Vector3(0.2, 0.03, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uu0hv"]
+size = Vector3(0.2, 0.03, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yuaed"]
+size = Vector3(0.14859688, 0.14819899, 0.0381115)
+
+[node name="MetalDetector" type="Node3D" unique_id=1178764575]
+metadata/unity_name = "MetalDetector"
+metadata/unity_source = "Assets/prefabs/pickupable/MetalDetector.prefab"
+
+[node name="metalDetector" type="Node3D" parent="." unique_id=694355910]
+transform = Transform3D(1, 0, 0, 0, 0.766045, -0.642788, 0, 0.642788, 0.766045, 0, 0, 0.25)
+metadata/unity_name = "metalDetector"
+
+[node name="BlueMetal" type="MeshInstance3D" parent="metalDetector" unique_id=127305584]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "BlueMetal"
+
+[node name="Cable" type="MeshInstance3D" parent="metalDetector" unique_id=2146935886]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.016365, -0.233924)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Cable"
+
+[node name="DarkMetal" type="MeshInstance3D" parent="metalDetector" unique_id=1978717161]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "DarkMetal"
+
+[node name="Gold" type="MeshInstance3D" parent="metalDetector" unique_id=776604919]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "Gold"
+
+[node name="GoldRacs" type="MeshInstance3D" parent="metalDetector" unique_id=1825617808]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "GoldRacs"
+
+[node name="Knob" type="MeshInstance3D" parent="metalDetector" unique_id=2108123574]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.044534, 0.064514, 0.033423)
+visible = false
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "Knob"
+
+[node name="Metal" type="MeshInstance3D" parent="metalDetector" unique_id=766209459]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("14")
+metadata/unity_name = "Metal"
+
+[node name="Plexi" type="MeshInstance3D" parent="metalDetector" unique_id=889026218]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("15")
+surface_material_override/0 = ExtResource("16")
+metadata/unity_name = "Plexi"
+
+[node name="On" type="Node3D" parent="metalDetector" unique_id=1167373483]
+transform = Transform3D(0.866025, 0, -0.5, 0, 1, 0, 0.5, 0, 0.866025, -0.044534, 0.064514, 0.1)
+metadata/unity_name = "On"
+
+[node name="Off" type="Node3D" parent="metalDetector" unique_id=2009439120]
+transform = Transform3D(0.866026, 0, 0.499999, 0, 1, 0, -0.499999, 0, 0.866026, -0.044534, 0.064514, 0.1)
+metadata/unity_name = "Off"
+
+[node name="KnobOnOff" type="MeshInstance3D" parent="metalDetector" unique_id=1511916782]
+transform = Transform3D(-0.866026, 0, -0.499999, 0, 1, 0, 0.499999, 0, -0.866026, -0.044534, 0.064514, 0.1)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "KnobOnOff"
+
+[node name="KnobRange" type="MeshInstance3D" parent="metalDetector" unique_id=187093809]
+transform = Transform3D(-0.866026, 0, -0.499999, 0, 1, 0, 0.499999, 0, -0.866026, -0.044534, 0.064514, 0.04)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "KnobRange"
+
+[node name="KnobVolume" type="MeshInstance3D" parent="metalDetector" unique_id=582314005]
+transform = Transform3D(-0.866026, 0, -0.499999, 0, 1, 0, 0.499999, 0, -0.866026, 0.044534, 0.064514, 0.1)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "KnobVolume"
+
+[node name="Szamlap" type="MeshInstance3D" parent="metalDetector" unique_id=665426845]
+transform = Transform3D(-1, 0, 0, 0, 0.965926, 0.258819, 0, 0.258819, -0.965926, 0, 0, 0)
+mesh = ExtResource("17")
+surface_material_override/0 = ExtResource("18")
+metadata/unity_name = "Szamlap"
+
+[node name="Mutato" type="Node3D" parent="metalDetector" unique_id=958568260]
+transform = Transform3D(1, 0, 0, 0, 0.965926, -0.258819, 0, 0.258819, 0.965926, 0, 0.069114, -0.104996)
+metadata/unity_name = "Mutato"
+
+[node name="Cube" type="MeshInstance3D" parent="metalDetector/Mutato" unique_id=941706545]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("19")
+surface_material_override/0 = ExtResource("20")
+metadata/unity_name = "Cube"
+
+[node name="RH" type="Node3D" parent="metalDetector" unique_id=226841126]
+transform = Transform3D(0.166252, 0.986083, 0, 0, 0, 1, 0.986083, -0.166252, 0, 0.01, 0.1, -0.005657)
+metadata/unity_name = "RH"
+
+[node name="Collider" type="Node3D" parent="metalDetector" unique_id=1473386515 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.001273, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="metalDetector/Collider" unique_id=1970185045]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="metalDetector/Collider/Collider" unique_id=436014238]
+shape = SubResource("BoxShape3D_tknr7")
+
+[node name="Collider2" type="Node3D" parent="metalDetector" unique_id=1918612335 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, -0.079903, -0.467398)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="metalDetector/Collider2" unique_id=1035096618]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="metalDetector/Collider2/Collider" unique_id=1568202084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.083323, 0)
+shape = SubResource("CapsuleShape3D_gt2uk")
+
+[node name="Collider (1)" type="Node3D" parent="metalDetector" unique_id=1087665773 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.707107, -0.707107, 0, 0.707107, 0.707107, 0, -0.0776, -1.054)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="metalDetector/Collider (1)" unique_id=1985332916]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="metalDetector/Collider (1)/Collider" unique_id=54983030]
+shape = SubResource("BoxShape3D_muuxw")
+
+[node name="Collider (2)" type="Node3D" parent="metalDetector" unique_id=1961350543 groups=["Metal"]]
+transform = Transform3D(0.707107, 0, -0.707107, -0.5, 0.707107, -0.5, 0.5, 0.707107, 0.5, 0, -0.0776, -1.054)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="metalDetector/Collider (2)" unique_id=913872359]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="metalDetector/Collider (2)/Collider" unique_id=577556864]
+shape = SubResource("BoxShape3D_uu0hv")
+
+[node name="TurnOnOff" type="Node3D" parent="metalDetector" unique_id=1714520893 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.081, 0.0746)
+metadata/unity_name = "TurnOnOff"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="metalDetector/TurnOnOff" unique_id=705921028]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="metalDetector/TurnOnOff/Collider" unique_id=1405451070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.003772)
+shape = SubResource("BoxShape3D_yuaed")
+
+[node name="DetectorTransform" type="Node3D" parent="metalDetector" unique_id=1990819712]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, -0.0863, -1.0596)
+metadata/unity_name = "DetectorTransform"
+
+[node name="MetalDetectorAudioSource" type="Node3D" parent="metalDetector" unique_id=2139221696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0053, 0.1388)
+metadata/unity_name = "MetalDetectorAudioSource"
+
+[node name="Stimul" parent="metalDetector" unique_id=1909653051 instance=ExtResource("21")]
+transform = Transform3D(1, 0, 0, 0, 0.766045, 0.642788, 0, -0.642788, 0.766045, 0, -0.010759, 0.074298)

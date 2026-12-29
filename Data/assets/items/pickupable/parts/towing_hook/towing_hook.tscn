@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://c8cjytj5ubkgs"]
+
+[ext_resource type="PackedScene" uid="uid://cbkd3vhotfn6v" path="res://assets/items/pickupable/parts/towing_hook/towinghook.glb" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x4yqe"]
+size = Vector3(0.1, 0.05, 0.4786232)
+
+[node name="TowingHook" type="Node3D" unique_id=1106004123]
+metadata/unity_name = "TowingHook"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/TowingHook.prefab"
+
+[node name="towinghook" parent="." unique_id=594844396 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "towinghook"
+
+[node name="Torus_001" parent="towinghook" index="0" unique_id=550800183]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1110993079 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.2475)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=464639697]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1176120046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.064312)
+shape = SubResource("BoxShape3D_x4yqe")
+
+[node name="Pos" type="Node3D" parent="." unique_id=1945647254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.495)
+metadata/unity_name = "Pos"
+
+[editable path="towinghook"]

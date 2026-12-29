@@ -1,0 +1,425 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://cy1qcwtcr1shx" path="res://assets/items/buildings/towers/bor/bor.glb" id="1"]
+[ext_resource type="Material" path="res://assets/items/buildings/towers/bor/bor_hull.tres" id="2"]
+[ext_resource type="Material" path="res://assets/items/buildings/towers/bor/bor_white.tres" id="3"]
+[ext_resource type="Material" path="res://assets/items/buildings/towers/bor/bor_deck.tres" id="4"]
+[ext_resource type="Material" uid="uid://bsj1gemcwy8av" path="res://assets/shared/materials/rustyship.tres" id="5"]
+[ext_resource type="Material" path="res://assets/items/buildings/towers/bor/bor_dark.tres" id="6"]
+[ext_resource type="Shape3D" path="res://assets/items/buildings/towers/bor/bor_body.res" id="7"]
+[ext_resource type="PackedScene" uid="uid://bp46b6t6ebgia" path="res://assets/items/buildings/buildings_road_desert/1_underground/1_underground.tscn" id="8"]
+
+[sub_resource type="BoxShape3D" id="mast1"]
+size = Vector3(1.8, 10, 1.8)
+
+[sub_resource type="BoxShape3D" id="ladder"]
+size = Vector3(1.3, 8.872, 0.25)
+
+[node name="BOR" type="Node3D" unique_id=1094731485]
+
+[node name="Model" parent="." unique_id=1851806504 instance=ExtResource("1")]
+
+[node name="BOR_body" parent="Model" index="0" unique_id=2019849969 groups=["Metal"]]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+surface_material_override/2 = ExtResource("4")
+surface_material_override/3 = ExtResource("5")
+surface_material_override/4 = ExtResource("6")
+
+[node name="Collider" type="StaticBody3D" parent="Model/BOR_body" index="0" unique_id=1855989628]
+
+[node name="Mesh" type="CollisionShape3D" parent="Model/BOR_body/Collider" unique_id=1440681208]
+shape = ExtResource("7")
+
+[node name="Mast" type="CollisionShape3D" parent="Model/BOR_body/Collider" unique_id=1147731174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48.953, 10.424, -1.052)
+shape = SubResource("mast1")
+
+[node name="BOR_lattice" parent="Model" index="1" unique_id=1330515210 groups=["Metal"]]
+surface_material_override/0 = ExtResource("6")
+
+[node name="BOR_ropes" parent="Model" index="2" unique_id=582979694 groups=["Metal"]]
+surface_material_override/0 = ExtResource("6")
+
+[node name="Ladder" type="Node3D" parent="." unique_id=1241245666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.023, 4.445, 2.277)
+
+[node name="Trigger" type="Area3D" parent="Ladder" unique_id=1248695895]
+
+[node name="Box" type="CollisionShape3D" parent="Ladder/Trigger" unique_id=1282398253]
+shape = SubResource("ladder")
+
+[node name="Spawn" type="Node3D" parent="." unique_id=532886580]
+
+[node name="barrelspawn" type="Node3D" parent="Spawn" unique_id=1771397647]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -30.213, 5.799, 3.059)
+
+[node name="barrelspawn (1)" type="Node3D" parent="Spawn" unique_id=2142446844]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.217, 0.05, -5.021)
+
+[node name="barrelspawn (10)" type="Node3D" parent="Spawn" unique_id=1426352181]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -35, 5.809, -0.055)
+
+[node name="barrelspawn (100)" type="Node3D" parent="Spawn" unique_id=687453625]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -5.73, 0.05, 0.189)
+
+[node name="barrelspawn (101)" type="Node3D" parent="Spawn" unique_id=1868489109]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 43.208, 4.539, 0.359)
+
+[node name="barrelspawn (102)" type="Node3D" parent="Spawn" unique_id=2133758196]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 34.744, 0.05, 2.29)
+
+[node name="barrelspawn (103)" type="Node3D" parent="Spawn" unique_id=2120544617]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -39.176, 5.762, -1.479)
+
+[node name="barrelspawn (104)" type="Node3D" parent="Spawn" unique_id=1499577558]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 30.766, 0.05, 2.706)
+
+[node name="barrelspawn (105)" type="Node3D" parent="Spawn" unique_id=806807545]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 42.532, 4.777, -5.5)
+
+[node name="barrelspawn (106)" type="Node3D" parent="Spawn" unique_id=2017161154]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 44.282, 4.42, 3.734)
+
+[node name="barrelspawn (107)" type="Node3D" parent="Spawn" unique_id=658785873]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 45.18, 4.688, -1.865)
+
+[node name="barrelspawn (108)" type="Node3D" parent="Spawn" unique_id=1837895853]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 43.624, 4.857, -6.679)
+
+[node name="barrelspawn (109)" type="Node3D" parent="Spawn" unique_id=80425699]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 45.921, 0.05, -0.025)
+
+[node name="barrelspawn (11)" type="Node3D" parent="Spawn" unique_id=1694871696]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 14.46, 0.05, -1.99)
+
+[node name="barrelspawn (110)" type="Node3D" parent="Spawn" unique_id=1472830458]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 44.124, 4.58, -0.041)
+
+[node name="barrelspawn (111)" type="Node3D" parent="Spawn" unique_id=623675059]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 39.346, 0.05, -5.488)
+
+[node name="barrelspawn (112)" type="Node3D" parent="Spawn" unique_id=1398360470]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -37.009, 5.664, 2.067)
+
+[node name="barrelspawn (113)" type="Node3D" parent="Spawn" unique_id=754907484]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 11.065, 0.05, 2.414)
+
+[node name="barrelspawn (114)" type="Node3D" parent="Spawn" unique_id=1300500716]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 29.514, 0.05, -1.946)
+
+[node name="barrelspawn (115)" type="Node3D" parent="Spawn" unique_id=744176982]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -2.894, 0.05, -2.829)
+
+[node name="barrelspawn (116)" type="Node3D" parent="Spawn" unique_id=839229984]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 8.481, 0.05, -0.594)
+
+[node name="barrelspawn (117)" type="Node3D" parent="Spawn" unique_id=1976113085]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 29.2, 0.05, 2.616)
+
+[node name="barrelspawn (118)" type="Node3D" parent="Spawn" unique_id=342480411]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 44.516, 4.855, -6.099)
+
+[node name="barrelspawn (119)" type="Node3D" parent="Spawn" unique_id=1285761026]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -9.652, 0.05, -4.363)
+
+[node name="barrelspawn (12)" type="Node3D" parent="Spawn" unique_id=175022608]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 12.883, 0.05, -4.709)
+
+[node name="barrelspawn (120)" type="Node3D" parent="Spawn" unique_id=114140752]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -8.017, 0.05, -4.734)
+
+[node name="barrelspawn (121)" type="Node3D" parent="Spawn" unique_id=1935915795]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 30.157, 0.05, -0.505)
+
+[node name="barrelspawn (122)" type="Node3D" parent="Spawn" unique_id=413821041]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -37.067, 5.704, 1.109)
+
+[node name="barrelspawn (13)" type="Node3D" parent="Spawn" unique_id=543594960]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 42.977, 4.342, 4.718)
+
+[node name="barrelspawn (14)" type="Node3D" parent="Spawn" unique_id=1219989584]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 46.154, 4.935, -6.957)
+
+[node name="barrelspawn (15)" type="Node3D" parent="Spawn" unique_id=1496497623]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 41.328, 4.769, -6.037)
+
+[node name="barrelspawn (16)" type="Node3D" parent="Spawn" unique_id=1391869561]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -10.247, 0.05, -5.223)
+
+[node name="barrelspawn (17)" type="Node3D" parent="Spawn" unique_id=1530238522]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -33.02, 6, -3.235)
+
+[node name="barrelspawn (18)" type="Node3D" parent="Spawn" unique_id=1248949967]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -32.626, 5.937, -1.57)
+
+[node name="barrelspawn (19)" type="Node3D" parent="Spawn" unique_id=654636852]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -21.913, 0.05, -6.477)
+
+[node name="barrelspawn (2)" type="Node3D" parent="Spawn" unique_id=1990834202]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 46.128, 0.05, 0.974)
+
+[node name="barrelspawn (20)" type="Node3D" parent="Spawn" unique_id=2006103974]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -37.265, 5.944, -4.514)
+
+[node name="barrelspawn (21)" type="Node3D" parent="Spawn" unique_id=314305907]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 12.755, 0.05, 2.89)
+
+[node name="barrelspawn (22)" type="Node3D" parent="Spawn" unique_id=1282765770]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.423, 0.05, 5.155)
+
+[node name="barrelspawn (23)" type="Node3D" parent="Spawn" unique_id=1071541987]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -12.238, 0.05, -0.6)
+
+[node name="barrelspawn (24)" type="Node3D" parent="Spawn" unique_id=45715679]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.139, 0.05, -1.663)
+
+[node name="barrelspawn (25)" type="Node3D" parent="Spawn" unique_id=1173126303]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 41.729, 4.285, 5.295)
+
+[node name="barrelspawn (26)" type="Node3D" parent="Spawn" unique_id=53214508]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 45.444, 4.573, 0.924)
+
+[node name="barrelspawn (27)" type="Node3D" parent="Spawn" unique_id=1692939804]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -21.426, 0.05, -3.453)
+
+[node name="barrelspawn (28)" type="Node3D" parent="Spawn" unique_id=507328124]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.039, 0.05, 3.376)
+
+[node name="barrelspawn (29)" type="Node3D" parent="Spawn" unique_id=1220650280]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -9.499, 0.05, -2.086)
+
+[node name="barrelspawn (3)" type="Node3D" parent="Spawn" unique_id=1203805809]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 13.207, 0.05, 1.81)
+
+[node name="barrelspawn (30)" type="Node3D" parent="Spawn" unique_id=617564852]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -8.508, 0.05, 2.938)
+
+[node name="barrelspawn (31)" type="Node3D" parent="Spawn" unique_id=495810058]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -29.892, 6.209, -6.147)
+
+[node name="barrelspawn (32)" type="Node3D" parent="Spawn" unique_id=938173877]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -38.769, 5.731, -0.522)
+
+[node name="barrelspawn (33)" type="Node3D" parent="Spawn" unique_id=619796313]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 25.404, 0.05, 3.199)
+
+[node name="barrelspawn (34)" type="Node3D" parent="Spawn" unique_id=1092993044]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -9.364, 0.05, 2.341)
+
+[node name="barrelspawn (35)" type="Node3D" parent="Spawn" unique_id=1220985749]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 16.665, 0.05, -3.945)
+
+[node name="barrelspawn (36)" type="Node3D" parent="Spawn" unique_id=544714556]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.55, 0.05, -5.381)
+
+[node name="barrelspawn (37)" type="Node3D" parent="Spawn" unique_id=1068273832]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -34.025, 5.711, 2.778)
+
+[node name="barrelspawn (38)" type="Node3D" parent="Spawn" unique_id=996492791]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 28.975, 0.05, -0.566)
+
+[node name="barrelspawn (39)" type="Node3D" parent="Spawn" unique_id=1460450053]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 36.862, 0.05, 1.398)
+
+[node name="barrelspawn (4)" type="Node3D" parent="Spawn" unique_id=588283025]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -36.875, 5.778, -0.469)
+
+[node name="barrelspawn (40)" type="Node3D" parent="Spawn" unique_id=2026567768]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 14.411, 0.05, 3.705)
+
+[node name="barrelspawn (41)" type="Node3D" parent="Spawn" unique_id=1447409229]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -11.39, 0.05, -1.331)
+
+[node name="barrelspawn (42)" type="Node3D" parent="Spawn" unique_id=2066449775]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -30.224, 0.05, -2.359)
+
+[node name="barrelspawn (43)" type="Node3D" parent="Spawn" unique_id=481405807]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 44.947, 4.611, -0.261)
+
+[node name="barrelspawn (44)" type="Node3D" parent="Spawn" unique_id=51448989]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -31.113, 5.767, 3.252)
+
+[node name="barrelspawn (45)" type="Node3D" parent="Spawn" unique_id=1750925663]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -2.176, 0.05, 4.689)
+
+[node name="barrelspawn (46)" type="Node3D" parent="Spawn" unique_id=792087746]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 45.08, 0.05, -1.716)
+
+[node name="barrelspawn (47)" type="Node3D" parent="Spawn" unique_id=2085491534]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 26.835, 0.05, 1.491)
+
+[node name="barrelspawn (48)" type="Node3D" parent="Spawn" unique_id=1398731999]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 6.751, 0.05, -3.693)
+
+[node name="barrelspawn (49)" type="Node3D" parent="Spawn" unique_id=1201452485]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -20.293, 0.05, 1.591)
+
+[node name="barrelspawn (5)" type="Node3D" parent="Spawn" unique_id=621599394]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -7.161, 0.05, 3.466)
+
+[node name="barrelspawn (50)" type="Node3D" parent="Spawn" unique_id=2056631992]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -6.883, 0.05, -2.618)
+
+[node name="barrelspawn (51)" type="Node3D" parent="Spawn" unique_id=140013521]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 46.384, 4.391, 5.652)
+
+[node name="barrelspawn (52)" type="Node3D" parent="Spawn" unique_id=1301195522]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.023, 0.05, 1.767)
+
+[node name="barrelspawn (53)" type="Node3D" parent="Spawn" unique_id=1170889605]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -30.477, 5.752, 3.971)
+
+[node name="barrelspawn (54)" type="Node3D" parent="Spawn" unique_id=1974002081]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -36.949, 5.883, -2.925)
+
+[node name="barrelspawn (55)" type="Node3D" parent="Spawn" unique_id=880936972]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 44.845, 0.05, 0.613)
+
+[node name="barrelspawn (56)" type="Node3D" parent="Spawn" unique_id=1282957640]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 45.993, 4.622, 0.128)
+
+[node name="barrelspawn (57)" type="Node3D" parent="Spawn" unique_id=1666116453]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 44.047, 4.62, -0.988)
+
+[node name="barrelspawn (58)" type="Node3D" parent="Spawn" unique_id=638934021]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.627, 0.05, 2.57)
+
+[node name="barrelspawn (59)" type="Node3D" parent="Spawn" unique_id=1700677857]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -32.478, 5.743, 2.978)
+
+[node name="barrelspawn (6)" type="Node3D" parent="Spawn" unique_id=621064494]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 46.515, 4.589, 1.194)
+
+[node name="barrelspawn (60)" type="Node3D" parent="Spawn" unique_id=487810780]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 16.028, 0.05, -2.361)
+
+[node name="barrelspawn (61)" type="Node3D" parent="Spawn" unique_id=1588750682]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -18.297, 0.05, -3.547)
+
+[node name="barrelspawn (62)" type="Node3D" parent="Spawn" unique_id=2130884971]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -29.755, 6.094, -3.428)
+
+[node name="barrelspawn (63)" type="Node3D" parent="Spawn" unique_id=2124309774]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 40.529, 4.787, -6.932)
+
+[node name="barrelspawn (64)" type="Node3D" parent="Spawn" unique_id=649703637]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.949, 0.05, 2.892)
+
+[node name="barrelspawn (65)" type="Node3D" parent="Spawn" unique_id=1570759742]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 11.542, 0.05, 4.802)
+
+[node name="barrelspawn (66)" type="Node3D" parent="Spawn" unique_id=1910952044]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -27.984, 0.05, -1.526)
+
+[node name="barrelspawn (67)" type="Node3D" parent="Spawn" unique_id=109167329]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 11.1, 0.05, -6.167)
+
+[node name="barrelspawn (68)" type="Node3D" parent="Spawn" unique_id=1842147464]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -19.079, 0.05, -3.733)
+
+[node name="barrelspawn (69)" type="Node3D" parent="Spawn" unique_id=979890051]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 44.681, 4.747, -3.523)
+
+[node name="barrelspawn (7)" type="Node3D" parent="Spawn" unique_id=2116189960]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 28.018, 0.05, 3.672)
+
+[node name="barrelspawn (70)" type="Node3D" parent="Spawn" unique_id=311728797]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 42.472, 4.371, 3.766)
+
+[node name="barrelspawn (71)" type="Node3D" parent="Spawn" unique_id=631258494]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -2.907, 0.05, 4.509)
+
+[node name="barrelspawn (72)" type="Node3D" parent="Spawn" unique_id=232851654]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -20.59, 0.05, -6.613)
+
+[node name="barrelspawn (73)" type="Node3D" parent="Spawn" unique_id=677268799]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -33.108, 0.05, 4.713)
+
+[node name="barrelspawn (74)" type="Node3D" parent="Spawn" unique_id=1970774904]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -10.913, 0.05, -2.272)
+
+[node name="barrelspawn (75)" type="Node3D" parent="Spawn" unique_id=1543075921]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -11.792, 0.05, -2.114)
+
+[node name="barrelspawn (76)" type="Node3D" parent="Spawn" unique_id=1269689736]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 17.609, 0.05, -4.971)
+
+[node name="barrelspawn (77)" type="Node3D" parent="Spawn" unique_id=934230486]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 45.67, 4.888, -6.151)
+
+[node name="barrelspawn (78)" type="Node3D" parent="Spawn" unique_id=1098782458]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.777, 0.05, -3.559)
+
+[node name="barrelspawn (79)" type="Node3D" parent="Spawn" unique_id=1227162244]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -9.526, 0.05, 3.425)
+
+[node name="barrelspawn (8)" type="Node3D" parent="Spawn" unique_id=401026965]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -32.197, 6.012, -3.026)
+
+[node name="barrelspawn (80)" type="Node3D" parent="Spawn" unique_id=1737691622]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 43.29, 4.732, -4.022)
+
+[node name="barrelspawn (81)" type="Node3D" parent="Spawn" unique_id=647431507]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -27.094, 0.05, -5.085)
+
+[node name="barrelspawn (82)" type="Node3D" parent="Spawn" unique_id=1958513330]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 27.189, 0.05, 4.911)
+
+[node name="barrelspawn (83)" type="Node3D" parent="Spawn" unique_id=1405513444]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 42.953, 4.427, 2.772)
+
+[node name="barrelspawn (84)" type="Node3D" parent="Spawn" unique_id=1589173097]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 18.619, 0.05, -3.378)
+
+[node name="barrelspawn (85)" type="Node3D" parent="Spawn" unique_id=1647016334]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.352, 0.05, -0.949)
+
+[node name="barrelspawn (86)" type="Node3D" parent="Spawn" unique_id=1331158443]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -34.146, 5.968, -3.188)
+
+[node name="barrelspawn (87)" type="Node3D" parent="Spawn" unique_id=264286175]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 8.193, 0.05, -2.467)
+
+[node name="barrelspawn (88)" type="Node3D" parent="Spawn" unique_id=1165815048]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -35.351, 5.969, -3.938)
+
+[node name="barrelspawn (89)" type="Node3D" parent="Spawn" unique_id=1642867786]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -32.793, 5.668, 4.49)
+
+[node name="barrelspawn (9)" type="Node3D" parent="Spawn" unique_id=728840482]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 16.387, 0.05, -5.599)
+
+[node name="barrelspawn (90)" type="Node3D" parent="Spawn" unique_id=1216330397]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -2.982, 0.05, 2.288)
+
+[node name="barrelspawn (91)" type="Node3D" parent="Spawn" unique_id=1370528654]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -31.828, 5.985, -2.174)
+
+[node name="barrelspawn (92)" type="Node3D" parent="Spawn" unique_id=301503011]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 38.408, 0.05, -6.416)
+
+[node name="barrelspawn (93)" type="Node3D" parent="Spawn" unique_id=1428631198]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -2.09, 0.05, 1.577)
+
+[node name="barrelspawn (94)" type="Node3D" parent="Spawn" unique_id=922145851]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 41.805, 4.646, -2.941)
+
+[node name="barrelspawn (95)" type="Node3D" parent="Spawn" unique_id=974839782]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.045, 0.05, -4.376)
+
+[node name="barrelspawn (96)" type="Node3D" parent="Spawn" unique_id=376747171]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -30.128, 0.05, -4.038)
+
+[node name="barrelspawn (97)" type="Node3D" parent="Spawn" unique_id=99640178]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -33.761, 5.887, -1.096)
+
+[node name="barrelspawn (98)" type="Node3D" parent="Spawn" unique_id=1468121880]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -40.19, 5.548, 2.802)
+
+[node name="barrelspawn (99)" type="Node3D" parent="Spawn" unique_id=422426155]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 30.756, 0.05, 4.463)
+
+[node name="1Underground" parent="." unique_id=436505967 instance=ExtResource("8")]
+
+[editable path="Model"]

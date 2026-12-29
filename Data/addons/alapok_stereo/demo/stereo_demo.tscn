@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cm50ip7xwe0fo"]
+
+[ext_resource type="Script" uid="uid://bht5h4ipn55ek" path="res://addons/alapok_stereo/demo/stereo_demo.gd" id="1"]
+
+[node name="StereoDemo" type="Node3D" unique_id=1541401411]
+script = ExtResource("1")

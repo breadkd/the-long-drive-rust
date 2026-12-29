@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://rc0iyq30umk7"]
+
+[ext_resource type="PackedScene" uid="uid://d3v3qog52k1qf" path="res://assets/items/cars/bike01/bike01.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cbjoeep8l62hr" path="res://assets/items/pickupable/parts/bike01/bike01_engine/bike01_engine.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bx1brj2sk4yh5" path="res://assets/items/pickupable/parts/bike01/bike01_kosar/bike01_kosar.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bnfvdimlbeq88" path="res://assets/items/pickupable/parts/variation/bike01_wheel/bike01_wheel.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://btwf47r238f3y" path="res://assets/items/pickupable/parts/mirrors/bike01_lmirror/bike01_lmirror.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://rdpw6lca5baq" path="res://assets/items/pickupable/parts/mirrors/bike01_rmirror/bike01_rmirror.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://beseg04acahcu" path="res://assets/items/pickupable/parts/head_lights/bike01_headlight/bike01_headlight.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://bmdtkee3eb1se" path="res://assets/items/pickupable/parts/bike01/bike01_kmh/bike01_kmh.tscn" id="8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l0h6e"]
+size = Vector3(0.060934223, 0.014141917, 0.07395178)
+
+[node name="Bike01Full" unique_id=1388871101 instance=ExtResource("1")]
+metadata/unity_name = "Bike01Full"
+metadata/unity_source = "Assets/prefabs/cars/full/Bike01Full.prefab"
+
+[node name="Box2" type="CollisionShape3D" parent="Trigger" parent_id_path=PackedInt32Array(874497628) index="1" unique_id=1274485727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003362, 0.29337, 0.310362)
+shape = SubResource("BoxShape3D_l0h6e")
+
+[node name="Bike01Engine" parent="Slots/EngineSlot" parent_id_path=PackedInt32Array(98654608) index="2" unique_id=1021589268 instance=ExtResource("2")]
+
+[node name="Bike01Kosar" parent="Slots/KosarSlot" parent_id_path=PackedInt32Array(743437344) index="1" unique_id=192540499 instance=ExtResource("3")]
+
+[node name="Collider" parent="Colliders" parent_id_path=PackedInt32Array(1745698964) index="2" unique_id=278698001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2646, 0.618)
+
+[node name="Bike01Wheel" parent="car1/SteeringWheel/Wheel/TFRROT/TFR" parent_id_path=PackedInt32Array(1917959282) index="2" unique_id=1219588499 instance=ExtResource("4")]
+
+[node name="Bike01LeftMirror" parent="car1/SteeringWheel/Wheel/LeftMirrorCollider" parent_id_path=PackedInt32Array(1394852884) index="1" unique_id=190156404 instance=ExtResource("5")]
+metadata/unity_name = "Bike01LeftMirror"
+
+[node name="Bike01RMirror" parent="car1/SteeringWheel/Wheel/RightMirrorCollider" parent_id_path=PackedInt32Array(622542079) index="1" unique_id=1091915753 instance=ExtResource("6")]
+
+[node name="Bike01Headlight" parent="car1/SteeringWheel/Wheel/HeadLight" parent_id_path=PackedInt32Array(1569974023) index="2" unique_id=1567079258 instance=ExtResource("7")]
+
+[node name="Bike01Kmh" parent="car1/SteeringWheel/Wheel/KMHMeterSlot" parent_id_path=PackedInt32Array(294975828) index="2" unique_id=1388681090 instance=ExtResource("8")]
+
+[node name="GameObject" parent="car1/SteeringWheel/Wheel/KMHMeterSlot/Bike01Kmh/kmszamlalo" parent_id_path=PackedInt32Array(1388681090, 687066168) index="0" unique_id=394207773]
+transform = Transform3D(100, 0, 0, 0, 40.44907, -91.454315, 0, 91.45431, 40.449078, -0.01608, 0.00016, 0.00015)
+
+[node name="Bike01Wheel" parent="car1/TRRROT/TRR" parent_id_path=PackedInt32Array(690258029) index="2" unique_id=103476035 instance=ExtResource("4")]
+
+[editable path="car1/SteeringWheel/Wheel/KMHMeterSlot/Bike01Kmh"]

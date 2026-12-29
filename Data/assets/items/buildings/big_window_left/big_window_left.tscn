@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bllsw16pjwfnk"]
+
+[ext_resource type="Shape3D" uid="uid://dx4v7w0lxjb0" path="res://assets/shared/meshes/mansion_meshes/collision/big_window_left_concave.res" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://b5lsu1i7dm0xt" path="res://assets/shared/meshes/mansion_meshes/big_window_left.res" id="2"]
+[ext_resource type="Material" uid="uid://dw2c4xw1lnsbc" path="res://assets/shared/materials/fawoodvillanyoszlop.tres" id="3"]
+
+[node name="BigWindowLeft" type="Node3D" unique_id=1837463201]
+metadata/unity_name = "BigWindowLeft"
+metadata/unity_source = "Assets/prefabs/buildings/BigWindowLeft.prefab"
+
+[node name="WindowRot" type="Node3D" parent="." unique_id=827956685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01197, 0.03307, 0)
+metadata/unity_name = "WindowRot"
+
+[node name="big window left" type="Node3D" parent="WindowRot" unique_id=450533895 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1e-06, 1, 0, -1, 1e-06, -0.01197, -0.03307, 0)
+metadata/unity_name = "big window left"
+
+[node name="Collider" type="StaticBody3D" parent="WindowRot/big window left" unique_id=793621817]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="WindowRot/big window left/Collider" unique_id=1624191541]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("1")
+
+[node name="mesh" type="MeshInstance3D" parent="WindowRot/big window left" unique_id=58036849]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/mesh_part = true

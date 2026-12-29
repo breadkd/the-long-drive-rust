@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://bo7ynnn2e1idb"]
+
+[ext_resource type="ArrayMesh" uid="uid://d3qd0rfm5cvdo" path="res://assets/items/pickupable/cleaning/drotkefe/drotkefe_meshes/nyel.res" id="1"]
+[ext_resource type="Material" uid="uid://cpo3c7ix67i23" path="res://assets/shared/materials/fa2.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dea7n0j43dcf7" path="res://assets/items/pickupable/cleaning/drotkefe/drotkefe_meshes/drot.res" id="3"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_paefy"]
+size = Vector3(0.05518971, 0.29428628, 0.01762555)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_drot"]
+size = Vector3(0.05214, 0.136109, 0.027421)
+
+[node name="Drotkefe" type="Node3D" unique_id=1980595540]
+metadata/unity_name = "Drotkefe"
+metadata/unity_source = "Assets/prefabs/pickupable/cleaning/Drotkefe.prefab"
+
+[node name="drotkefe" type="Node3D" parent="." unique_id=251271965]
+metadata/unity_name = "drotkefe"
+
+[node name="nyel" type="MeshInstance3D" parent="drotkefe" unique_id=1738760345]
+transform = Transform3D(100, 0, 0, 0, -100, -2.4e-05, 0, 2.4e-05, -100, 0, -0.0717, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "nyel"
+
+[node name="drot" type="MeshInstance3D" parent="drotkefe" unique_id=1536859569]
+transform = Transform3D(100, 0, 0, 0, -100, -2.4e-05, 0, 2.4e-05, -100, 0, -0.0717, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "drot"
+
+[node name="Particle System" type="Node3D" parent="drotkefe" unique_id=668667794]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.071, -0.031)
+metadata/unity_name = "Particle System"
+
+[node name="Particle System (1)" type="Node3D" parent="drotkefe" unique_id=209206926]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.071, -0.031)
+metadata/unity_name = "Particle System (1)"
+
+[node name="RH" type="Node3D" parent="drotkefe" unique_id=2000499915]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.003, -0.077, 0)
+metadata/unity_name = "RH"
+
+[node name="LH" type="Node3D" parent="drotkefe" unique_id=291589202]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.003, -0.077, 0)
+metadata/unity_name = "LH"
+
+[node name="DefPos" type="Node3D" parent="." unique_id=385050358]
+metadata/unity_name = "DefPos"
+
+[node name="Local" type="Node3D" parent="." unique_id=175484273]
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+metadata/unity_name = "Local"
+
+[node name="Collider" type="Node3D" parent="." unique_id=656941465 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0711, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=2013650376]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=804214152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.073468, 0)
+shape = SubResource("BoxShape3D_paefy")
+
+[node name="Drot" type="CollisionShape3D" parent="Collider/Collider" unique_id=1808996677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.142896, -0.020125)
+shape = SubResource("BoxShape3D_drot")

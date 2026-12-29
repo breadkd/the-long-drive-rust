@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://dh8q4gb14hoej"]
+
+[ext_resource type="PackedScene" uid="uid://c30c5jlcdia4f" path="res://assets/items/pickupable/attachable02/longicorn_1.glb" id="1"]
+[ext_resource type="Material" uid="uid://bxyuj6fjha5nf" path="res://assets/items/pickupable/attachable02/attachablerlongikorn.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6yyim"]
+size = Vector3(0.04199052, 0.16932774, 0.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_viguw"]
+
+[node name="Attachable02" type="Node3D" unique_id=208958749]
+metadata/unity_name = "Attachable02"
+metadata/unity_source = "Assets/prefabs/pickupable/Attachable02.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=315810200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.121, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=154078679]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=249253137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.036678, 0)
+shape = SubResource("BoxShape3D_6yyim")
+
+[node name="LONGICORN (1)" parent="." unique_id=109561582 instance=ExtResource("1")]
+transform = Transform3D(1e-06, 0, -1, -1, -1e-06, -1e-06, -1e-06, 1, 0, 0, -0.1263, 0)
+metadata/unity_name = "LONGICORN (1)"
+
+[node name="Cube" parent="LONGICORN (1)" index="0" unique_id=1872551215]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube_001" parent="LONGICORN (1)" index="1" unique_id=17148466]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube_002" parent="LONGICORN (1)" index="2" unique_id=1230280670]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube_003" parent="LONGICORN (1)" index="3" unique_id=136348987]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube_004" parent="LONGICORN (1)" index="4" unique_id=1592082790]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder" parent="LONGICORN (1)" index="5" unique_id=1873520815]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder_001" parent="LONGICORN (1)" index="6" unique_id=622636219]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder_002" parent="LONGICORN (1)" index="7" unique_id=616362702]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder_003" parent="LONGICORN (1)" index="8" unique_id=383830454]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder_004" parent="LONGICORN (1)" index="9" unique_id=2145050038]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder_005" parent="LONGICORN (1)" index="10" unique_id=563835327]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube_005" parent="LONGICORN (1)" index="11" unique_id=1203654448]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube_006" parent="LONGICORN (1)" index="12" unique_id=218888818]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder_006" parent="LONGICORN (1)" index="13" unique_id=1481173983]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Sphere" parent="LONGICORN (1)" index="14" unique_id=370753035]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Sphere_001" parent="LONGICORN (1)" index="15" unique_id=792885966]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1224062500]
+transform = Transform3D(0.002608, 0, 0, 0, 0.073612, 0, 0, 0, 0.001334, 6e-05, -0.0392, 0)
+mesh = SubResource("BoxMesh_viguw")
+metadata/unity_name = "Cube"
+
+[editable path="LONGICORN (1)"]

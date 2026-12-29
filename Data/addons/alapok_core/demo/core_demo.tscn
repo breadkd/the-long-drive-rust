@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://l6pb3n14hmtf"]
+
+[ext_resource type="Script" uid="uid://cn36kldudtibn" path="res://addons/alapok_core/demo/core_demo.gd" id="1"]
+
+[node name="CoreDemo" type="Node3D" unique_id=1796856308]
+script = ExtResource("1")

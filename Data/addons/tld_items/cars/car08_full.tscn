@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bro5cr0swbxt8"]
+
+[ext_resource type="Script" uid="uid://mm1s3e4d5vgn" path="res://addons/tld_items/tld_car.gd" id="1"]
+
+[node name="Car08" type="RigidBody3D" unique_id=505640977]
+script = ExtResource("1")
+kind = "car08_full"

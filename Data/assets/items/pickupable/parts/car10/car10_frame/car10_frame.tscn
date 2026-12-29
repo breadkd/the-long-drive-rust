@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://c2inekiyvdnsm"]
+
+[ext_resource type="ArrayMesh" uid="uid://cx2usyvqbhcqy" path="res://assets/shared/meshes/car10_meshes/headlight_frame_chrome.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8b0uc"]
+size = Vector3(0.6359087, 0.19245891, 0.018359052)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g6ral"]
+size = Vector3(0.63581455, 0.19245891, 0.018359052)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t2h63"]
+size = Vector3(0.15, 0.15, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m0qkk"]
+size = Vector3(0.15, 0.15, 0.1)
+
+[node name="Car10Frame" type="Node3D" unique_id=1458651454]
+metadata/unity_name = "Car10Frame"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car10/Car10Frame.prefab"
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=2099282436 groups=["Metal"]]
+transform = Transform3D(0.99567, 0, 0.092959, 0, 1, 0, -0.092959, 0, 0.99567, -0.318, 0.024, -0.022)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1507475098]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=2095166256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001791, 0, 0)
+shape = SubResource("BoxShape3D_8b0uc")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1252910983 groups=["Metal"]]
+transform = Transform3D(0.99567, 0, -0.092961, 0, 1, 0, 0.092961, 0, 0.99567, 0.318, 0.024, -0.022)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=1553767135]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=1329296227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001744, 0, 0)
+shape = SubResource("BoxShape3D_g6ral")
+
+[node name="Simple" type="Node3D" parent="." unique_id=1424666423]
+metadata/unity_name = "Simple"
+
+[node name="HeadLightSlotRight2 (1)" type="Node3D" parent="Simple" unique_id=663656067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.495301, 0.024654, 0.067227)
+metadata/unity_name = "HeadLightSlotRight2 (1)"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="Simple/HeadLightSlotRight2 (1)" unique_id=853791243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.063)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Simple/HeadLightSlotRight2 (1)/HeadLightSlotCollider" unique_id=632320539]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Simple/HeadLightSlotRight2 (1)/HeadLightSlotCollider/Collider" unique_id=1613655192]
+shape = SubResource("BoxShape3D_t2h63")
+
+[node name="DT" type="Node3D" parent="Simple/HeadLightSlotRight2 (1)" unique_id=24025874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.15)
+metadata/unity_name = "DT"
+
+[node name="HeadLightSlotLeft2 (1)" type="Node3D" parent="Simple" unique_id=990880083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.495301, 0.024654, 0.067227)
+metadata/unity_name = "HeadLightSlotLeft2 (1)"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="Simple/HeadLightSlotLeft2 (1)" unique_id=1896776158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.063)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="Simple/HeadLightSlotLeft2 (1)/HeadLightSlotCollider" unique_id=785292123]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Simple/HeadLightSlotLeft2 (1)/HeadLightSlotCollider/Collider" unique_id=1150257604]
+shape = SubResource("BoxShape3D_m0qkk")
+
+[node name="DT" type="Node3D" parent="Simple/HeadLightSlotLeft2 (1)" unique_id=848774628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.15)
+metadata/unity_name = "DT"
+
+[node name="headlight frame chrome" type="MeshInstance3D" parent="." unique_id=2049425715]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.013692, -0.054998)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "headlight frame chrome"
+
+[node name="headlight frame darkmetal" type="MeshInstance3D" parent="." unique_id=1659600171]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.013692, -0.054998)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "headlight frame darkmetal"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=661693081]
+metadata/unity_name = "PartConDarkMetal"

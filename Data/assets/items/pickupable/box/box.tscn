@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://ckwww3i2syb50"]
+
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="1"]
+[ext_resource type="PackedScene" uid="uid://cegd4gvk1eno7" path="res://assets/items/pickupable/box/crate.glb" id="2"]
+[ext_resource type="Material" uid="uid://bm33mdmh3dp3l" path="res://assets/shared/surfaces/cratexture/cratexture.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ox1th"]
+size = Vector3(0.81377864, 0.78637624, 0.8287865)
+
+[sub_resource type="BoxMesh" id="BoxMesh_x35bg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k7ty2"]
+
+[node name="Box" type="Node3D" unique_id=953439291 groups=["Wood"]]
+metadata/unity_name = "Box"
+metadata/unity_source = "Assets/prefabs/pickupable/Box.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=2003304776]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=546532495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005012, 0.007591, 0.004935)
+shape = SubResource("BoxShape3D_ox1th")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=257952477]
+transform = Transform3D(0.82, 0, 0, 0, 0.82, 0, 0, 0, 0.82, 0, 0, 0)
+layers = 128
+mesh = SubResource("BoxMesh_x35bg")
+surface_material_override/0 = ExtResource("1")
+metadata/unity_name = "Cube"
+metadata/unity_layer = "displacement"
+
+[node name="crate" parent="." unique_id=163033932 instance=ExtResource("2")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "crate"
+
+[node name="Cube_040" parent="crate" index="0" unique_id=2087197165]
+surface_material_override/0 = ExtResource("3")
+
+[node name="mount" type="Node3D" parent="." unique_id=1388656044]
+metadata/unity_name = "mount"
+
+[node name="Cube" type="MeshInstance3D" parent="mount" unique_id=379284046]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.01, 0)
+visible = false
+mesh = SubResource("BoxMesh_x35bg")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="mount/Cube" unique_id=2117396133]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="mount/Cube/Collider" unique_id=1427290722]
+shape = SubResource("BoxShape3D_k7ty2")
+disabled = true
+
+[editable path="crate"]

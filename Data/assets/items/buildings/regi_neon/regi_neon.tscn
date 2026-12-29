@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://dtwryb436a1kv"]
+
+[ext_resource type="PackedScene" uid="uid://bic8olpfaonyb" path="res://assets/shared/meshes/neonlamp.glb" id="1"]
+[ext_resource type="Material" uid="uid://dxnbg6xskyaa1" path="res://assets/items/buildings/regi_neon/neonlamp.tres" id="2"]
+[ext_resource type="Shape3D" uid="uid://dkr6pomjhqerg" path="res://assets/shared/meshes/neonlamp_meshes/collision/cube_004_concave.res" id="3"]
+[ext_resource type="PackedScene" uid="uid://ctt8fqca86qcn" path="res://assets/items/cob_web/cob_web.tscn" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cp05v"]
+size = Vector3(1.589019, 0.02164033, 0.009310029)
+
+[node name="RegiNeon" type="Node3D" unique_id=828773688]
+metadata/unity_name = "RegiNeon"
+metadata/unity_source = "Assets/prefabs/buildings/RegiNeon.prefab"
+
+[node name="neonlamp" parent="." unique_id=892858261 instance=ExtResource("1")]
+transform = Transform3D(5e-06, 0, 100.00001, 0, 100, 0, -100.00001, 0, 5e-06, 0, 0, 0)
+metadata/unity_name = "neonlamp"
+
+[node name="Cylinder_001" parent="neonlamp" index="0" unique_id=1615655432]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+visible = false
+
+[node name="Cube_004" parent="neonlamp" index="1" unique_id=1339729393 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="StaticBody3D" parent="neonlamp/Cube_004" index="0" unique_id=1637538476]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="neonlamp/Cube_004/Collider" unique_id=1387404034]
+shape = ExtResource("3")
+
+[node name="CobWeb" parent="." unique_id=2067318697 instance=ExtResource("4")]
+transform = Transform3D(0.74802, -0.631016, -0.205632, -0.644946, -0.618049, -0.449512, 0.156559, 0.468866, -0.869284, 0.007, -0.231, 0.6432)
+
+[node name="CobWeb (1)" parent="." unique_id=26704972 instance=ExtResource("4")]
+transform = Transform3D(0.74802, -0.631016, -0.205632, -0.644946, -0.618049, -0.449512, 0.156559, 0.468866, -0.869284, 0.007, -0.231, -0.086)
+metadata/unity_name = "CobWeb (1)"
+
+[node name="CobWeb (2)" parent="." unique_id=834133490 instance=ExtResource("4")]
+transform = Transform3D(0.74802, -0.631016, -0.205632, -0.644946, -0.618049, -0.449512, 0.156559, 0.468866, -0.869284, 0.007, -0.231, -0.681)
+metadata/unity_name = "CobWeb (2)"
+
+[node name="Slot" type="Node3D" parent="." unique_id=969941579]
+transform = Transform3D(0, 1, 0, 1e-06, 0, 1, 1, 0, -1e-06, 0.0353, -0.132, 0)
+metadata/unity_name = "Slot"
+
+[node name="Trigger" type="Area3D" parent="Slot" unique_id=1510618739]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Slot/Trigger" unique_id=931860865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.020345)
+shape = SubResource("BoxShape3D_cp05v")
+
+[node name="DT" type="Node3D" parent="Slot" unique_id=800231466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1)
+metadata/unity_name = "DT"
+
+[editable path="neonlamp"]

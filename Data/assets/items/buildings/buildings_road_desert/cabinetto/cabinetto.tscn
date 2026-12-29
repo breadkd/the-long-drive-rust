@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://du323x1ovgpvw" path="res://addons/tld_items/tld_cabinetto.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://eofyrvp0eicd" path="res://assets/items/buildings/buildings_road_desert/cabinetto/cabinetto.glb" id="2"]
+
+[node name="cabinetto" type="Node3D" unique_id=1136932176]
+script = ExtResource("1")
+
+[node name="Model" parent="." unique_id=1696789988 instance=ExtResource("2")]

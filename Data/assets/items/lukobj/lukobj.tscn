@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bq6bpkawu63gi"]
+
+[ext_resource type="ArrayMesh" uid="uid://b7r2fvuo8ch2a" path="res://assets/shared/meshes/lukobj_meshes/lukobj.res" id="1"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="2"]
+
+[node name="lukobj" type="Node3D" unique_id=1127989168]
+metadata/unity_name = "lukobj"
+metadata/unity_source = "Assets/prefabs/lukobj.prefab"
+
+[node name="mesh" type="MeshInstance3D" parent="." unique_id=984273511]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true

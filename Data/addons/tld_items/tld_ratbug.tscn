@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cuu55o4i7xqqc"]
+
+[ext_resource type="Script" uid="uid://c06v877d4a83v" path="res://addons/tld_items/tld_ratbug.gd" id="1"]
+
+[node name="Ratbug" type="CharacterBody3D" unique_id=1586174505]
+script = ExtResource("1")

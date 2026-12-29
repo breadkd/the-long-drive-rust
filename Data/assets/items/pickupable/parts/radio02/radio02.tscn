@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://ubfaym7hgelm"]
+
+[ext_resource type="PackedScene" uid="uid://1vw5r7kgn6ja" path="res://assets/items/pickupable/parts/radio02/radio02.glb" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="3"]
+[ext_resource type="Material" uid="uid://gfakvbmhulji" path="res://assets/shared/materials/metal2_1_used.tres" id="4"]
+[ext_resource type="Material" path="res://assets/items/pickupable/parts/radio02/radio02_off.tres" id="5"]
+[ext_resource type="Material" uid="uid://b2kguyofk25vj" path="res://assets/shared/materials/mutato_red.tres" id="6"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="7"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_y2w3w"]
+radius = 4.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_hpj24"]
+radius = 4.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_hmr7e"]
+radius = 4.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aluam"]
+size = Vector3(0.2, 0.05532948, 0.12529567)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o14wh"]
+size = Vector3(0.04, 0.06, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xltsa"]
+size = Vector3(0.04, 0.06, 0.03)
+
+[node name="Radio02" type="Node3D" unique_id=696193292]
+metadata/unity_name = "Radio02"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Radio02.prefab"
+
+[node name="Radiobj" type="Node3D" parent="." unique_id=1538209816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019359, 0.00995, 0.078032)
+metadata/unity_name = "Radiobj"
+
+[node name="SradioSoundStatic" type="Node3D" parent="Radiobj" unique_id=920753501]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0.019359, -0.00995, -0.078032)
+metadata/unity_name = "SradioSoundStatic"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="Radiobj/SradioSoundStatic" unique_id=1518781565]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="Radiobj/SradioSoundStatic/Trigger" unique_id=241541323]
+shape = SubResource("SphereShape3D_y2w3w")
+
+[node name="SradioSound" type="Node3D" parent="Radiobj" unique_id=1307710298]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0.019359, -0.00995, -0.078032)
+metadata/unity_name = "SradioSound"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="Radiobj/SradioSound" unique_id=1475101673]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="Radiobj/SradioSound/Trigger" unique_id=646483863]
+shape = SubResource("SphereShape3D_hpj24")
+
+[node name="SradioSound2" type="Node3D" parent="Radiobj" unique_id=957274638]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0.019359, -0.00995, -0.078032)
+metadata/unity_name = "SradioSound2"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="Radiobj/SradioSound2" unique_id=1398041872]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="Radiobj/SradioSound2/Trigger" unique_id=408326645]
+shape = SubResource("SphereShape3D_hmr7e")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1767592419 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0018, -0.016)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=267005933]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1484510596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.000165, 0.002648)
+shape = SubResource("BoxShape3D_aluam")
+
+[node name="RadioColVolume" type="Node3D" parent="." unique_id=106955776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0801, -0.0017, 0.0588)
+metadata/unity_name = "RadioColVolume"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="RadioColVolume" unique_id=1389462606]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="RadioColVolume/Collider" unique_id=710069322]
+shape = SubResource("BoxShape3D_o14wh")
+
+[node name="RadioColTune" type="Node3D" parent="." unique_id=320329485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0368, -0.0017, 0.0611)
+metadata/unity_name = "RadioColTune"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="RadioColTune" unique_id=132249869]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="RadioColTune/Collider" unique_id=1791791737]
+shape = SubResource("BoxShape3D_xltsa")
+
+[node name="ST1" type="Node3D" parent="." unique_id=620033368]
+transform = Transform3D(-100, 1.1e-05, -8.7e-05, 1.1e-05, 100, 0, 8.7e-05, 0, -100, -0.0485, 0, 0)
+metadata/unity_name = "ST1"
+
+[node name="ST2" type="Node3D" parent="." unique_id=1180896361]
+transform = Transform3D(-100, 1.1e-05, -8.7e-05, 1.1e-05, 100, 0, 8.7e-05, 0, -100, 0.05, 0, 0)
+metadata/unity_name = "ST2"
+
+[node name="radio02" parent="." unique_id=1874759938 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "radio02"
+
+[node name="chrome radio" parent="radio02" index="0" unique_id=1130355751]
+surface_material_override/0 = ExtResource("2")
+
+[node name="radio plexi" parent="radio02" index="1" unique_id=2145758870]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("3")
+
+[node name="radio tekero" parent="radio02" index="2" unique_id=1647131679]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("4")
+
+[node name="Cube_0022" parent="radio02" index="3" unique_id=162991054]
+surface_material_override/0 = ExtResource("5")
+
+[node name="radio mutato" parent="radio02" index="4" unique_id=1998120696]
+surface_material_override/0 = ExtResource("6")
+
+[node name="chrome radio buttons" parent="radio02" index="5" unique_id=1363262164]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("7")
+
+[node name="ChildMetalCondition" type="Node3D" parent="." unique_id=400312661]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+metadata/unity_name = "ChildMetalCondition"
+
+[node name="ChildDarkMetalCondition" type="Node3D" parent="." unique_id=1084679232]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+metadata/unity_name = "ChildDarkMetalCondition"
+
+[editable path="radio02"]

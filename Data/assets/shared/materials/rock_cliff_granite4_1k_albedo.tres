@@ -1,0 +1,46 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cu1prsw0u0ljs"]
+
+[ext_resource type="Shader" uid="uid://cboy1qpvolh23" path="res://assets/shared/shaders/unity_standard_opaque.gdshader" id="1"]
+[ext_resource type="Texture2D" uid="uid://b5cgd3p0bedsi" path="res://assets/shared/textures/rock_cliff_granite4_1k_albedo.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bmg3dt3nwbjcx" path="res://assets/shared/textures/rock_cliff_granite4_1k_normal.png" id="3"]
+
+[resource]
+resource_name = "TexturesCom_Rock_CliffGranite4_1K_albedo"
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/albedo_texture = ExtResource("2")
+shader_parameter/main_uv_scale = Vector2(1, 1)
+shader_parameter/main_uv_offset = Vector2(0, 0)
+shader_parameter/alpha_cutoff = 0.5
+shader_parameter/metallic = 0.49
+shader_parameter/smoothness = 0.57
+shader_parameter/use_metallic_gloss_map = false
+shader_parameter/metallic_gloss_map = null
+shader_parameter/gloss_map_scale = 1.0
+shader_parameter/smoothness_from_albedo_alpha = false
+shader_parameter/use_normal_map = true
+shader_parameter/normal_map = ExtResource("3")
+shader_parameter/normal_scale = 1.5
+shader_parameter/occlusion_map = null
+shader_parameter/occlusion_strength = 0.0
+shader_parameter/use_emission = false
+shader_parameter/emission_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 1.0
+shader_parameter/emission_map = null
+shader_parameter/use_parallax = false
+shader_parameter/parallax_map = null
+shader_parameter/parallax_height = 0.02
+shader_parameter/use_detail = false
+shader_parameter/detail_mask = null
+shader_parameter/use_detail_albedo = false
+shader_parameter/detail_albedo = null
+shader_parameter/use_detail_normal = false
+shader_parameter/detail_normal = null
+shader_parameter/detail_normal_scale = 1.0
+shader_parameter/detail_uv_scale = Vector2(1, 1)
+shader_parameter/detail_uv_offset = Vector2(0, 0)
+shader_parameter/detail_uses_uv2 = false
+metadata/unity_source = "Assets/materials/spawnable/TexturesCom_Rock_CliffGranite4_1K_albedo.mat"
+metadata/unity_shader = "Standard"

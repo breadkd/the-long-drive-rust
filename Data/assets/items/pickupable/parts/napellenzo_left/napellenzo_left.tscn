@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bumj2peqqa84t"]
+
+[ext_resource type="ArrayMesh" uid="uid://dwae6y087pp1f" path="res://assets/shared/meshes/oldcar01_meshes/napellenzocso.res" id="1"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bbcs8kcsobe0v" path="res://assets/shared/meshes/oldcar01_meshes/napellenzo.res" id="3"]
+[ext_resource type="Material" uid="uid://dle4pmwk3sewb" path="res://assets/shared/materials/fekete.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6s54g"]
+size = Vector3(0.0036204348, 0.00027395092, 0.0011116464)
+
+[node name="NapellenzoLeft" type="Node3D" unique_id=325910583]
+metadata/unity_name = "NapellenzoLeft"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/NapellenzoLeft.prefab"
+
+[node name="GameObject (1)" type="Node3D" parent="." unique_id=1108231554]
+metadata/unity_name = "GameObject (1)"
+
+[node name="napellenzocso" type="Node3D" parent="GameObject (1)" unique_id=540460153]
+transform = Transform3D(-100.00028, 0, 0, 0, -5e-06, -100.000435, 0, -100.000435, -5e-06, 0, -0.014, 0)
+metadata/unity_name = "napellenzocso"
+
+[node name="mesh" type="MeshInstance3D" parent="GameObject (1)/napellenzocso" unique_id=192759709]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="GameObject" type="Node3D" parent="GameObject (1)/napellenzocso" unique_id=1683683552]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0.866025, 0, -0.866025, 0.5, 0.000143, 0, 0.00031)
+metadata/unity_name = "GameObject"
+metadata/unity_layer = "ray"
+
+[node name="napellenzo" type="Node3D" parent="GameObject (1)/napellenzocso/GameObject" unique_id=529147021 groups=["ContainsMetal"]]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0.866025, 0, -0.866025, 0.5, 0, 0, 0)
+metadata/unity_name = "napellenzo"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject (1)/napellenzocso/GameObject/napellenzo" unique_id=868220120]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject (1)/napellenzocso/GameObject/napellenzo/Collider" unique_id=323299819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001512, 0, 0.000435)
+shape = SubResource("BoxShape3D_6s54g")
+
+[node name="mesh" type="MeshInstance3D" parent="GameObject (1)/napellenzocso/GameObject/napellenzo" unique_id=350323761]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/mesh_part = true
+
+[node name="PartConditionMetalChild" type="Node3D" parent="." unique_id=473335857]
+metadata/unity_name = "PartConditionMetalChild"

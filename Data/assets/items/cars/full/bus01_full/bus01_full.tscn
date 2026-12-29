@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://c3u8xgg6i36k8"]
+
+[ext_resource type="PackedScene" uid="uid://bjdie4wutp0fq" path="res://assets/items/cars/bus01/bus01.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bthq85he8c1j0" path="res://assets/items/pickupable/parts/variation/bus01_wheel_full/bus01_wheel_full.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://clnwubcawjyda" path="res://assets/items/pickupable/parts/bus01/bus_trap_door/bus_trap_door.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://q44jacdlbqon" path="res://assets/items/pickupable/parts/radio01/radio01.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://bdy8mdi0xi008" path="res://assets/items/pickupable/parts/head_lights/bus_head_light/bus_head_light.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://bo7h8lh4oiuts" path="res://assets/items/pickupable/parts/bus01/bus01_engine/bus01_engine.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://dtniaq4ex118g" path="res://assets/items/pickupable/parts/bus01/bus01_coolant/bus01_coolant.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://bk8vbh7dp2jyw" path="res://assets/items/pickupable/parts/bus01/bus01_kmh_speed/bus01_kmh_speed.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://dg4gxyq6ujhh6" path="res://assets/items/pickupable/parts/bus01/bus01_kmh_stuff/bus01_kmh_stuff.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://1rivmihdsplk" path="res://assets/items/pickupable/parts/bus01/bus01_kmh_rpm/bus01_kmh_rpm.tscn" id="10"]
+
+[node name="Bus01Full" unique_id=101170521 instance=ExtResource("1")]
+metadata/unity_name = "Bus01Full"
+metadata/unity_source = "Assets/prefabs/cars/full/Bus01Full.prefab"
+
+[node name="centerofmass" parent="BusFront" parent_id_path=PackedInt32Array(1504005918) index="17" unique_id=1567924707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.08)
+
+[node name="Bus01WheelFull" parent="BusFront/CarStuff/TFRROT/TFR/FRWheelSlotScript" parent_id_path=PackedInt32Array(1023866687) index="1" unique_id=1563850742 instance=ExtResource("2")]
+
+[node name="Bus01WheelFull" parent="BusFront/CarStuff/TFLROT/TFL" parent_id_path=PackedInt32Array(730368876) index="2" unique_id=1719615313 instance=ExtResource("2")]
+
+[node name="Bus01WheelFull" parent="BusFront/CarStuff/TMRROT/TMR" parent_id_path=PackedInt32Array(1033317867) index="2" unique_id=1613343718 instance=ExtResource("2")]
+
+[node name="Bus01WheelFull" parent="BusFront/CarStuff/TMLROT/TML" parent_id_path=PackedInt32Array(1569270679) index="2" unique_id=1215435601 instance=ExtResource("2")]
+
+[node name="Bus01WheelFull" parent="BusFront/CarStuff/TMRROT2/TMR2" parent_id_path=PackedInt32Array(613320283) index="2" unique_id=1654707391 instance=ExtResource("2")]
+
+[node name="Bus01WheelFull" parent="BusFront/CarStuff/TMLROT2/TML2" parent_id_path=PackedInt32Array(78662409) index="2" unique_id=1556821423 instance=ExtResource("2")]
+
+[node name="BusTrapDoor" parent="BusFront/Slots/TrapDoorSlot1" parent_id_path=PackedInt32Array(926917042) index="2" unique_id=1028076498 instance=ExtResource("3")]
+
+[node name="BusTrapDoor (1)" parent="BusFront/Slots/TrapDoorSlot2" parent_id_path=PackedInt32Array(1929930456) index="2" unique_id=1996230048 instance=ExtResource("3")]
+metadata/unity_name = "BusTrapDoor (1)"
+
+[node name="BusTrapDoor (2)" parent="BusFront/Slots/TrapDoorSlot3" parent_id_path=PackedInt32Array(1199661963) index="2" unique_id=396582840 instance=ExtResource("3")]
+metadata/unity_name = "BusTrapDoor (2)"
+
+[node name="Radio" parent="BusFront/Slots/RadioSlot" parent_id_path=PackedInt32Array(1249184459) index="2" unique_id=754122362 instance=ExtResource("4")]
+metadata/unity_name = "Radio"
+
+[node name="BusHeadLight" parent="BusFront/Slots/RightHeadLightSlot" parent_id_path=PackedInt32Array(1911647411) index="2" unique_id=425380716 instance=ExtResource("5")]
+transform = Transform3D(141, 0, 0, 0, 141, 0, 0, 0, 141, 0, 0, 0)
+
+[node name="BusHeadLight" parent="BusFront/Slots/LeftHeadLightSlot" parent_id_path=PackedInt32Array(1963365403) index="2" unique_id=1029733485 instance=ExtResource("5")]
+transform = Transform3D(141, 0, 0, 0, 141, 0, 0, 0, 141, 0, 0, 0)
+
+[node name="Bus01Engine" parent="BusFront/Slots/EngineSlot" parent_id_path=PackedInt32Array(263207503) index="2" unique_id=873854171 instance=ExtResource("6")]
+
+[node name="EngineRot" parent="BusFront/Slots/EngineSlot/Bus01Engine/TMove" parent_id_path=PackedInt32Array(873854171, 1818856443) index="1" unique_id=1696923625]
+transform = Transform3D(1.264297, 0, 0, 0, 1.264296, 0, 0, 0, 1.264296, 0.474066, 0.087333, -0.506196)
+
+[node name="Bus01Coolant" parent="BusFront/Slots/CoolantSlot" parent_id_path=PackedInt32Array(1456588484) index="1" unique_id=1055636307 instance=ExtResource("7")]
+
+[node name="Bus01KmhSpeed" parent="BusFront/Slots/KMHSlot" parent_id_path=PackedInt32Array(2051602811) index="2" unique_id=202507783 instance=ExtResource("8")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Bus01KmhStuff" parent="BusFront/Slots/KMHSlot (1)" parent_id_path=PackedInt32Array(1828594419) index="2" unique_id=91430738 instance=ExtResource("9")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Bus01KmhRpm" parent="BusFront/Slots/KMHSlot (2)" parent_id_path=PackedInt32Array(1429845995) index="2" unique_id=1369984594 instance=ExtResource("10")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Collider (58)" parent="BusBack/Colliders" parent_id_path=PackedInt32Array(1138801223) index="13" unique_id=1409608771]
+transform = Transform3D(0.99559, 0.093813, 0, -0.093813, 0.99559, 0, 0, 0, 1, -1.138, 1.426, 1.933)
+
+[node name="Bus01WheelFull" parent="BusBack/TRRROT/TRR" parent_id_path=PackedInt32Array(1695885392) index="2" unique_id=1549894512 instance=ExtResource("2")]
+
+[node name="Bus01WheelFull" parent="BusBack/TRLROT/TRL" parent_id_path=PackedInt32Array(1341096106) index="2" unique_id=2093858510 instance=ExtResource("2")]
+
+[editable path="BusFront/BusDoor"]
+[editable path="BusFront/BusDoor (1)"]
+[editable path="BusFront/Slots/EngineSlot/Bus01Engine"]
+[editable path="BusFront/Slots/KMHSlot (1)/Bus01KmhStuff"]
+[editable path="BusFront/Kaszni/busz01"]
+[editable path="BusFront/Seats/BusSeat"]
+[editable path="BusFront/Seats/BusSeat (1)"]
+[editable path="BusFront/Seats/BusSeat (2)"]
+[editable path="BusFront/Seats/BusSeat (3)"]
+[editable path="BusFront/Seats/BusSeat (4)"]
+[editable path="BusFront/Seats/BusSeat (5)"]
+[editable path="BusFront/Seats/BusSeat (6)"]
+[editable path="BusFront/Seats/BusSeat (7)"]
+[editable path="BusFront/Seats/BusSeat (8)"]
+[editable path="BusFront/Seats/BusSeat (9)"]
+[editable path="BusFront/Seats/BusSeat (10)"]
+[editable path="BusFront/Seats/BusSeat (11)"]
+[editable path="BusFront/Seats/BusSeat (12)"]
+[editable path="BusFront/Seats/BusSeat (13)"]
+[editable path="BusFront/Seats/BusSeat (14)"]
+[editable path="BusFront/Seats/BusSeat (15)"]
+[editable path="BusBack/BusDoor (2)"]
+[editable path="BusBack/BusDoor (3)"]
+[editable path="BusBack/Seats/BusSeat (16)"]
+[editable path="BusBack/Seats/BusSeat (17)"]
+[editable path="BusBack/Seats/BusSeat (18)"]
+[editable path="BusBack/Seats/BusSeat (19)"]
+[editable path="BusBack/Seats/BusSeat (20)"]
+[editable path="BusBack/Seats/BusSeat (21)"]
+[editable path="BusBack/Seats/BusSeat (22)"]
+[editable path="BusBack/Seats/BusSeat (23)"]
+[editable path="BusBack/Seats/BusSeat (24)"]
+[editable path="BusBack/Seats/BusSeat (25)"]
+[editable path="BusBack/Seats/BusSeat (26)"]
+[editable path="BusBack/VonoHorog"]

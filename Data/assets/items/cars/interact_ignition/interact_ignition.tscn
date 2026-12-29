@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dh42d51a1c2n6"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_bl163"]
+radius = 0.05
+
+[node name="InteractIgnition" type="Node3D" unique_id=584450033]
+metadata/unity_name = "InteractIgnition"
+metadata/unity_source = "Assets/prefabs/cars/InteractIgnition.prefab"
+
+[node name="Trigger" type="Area3D" parent="." unique_id=206104986]
+collision_mask = 4039039487
+
+[node name="Sphere" type="CollisionShape3D" parent="Trigger" unique_id=8560490]
+shape = SubResource("SphereShape3D_bl163")
+
+[node name="IgnitionHandObj" type="Node3D" parent="." unique_id=732839896]
+metadata/unity_name = "IgnitionHandObj"

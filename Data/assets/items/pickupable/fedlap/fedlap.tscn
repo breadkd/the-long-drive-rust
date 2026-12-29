@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dsgo4kyaxvlcy"]
+
+[ext_resource type="ArrayMesh" uid="uid://bo8uw4d4swsg3" path="res://assets/shared/meshes/mansion_meshes/fedlap.res" id="1"]
+[ext_resource type="Material" uid="uid://cj4hjpm7tu5v3" path="res://assets/shared/surfaces/csernobilfal/csernobilfal.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o7q6d"]
+size = Vector3(2.442288, 0.0921722, 1.3013124)
+
+[node name="fedlap" type="Node3D" unique_id=1034083442]
+metadata/unity_name = "fedlap"
+metadata/unity_source = "Assets/prefabs/pickupable/fedlap.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=2103099065]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=559472073]
+shape = SubResource("BoxShape3D_o7q6d")
+
+[node name="fedlap" type="MeshInstance3D" parent="." unique_id=2089831996]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -2e-06, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "fedlap"

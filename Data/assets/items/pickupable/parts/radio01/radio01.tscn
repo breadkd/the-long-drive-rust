@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://q44jacdlbqon"]
+
+[ext_resource type="PackedScene" uid="uid://dm3jocwa1jiji" path="res://assets/shared/meshes/radio01.glb" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="Material" uid="uid://djp7uc8d81shs" path="res://assets/shared/materials/radio_off.tres" id="3"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="4"]
+[ext_resource type="Material" uid="uid://b2kguyofk25vj" path="res://assets/shared/materials/mutato_red.tres" id="5"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_hosyk"]
+radius = 4.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_r6rrw"]
+radius = 4.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_j5iot"]
+radius = 4.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_48604"]
+size = Vector3(0.2, 0.055, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ouuiv"]
+size = Vector3(0.04, 0.06, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_28xsr"]
+size = Vector3(0.04, 0.06, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oo77t"]
+size = Vector3(0.11383625, 0.02573834, 0.021530636)
+
+[node name="Radio01" type="Node3D" unique_id=754122362]
+metadata/unity_name = "Radio01"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Radio01.prefab"
+
+[node name="Radiobj" type="Node3D" parent="." unique_id=1588363069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019359, 0.00995, 0.078032)
+metadata/unity_name = "Radiobj"
+
+[node name="SradioSoundStatic" type="Node3D" parent="Radiobj" unique_id=471441104]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0.019359, -0.00995, -0.078032)
+metadata/unity_name = "SradioSoundStatic"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="Radiobj/SradioSoundStatic" unique_id=227709263]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="Radiobj/SradioSoundStatic/Trigger" unique_id=1405377739]
+shape = SubResource("SphereShape3D_hosyk")
+
+[node name="SradioSound" type="Node3D" parent="Radiobj" unique_id=751873927]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0.019359, -0.00995, -0.078032)
+metadata/unity_name = "SradioSound"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="Radiobj/SradioSound" unique_id=303538937]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="Radiobj/SradioSound/Trigger" unique_id=380569280]
+shape = SubResource("SphereShape3D_r6rrw")
+
+[node name="SradioSound2" type="Node3D" parent="Radiobj" unique_id=2072890356]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0.019359, -0.00995, -0.078032)
+metadata/unity_name = "SradioSound2"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="Radiobj/SradioSound2" unique_id=160258327]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="Radiobj/SradioSound2/Trigger" unique_id=295640293]
+shape = SubResource("SphereShape3D_j5iot")
+
+[node name="Collider" type="Node3D" parent="." unique_id=471294804 groups=["ContainsMetal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0018, -0.016)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1218528968]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=872393556]
+shape = SubResource("BoxShape3D_48604")
+
+[node name="RadioColVolume" type="Node3D" parent="." unique_id=1031212284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0771, -0.0017, 0.0452)
+metadata/unity_name = "RadioColVolume"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="RadioColVolume" unique_id=513108314]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="RadioColVolume/Collider" unique_id=1989128637]
+shape = SubResource("BoxShape3D_ouuiv")
+
+[node name="RadioColTune" type="Node3D" parent="." unique_id=1154914445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0771, -0.0017, 0.0452)
+metadata/unity_name = "RadioColTune"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="RadioColTune" unique_id=812382321]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="RadioColTune/Collider" unique_id=1774050719]
+shape = SubResource("BoxShape3D_28xsr")
+
+[node name="ST1" type="Node3D" parent="." unique_id=23793583]
+transform = Transform3D(-100, -3.9e-05, 0, 0, 3e-06, -100, 3.9e-05, -100, -5e-06, -0.044796, 0.00648, 0.04524)
+metadata/unity_name = "ST1"
+
+[node name="ST2" type="Node3D" parent="." unique_id=299795662]
+transform = Transform3D(-100, -3.9e-05, 0, 0, 3e-06, -100, 3.9e-05, -100, -5e-06, 0.040144, 0.00648, 0.04524)
+metadata/unity_name = "ST2"
+
+[node name="radio01" parent="." unique_id=1038846927 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "radio01"
+
+[node name="Radio" parent="radio01" index="0" unique_id=1384414910]
+surface_material_override/0 = ExtResource("2")
+
+[node name="kijelzo" parent="radio01" index="1" unique_id=425339059]
+surface_material_override/0 = ExtResource("3")
+
+[node name="plexi" parent="radio01" index="2" unique_id=926401513]
+surface_material_override/0 = ExtResource("4")
+
+[node name="Cube" parent="radio01" index="3" unique_id=1551604441]
+surface_material_override/0 = ExtResource("5")
+
+[node name="RadioAMFMChange" type="Node3D" parent="." unique_id=302285015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.016, 0.0537)
+metadata/unity_name = "RadioAMFMChange"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="RadioAMFMChange" unique_id=1857692519]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="RadioAMFMChange/Collider" unique_id=46655863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.004235)
+shape = SubResource("BoxShape3D_oo77t")
+
+[editable path="radio01"]

@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://o5s46v77khrh"]
+
+[ext_resource type="PackedScene" uid="uid://blluodcytisa6" path="res://assets/shared/meshes/pumpkin.glb" id="1"]
+[ext_resource type="Material" uid="uid://bifo1nbu6np02" path="res://assets/shared/materials/pumpkin_on.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://brey4xvpmoyty" path="res://assets/items/pickupable/lights/pump_kin/pumpkin_eyes.glb" id="3"]
+[ext_resource type="Material" uid="uid://10c4msa0x1ia" path="res://assets/items/pickupable/lights/pump_kin/pumpkin_eyes.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ualm6"]
+size = Vector3(0.3, 0.06559229, 0.3004837)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m8gwj"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_pg0l5"]
+radius = 0.2
+
+[node name="PumpKin" type="Node3D" unique_id=784971553]
+metadata/unity_name = "PumpKin"
+metadata/unity_source = "Assets/prefabs/pickupable/Lights/PumpKin.prefab"
+
+[node name="pumpkin" parent="." unique_id=1003863745 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, -0.000349, 0, 0.000349, 1, 0, 0.19, 0)
+metadata/unity_name = "pumpkin"
+
+[node name="Sphere" parent="pumpkin" index="0" unique_id=1280175378]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("2")
+
+[node name="PumpkinLight" type="Node3D" parent="." unique_id=865140387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19, 0)
+metadata/unity_name = "PumpkinLight"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1865898141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=558980140]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=602179366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.160037, 0.009033)
+shape = SubResource("BoxShape3D_ualm6")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=898203213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1102489426]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1810243997]
+shape = SubResource("BoxShape3D_m8gwj")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=544337835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006, 0.209, 0.004)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=731195569]
+collision_mask = 4039039487
+
+[node name="Sphere" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=10017012]
+shape = SubResource("SphereShape3D_pg0l5")
+
+[node name="pumpkin (1)" parent="." unique_id=996621094 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, -0.000349, 0, 0.000349, 1, 0, 0.19, 0)
+metadata/unity_name = "pumpkin (1)"
+
+[node name="Sphere" parent="pumpkin (1)" index="0" unique_id=1280175378]
+cast_shadow = 3
+surface_material_override/0 = ExtResource("2")
+
+[node name="pumpkinEyes" parent="." unique_id=193100716 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19, 0)
+metadata/unity_name = "pumpkinEyes"
+
+[node name="PumpkinEyes" parent="pumpkinEyes" index="0" unique_id=636450375]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("4")
+
+[editable path="pumpkin"]
+[editable path="pumpkin (1)"]
+[editable path="pumpkinEyes"]

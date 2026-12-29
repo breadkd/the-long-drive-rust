@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://b4blj52wu5u4j"]
+
+[ext_resource type="ArrayMesh" uid="uid://ccewbdt5aaef7" path="res://assets/shared/meshes/car04_meshes/glovestore.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://fkesa72qlps4" path="res://assets/shared/meshes/car04_meshes/glovestore_001.res" id="3"]
+[ext_resource type="Material" uid="uid://es5adei3ffww" path="res://assets/shared/materials/karpit0_new_3.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ehp5j"]
+size = Vector3(0.3101883, 0.22556952, 0.012283496)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vfih4"]
+size = Vector3(0.30025074, 0.07562436, 0.012283496)
+
+[node name="GloveStore" type="Node3D" unique_id=1956806483]
+metadata/unity_name = "GloveStore"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car04/GloveStore.prefab"
+
+[node name="GloveStoreRot" type="Node3D" parent="." unique_id=1310719737]
+transform = Transform3D(1, 0, 0, 0, 0.847137, -0.531374, 0, 0.531374, 0.847137, 0, 0, 0)
+metadata/unity_name = "GloveStoreRot"
+
+[node name="GloveStore" type="Node3D" parent="GloveStoreRot" unique_id=1014259818]
+metadata/unity_name = "GloveStore"
+
+[node name="glovestore" type="MeshInstance3D" parent="GloveStoreRot/GloveStore" unique_id=665555438]
+transform = Transform3D(-100, 0, 0, 0, 99.99989, 7e-06, 0, 7e-06, -99.99989, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "glovestore"
+
+[node name="glovestore_001" type="MeshInstance3D" parent="GloveStoreRot/GloveStore" unique_id=705380608]
+transform = Transform3D(-100, 0, 0, 0, 99.99989, 7e-06, 0, 7e-06, -99.99989, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "glovestore.001"
+
+[node name="Collider" type="Node3D" parent="GloveStoreRot/GloveStore" unique_id=553772497]
+transform = Transform3D(1, 0, 0, 0, 0.98279, -0.184726, 0, 0.184726, 0.98279, 0, 0.1015, 0.0223)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="GloveStoreRot/GloveStore/Collider" unique_id=1193076887]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GloveStoreRot/GloveStore/Collider/Collider" unique_id=1519202753]
+shape = SubResource("BoxShape3D_ehp5j")
+
+[node name="Collider (1)" type="Node3D" parent="GloveStoreRot/GloveStore/Collider" unique_id=371990018]
+transform = Transform3D(1, 0, 0, 0, -0.184723, 0.982791, 0, -0.982791, -0.184723, 0, 0.112, 0.0364)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="GloveStoreRot/GloveStore/Collider/Collider (1)" unique_id=653942170]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GloveStoreRot/GloveStore/Collider/Collider (1)/Collider" unique_id=1765154748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004969, 0, 0)
+shape = SubResource("BoxShape3D_vfih4")
+
+[node name="PartConKarpit" type="Node3D" parent="." unique_id=635479054]
+metadata/unity_name = "PartConKarpit"

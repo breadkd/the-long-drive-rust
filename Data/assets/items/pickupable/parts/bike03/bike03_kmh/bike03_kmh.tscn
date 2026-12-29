@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://dbl4bxb5eerfe"]
+
+[ext_resource type="ArrayMesh" uid="uid://ceb7la8dr3kt" path="res://assets/shared/meshes/kmszamlalo_meshes/0.res" id="1"]
+[ext_resource type="Material" uid="uid://ctq8k8w08miel" path="res://assets/shared/materials/kmh_szamlalo_off.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dtfnbktm53sup" path="res://assets/shared/meshes/kmszamlalo_meshes/1.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://cy3yx5uxuflek" path="res://assets/shared/meshes/kmszamlalo_meshes/2.res" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://bghgybft6s4q1" path="res://assets/shared/meshes/kmszamlalo_meshes/3.res" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://d38sjebsphts" path="res://assets/shared/meshes/bike03_meshes/plexi.res" id="6"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://cun1xj68xppru" path="res://assets/shared/meshes/bike03_meshes/tacho_chrome.res" id="8"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://bilfp83atudxu" path="res://assets/shared/meshes/bike03_meshes/tacho_mutato.res" id="10"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://cjyp6kvo7syxp" path="res://assets/shared/meshes/bike03_meshes/tacho_panel.res" id="12"]
+[ext_resource type="Material" uid="uid://bjixxuid7ws2q" path="res://assets/items/pickupable/parts/bike03/bike03_kmh/bike03kmh_off.tres" id="13"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5bu5u"]
+size = Vector3(0.085904315, 0.0884953, 0.023641476)
+
+[node name="Bike03Kmh" type="Node3D" unique_id=1528008483]
+metadata/unity_name = "Bike03Kmh"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bike03/Bike03Kmh.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1790271279]
+transform = Transform3D(1, 0, 0, 0, 0.987001, 0.160715, 0, -0.160715, 0.987001, 0, -0.000996, 0.0009)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1847788763]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1700745275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.000825)
+shape = SubResource("BoxShape3D_5bu5u")
+
+[node name="kmszamlalo" type="Node3D" parent="." unique_id=1595260236]
+transform = Transform3D(-1, 0, 0, 0, 0.983571, -0.180519, 0, -0.180519, -0.983571, -0.00814, 0.0096, -0.00803)
+metadata/unity_name = "kmszamlalo"
+
+[node name="GameObject" type="Node3D" parent="kmszamlalo" unique_id=275365325]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.01908, 0.00016, 0.00015)
+metadata/unity_name = "GameObject"
+
+[node name="0" type="MeshInstance3D" parent="kmszamlalo/GameObject" unique_id=979933837]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "0"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlalodon__kmh_szamlalo_off.tres"
+
+[node name="GameObject2" type="Node3D" parent="kmszamlalo" unique_id=1133195605]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.01808, 0.00016, 0.00015)
+metadata/unity_name = "GameObject"
+
+[node name="1" type="MeshInstance3D" parent="kmszamlalo/GameObject2" unique_id=356797944]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "1"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlalodon__kmh_szamlalo_off.tres"
+
+[node name="GameObject3" type="Node3D" parent="kmszamlalo" unique_id=1239681003]
+transform = Transform3D(100, 0, 0, 0, 40.449062, -91.45429, 0, 91.45429, 40.449062, -0.01708, 0.00016, 0.00015)
+metadata/unity_name = "GameObject"
+
+[node name="2" type="MeshInstance3D" parent="kmszamlalo/GameObject3" unique_id=677958726]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "2"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlalodon__kmh_szamlalo_off.tres"
+
+[node name="GameObject4" type="Node3D" parent="kmszamlalo" unique_id=1982136390]
+transform = Transform3D(100, 0, 0, 0, 40.449066, -91.45431, 0, 91.4543, 40.44907, -0.01608, 0.00016, 0.00015)
+metadata/unity_name = "GameObject"
+
+[node name="3" type="MeshInstance3D" parent="kmszamlalo/GameObject4" unique_id=355007853]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "3"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlalodon__kmh_szamlalo_off.tres"
+
+[node name="plexi (1)" type="MeshInstance3D" parent="." unique_id=111627377]
+transform = Transform3D(0, 0, -1, -0.99623, 0.086752, 0, 0.086752, 0.99623, 0, 0, 8.4e-05, 0.011198)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "plexi (1)"
+
+[node name="tacho chrome (1)" type="MeshInstance3D" parent="." unique_id=783852121]
+transform = Transform3D(0, 0, -1, -0.99623, 0.086752, 0, 0.086752, 0.99623, 0, 0, 8.4e-05, 0.011198)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "tacho chrome (1)"
+
+[node name="Mutato" type="Node3D" parent="." unique_id=2004664827]
+transform = Transform3D(-0.541314, 0, -0.84082, -0.829605, 0.162782, 0.534094, 0.136871, 0.986662, -0.088116, -9.2e-05, 0.000681, 0.010181)
+metadata/unity_name = "Mutato"
+
+[node name="tacho mutato (1)" type="MeshInstance3D" parent="Mutato" unique_id=1464124308]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "tacho mutato (1)"
+metadata/lit_mat = "res://assets/shared/materials/lit/darkmetal0new__darkmetal0_new.tres"
+
+[node name="tacho panel (1)" type="MeshInstance3D" parent="." unique_id=1427933878]
+transform = Transform3D(0, 0, -1, -0.99623, 0.086752, 0, 0.086752, 0.99623, 0, 0, -0.000181, 0.008151)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("13")
+metadata/unity_name = "tacho panel (1)"
+metadata/lit_mat = "res://assets/shared/materials/lit/bike03kmhon__bike03kmh_off.tres"

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://crohmsla2pflc"]
+
+[ext_resource type="PackedScene" uid="uid://bow61a3cnxyg5" path="res://assets/items/pickupable/book/book.glb" id="1"]
+[ext_resource type="Material" uid="uid://jnxyrstlba7w" path="res://assets/items/pickupable/book/book_cover_5.tres" id="2"]
+[ext_resource type="Material" uid="uid://bc83pwax2m61o" path="res://assets/items/pickupable/book/book_pages.tres" id="3"]
+[ext_resource type="Material" uid="uid://dkmuix4kgn1eo" path="res://assets/items/pickupable/book/book_cover_3.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f0m3h"]
+size = Vector3(0.14051703, 0.20035912, 0.05037677)
+
+[node name="Book" type="Node3D" unique_id=891385355 groups=["Metal"]]
+metadata/unity_name = "Book"
+metadata/unity_source = "Assets/prefabs/pickupable/Book.prefab"
+
+[node name="book" parent="." unique_id=2097652845 groups=["Wood"] instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "book"
+
+[node name="Cover" parent="book" index="0" unique_id=1874562500]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Pages" parent="book" index="1" unique_id=260611640]
+surface_material_override/0 = ExtResource("3")
+
+[node name="SomethingDown" parent="book" index="2" unique_id=328743080]
+surface_material_override/0 = ExtResource("2")
+
+[node name="SomethingUp" parent="book" index="3" unique_id=1610386762]
+surface_material_override/0 = ExtResource("4")
+
+[node name="Collider" type="StaticBody3D" parent="book" unique_id=1114238359]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="book/Collider" unique_id=1190475590]
+shape = SubResource("BoxShape3D_f0m3h")
+
+[node name="RandomCover" type="Node3D" parent="." unique_id=537996806]
+metadata/unity_name = "RandomCover"
+
+[node name="RandomSomethingUp" type="Node3D" parent="." unique_id=814359607]
+metadata/unity_name = "RandomSomethingUp"
+
+[node name="RandomSomethingDown" type="Node3D" parent="." unique_id=1771781579]
+metadata/unity_name = "RandomSomethingDown"
+
+[editable path="book"]

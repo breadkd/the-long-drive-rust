@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b68x3cebr7iyx" path="res://addons/tld_items/tld_bike.gd" id="1"]
+
+[node name="Bike" type="RigidBody3D" unique_id=642830702]
+script = ExtResource("1")

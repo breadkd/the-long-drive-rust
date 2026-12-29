@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://b71ncu2ribkq1"]
+
+[ext_resource type="Material" uid="uid://buxm3o24o8kuy" path="res://assets/shared/materials/kapcsolo_feher.tres" id="1"]
+[ext_resource type="Material" uid="uid://7jt1o5gy1oph" path="res://assets/items/buildings/button/kapcsolo_fekete_1.tres" id="2"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_2keu3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vi4fg"]
+size = Vector3(0.09, 0.115, 0.03687151)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_utqb8"]
+size = Vector3(0.075, 0.02, 0.025)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v5u3y"]
+size = Vector3(0.075, 0.02, 0.025)
+
+[node name="Button" type="Node3D" unique_id=106000833]
+metadata/unity_name = "Button"
+metadata/unity_layer = "ray"
+metadata/unity_source = "Assets/prefabs/buildings/Button.prefab"
+
+[node name="Switch" type="Node3D" parent="." unique_id=779813010]
+transform = Transform3D(0, -1, 0, 0.984808, 0, -0.173648, 0.173648, 0, 0.984808, 0, 0.0005, 0.0152)
+metadata/unity_name = "Switch"
+
+[node name="Switch" type="MeshInstance3D" parent="Switch" unique_id=23316503]
+transform = Transform3D(0.1, 0, 0, 0, 0.075, 0, 0, 0, 0.02, 0, 0, 0)
+mesh = SubResource("BoxMesh_2keu3")
+surface_material_override/0 = ExtResource("1")
+metadata/unity_name = "Switch"
+
+[node name="OnPos" type="Node3D" parent="." unique_id=775842099]
+transform = Transform3D(0, -1, 0, 0.984808, 0, 0.173648, -0.173648, 0, 0.984808, 0, 0, 0.0151)
+metadata/unity_name = "OnPos"
+
+[node name="OffPos" type="Node3D" parent="." unique_id=746082955]
+transform = Transform3D(0, -1, 0, 0.984808, 0, -0.173648, 0.173648, 0, 0.984808, 0, 0.0005, 0.0152)
+metadata/unity_name = "OffPos"
+
+[node name="Collider" type="Node3D" parent="." unique_id=930001605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0115)
+metadata/unity_name = "Collider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1217534472]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1257362942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.006564)
+shape = SubResource("BoxShape3D_vi4fg")
+
+[node name="TriggerOn" type="Node3D" parent="." unique_id=1419982098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0115)
+metadata/unity_name = "TriggerOn"
+metadata/unity_layer = "player"
+
+[node name="Trigger" type="Area3D" parent="TriggerOn" unique_id=1172819640]
+collision_layer = 4096
+collision_mask = 4172190207
+
+[node name="Box" type="CollisionShape3D" parent="TriggerOn/Trigger" unique_id=693634591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+shape = SubResource("BoxShape3D_utqb8")
+
+[node name="TriggerOff" type="Node3D" parent="." unique_id=44528869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0115)
+metadata/unity_name = "TriggerOff"
+metadata/unity_layer = "player"
+
+[node name="Trigger" type="Area3D" parent="TriggerOff" unique_id=1704821398]
+collision_layer = 4096
+collision_mask = 4172190207
+
+[node name="Box" type="CollisionShape3D" parent="TriggerOff/Trigger" unique_id=65991652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.04, 0)
+shape = SubResource("BoxShape3D_v5u3y")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1133767598]
+transform = Transform3D(0.1, 0, 0, 0, 0.125, 0, 0, 0, 0.03, 0, 0, 0)
+mesh = SubResource("BoxMesh_2keu3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube"

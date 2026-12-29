@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c81vaoqe7hg7k"]
+
+[ext_resource type="Script" uid="uid://bh104j5o0a6me" path="res://addons/tld_items/tld_main_menu.gd" id="1"]
+
+[node name="TldMainMenu" type="Node3D" unique_id=1418995125]
+editor_description = "TLD's main menu background: the game's own world (menu_mode), its scenes one after the other."
+script = ExtResource("1")

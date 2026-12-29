@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://0j1nr8me2kbs"]
+
+[ext_resource type="PackedScene" uid="uid://b5q12c24rvvtl" path="res://assets/items/spawnable/halott_fa/halottfa.glb" id="1"]
+[ext_resource type="Material" uid="uid://0qc7qkc4sk06" path="res://assets/shared/materials/halottfa.tres" id="2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_u4dxw"]
+radius = 0.3
+height = 3.0
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_c8o8r"]
+radius = 0.06
+height = 1.0
+
+[node name="HalottFa" type="Node3D" unique_id=620714092 groups=["Wood"]]
+metadata/unity_name = "HalottFa"
+metadata/unity_source = "Assets/prefabs/spawnable/HalottFa.prefab"
+
+[node name="halottfa" parent="." unique_id=1257567205 groups=["Wood"] instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "halottfa"
+
+[node name="Cylinder" parent="halottfa" index="0" unique_id=1682039513]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="." unique_id=304464024 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.171, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=440565040]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=1311699181]
+shape = SubResource("CapsuleShape3D_u4dxw")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1626045873 groups=["Wood"]]
+transform = Transform3D(0.9932, -0.116418, 0, 0.063689, 0.543356, -0.837083, 0.097451, 0.831391, 0.547076, -0.085, 1.667, 0.713)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1784304165]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=295584515]
+shape = SubResource("CapsuleShape3D_c8o8r")
+
+[node name="Impostor" type="Node3D" parent="." unique_id=548367465]
+metadata/unity_name = "Impostor"
+
+[editable path="halottfa"]

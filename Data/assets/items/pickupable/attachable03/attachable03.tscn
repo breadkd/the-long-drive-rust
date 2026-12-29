@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://b2n15myxxnhvx"]
+
+[ext_resource type="PackedScene" uid="uid://dmw0dips2n6oe" path="res://assets/items/pickupable/attachable03/gkdisz.glb" id="1"]
+[ext_resource type="Material" uid="uid://clon8sh0nhew1" path="res://assets/shared/surfaces/attachablegk/attachablegk.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7xisa"]
+size = Vector3(0.060986757, 0.15225363, 0.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rrgqt"]
+
+[node name="Attachable03" type="Node3D" unique_id=2057622011]
+metadata/unity_name = "Attachable03"
+metadata/unity_source = "Assets/prefabs/pickupable/Attachable03.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=991343949 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.121, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1604081614]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1930776883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.000559, 0.049372, 0)
+shape = SubResource("BoxShape3D_7xisa")
+
+[node name="GKDISZ" parent="." unique_id=1036666303 instance=ExtResource("1")]
+transform = Transform3D(0.387563, 0, 0.921843, -0.921843, 0, 0.387563, 0, -1, 0, 0, -0.1148, 0)
+metadata/unity_name = "GKDISZ"
+
+[node name="Circle" parent="GKDISZ" index="0" unique_id=151743185]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=210953171]
+transform = Transform3D(0.002608, 0, 0, 0, 0.078921, 0, 0, 0, 0.001334, 6e-05, -0.04185, 0)
+mesh = SubResource("BoxMesh_rrgqt")
+metadata/unity_name = "Cube"
+
+[editable path="GKDISZ"]

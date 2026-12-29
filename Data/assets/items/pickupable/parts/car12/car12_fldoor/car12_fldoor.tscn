@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_door_l_upholstery_cream.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_door_l_chrome.res" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_door_l_glass.res" id="3"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_door_l_paint_body.res" id="4"]
+
+[node name="Car12FLDoor" type="Node3D" unique_id=1256078832]
+
+[node name="FLDoorRot" type="Node3D" parent="." unique_id=1760343336]
+
+[node name="car 12fl door upholstery cream" type="MeshInstance3D" parent="FLDoorRot" unique_id=1357629678]
+mesh = ExtResource("1")
+metadata/tld_cond = ["car 12fl door upholstery cream", "coloredleather", true, ["huzat02", "huzat03", "huzat04"]]
+
+[node name="car 12fl door chrome" type="MeshInstance3D" parent="FLDoorRot" unique_id=1890124509]
+mesh = ExtResource("2")
+metadata/tld_cond = ["car 12fl door chrome", "metals", false, []]
+
+[node name="car 12fl door glass" type="MeshInstance3D" parent="FLDoorRot" unique_id=1087315711]
+mesh = ExtResource("3")
+
+[node name="car 12fl door paint body" type="MeshInstance3D" parent="FLDoorRot" unique_id=1991171090]
+mesh = ExtResource("4")
+metadata/tld_cond = ["car 12fl door paint body", "car12paint", true, []]

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://clnwubcawjyda"]
+
+[ext_resource type="ArrayMesh" uid="uid://ci6ev7ur5mb12" path="res://assets/shared/meshes/busz01_meshes/trapdor_003.res" id="1"]
+[ext_resource type="Material" uid="uid://37wyyuy3jfi0" path="res://assets/shared/materials/bus_padlo0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://ca5rolhpxcur4" path="res://assets/shared/meshes/busz01_meshes/trapdor.res" id="3"]
+[ext_resource type="Material" uid="uid://em64rwqdlkau" path="res://assets/items/pickupable/parts/bus01/_shared/bus_aluminium.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_va875"]
+size = Vector3(0.5056014, 0.007135221, 0.76336884)
+
+[node name="BusTrapDoor" type="Node3D" unique_id=1028076498]
+metadata/unity_name = "BusTrapDoor"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus01/BusTrapDoor.prefab"
+
+[node name="trapdor_003" type="MeshInstance3D" parent="." unique_id=1004785047]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99996, 0, 99.99996, 1.2e-05, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "trapdor.003"
+
+[node name="trapdor" type="MeshInstance3D" parent="." unique_id=1588608569]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99996, 0, 99.99996, 1.2e-05, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "trapdor"
+
+[node name="Collider" type="Node3D" parent="." unique_id=59305839 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0035, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1703969886]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1481146538]
+shape = SubResource("BoxShape3D_va875")

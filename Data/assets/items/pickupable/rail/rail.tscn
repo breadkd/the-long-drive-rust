@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://cx1hktixpdcvx"]
+
+[ext_resource type="ArrayMesh" uid="uid://bn676m42bbct1" path="res://assets/items/pickupable/rail/rail_meshes/cube.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rx650"]
+size = Vector3(0.022720464, 0.1630955, 0.29973015)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_khbxm"]
+size = Vector3(0.07058987, 0.045975104, 0.29973015)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g6guu"]
+size = Vector3(0.13948719, 0.023349553, 0.29973015)
+
+[node name="rail" type="Node3D" unique_id=1756958610]
+metadata/unity_name = "rail"
+metadata/unity_source = "Assets/prefabs/pickupable/rail.prefab"
+
+[node name="mesh" type="MeshInstance3D" parent="." unique_id=8916287]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="Collider" type="Node3D" parent="." unique_id=1735838773 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=85890598]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=754844565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013187, 0.150215)
+shape = SubResource("BoxShape3D_rx650")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1791720229 groups=["Metal"]]
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1114134691]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1593366937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.045373, 0.150215)
+shape = SubResource("BoxShape3D_khbxm")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=853852085 groups=["Metal"]]
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=725239924]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=30230003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.08306, 0.150215)
+shape = SubResource("BoxShape3D_g6guu")

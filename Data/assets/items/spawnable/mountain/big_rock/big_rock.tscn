@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://spg2v1amr8or"]
+
+[ext_resource type="PackedScene" uid="uid://b236k7dkmi8n7" path="res://assets/items/spawnable/mountain/big_rock/bigrock0.glb" id="1"]
+[ext_resource type="Material" uid="uid://cipbg7rv4w3j2" path="res://assets/shared/materials/big_rock03.tres" id="2"]
+[ext_resource type="Shape3D" uid="uid://i5yiefvdb28w" path="res://assets/items/spawnable/mountain/big_rock/bigrock0_meshes/collision/cube_006_concave.res" id="3"]
+
+[node name="BigRock" type="Node3D" unique_id=898333901]
+metadata/unity_name = "BigRock"
+metadata/unity_source = "Assets/prefabs/spawnable/mountain/BigRock.prefab"
+
+[node name="Bigrock0" parent="." unique_id=260846805 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Bigrock0"
+
+[node name="Cube_006" parent="Bigrock0" index="0" unique_id=1077328762]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="StaticBody3D" parent="Bigrock0" unique_id=951043752]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="Bigrock0/Collider" unique_id=1797525820]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("3")
+
+[node name="Impostor" type="Node3D" parent="." unique_id=1698876239]
+metadata/unity_name = "Impostor"
+
+[editable path="Bigrock0"]

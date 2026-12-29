@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bl4ceckjqrl6m"]
+
+[ext_resource type="ArrayMesh" uid="uid://u1fpx0h5m0s7" path="res://assets/items/pickupable/music_box/musicbox01_meshes/body.res" id="1"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://5crnh3wi827q" path="res://assets/items/pickupable/music_box/musicbox01_meshes/program.res" id="3"]
+[ext_resource type="Material" uid="uid://bcjfflxsuu5ex" path="res://assets/shared/materials/metal.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://by6syc1ij27eo" path="res://assets/items/pickupable/music_box/musicbox01_meshes/tekero.res" id="5"]
+[ext_resource type="Material" uid="uid://c41abuqmmbnth" path="res://assets/shared/materials/fem4.tres" id="6"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_608ae"]
+radius = 0.06
+height = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4scqd"]
+size = Vector3(0.08997012, 0.062216997, 0.122541204)
+
+[node name="MusicBox" type="Node3D" unique_id=1987773785]
+metadata/unity_name = "MusicBox"
+metadata/unity_source = "Assets/prefabs/pickupable/MusicBox.prefab"
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=156926582]
+transform = Transform3D(1, 0, 0.000272, 0, 1, 0, -0.000272, 0, 1, -0.00016, 0.007117, -0.001312)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Body"
+
+[node name="Program" type="MeshInstance3D" parent="." unique_id=1380902128]
+transform = Transform3D(1, 0.000272, 0, 0, 0, -1, -0.000272, 1, 0, 0.009239, 0.025423, 0.002098)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Program"
+
+[node name="Tekero" type="Node3D" parent="." unique_id=1313272522]
+transform = Transform3D(-1, 0, -0.000272, 0, 1, 0, 0.000272, 0, -1, -0.0252, 0.052867, -0.0245)
+metadata/unity_name = "Tekero"
+
+[node name="mesh" type="MeshInstance3D" parent="Tekero" unique_id=1586566506]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/mesh_part = true
+
+[node name="Collider (1)" type="Node3D" parent="Tekero" unique_id=573946868 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.036, 0, 0)
+metadata/unity_name = "Collider (1)"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Tekero/Collider (1)" unique_id=1291601359]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Capsule" type="CollisionShape3D" parent="Tekero/Collider (1)/Collider" unique_id=972145830]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_608ae")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1630933048 groups=["Metal"]]
+transform = Transform3D(0.000271, 0, -1, 0, 1, 0, 1, 0, 0.000271, 0.00161, 0, 0.000854)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=918270700]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=365857927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03037, 0.001673)
+shape = SubResource("BoxShape3D_4scqd")

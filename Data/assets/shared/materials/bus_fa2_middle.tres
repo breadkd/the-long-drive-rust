@@ -1,0 +1,46 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bht8u6tdw2atf"]
+
+[ext_resource type="Shader" uid="uid://cboy1qpvolh23" path="res://assets/shared/shaders/unity_standard_opaque.gdshader" id="1"]
+[ext_resource type="Texture2D" uid="uid://br778agtcs4me" path="res://assets/shared/textures/wood_albedo.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://eefdgtq14olo" path="res://assets/shared/textures/metal_steel_rusted_1k_normal.png" id="3"]
+
+[resource]
+resource_name = "BusFa2Middle"
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/albedo_color = Color(1, 1, 1, 1)
+shader_parameter/albedo_texture = ExtResource("2")
+shader_parameter/main_uv_scale = Vector2(1, 1)
+shader_parameter/main_uv_offset = Vector2(0, 0)
+shader_parameter/alpha_cutoff = 0.5
+shader_parameter/metallic = 0.0
+shader_parameter/smoothness = 0.25
+shader_parameter/use_metallic_gloss_map = false
+shader_parameter/metallic_gloss_map = null
+shader_parameter/gloss_map_scale = 0.0
+shader_parameter/smoothness_from_albedo_alpha = false
+shader_parameter/use_normal_map = true
+shader_parameter/normal_map = ExtResource("3")
+shader_parameter/normal_scale = 0.5
+shader_parameter/occlusion_map = null
+shader_parameter/occlusion_strength = 0.0
+shader_parameter/use_emission = false
+shader_parameter/emission_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 1.0
+shader_parameter/emission_map = null
+shader_parameter/use_parallax = false
+shader_parameter/parallax_map = null
+shader_parameter/parallax_height = 0.02
+shader_parameter/use_detail = false
+shader_parameter/detail_mask = null
+shader_parameter/use_detail_albedo = false
+shader_parameter/detail_albedo = null
+shader_parameter/use_detail_normal = false
+shader_parameter/detail_normal = null
+shader_parameter/detail_normal_scale = 1.0
+shader_parameter/detail_uv_scale = Vector2(1, 1)
+shader_parameter/detail_uv_offset = Vector2(0, 0)
+shader_parameter/detail_uses_uv2 = false
+metadata/unity_source = "Assets/materials/CarMaterials/bus01/BusFa/BusFa2Middle.mat"
+metadata/unity_shader = "Standard"

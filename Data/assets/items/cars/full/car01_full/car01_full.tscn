@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://drb63lekwl2fm"]
+
+[ext_resource type="PackedScene" uid="uid://crs48cws5nvu5" path="res://assets/items/cars/car01/car01.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cbiixdyuorpo5" path="res://assets/items/pickupable/parts/car01/car01_car01kmh/car01_car01kmh.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bbp8gmycaeg08" path="res://assets/items/pickupable/parts/head_lights/head_light/head_light.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://jvbwkppggiq5" path="res://assets/items/pickupable/parts/car01/car01_front_bumper/car01_front_bumper.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://c7qcy8g0sw2gr" path="res://assets/items/pickupable/parts/plate/plate.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://drs4rdtky77p8" path="res://assets/items/pickupable/parts/car01/car01_rear_bumper/car01_rear_bumper.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://mcbg6mr4miqa" path="res://assets/items/pickupable/parts/mirrors/front_mirror/front_mirror.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://q44jacdlbqon" path="res://assets/items/pickupable/parts/radio01/radio01.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://bumj2peqqa84t" path="res://assets/items/pickupable/parts/napellenzo_left/napellenzo_left.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://dmj557m5k425s" path="res://assets/items/pickupable/parts/napellenzo_right/napellenzo_right.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://b4xq63i6wlxdm" path="res://assets/items/pickupable/parts/car01/car01_frdoor/car01_frdoor.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://0dsn3qjrko2x" path="res://assets/items/pickupable/parts/mirrors/right_mirror/right_mirror.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://ckoppa3x6akem" path="res://assets/items/pickupable/parts/car01/car01_rldoor/car01_rldoor.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://6fwipnajrwao" path="res://assets/items/pickupable/parts/car01/car01_fldoor/car01_fldoor.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://bcdktd0gv3n6w" path="res://assets/items/pickupable/parts/mirrors/left_mirror/left_mirror.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://bgd7omqtgd5of" path="res://assets/items/pickupable/parts/car01/car01_rrdoor/car01_rrdoor.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://j65563o1t177" path="res://assets/items/pickupable/parts/car01/car01_hood/car01_hood.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://cfs8jep8prlyk" path="res://assets/items/pickupable/parts/car01/car01_trunk/car01_trunk.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://cg7ygsyo1n38o" path="res://assets/items/pickupable/parts/car01/car01_kesztyutarto/car01_kesztyutarto.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://vedkqpyu4efh" path="res://assets/items/pickupable/parts/car01/car01_coolant/car01_coolant.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://3wmsykxw2yy2" path="res://assets/items/pickupable/parts/car01/car01_engine/car01_engine.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://ttlbn5mhhc1x" path="res://assets/items/pickupable/parts/variation/wheel/wheel.tscn" id="22"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_10aus"]
+size = Vector3(0.40519732, 0.033904076, 0.46296883)
+
+[node name="Car01Full" unique_id=1673170404 instance=ExtResource("1")]
+metadata/unity_name = "Car01Full"
+metadata/unity_source = "Assets/prefabs/cars/full/Car01Full.prefab"
+
+[node name="Box2" type="CollisionShape3D" parent="Trigger" parent_id_path=PackedInt32Array(1883311029) index="1" unique_id=860157828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.705646, 0.268516)
+shape = SubResource("BoxShape3D_10aus")
+
+[node name="skoda100kmh01" parent="Slots/KMHMeterSlot" parent_id_path=PackedInt32Array(180715312) index="2" unique_id=693814175 instance=ExtResource("2")]
+metadata/unity_name = "skoda100kmh01"
+
+[node name="HeadLight" parent="Slots/HeadLightLeft" parent_id_path=PackedInt32Array(285472116) index="3" unique_id=1028679812 instance=ExtResource("3")]
+transform = Transform3D(100.00008, 0, 0, 0, 100.000046, 0, 0, 0, 100.000046, 0, 0, 0)
+
+[node name="HeadLight" parent="Slots/HeadLightRightT" parent_id_path=PackedInt32Array(1230412044) index="3" unique_id=1195557427 instance=ExtResource("3")]
+transform = Transform3D(100.00008, 0, 0, 0, 100.000046, 0, 0, 0, 100.000046, 0, 0, 0)
+
+[node name="FrontBumper" parent="Slots/FrontBumperSlot" parent_id_path=PackedInt32Array(1269728356) index="2" unique_id=1174233024 instance=ExtResource("4")]
+metadata/unity_name = "FrontBumper"
+
+[node name="plate" parent="Slots/FrontBumperSlot/FrontBumper/PlateAttach" parent_id_path=PackedInt32Array(1174233024, 1953494918) index="1" unique_id=417702430 instance=ExtResource("5")]
+
+[node name="RearBumper" parent="Slots/RearBumperSlot" parent_id_path=PackedInt32Array(302524829) index="2" unique_id=1699892102 instance=ExtResource("6")]
+metadata/unity_name = "RearBumper"
+
+[node name="FrontMirror" parent="Slots/FrontMirrorCraft" parent_id_path=PackedInt32Array(1211631172) index="2" unique_id=1840100497 instance=ExtResource("7")]
+
+[node name="Radio" parent="Slots/RadioSlot" parent_id_path=PackedInt32Array(1390641288) index="2" unique_id=754122362 instance=ExtResource("8")]
+metadata/unity_name = "Radio"
+
+[node name="NapellenzoLeft" parent="Slots/NapellenzoLeftSlot" parent_id_path=PackedInt32Array(1744074389) index="1" unique_id=325910583 instance=ExtResource("9")]
+
+[node name="NapellenzoRight" parent="Slots/NapellenzoRightSlot" parent_id_path=PackedInt32Array(2040897215) index="1" unique_id=1176662831 instance=ExtResource("10")]
+
+[node name="FRDoor" parent="Slots/FRDoorSlot" parent_id_path=PackedInt32Array(1886203370) index="2" unique_id=502690826 instance=ExtResource("11")]
+metadata/unity_name = "FRDoor"
+
+[node name="RightMirror" parent="Slots/FRDoorSlot/FRDoor/FRDoorRot/FRDoor/RightMirrorCraft/RightMirrorCollider" parent_id_path=PackedInt32Array(502690826, 323121800) index="1" unique_id=201380134 instance=ExtResource("12")]
+transform = Transform3D(1, 0, 1e-06, 0, 1, 1e-06, -1e-06, -1e-06, 1, 0, 0, 0)
+
+[node name="RLDoor" parent="Slots/RLDoorSlot" parent_id_path=PackedInt32Array(384544720) index="2" unique_id=1380373443 instance=ExtResource("13")]
+metadata/unity_name = "RLDoor"
+
+[node name="FLDoor" parent="Slots/FLDoorSlot" parent_id_path=PackedInt32Array(1539436791) index="2" unique_id=1064146033 instance=ExtResource("14")]
+metadata/unity_name = "FLDoor"
+
+[node name="LeftMirror" parent="Slots/FLDoorSlot/FLDoor/FLDoorRot/FLDoor/RightMirrorCollider" parent_id_path=PackedInt32Array(1064146033, 1818669845) index="1" unique_id=1867026522 instance=ExtResource("15")]
+
+[node name="RRDoor" parent="Slots/RRDoorSlot" parent_id_path=PackedInt32Array(1439719023) index="2" unique_id=1182531472 instance=ExtResource("16")]
+metadata/unity_name = "RRDoor"
+
+[node name="Hood" parent="Slots/HoodSlot" parent_id_path=PackedInt32Array(1796657593) index="2" unique_id=495517006 instance=ExtResource("17")]
+metadata/unity_name = "Hood"
+
+[node name="Trunk" parent="Slots/TrunkSlot" parent_id_path=PackedInt32Array(1653329907) index="2" unique_id=650591477 instance=ExtResource("18")]
+metadata/unity_name = "Trunk"
+
+[node name="Kesztyutarto" parent="Slots/KesztyutartoSlot" parent_id_path=PackedInt32Array(1005506644) index="2" unique_id=671382842 instance=ExtResource("19")]
+metadata/unity_name = "Kesztyutarto"
+
+[node name="CsodaCoolantTank" parent="Slots/CoolantSlot" parent_id_path=PackedInt32Array(945878093) index="1" unique_id=369610348 instance=ExtResource("20")]
+metadata/unity_name = "CsodaCoolantTank"
+
+[node name="Car01Engine" parent="Slots/EngineSlot" parent_id_path=PackedInt32Array(1868691910) index="2" unique_id=1533976374 instance=ExtResource("21")]
+
+[node name="plate" parent="Slots/RearLicensePlate" parent_id_path=PackedInt32Array(971315520) index="1" unique_id=2146085892 instance=ExtResource("5")]
+
+[node name="Wheel" parent="car1/TRRROT/TRR" parent_id_path=PackedInt32Array(555551178) index="2" unique_id=785055569 instance=ExtResource("22")]
+
+[node name="Wheel" parent="car1/TFRROT/TFR" parent_id_path=PackedInt32Array(1909770914) index="2" unique_id=110582805 instance=ExtResource("22")]
+
+[node name="Wheel" parent="car1/TRLROT/TRL" parent_id_path=PackedInt32Array(655156942) index="2" unique_id=631313824 instance=ExtResource("22")]
+
+[node name="Wheel" parent="car1/TFLROT/TFL" parent_id_path=PackedInt32Array(1691435650) index="2" unique_id=1835197086 instance=ExtResource("22")]
+
+[editable path="Slots/FrontBumperSlot/FrontBumper"]
+[editable path="Slots/FRDoorSlot/FRDoor"]
+[editable path="Slots/FLDoorSlot/FLDoor"]
+[editable path="car1/TRRROT/tire2kerekagyblend"]
+[editable path="car1/TFRROT/tire2kerekagyblend"]
+[editable path="car1/TRLROT/tire2kerekagyblend"]
+[editable path="car1/TFLROT/tire2kerekagyblend"]

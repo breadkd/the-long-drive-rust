@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://se70ith5x08c"]
+
+[node name="PlusWheelToKeepAwake" type="Node3D" unique_id=244917274]
+metadata/unity_name = "PlusWheelToKeepAwake"
+metadata/unity_layer = "skystuff"
+metadata/unity_wheel_collider = {
+"disabled": false,
+"meta_only": true,
+"radius": 0.1,
+"trigger": false,
+"type": "WheelCollider",
+"xf": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+}
+metadata/unity_source = "Assets/prefabs/PlusWheelToKeepAwake.prefab"

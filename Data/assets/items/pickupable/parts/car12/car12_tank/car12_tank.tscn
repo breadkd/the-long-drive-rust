@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_tank_dark_inside.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_tank_cap_rim_silver.res" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_tank_neck.res" id="3"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_tank_neck_hole.res" id="4"]
+
+[node name="Car12Tank" type="Node3D" unique_id=578108613]
+
+[node name="fuel tank" type="MeshInstance3D" parent="." unique_id=15230675]
+mesh = ExtResource("1")
+metadata/tld_cond = ["x dark inside", "darkmetal", false, []]
+
+[node name="TankCapModel" type="MeshInstance3D" parent="." unique_id=467708208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10442951, 0.135782, -0.023602366)
+mesh = ExtResource("2")
+metadata/tld_cond = ["x rim silver", "metals", false, []]
+
+[node name="TankCapClosed" type="Node3D" parent="." unique_id=719841130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10442951, 0.135782, -0.023602366)
+
+[node name="TankCapOpen" type="Node3D" parent="." unique_id=580075420]
+transform = Transform3D(0.9391202, 0.0327948, 0.34202012, -0.034899496, 0.99939084, 0, -0.34181178, -0.01193633, 0.9396926, 0.23942952, 0.13778201, 0.011397634)
+
+[node name="neck" type="MeshInstance3D" parent="." unique_id=2033371071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10442951, 0.13146126, -0.023602366)
+mesh = ExtResource("3")
+metadata/tld_cond = ["neck", "metals", false, []]
+
+[node name="neck hole" type="MeshInstance3D" parent="." unique_id=316362395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10442951, 0.13146126, -0.023602366)
+mesh = ExtResource("4")

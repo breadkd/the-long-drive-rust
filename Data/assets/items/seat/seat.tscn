@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bx0kughml28ub"]
+
+[node name="Seat" type="Node3D" unique_id=342055690]
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+metadata/unity_source = "Assets/prefabs/Seat.prefab"
+
+[node name="SitPos" type="Node3D" parent="." unique_id=285010829]
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"

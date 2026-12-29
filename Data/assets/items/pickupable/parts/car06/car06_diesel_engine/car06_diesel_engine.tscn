@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://dj11atuwk10xf"]
+
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://bys6curtnw1wd" path="res://assets/shared/meshes/car06_meshes/engine_cap.res" id="2"]
+[ext_resource type="Material" uid="uid://bcjfflxsuu5ex" path="res://assets/shared/materials/metal.tres" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://brjsongkmool8" path="res://assets/shared/meshes/car02_meshes/engine_cap.res" id="4"]
+[ext_resource type="Material" uid="uid://cxvy4nn4rrq6t" path="res://assets/shared/materials/tavccso03.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://b25dqj7ti7qhq" path="res://assets/shared/meshes/car06_meshes/cooling_fan.res" id="6"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://cfvtnx031oiaq" path="res://assets/shared/meshes/car06_meshes/engine_diesel.res" id="8"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://clgqift2np5o0" path="res://assets/shared/meshes/car06_meshes/engine_diesel_02.res" id="10"]
+[ext_resource type="Material" uid="uid://bjuijlmg1bfwn" path="res://assets/shared/materials/metal2_3_old.tres" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://cekfafmyshkwh" path="res://assets/shared/meshes/car06_meshes/engine_diesel_03.res" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://sw68sp6i8bi2" path="res://assets/shared/meshes/car06_meshes/diesel_engine_bottom_hole.res" id="13"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="14"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bowvd"]
+size = Vector3(0.39501834, 0.25634456, 0.48640388)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_010ko"]
+radius = 0.2
+
+[node name="Car06DieselEngine" type="Node3D" unique_id=2030593834]
+metadata/unity_name = "Car06DieselEngine"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car06/Car06DieselEngine.prefab"
+
+[node name="TMove" type="Node3D" parent="." unique_id=24470236]
+metadata/unity_name = "TMove"
+
+[node name="TankCap" parent="TMove" unique_id=1874327601 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.2342, 0.1368, -0.1881)
+
+[node name="engine cap" type="MeshInstance3D" parent="TMove" unique_id=1073172921]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.2337, 0.0986, -0.1882)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "engine cap"
+
+[node name="Closed" type="Node3D" parent="TMove" unique_id=667362672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2337, 0.0986, -0.1882)
+metadata/unity_name = "Closed"
+
+[node name="Open" type="Node3D" parent="TMove" unique_id=1217661375]
+transform = Transform3D(0.556255, -0.080263, -0.827127, 0.013801, 0.99608, -0.087376, 0.830897, 0.037188, 0.555182, 0.157, 0.1096, -0.1603)
+metadata/unity_name = "Open"
+
+[node name="TankCap (1)" parent="TMove" unique_id=784747507 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 0.252759, 0.967529, 0, 0.967529, -0.252759, 0.222665, -0.241626, -0.106818)
+metadata/unity_name = "TankCap (1)"
+
+[node name="TankCapClosed (1)" type="Node3D" parent="TMove" unique_id=743088917]
+transform = Transform3D(-100.00019, 1.1e-05, 5.5e-05, 5.6e-05, 25.275915, 96.7528, -4e-06, 96.7528, -25.275917, 0.463427, 0.091749, -0.461263)
+metadata/unity_name = "TankCapClosed (1)"
+
+[node name="TankCap (2)" type="MeshInstance3D" parent="TMove" unique_id=2064689019]
+transform = Transform3D(100.0001, 1.1e-05, -5.5e-05, -5.6e-05, 25.27592, -96.7528, 4e-06, 96.7528, 25.275925, 0.463427, 0.091749, -0.461263)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "TankCap (2)"
+
+[node name="TankCapOpen (1)" type="Node3D" parent="TMove" unique_id=379437400]
+transform = Transform3D(-86.367805, 50.404522, 6.8e-05, 19.105642, 32.737106, 92.53776, 46.643337, 79.922745, -37.904404, 0.3308, 0.026, -0.5213)
+metadata/unity_name = "TankCapOpen (1)"
+
+[node name="GameObject" type="Node3D" parent="TMove" unique_id=2065978223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.042078, -0.074395, -0.465413)
+metadata/unity_name = "GameObject"
+
+[node name="cooling fan" type="MeshInstance3D" parent="TMove/GameObject" unique_id=578262620]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.1778, 0.347)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "cooling fan"
+
+[node name="engine diesel" type="MeshInstance3D" parent="TMove" unique_id=1118300571]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.24242, 0.12818, -0.120773)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "engine diesel"
+
+[node name="engine diesel 02" type="MeshInstance3D" parent="TMove" unique_id=432247657]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.24242, 0.12818, -0.120773)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "engine diesel 02"
+
+[node name="engine diesel 03" type="MeshInstance3D" parent="TMove" unique_id=1285037452]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.24242, 0.12818, -0.120773)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "engine diesel 03"
+
+[node name="Collider" type="Node3D" parent="." unique_id=820307754 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.965759, 0.259441, 0, -0.259441, 0.965759, 0.165, -0.05, -0.082)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1430427844]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=548012598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029287, 0.028171, -0.099112)
+shape = SubResource("BoxShape3D_bowvd")
+
+[node name="soundStimul" type="Node3D" parent="." unique_id=315478204]
+metadata/unity_name = "soundStimul"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="soundStimul" unique_id=853071847]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="soundStimul/Trigger" unique_id=1253441170]
+shape = SubResource("SphereShape3D_010ko")
+
+[node name="diesel engine bottom hole" type="MeshInstance3D" parent="." unique_id=1436903078]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.24242, 0.12818, -0.120773)
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("14")
+metadata/unity_name = "diesel engine bottom hole"

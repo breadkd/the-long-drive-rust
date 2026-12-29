@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://77xh1q61sqdc"]
+
+[ext_resource type="ArrayMesh" uid="uid://bwnbgyfb5b2lv" path="res://assets/shared/meshes/haz02_meshes/cube_145.res" id="1"]
+[ext_resource type="Material" uid="uid://cpo3c7ix67i23" path="res://assets/shared/materials/fa2.tres" id="2"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_coey1"]
+size = Vector3(0.061000008, 0.011000002, 0.0004999991)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6p8lp"]
+
+[node name="deszka hosszu" type="Node3D" unique_id=918394029]
+metadata/unity_name = "deszka hosszu"
+metadata/unity_source = "Assets/prefabs/pickupable/deszka hosszu.prefab"
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1226446465]
+transform = Transform3D(-80, 1e-06, -1e-06, 1e-06, 80.00001, -3e-06, 1e-06, -3e-06, -80.00001, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1394271190 groups=["Wood"]]
+transform = Transform3D(80, 0, 0, 0, 80, 0, 0, 0, 80, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=819940802]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=911655754]
+shape = SubResource("BoxShape3D_coey1")
+
+[node name="Cube (1)" type="MeshInstance3D" parent="." unique_id=1861541620]
+transform = Transform3D(4.8217, 0, 0, 0, 0.844, 0, 0, 0, 0.0125, 0, 0, 0)
+layers = 128
+mesh = SubResource("BoxMesh_6p8lp")
+surface_material_override/0 = ExtResource("3")
+metadata/unity_name = "Cube (1)"
+metadata/unity_layer = "displacement"

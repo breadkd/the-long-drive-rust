@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://umyobng1xhjk"]
+
+[ext_resource type="PackedScene" uid="uid://cla65a4udtj8g" path="res://assets/items/cars/full/car09full/car09full.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://dwe0wlhm3groy" path="res://assets/items/pickupable/parts/mirrors/car09_rmirror/car09_rmirror.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://d4gr8v20d08e5" path="res://assets/items/pickupable/parts/mirrors/car09_lmirror/car09_lmirror.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://c7qcy8g0sw2gr" path="res://assets/items/pickupable/parts/plate/plate.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://gbtf6ce5c7wc" path="res://assets/items/pickupable/parts/car10/car10_kmh2/car10_kmh2.tscn" id="5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nuon6"]
+size = Vector3(0.40519732, 0.107733965, 0.010968387)
+
+[node name="Car09full_slide" unique_id=923477357 instance=ExtResource("1")]
+metadata/unity_name = "Car09full_slide"
+metadata/unity_source = "Assets/prefabs/cars/full/Car09full_slide.prefab"
+
+[node name="Box3" type="CollisionShape3D" parent="Trigger" parent_id_path=PackedInt32Array(1004838023) index="2" unique_id=1611815484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.414997, -0.607839)
+shape = SubResource("BoxShape3D_nuon6")
+
+[node name="Car09RMirror2" parent="Slots/FRDoorSlot/Car09FRDoor/DoorRot/FRDoor/RightMirrorCollider" parent_id_path=PackedInt32Array(879506822, 1324066511) index="2" unique_id=806249565 instance=ExtResource("2")]
+
+[node name="Car09LMirror2" parent="Slots/FLDoorSlot/Car09FLDoor/DoorRot/FLDoor/RightMirrorCollider" parent_id_path=PackedInt32Array(1269472860, 842416613) index="2" unique_id=1092447494 instance=ExtResource("3")]
+
+[node name="plate2" parent="Slots/FrontBumperSlot/Car09FrontBumper/LicensePlate" parent_id_path=PackedInt32Array(2103798331, 216028078) index="2" unique_id=417702430 instance=ExtResource("4")]
+
+[node name="Car10Kmh" parent="Slots/KMHSlotKmh" parent_id_path=PackedInt32Array(275550624) index="2" unique_id=1791622188]
+visible = false
+
+[node name="Car10Kmh2" parent="Slots/KMHSlotKmh" parent_id_path=PackedInt32Array(275550624) index="3" unique_id=169826746 instance=ExtResource("5")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Car09RearSeat" parent="Slots/RearSeatSlot1L" parent_id_path=PackedInt32Array(727500445) index="2" unique_id=1722934054]
+visible = false
+
+[node name="Car09RearSeat" parent="Slots/RearSeatSlot1M" parent_id_path=PackedInt32Array(1981749147) index="2" unique_id=1565976961]
+visible = false
+
+[node name="Car09RearSeat" parent="Slots/RearSeatSlot1R" parent_id_path=PackedInt32Array(2066470904) index="2" unique_id=1908569399]
+visible = false
+
+[node name="Car09RearSeat" parent="Slots/RearSeatSlot2L" parent_id_path=PackedInt32Array(128668681) index="2" unique_id=550924118]
+visible = false
+
+[node name="Car09RearSeat" parent="Slots/RearSeatSlot2M" parent_id_path=PackedInt32Array(1204700138) index="2" unique_id=1512196294]
+visible = false
+
+[node name="Car09RearSeat" parent="Slots/RearSeatSlot2R" parent_id_path=PackedInt32Array(1423093874) index="2" unique_id=895515588]
+visible = false
+
+[node name="Car09SideDoor (1)" parent="Slots/SideDoorSlot" parent_id_path=PackedInt32Array(875010247) index="2" unique_id=1935446917]
+visible = false
+
+[node name="Car09SlideDoor" parent="Slots/SideDoorSlot" parent_id_path=PackedInt32Array(875010247) index="3" unique_id=52221066]
+visible = true
+
+[node name="plate2" parent="Slots/TrunkSlot/Car09RearDoor/Door/LicenseAttach" parent_id_path=PackedInt32Array(1194316547, 1974914309) index="2" unique_id=2057088901 instance=ExtResource("4")]
+
+[editable path="CarStuff/TRRROT/tire2kerekagyblend"]
+[editable path="CarStuff/TFRROT/tire2kerekagyblend"]
+[editable path="CarStuff/TRLROT/tire2kerekagyblend"]
+[editable path="CarStuff/TFLROT/tire2kerekagyblend"]
+[editable path="CarStuff/InteractLight"]
+[editable path="Slots/FRDoorSlot/Car09FRDoor"]
+[editable path="Slots/FLDoorSlot/Car09FLDoor"]
+[editable path="Slots/FrontBumperSlot/Car09FrontBumper"]
+[editable path="Slots/KMHSlotKmh/Car10Kmh"]
+[editable path="Slots/RearSeatSlot1L/Car09RearSeat"]
+[editable path="Slots/RearSeatSlot1M/Car09RearSeat"]
+[editable path="Slots/RearSeatSlot1R/Car09RearSeat"]
+[editable path="Slots/RearSeatSlot2L/Car09RearSeat"]
+[editable path="Slots/RearSeatSlot2M/Car09RearSeat"]
+[editable path="Slots/RearSeatSlot2R/Car09RearSeat"]
+[editable path="Slots/SideDoorSlot/Car09SideDoor (1)"]
+[editable path="Slots/SideDoorSlot/Car09SlideDoor"]
+[editable path="Slots/TrunkSlot/Car09RearDoor"]
+[editable path="Slots/TrunkSlot/Car09RearDoor/Door/LicenseAttach/plate"]
+[editable path="Slots/TrunkSlot/Car09RearDoor/Door/LicenseAttach/plate/ID table"]
+[editable path="Slots/SeparatorSlot/Car09Separator"]

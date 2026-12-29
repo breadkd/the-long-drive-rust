@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bdy8mdi0xi008"]
+
+[ext_resource type="ArrayMesh" uid="uid://2evw340n1iqj" path="res://assets/shared/meshes/lamp_meshes/lamp1.res" id="1"]
+[ext_resource type="Material" uid="uid://bo008usiqj08q" path="res://assets/shared/materials/lamp.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dihm35wtlcct3" path="res://assets/shared/meshes/lamp_meshes/lamp2.res" id="3"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gewek"]
+size = Vector3(0.0015, 0.0005, 0.0015)
+
+[node name="BusHeadLight" type="Node3D" unique_id=425380716]
+metadata/unity_name = "BusHeadLight"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/HeadLights/BusHeadLight.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1733331003]
+transform = Transform3D(-1e-06, 0, 1, 1, -1e-06, 1e-06, 1e-06, 1, 0, 0, 0, -2e-06)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=479887790]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=904723445]
+shape = SubResource("BoxShape3D_gewek")
+
+[node name="Tompitott" type="Node3D" parent="." unique_id=1076897538]
+transform = Transform3D(0.01, 0, 0, 0, 0.009863, 0.00165, 0, -0.00165, 0.009863, 6.4e-05, -0.000388, -0.000925)
+metadata/unity_name = "Tompitott"
+
+[node name="Fenyszoro" type="Node3D" parent="." unique_id=2120181259]
+transform = Transform3D(0.01, 0, 0, 0, 0.009863, 0.00165, 0, -0.00165, 0.009863, 6.4e-05, -0.000388, -0.000925)
+metadata/unity_name = "Fenyszoro"
+
+[node name="Lamp1" type="MeshInstance3D" parent="." unique_id=74516483]
+transform = Transform3D(-1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Lamp1"
+
+[node name="Lamp2" type="MeshInstance3D" parent="." unique_id=353389335]
+transform = Transform3D(-1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Lamp2"

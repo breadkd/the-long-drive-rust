@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://vkdnkcp0v6f6"]
+
+[ext_resource type="ArrayMesh" uid="uid://dalhgyqxsljc2" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02bremsplexi.res" id="1"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://tb77cpshpl6o" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02bremsszamlap.res" id="3"]
+[ext_resource type="Material" uid="uid://10hq2ny4ebk1" path="res://assets/items/pickupable/parts/bus02/bus02_brake/bus02_brake.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://bb5e7ilguhned" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02bremstok.res" id="5"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="6"]
+
+[node name="Bus02Brake" type="Node3D" unique_id=519234474]
+metadata/unity_name = "Bus02Brake"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/Bus02Brake.prefab"
+
+[node name="Bus02BremsPlexi" type="MeshInstance3D" parent="." unique_id=261595156]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Bus02BremsPlexi"
+
+[node name="Bus02BremsSzamlap" type="MeshInstance3D" parent="." unique_id=117692612]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Bus02BremsSzamlap"
+metadata/lit_mat = "res://assets/shared/materials/lit/bus02brakeon__bus02_brake.tres"
+
+[node name="Bus02BremsTok" type="MeshInstance3D" parent="." unique_id=1910974018]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Bus02BremsTok"

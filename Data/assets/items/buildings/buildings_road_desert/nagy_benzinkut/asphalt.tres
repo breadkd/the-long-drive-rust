@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bxmqxuwai7bgp"]
+
+[ext_resource type="Shader" uid="uid://djcimnkfbsaap" path="res://assets/items/buildings/buildings_road_desert/nagy_benzinkut/asphalt_pbr.gdshader" id="1"]
+[ext_resource type="Texture2D" uid="uid://bhjoxc65nhjao" path="res://assets/libraries/main/conditionmaterials/asphalt4_2x2_1k_albedo.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c1olg5rng7cal" path="res://assets/shared/textures/asphalt4_2x2_1k_normal.png" id="3"]
+
+[resource]
+resource_name = "Asphalt"
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/tile_m = 2.5
+shader_parameter/depth = 0.035
+shader_parameter/steps = 14
+shader_parameter/tint = Color(0.92, 0.9, 0.88, 1)
+shader_parameter/dust = Color(0.72, 0.6, 0.43, 1)
+shader_parameter/dust_amount = 0.2
+shader_parameter/normal_strength = 1.2
+metadata/unity_source = "Assets/materials/epulet/Asphalt.mat"
+metadata/unity_shader = "Standard"

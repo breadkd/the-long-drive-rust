@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://h5x3ddnx4xc5"]
+
+[ext_resource type="PackedScene" uid="uid://hce8mori4eec" path="res://assets/items/pickupable/ammo/screwdriver/screwdriver.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sd"]
+size = Vector3(0.036, 0.036, 0.25)
+
+[node name="Screwdriver" type="Node3D" unique_id=1178530379]
+
+[node name="Model" parent="." unique_id=262540522 instance=ExtResource("1")]
+
+[node name="Box" type="CollisionShape3D" parent="." unique_id=1902823840]
+shape = SubResource("BoxShape3D_sd")

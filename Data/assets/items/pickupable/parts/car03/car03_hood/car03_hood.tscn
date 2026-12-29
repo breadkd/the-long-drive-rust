@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://41xsqlwf0mpg"]
+
+[ext_resource type="ArrayMesh" uid="uid://cw4fjvg3m862s" path="res://assets/shared/meshes/car03_meshes/hood.res" id="1"]
+[ext_resource type="Material" uid="uid://cpcthys4rjjic" path="res://assets/shared/materials/def_tarbanc.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7b0hr"]
+size = Vector3(1.2, 0.90091133, 0.07816269)
+
+[node name="Car03Hood" type="Node3D" unique_id=1263726512]
+metadata/unity_name = "Car03Hood"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car03/Car03Hood.prefab"
+
+[node name="HoodRot" type="Node3D" parent="." unique_id=336514921]
+metadata/unity_name = "HoodRot"
+
+[node name="hood" type="MeshInstance3D" parent="HoodRot" unique_id=297458071]
+transform = Transform3D(0, 2.2e-05, 100.00003, -100.00011, 0, 0, 0, -100.00007, 2.2e-05, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "hood"
+
+[node name="Collider" type="Node3D" parent="HoodRot" unique_id=1681846574]
+transform = Transform3D(0, -0.134848, -0.990866, 1, 0, 0, 0, -0.990866, 0.134848, -0.1, 0, -0.491)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="HoodRot/Collider" unique_id=1450182957]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="HoodRot/Collider/Collider" unique_id=1414964356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.049544, 0.017817)
+shape = SubResource("BoxShape3D_7b0hr")

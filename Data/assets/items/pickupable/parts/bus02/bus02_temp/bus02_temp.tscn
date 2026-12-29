@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://bswktw5y55jj2"]
+
+[ext_resource type="ArrayMesh" uid="uid://e01l670y64b2" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02temptok.res" id="1"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dcixpmf2ph0ph" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02tempszamlap.res" id="3"]
+[ext_resource type="Material" uid="uid://xtukqrk3o0gs" path="res://assets/items/pickupable/parts/bus02/bus02_temp/bus02_temp.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://dounq7x174xxe" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02tempplexi.res" id="5"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://dwjrsbg315lf8" path="res://assets/items/pickupable/parts/bus02/_shared/bus02kmh_meshes/bus02tempmutato.res" id="7"]
+[ext_resource type="Material" uid="uid://b2kguyofk25vj" path="res://assets/shared/materials/mutato_red.tres" id="8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_euiw7"]
+size = Vector3(0.06496769, 0.063457385, 0.023377903)
+
+[node name="Bus02Temp" type="Node3D" unique_id=834322992]
+metadata/unity_name = "Bus02Temp"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/Bus02Temp.prefab"
+
+[node name="Bus02TempTok" type="MeshInstance3D" parent="." unique_id=2143302569]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Bus02TempTok"
+
+[node name="Bus02TempSzamlap" type="MeshInstance3D" parent="." unique_id=146309872]
+transform = Transform3D(-1, 0, 0, 0, 0.80696, 0.590606, 0, 0.590606, -0.80696, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Bus02TempSzamlap"
+metadata/lit_mat = "res://assets/shared/materials/lit/bus02tempon__bus02_temp.tres"
+
+[node name="Bus02TempPlexi" type="MeshInstance3D" parent="." unique_id=702662769]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Bus02TempPlexi"
+
+[node name="Mutato" type="Node3D" parent="." unique_id=1579605414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004102, 0.00103)
+metadata/unity_name = "Mutato"
+
+[node name="Bus02TempMutato" type="MeshInstance3D" parent="Mutato" unique_id=1589584944]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "Bus02TempMutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatoredon__mutato_red.tres"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1100652381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0123, 0.004)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=840682839]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=2077097885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.011013)
+shape = SubResource("BoxShape3D_euiw7")

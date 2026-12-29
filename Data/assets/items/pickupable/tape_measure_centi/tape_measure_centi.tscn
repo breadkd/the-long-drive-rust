@@ -1,0 +1,193 @@
+[gd_scene format=3 uid="uid://bxvr1p86gvsdi"]
+
+[ext_resource type="Material" uid="uid://1debe6aoulo" path="res://assets/items/pickupable/tape_measure_centi/kapcsolo_sarga.tres" id="1"]
+[ext_resource type="Material" uid="uid://buxm3o24o8kuy" path="res://assets/shared/materials/kapcsolo_feher.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://by0n3v5bvyy2h" path="res://assets/items/pickupable/tape_measure_centi/centi_meshes/body.res" id="3"]
+[ext_resource type="Material" uid="uid://c6bmokd02782h" path="res://assets/shared/surfaces/regilampametal/regilampametal.tres" id="4"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://cstddms6aitrl" path="res://assets/items/pickupable/tape_measure_centi/centi_meshes/label.res" id="6"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://df70gq0f2okcy" path="res://assets/items/pickupable/tape_measure_centi/centi2_meshes/body.res" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://bx8j7tc40kyii" path="res://assets/items/pickupable/tape_measure_centi/centi2_meshes/bodyfekete.res" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://bxjvfojy6hl3d" path="res://assets/items/pickupable/tape_measure_centi/centi2_meshes/feher.res" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://b4oa2wqa5yc1n" path="res://assets/items/pickupable/tape_measure_centi/centi_meshes/end.res" id="11"]
+[ext_resource type="Material" uid="uid://gfakvbmhulji" path="res://assets/shared/materials/metal2_1_used.tres" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://exq4j2yhfjt3" path="res://assets/items/pickupable/tape_measure_centi/centi2_meshes/end.res" id="13"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0elh3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qpiyv"]
+size = Vector3(0.025646172, 0.08588298, 0.093730606)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_neyko"]
+size = Vector3(0.020732831, 0.09714693, 0.092557274)
+
+[node name="TapeMeasureCenti" type="Node3D" unique_id=1697889553 groups=["Metal"]]
+metadata/unity_name = "TapeMeasureCenti"
+metadata/unity_source = "Assets/prefabs/pickupable/TapeMeasureCenti.prefab"
+
+[node name="MoveDef" type="Node3D" parent="." unique_id=584419913]
+metadata/unity_name = "MoveDef"
+
+[node name="RandomBody" type="Node3D" parent="." unique_id=1656055237]
+metadata/unity_name = "RandomBody"
+
+[node name="RandomBodyMetal" type="Node3D" parent="." unique_id=373556720]
+metadata/unity_name = "RandomBodyMetal"
+
+[node name="RandomStripe" type="Node3D" parent="." unique_id=414104594]
+metadata/unity_name = "RandomStripe"
+
+[node name="RandomUnit" type="Node3D" parent="." unique_id=2030987084]
+metadata/unity_name = "RandomUnit"
+
+[node name="RandomLength" type="Node3D" parent="." unique_id=1873379731]
+metadata/unity_name = "RandomLength"
+
+[node name="KeepActive" type="Node3D" parent="." unique_id=1540426692]
+metadata/unity_name = "KeepActive"
+
+[node name="Move2" type="Node3D" parent="KeepActive" unique_id=27078549]
+metadata/unity_name = "Move2"
+
+[node name="Move" type="Node3D" parent="KeepActive/Move2" unique_id=868456110]
+metadata/unity_name = "Move"
+
+[node name="SegmentYellow" type="Node3D" parent="KeepActive/Move2/Move" unique_id=1670450726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0031, 0.085)
+visible = false
+metadata/unity_name = "SegmentYellow"
+
+[node name="Cube" type="MeshInstance3D" parent="KeepActive/Move2/Move/SegmentYellow" unique_id=1469295220]
+transform = Transform3D(0.013, 0, 0, 0, 0.0025, 0, 0, 0, 1, 0, 0, -0.5)
+mesh = SubResource("BoxMesh_0elh3")
+surface_material_override/0 = ExtResource("1")
+metadata/unity_name = "Cube"
+
+[node name="SegmentWhite" type="Node3D" parent="KeepActive/Move2/Move" unique_id=592899055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0031, 0.085)
+visible = false
+metadata/unity_name = "SegmentWhite"
+
+[node name="Cube" type="MeshInstance3D" parent="KeepActive/Move2/Move/SegmentWhite" unique_id=1687672222]
+transform = Transform3D(0.013, 0, 0, 0, 0.0025, 0, 0, 0, 1, 0, 0, -0.5)
+mesh = SubResource("BoxMesh_0elh3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube"
+
+[node name="TextUnit" type="Node3D" parent="KeepActive/Move2/Move" unique_id=901512160]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.001702, 0)
+visible = false
+metadata/unity_name = "TextUnit"
+
+[node name="TextUnitText" type="Node3D" parent="KeepActive/Move2/Move/TextUnit" unique_id=422716989]
+transform = Transform3D(1, 2e-06, 0, 0, -1e-06, 1, 2e-06, -1, -1e-06, 0, 0.0015, 0)
+metadata/unity_name = "TextUnitText"
+
+[node name="CENTI" type="Node3D" parent="KeepActive/Move2/Move" unique_id=133558562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0031, -0.0046)
+metadata/unity_name = "CENTI"
+
+[node name="Body1C" type="MeshInstance3D" parent="KeepActive/Move2/Move/CENTI" unique_id=433220109]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Body1C"
+
+[node name="Body1M" type="MeshInstance3D" parent="KeepActive/Move2/Move/CENTI" unique_id=1754528723]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Body1M"
+
+[node name="Label" type="MeshInstance3D" parent="KeepActive/Move2/Move/CENTI" unique_id=1653765042]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "Label"
+
+[node name="Collider1" type="Node3D" parent="KeepActive/Move2/Move/CENTI" unique_id=701327900 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0031, 0.0046)
+metadata/unity_name = "Collider1"
+
+[node name="Collider" type="StaticBody3D" parent="KeepActive/Move2/Move/CENTI/Collider1" unique_id=954959042]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KeepActive/Move2/Move/CENTI/Collider1/Collider" unique_id=1699661315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001651, 0.032388, 0.041968)
+shape = SubResource("BoxShape3D_qpiyv")
+
+[node name="CENTI2" type="Node3D" parent="KeepActive/Move2/Move" unique_id=528586854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0031, -0.0046)
+metadata/unity_name = "CENTI2"
+
+[node name="Body2C" type="MeshInstance3D" parent="KeepActive/Move2/Move/CENTI2" unique_id=459750687]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Body2C"
+
+[node name="Body2M" type="MeshInstance3D" parent="KeepActive/Move2/Move/CENTI2" unique_id=1530455201]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Body2M"
+
+[node name="BodyFekete" type="MeshInstance3D" parent="KeepActive/Move2/Move/CENTI2" unique_id=1493765572]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "BodyFekete"
+
+[node name="Feher" type="MeshInstance3D" parent="KeepActive/Move2/Move/CENTI2" unique_id=479147443]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Feher"
+
+[node name="Collider2" type="Node3D" parent="KeepActive/Move2/Move/CENTI2" unique_id=1106915779 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0031, 0.0046)
+metadata/unity_name = "Collider2"
+
+[node name="Collider" type="StaticBody3D" parent="KeepActive/Move2/Move/CENTI2/Collider2" unique_id=1587928049]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KeepActive/Move2/Move/CENTI2/Collider2/Collider" unique_id=1162188021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001651, 0.041306, 0.033403)
+shape = SubResource("BoxShape3D_neyko")
+
+[node name="Start" type="Node3D" parent="KeepActive/Move2/Move" unique_id=639860004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0031, -0.0046)
+metadata/unity_name = "Start"
+
+[node name="Back" type="Node3D" parent="KeepActive/Move2/Move/Start" unique_id=1318613256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.01)
+metadata/unity_name = "Back"
+
+[node name="End" type="Node3D" parent="KeepActive/Move2/Move" unique_id=251408018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0031, -0.0046)
+metadata/unity_name = "End"
+
+[node name="End1" type="MeshInstance3D" parent="KeepActive/Move2/Move/End" unique_id=691912441]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "End1"
+
+[node name="End2" type="MeshInstance3D" parent="KeepActive/Move2/Move/End" unique_id=343086637]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "End2"
+
+[node name="RHPos2" type="Node3D" parent="KeepActive/Move2/Move" unique_id=1005123239 groups=["Metal"]]
+transform = Transform3D(0.014717, 0.988332, -0.151604, -0.980259, 0.04416, 0.192725, 0.197171, 0.145775, 0.969471, 0.0135, 0.0097, 0.059)
+metadata/unity_name = "RHPos2"
+
+[node name="RHPos" type="Node3D" parent="KeepActive/Move2/Move" unique_id=1821139810 groups=["Metal"]]
+transform = Transform3D(0.014717, 0.988332, -0.151604, -0.980259, 0.04416, 0.192725, 0.197171, 0.145775, 0.969471, 0.0135, 0.0097, 0.059)
+metadata/unity_name = "RHPos"
+
+[node name="TapeAudioSource" type="Node3D" parent="KeepActive/Move2/Move" unique_id=465698861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0085, 0.0312)
+metadata/unity_name = "TapeAudioSource"

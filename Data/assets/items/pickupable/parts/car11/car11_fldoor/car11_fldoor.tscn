@@ -1,0 +1,258 @@
+[gd_scene format=3 uid="uid://dy4grie7j0jxb"]
+
+[ext_resource type="ArrayMesh" uid="uid://drsaox8coit4f" path="res://assets/shared/meshes/car10_meshes/fl_window_level_001.res" id="1"]
+[ext_resource type="Material" uid="uid://difnx8ht8uu1r" path="res://assets/shared/materials/leather0_new_3.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bvfc44b86ty0w" path="res://assets/shared/meshes/car10_meshes/fl_inner_windod.res" id="3"]
+[ext_resource type="Material" uid="uid://84ydts07eflq" path="res://assets/shared/materials/glass_no_reflection.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://jyiwttsost20" path="res://assets/shared/meshes/car10_meshes/fl_outer_window.res" id="5"]
+[ext_resource type="Material" uid="uid://drisgk2dn8pos" path="res://assets/shared/materials/glass.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://dcnt83w86kbog" path="res://assets/shared/meshes/car10_meshes/fl_window_top.res" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://ht56mip5f48o" path="res://assets/shared/meshes/car11_meshes/door_handle_outer.res" id="8"]
+[ext_resource type="Material" uid="uid://cuf5shv5p6bal" path="res://assets/shared/materials/car073_old.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://b2ixyscyeyhd6" path="res://assets/shared/meshes/car11_meshes/door_windshield_left_inner.res" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://cd51fhu1sfcg8" path="res://assets/shared/meshes/car11_meshes/door_windshield_left_keret.res" id="11"]
+[ext_resource type="Material" uid="uid://s7eo4xx7wr54" path="res://assets/shared/materials/glass_keret.tres" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://bdkc34ywiqh3m" path="res://assets/shared/meshes/car11_meshes/door_windshield_left_outer.res" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://brjs3x13uffpq" path="res://assets/shared/meshes/car11_meshes/left_door.res" id="14"]
+[ext_resource type="Material" uid="uid://38ush0ei5wqn" path="res://assets/shared/materials/car071_used.tres" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://dscwuoxnrw5m0" path="res://assets/shared/meshes/car11_meshes/left_door_cam_mirror.res" id="16"]
+[ext_resource type="Material" uid="uid://cs815cc26qqgd" path="res://assets/shared/materials/no_mirror.tres" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://0rgu3ejduinj" path="res://assets/shared/meshes/car11_meshes/left_door_carpet.res" id="18"]
+[ext_resource type="Material" uid="uid://es5adei3ffww" path="res://assets/shared/materials/karpit0_new_3.tres" id="19"]
+[ext_resource type="ArrayMesh" uid="uid://1blpp74mfuea" path="res://assets/shared/meshes/car11_meshes/left_door_hole.res" id="20"]
+[ext_resource type="Material" uid="uid://dh8hi2m2myw11" path="res://assets/shared/materials/leather1_used_4.tres" id="21"]
+[ext_resource type="ArrayMesh" uid="uid://bt5x47o0n5vv3" path="res://assets/shared/meshes/car11_meshes/left_door_rubber.res" id="22"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="23"]
+[ext_resource type="ArrayMesh" uid="uid://c88h1wrg2mtq1" path="res://assets/shared/meshes/car11_meshes/left_door_tekero.res" id="24"]
+[ext_resource type="ArrayMesh" uid="uid://j7oo1nbk4ocx" path="res://assets/shared/meshes/car11_meshes/left_door_windows_inner.res" id="25"]
+[ext_resource type="ArrayMesh" uid="uid://7oixv22ujrhw" path="res://assets/shared/meshes/car11_meshes/left_door_windows_outer.res" id="26"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f4qf4"]
+size = Vector3(0.04938269, 0.17452534, 0.07341852)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vn0gb"]
+size = Vector3(0.1301714, 0.41071537, 1.1729172)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_57m56"]
+size = Vector3(0.025098622, 0.025459528, 0.483414)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ad7sm"]
+size = Vector3(0.020114927, 0.39149037, 0.47769874)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yps2q"]
+size = Vector3(0.15, 0.15, 0.15)
+
+[node name="Car11FLDoor" type="Node3D" unique_id=1727907510]
+metadata/unity_name = "Car11FLDoor"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car11/Car11FLDoor.prefab"
+
+[node name="PartConkarpit" type="Node3D" parent="." unique_id=729559784]
+metadata/unity_name = "PartConkarpit"
+
+[node name="PartConLeather" type="Node3D" parent="." unique_id=1434110168]
+metadata/unity_name = "PartConLeather"
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=649325533]
+metadata/unity_name = "PartConMetal"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=168206879]
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="FLDoor" type="Node3D" parent="." unique_id=401520159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.135024, 0.344441, 0.237649)
+metadata/unity_name = "FLDoor"
+
+[node name="HandleStart" type="Node3D" parent="FLDoor" unique_id=1536746425]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.029161, -0.237856, -0.532634)
+visible = false
+metadata/unity_name = "HandleStart"
+
+[node name="Handle" type="Node3D" parent="FLDoor/HandleStart" unique_id=1860834942]
+metadata/unity_name = "Handle"
+
+[node name="Collider" type="StaticBody3D" parent="FLDoor/HandleStart/Handle" unique_id=1478508058]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="FLDoor/HandleStart/Handle/Collider" unique_id=220687198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017682, -0.045, -0.009157)
+shape = SubResource("BoxShape3D_f4qf4")
+
+[node name="fl window level_001" type="MeshInstance3D" parent="FLDoor/HandleStart/Handle" unique_id=2008211172]
+transform = Transform3D(0, -1, 0, 0, 0, -1, 1, 0, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "fl window level.001"
+
+[node name="WindowStart" type="Node3D" parent="FLDoor" unique_id=1900813309]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.153084, -0.13833, -0.271701)
+visible = false
+metadata/unity_name = "WindowStart"
+
+[node name="WindowEnd" type="Node3D" parent="FLDoor" unique_id=288954014]
+transform = Transform3D(-0.999781, 0.020943, 0, 0, 0, -1, -0.020943, -0.999781, 0, 0.212024, -0.508441, -0.259649)
+visible = false
+metadata/unity_name = "WindowEnd"
+
+[node name="Collider" type="Node3D" parent="FLDoor" unique_id=1894778996 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.082024, -0.269441, -0.711649)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="FLDoor/Collider" unique_id=2012520398]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="FLDoor/Collider/Collider" unique_id=885302541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006045, 0.098078, 0.014589)
+shape = SubResource("BoxShape3D_vn0gb")
+
+[node name="Collider (1)" type="Node3D" parent="FLDoor/Collider" unique_id=1502274356 groups=["Metal"]]
+transform = Transform3D(0.914973, -0.403514, 0, 0.403514, 0.914973, 0, 0, 0, 1, -0.119, 0.692, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="FLDoor/Collider/Collider (1)" unique_id=1212293658]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="FLDoor/Collider/Collider (1)/Collider" unique_id=2120092037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002633, 0.006554, -0.181001)
+shape = SubResource("BoxShape3D_57m56")
+
+[node name="Window" type="Node3D" parent="FLDoor/Collider" unique_id=439926296]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.07106, 0.131111, 0.439948)
+visible = false
+metadata/unity_name = "Window"
+
+[node name="ColliderGlass" type="Node3D" parent="FLDoor/Collider/Window" unique_id=1547484288]
+transform = Transform3D(-0.983091, 0.183116, 0, 0, 0, -1, -0.183116, -0.983091, 0, 0.146, 0.424, -0.326)
+metadata/unity_name = "ColliderGlass"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="FLDoor/Collider/Window/ColliderGlass" unique_id=1083760018]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="FLDoor/Collider/Window/ColliderGlass/Collider" unique_id=71295031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002633, 0.043372, -0.193457)
+shape = SubResource("BoxShape3D_ad7sm")
+
+[node name="fl inner windod" type="MeshInstance3D" parent="FLDoor/Collider/Window" unique_id=572828835]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.01657, -0.064777, 0.121552)
+cast_shadow = 0
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "fl inner windod"
+
+[node name="fl outer window" type="MeshInstance3D" parent="FLDoor/Collider/Window" unique_id=1721794146]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.01657, -0.064777, 0.121552)
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "fl outer window"
+
+[node name="fl window top" type="MeshInstance3D" parent="FLDoor/Collider/Window" unique_id=755439779]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.01657, -0.064777, 0.121552)
+cast_shadow = 0
+mesh = ExtResource("7")
+metadata/unity_name = "fl window top"
+
+[node name="RightMirrorCollider" type="Node3D" parent="FLDoor" unique_id=1496465387]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.064624, -0.000741, -0.382649)
+metadata/unity_name = "RightMirrorCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="FLDoor/RightMirrorCollider" unique_id=674595854]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="FLDoor/RightMirrorCollider/Collider" unique_id=1574188079]
+shape = SubResource("BoxShape3D_yps2q")
+
+[node name="door handle outer (1)" type="MeshInstance3D" parent="FLDoor" unique_id=683378178]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.773976, -0.424516, 0.802559)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "door handle outer (1)"
+
+[node name="door windshield left inner (1)" type="MeshInstance3D" parent="FLDoor" unique_id=1842100371]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "door windshield left inner (1)"
+metadata/unity_layer = "Glass"
+
+[node name="door windshield left keret (1)" type="MeshInstance3D" parent="FLDoor" unique_id=1316004726]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "door windshield left keret (1)"
+
+[node name="door windshield left outer (1)" type="MeshInstance3D" parent="FLDoor" unique_id=2130242923]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "door windshield left outer (1)"
+metadata/unity_layer = "Glass"
+
+[node name="left door (1)" type="MeshInstance3D" parent="FLDoor" unique_id=393888603]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "left door (1)"
+
+[node name="left door cam mirror (1)" type="MeshInstance3D" parent="FLDoor" unique_id=447799317]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("16")
+surface_material_override/0 = ExtResource("17")
+metadata/unity_name = "left door cam mirror (1)"
+
+[node name="left door carpet (1)" type="MeshInstance3D" parent="FLDoor" unique_id=1672712386]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("19")
+metadata/unity_name = "left door carpet (1)"
+
+[node name="left door hole (1)" type="MeshInstance3D" parent="FLDoor" unique_id=1597963457]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("20")
+surface_material_override/0 = ExtResource("21")
+metadata/unity_name = "left door hole (1)"
+
+[node name="left door mirror base (1)" type="Node3D" parent="FLDoor" unique_id=1569044005]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "left door mirror base (1)"
+
+[node name="left door rubber (1)" type="MeshInstance3D" parent="FLDoor" unique_id=1010682406]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+mesh = ExtResource("22")
+surface_material_override/0 = ExtResource("23")
+metadata/unity_name = "left door rubber (1)"
+
+[node name="left door tekero (1)" type="MeshInstance3D" parent="FLDoor" unique_id=497035142]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.059104, -0.149738, -0.46638)
+mesh = ExtResource("24")
+surface_material_override/0 = ExtResource("23")
+metadata/unity_name = "left door tekero (1)"
+
+[node name="left door windows inner (1)" type="MeshInstance3D" parent="FLDoor" unique_id=96202469]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("25")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "left door windows inner (1)"
+metadata/unity_layer = "Glass"
+
+[node name="left door windows outer (1)" type="MeshInstance3D" parent="FLDoor" unique_id=1118871855]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("26")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "left door windows outer (1)"
+metadata/unity_layer = "Glass"
+
+[node name="left door windows outer_001 (1)" type="Node3D" parent="FLDoor" unique_id=388828218]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.773976, -0.424515, 0.802559)
+metadata/unity_name = "left door windows outer.001 (1)"

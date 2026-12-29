@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://bqqxrfb3rqx5b"]
+
+[ext_resource type="ArrayMesh" uid="uid://kvl43gooafb2" path="res://assets/items/pickupable/cans/benzineskanna/regieuropaitoltoallomas_meshes/circle.res" id="1"]
+[ext_resource type="Material" uid="uid://bcjfflxsuu5ex" path="res://assets/shared/materials/metal.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://b3odvgqevwc6k" path="res://assets/items/pickupable/cans/benzineskanna/regieuropaitoltoallomas_meshes/cube_005.res" id="3"]
+[ext_resource type="Material" uid="uid://bm2j4wkjqfrfj" path="res://assets/items/pickupable/cans/benzineskanna/kanna.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://1g55jhdbghaq" path="res://assets/items/pickupable/cans/benzineskanna/regieuropaitoltoallomas_meshes/kettestarto_001.res" id="5"]
+[ext_resource type="Material" uid="uid://dhiuett8gvvcg" path="res://assets/shared/materials/black.tres" id="6"]
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://caw1pew6kqs6i" path="res://assets/items/pickupable/cans/benzineskanna/fuel_canister_meshes/canister_low.res" id="8"]
+[ext_resource type="Material" uid="uid://6utk4v7ycqu" path="res://assets/items/pickupable/cans/benzineskanna/can.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://br8p23cdpqm1m" path="res://assets/items/pickupable/cans/benzineskanna/fuel_canister_meshes/cap_low.res" id="10"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="11"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qtfly"]
+size = Vector3(0.014370153, 0.017384764, 0.016314544)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0eycj"]
+size = Vector3(0.13103244, 0.39693946, 0.2683257)
+
+[sub_resource type="BoxMesh" id="BoxMesh_f0xpl"]
+
+[node name="benzineskanna" type="Node3D" unique_id=477256073 groups=["Metal"]]
+metadata/unity_name = "benzineskanna"
+metadata/unity_source = "Assets/prefabs/pickupable/cans/benzineskanna.prefab"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=1659863032 groups=["Metal"]]
+transform = Transform3D(8.719288, 0, 0, 0, -1e-06, -24.851122, 0, 15.516793, -1e-06, 0, 0, 0)
+visible = false
+metadata/unity_name = "GameObject"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject" unique_id=1983877210]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider" unique_id=1763256795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.000128, 0.001656)
+shape = SubResource("BoxShape3D_qtfly")
+
+[node name="GameObject (1)" type="Node3D" parent="GameObject" unique_id=962473249]
+visible = false
+metadata/unity_name = "GameObject (1)"
+
+[node name="Circle" type="MeshInstance3D" parent="GameObject/GameObject (1)" unique_id=593927149]
+transform = Transform3D(-1.213197, 0, 0, 0, 0.681726, 0, 0, 0, -0.425664, 0, -0.006829, -0.010384)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Circle"
+
+[node name="Closed" type="Node3D" parent="GameObject/GameObject (1)" unique_id=668127503]
+transform = Transform3D(1.213197, 0, 0, 0, 0.681726, 0, 0, 0, 0.425664, 0, -0.006829, -0.010384)
+metadata/unity_name = "Closed"
+
+[node name="Open" type="Node3D" parent="GameObject/GameObject (1)" unique_id=908697362]
+transform = Transform3D(1.213197, 0, 0, 0, 0.681726, 0, 0, 0, 0.425664, -0.00458, -0.01061, -0.01038)
+metadata/unity_name = "Open"
+
+[node name="Cube_005" type="MeshInstance3D" parent="GameObject/GameObject (1)" unique_id=750725158]
+transform = Transform3D(-0.094768, 0, 0, 0, 0.053253, 0, 0, 0, -0.033251, 0.006162, 0.000507, -0.012469)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Cube.005"
+
+[node name="GameObject" type="MeshInstance3D" parent="GameObject/GameObject (1)" unique_id=1457533927]
+transform = Transform3D(-0.513743, -0.392012, 0, -0.220282, 0.288685, 0, 0, 0, 4.527585, -0.168829, 0.17289, -0.030137)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "GameObject"
+
+[node name="Circle (1)" type="MeshInstance3D" parent="GameObject/GameObject (1)" unique_id=892895834]
+transform = Transform3D(-1.213197, 0, 0, 0, 0.681726, 0, 0, 0, -0.425664, 0, -0.00683, -0.010034)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Circle (1)"
+
+[node name="TankCap" parent="." unique_id=1874327601 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.184, -0.125)
+
+[node name="HandPos" type="Node3D" parent="." unique_id=1857623562]
+transform = Transform3D(0, 1, 0, 1e-06, 0, 1, 1, 0, -1e-06, 0.0503, 0.3123, -0.0301)
+metadata/unity_name = "HandPos"
+
+[node name="Closed" type="Node3D" parent="." unique_id=529056635]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.029227, 0.163106, -0.115334)
+metadata/unity_name = "Closed"
+
+[node name="Open" type="Node3D" parent="." unique_id=1861572817]
+transform = Transform3D(0.394539, 0.656225, -0.643202, -0.610551, -0.335902, -0.717215, -0.686707, 0.675677, 0.268132, 0.00029, 0.17346, -0.10176)
+metadata/unity_name = "Open"
+
+[node name="canister_low" type="MeshInstance3D" parent="." unique_id=2095059741]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99996, 0, 99.99996, 1.2e-05, 0, -0.2453, 0)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "canister_low"
+
+[node name="cap_low" type="MeshInstance3D" parent="." unique_id=1847659236]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99996, 0, 99.99996, 1.2e-05, -0.029227, 0.163106, -0.115334)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "cap_low"
+
+[node name="GameObject (1)" type="Node3D" parent="." unique_id=1803356280 groups=["Metal"]]
+metadata/unity_name = "GameObject (1)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject (1)" unique_id=950601554]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject (1)/Collider" unique_id=1603515650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.041912, 0)
+shape = SubResource("BoxShape3D_0eycj")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=333848683]
+transform = Transform3D(0.1189, 0, 0, 0, 0, -0.463479, 0, 0.258471, 0, 0, -0.0021, -0.0029)
+layers = 128
+mesh = SubResource("BoxMesh_f0xpl")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "Cube"
+metadata/unity_layer = "displacement"

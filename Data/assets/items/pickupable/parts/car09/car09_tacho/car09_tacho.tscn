@@ -1,0 +1,225 @@
+[gd_scene format=3 uid="uid://ccahhyout8l4k"]
+
+[ext_resource type="ArrayMesh" uid="uid://djkcxyv4g4ysj" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/doboz_001.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cey7d1hd4vcim" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/tank_kijelzo.res" id="3"]
+[ext_resource type="Material" uid="uid://i8h7kimx28r1" path="res://assets/shared/materials/darkmetal2_middle.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://b3171vw3exvjf" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/tank_kijelzo_001.res" id="5"]
+[ext_resource type="Material" uid="uid://dlvox53nvy2bo" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://3d36boms8ty2" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/plexi_001.res" id="7"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://d1i4levdvhriu" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/greenled1.res" id="9"]
+[ext_resource type="Material" uid="uid://dle14yfs3et6k" path="res://assets/shared/materials/light_small_green_off.tres" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://bbdcgjxo4pisn" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/greenled2.res" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://byotbduuyptxs" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/greenled3.res" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://fm7hml5liugt" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/greenled4.res" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://bwut3k4fk8jvd" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/yellowled1.res" id="14"]
+[ext_resource type="Material" uid="uid://dai66csdn3mt3" path="res://assets/items/pickupable/parts/_shared/light_small_yellow_off.tres" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://48qmns6tx8bc" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/yellowled2.res" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://bfsuqtumk4xe1" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/yellowled3.res" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://dtk82ruwdmf4y" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/yellowled4.res" id="18"]
+[ext_resource type="ArrayMesh" uid="uid://hgnhgs4nwjhw" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/redled1.res" id="19"]
+[ext_resource type="Material" uid="uid://bsx2pv36f3dvh" path="res://assets/shared/materials/light_small_red_off.tres" id="20"]
+[ext_resource type="ArrayMesh" uid="uid://dcbx22xnmb6xh" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/redled2.res" id="21"]
+[ext_resource type="ArrayMesh" uid="uid://ctub77gi8gnc0" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/redled3.res" id="22"]
+[ext_resource type="ArrayMesh" uid="uid://bys2k31opawx2" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/redled1_fuel.res" id="23"]
+[ext_resource type="ArrayMesh" uid="uid://deaf1i0svqjvg" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/yellowled_fuel.res" id="24"]
+[ext_resource type="ArrayMesh" uid="uid://cltk8iyn5o6vw" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/greenled1_fuel.res" id="25"]
+[ext_resource type="ArrayMesh" uid="uid://dl7j4dsf1o6qm" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/greenled2_fuel.res" id="26"]
+[ext_resource type="ArrayMesh" uid="uid://bmujwpg4qjdl2" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/greenled3_fuel.res" id="27"]
+[ext_resource type="ArrayMesh" uid="uid://dws41jdm1x0q4" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/yellowled1_temp.res" id="28"]
+[ext_resource type="ArrayMesh" uid="uid://t0ybjka3s7wt" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/greenled1_temp.res" id="29"]
+[ext_resource type="ArrayMesh" uid="uid://pywnovbgws3v" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/greenled2_temp.res" id="30"]
+[ext_resource type="ArrayMesh" uid="uid://bnqneh4qo70s5" path="res://assets/items/pickupable/parts/car09/car09_tacho/car09tacho_meshes/redled_temp.res" id="31"]
+[ext_resource type="ArrayMesh" uid="uid://doei3eixx4j42" path="res://assets/items/pickupable/parts/_shared/tarbanckmh_meshes/cylinder_004.res" id="32"]
+[ext_resource type="Material" uid="uid://bvasyhcysovii" path="res://assets/shared/materials/light_black.tres" id="33"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c2104"]
+size = Vector3(0.11990127, 0.12265044, 0.03710465)
+
+[node name="Car09Tacho" type="Node3D" unique_id=1081055012]
+metadata/unity_name = "Car09Tacho"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car09/Car09Tacho.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=985395820]
+transform = Transform3D(-1, 0, 0, 0, 0.987256, -0.159141, 0, -0.159141, -0.987256, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1690778181]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=316912073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.009658)
+shape = SubResource("BoxShape3D_c2104")
+
+[node name="Doboz_001" type="Node3D" parent="." unique_id=1725911294]
+transform = Transform3D(1, 0, 0, 0, -0.988061, -0.154062, 0, 0.154062, -0.988061, 0.000174, 0.00111, 0.004472)
+metadata/unity_name = "Doboz.001"
+
+[node name="mesh" type="MeshInstance3D" parent="Doboz_001" unique_id=1900909614]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="car09tacho" type="Node3D" parent="Doboz_001" unique_id=410147983]
+transform = Transform3D(1, 0, 0, 0, -0.889796, 0.456359, 0, -0.456359, -0.889796, 0.195526, 0.655228, -0.791398)
+metadata/unity_name = "car09tacho"
+
+[node name="tank kijelzo" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1431219952]
+transform = Transform3D(-1, 0, 0, 0, -0.889799, 0.456353, 0, 0.456353, 0.889799, -0.195526, 0.221857, -1.003202)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "tank kijelzo"
+
+[node name="tank kijelzo_001" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1230991294]
+transform = Transform3D(1, 0, 0, 0, 0.889799, 0.456353, 0, -0.456353, 0.889799, -0.195526, 0.221858, -1.003202)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "tank kijelzo.001"
+
+[node name="Plexi_001" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1481341430]
+transform = Transform3D(-1, 0, 0, 0, -0.889799, 0.456353, 0, 0.456353, 0.889799, -0.195526, 0.222911, -1.000083)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "Plexi.001"
+
+[node name="greenled1" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=615574554]
+transform = Transform3D(0.984808, -0.173648, 0, 0.154512, 0.876281, 0.456353, -0.079245, -0.44942, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "greenled1"
+
+[node name="greenled2" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1070575478]
+transform = Transform3D(1, 0, 0, 0, 0.889799, 0.456353, 0, -0.456353, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "greenled2"
+
+[node name="greenled3" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=384605221]
+transform = Transform3D(0.984808, 0.173649, 0, -0.154512, 0.876281, 0.456353, 0.079245, -0.44942, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "greenled3"
+
+[node name="greenled4" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=486467046]
+transform = Transform3D(0.939692, 0.34202, 0, -0.304329, 0.836137, 0.456353, 0.156082, -0.428831, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "greenled4"
+
+[node name="yellowled1" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1423914372]
+transform = Transform3D(0.866026, 0.5, 0, -0.4449, 0.770588, 0.456353, 0.228176, -0.395213, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "yellowled1"
+
+[node name="yellowled2" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1934583637]
+transform = Transform3D(0.766044, 0.642788, 0, -0.571952, 0.681625, 0.456353, 0.293338, -0.349587, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("16")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "yellowled2"
+
+[node name="yellowled3" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=739865308]
+transform = Transform3D(0.642788, 0.766044, 0, -0.681626, 0.571952, 0.456353, 0.349586, -0.293338, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("17")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "yellowled3"
+
+[node name="yellowled4" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=341962840]
+transform = Transform3D(0.5, 0.866025, 0, -0.770589, 0.4449, 0.456353, 0.395213, -0.228177, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "yellowled4"
+
+[node name="redled1" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1104917411]
+transform = Transform3D(0.34202, 0.939693, 0, -0.836138, 0.304329, 0.456353, 0.428831, -0.156082, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("19")
+surface_material_override/0 = ExtResource("20")
+metadata/unity_name = "redled1"
+
+[node name="redled2" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1191962027]
+transform = Transform3D(0.173648, 0.984808, 0, -0.876281, 0.154512, 0.456353, 0.44942, -0.079245, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("21")
+surface_material_override/0 = ExtResource("20")
+metadata/unity_name = "redled2"
+
+[node name="redled3" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1295573305]
+transform = Transform3D(0, 1, 0, -0.889799, 0, 0.456353, 0.456353, 0, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("22")
+surface_material_override/0 = ExtResource("20")
+metadata/unity_name = "redled3"
+
+[node name="redled1 fuel" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=2053446826]
+transform = Transform3D(1e-06, -1, 0, 0.889799, 0, 0.456353, -0.456353, 0, 0.889799, -0.209526, 0.220536, -1.00578)
+mesh = ExtResource("23")
+surface_material_override/0 = ExtResource("20")
+metadata/unity_name = "redled1 fuel"
+
+[node name="yellowled fuel" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1447111709]
+transform = Transform3D(1e-06, -1, 0, 0.889799, 0, 0.456353, -0.456353, 0, 0.889799, -0.202526, 0.220536, -1.00578)
+mesh = ExtResource("24")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "yellowled fuel"
+
+[node name="greenled1 fuel" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1759847924]
+transform = Transform3D(1e-06, -1, 0, 0.889799, 0, 0.456353, -0.456353, 0, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("25")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "greenled1 fuel"
+
+[node name="greenled2 fuel" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=271298090]
+transform = Transform3D(1e-06, -1, 0, 0.889799, 0, 0.456353, -0.456353, 0, 0.889799, -0.188526, 0.220536, -1.00578)
+mesh = ExtResource("26")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "greenled2 fuel"
+
+[node name="greenled3 fuel" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1011387926]
+transform = Transform3D(1e-06, -1, 0, 0.889799, 0, 0.456353, -0.456353, 0, 0.889799, -0.181526, 0.220536, -1.00578)
+mesh = ExtResource("27")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "greenled3 fuel"
+
+[node name="yellowled1 temp" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=599297566]
+transform = Transform3D(-1, 0, 0, 0, -0.889799, 0.456353, 0, 0.456353, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("28")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "yellowled1 temp"
+
+[node name="greenled1 temp" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=766002951]
+transform = Transform3D(-1, 0, 0, 0, -0.889799, 0.456353, 0, 0.456353, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("29")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "greenled1 temp"
+
+[node name="greenled2 temp" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=345363473]
+transform = Transform3D(-1, 0, 0, 0, -0.889799, 0.456353, 0, 0.456353, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("30")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "greenled2 temp"
+
+[node name="redled temp" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1037042654]
+transform = Transform3D(-1, 0, 0, 0, -0.889799, 0.456353, 0, 0.456353, 0.889799, -0.195526, 0.220536, -1.00578)
+mesh = ExtResource("31")
+surface_material_override/0 = ExtResource("20")
+metadata/unity_name = "redled temp"
+
+[node name="TemporaryFuelLed" type="MeshInstance3D" parent="Doboz_001/car09tacho" unique_id=1720324044]
+transform = Transform3D(99.999985, 0, 0, 0, 87.82194, 47.825764, 0, -47.825775, 87.821915, -0.20728, 0.17877, -0.98036)
+mesh = ExtResource("32")
+surface_material_override/0 = ExtResource("33")
+metadata/unity_name = "TemporaryFuelLed"
+
+[node name="LedFuelTank" type="Node3D" parent="." unique_id=519706154]
+metadata/unity_name = "LedFuelTank"
+
+[node name="LedEngineTemp" type="Node3D" parent="." unique_id=2122296152]
+metadata/unity_name = "LedEngineTemp"
+
+[node name="Car03Consumption" type="Node3D" parent="." unique_id=644230638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.658195, 0.967, -43.441914)
+metadata/unity_name = "Car03Consumption"
+
+[node name="LedFuelWarning" type="Node3D" parent="." unique_id=336642731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.658195, 0.967, -43.441914)
+metadata/unity_name = "LedFuelWarning"

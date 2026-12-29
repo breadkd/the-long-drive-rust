@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://umbpecrh1eia"]
+
+[ext_resource type="Script" uid="uid://hljegwlfotvk" path="res://addons/alapok_vehicle/vehicle.gd" id="1"]
+
+[node name="Car" type="RigidBody3D" unique_id=1136917939]
+script = ExtResource("1")

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bnk4efp4ao44f"]
+
+[ext_resource type="Script" uid="uid://mm1s3e4d5vgn" path="res://addons/tld_items/tld_car.gd" id="1"]
+
+[node name="UtanFuto" type="RigidBody3D" unique_id=632830801]
+script = ExtResource("1")
+kind = "utan_futo_full"

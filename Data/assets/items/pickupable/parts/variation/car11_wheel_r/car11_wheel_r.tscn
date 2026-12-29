@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dvju0q2wi8okw"]
+
+[ext_resource type="PackedScene" uid="uid://dhvpglsun7wbp" path="res://assets/items/pickupable/parts/car11_rim_r/car11_rim_r.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://ceq6p77gkc3k" path="res://assets/items/pickupable/parts/car11_tire_r/car11_tire_r.tscn" id="2"]
+
+[node name="Car11WheelR" unique_id=1639379360 instance=ExtResource("1")]
+metadata/unity_name = "Car11WheelR"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/variation/Car11WheelR.prefab"
+
+[node name="Car11TireR" parent="GumiSlot" parent_id_path=PackedInt32Array(429865534) index="1" unique_id=548989116 instance=ExtResource("2")]

@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://bc8ylpnpxoa2n"]
+
+[ext_resource type="Shape3D" uid="uid://b3u0dj6rwe5bn" path="res://assets/items/buildings/_shared/konyhapult_meshes/collision/konyhapult_003_concave.res" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://btfuauno8k722" path="res://assets/items/buildings/_shared/konyhapult_meshes/konyhapult_003.res" id="2"]
+[ext_resource type="Material" uid="uid://brn1v4omuf6wu" path="res://assets/items/buildings/_shared/wood_fa.tres" id="3"]
+[ext_resource type="Shape3D" uid="uid://du73vyius78sl" path="res://assets/items/buildings/_shared/konyhapult_meshes/collision/konyhapult_001_concave.res" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://dpu5oyc2j6psj" path="res://assets/items/buildings/_shared/konyhapult_meshes/konyhapult_001.res" id="5"]
+[ext_resource type="Shape3D" uid="uid://dsd5nbgow18nn" path="res://assets/items/buildings/_shared/konyhapult_meshes/collision/konyhapult_concave.res" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://blgex83h6o026" path="res://assets/items/buildings/_shared/konyhapult_meshes/konyhapult.res" id="7"]
+[ext_resource type="Material" uid="uid://gfakvbmhulji" path="res://assets/shared/materials/metal2_1_used.tres" id="8"]
+[ext_resource type="Shape3D" uid="uid://b1lfu3ietigp0" path="res://assets/items/buildings/_shared/konyhapult_meshes/collision/konyhapult_002_concave.res" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://bx260vlf6djed" path="res://assets/items/buildings/_shared/konyhapult_meshes/konyhapult_002.res" id="10"]
+[ext_resource type="Shape3D" uid="uid://s1ghjfkb7gjv" path="res://assets/items/buildings/_shared/konyhapult_meshes/collision/pult_concave.res" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://di8xnvnchnicv" path="res://assets/items/buildings/_shared/konyhapult_meshes/pult.res" id="12"]
+[ext_resource type="Material" uid="uid://diftj6d3a56tt" path="res://assets/items/buildings/mosogato/marvany_marble.tres" id="13"]
+[ext_resource type="PackedScene" uid="uid://bxt48vf2hr0x2" path="res://assets/items/buildings/sink/sink.tscn" id="14"]
+
+[node name="mosogato" type="Node3D" unique_id=1091195625]
+metadata/unity_name = "mosogato"
+metadata/unity_source = "Assets/prefabs/buildings/mosogato.prefab"
+
+[node name="konyhapult_003" type="Node3D" parent="." unique_id=979739985]
+transform = Transform3D(0, -1, 0, 0, 0, 1, -1, 0, 0, 0.154242, -0.293995, -0.574469)
+metadata/unity_name = "konyhapult.003"
+
+[node name="Collider" type="StaticBody3D" parent="konyhapult_003" unique_id=173317639]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="konyhapult_003/Collider" unique_id=1811310766]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("1")
+
+[node name="mesh" type="MeshInstance3D" parent="konyhapult_003" unique_id=491158111]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/mesh_part = true
+
+[node name="konyhapult_001" type="Node3D" parent="." unique_id=719229576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.258916, -0.199054, -0.934155)
+metadata/unity_name = "konyhapult.001"
+
+[node name="Collider" type="StaticBody3D" parent="konyhapult_001" unique_id=1853432457]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="konyhapult_001/Collider" unique_id=1970564443]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("4")
+
+[node name="mesh" type="MeshInstance3D" parent="konyhapult_001" unique_id=1610637883]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("3")
+metadata/mesh_part = true
+
+[node name="GameObject" type="Node3D" parent="konyhapult_001" unique_id=474861973]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "GameObject"
+
+[node name="konyhapult" type="Node3D" parent="konyhapult_001" unique_id=2117139279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.1e-05)
+metadata/unity_name = "konyhapult"
+
+[node name="Collider" type="StaticBody3D" parent="konyhapult_001/konyhapult" unique_id=1486629435]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="konyhapult_001/konyhapult/Collider" unique_id=1999709787]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("6")
+
+[node name="mesh" type="MeshInstance3D" parent="konyhapult_001/konyhapult" unique_id=322749048]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/mesh_part = true
+
+[node name="konyhapult_002" type="Node3D" parent="." unique_id=992831506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.258916, -0.199054, 0.202479)
+metadata/unity_name = "konyhapult.002"
+
+[node name="Collider" type="StaticBody3D" parent="konyhapult_002" unique_id=730574582]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="konyhapult_002/Collider" unique_id=1016692068]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("9")
+
+[node name="mesh" type="MeshInstance3D" parent="konyhapult_002" unique_id=735555057]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("3")
+metadata/mesh_part = true
+
+[node name="GameObject" type="Node3D" parent="konyhapult_002" unique_id=112452466]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "GameObject"
+
+[node name="Plane_002" type="Node3D" parent="konyhapult_002" unique_id=1430878804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.2e-05)
+metadata/unity_name = "Plane.002"
+
+[node name="Collider" type="StaticBody3D" parent="konyhapult_002/Plane_002" unique_id=1561766937]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="konyhapult_002/Plane_002/Collider" unique_id=1062918711]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, -1.136634)
+shape = ExtResource("6")
+
+[node name="mesh" type="MeshInstance3D" parent="konyhapult_002/Plane_002" unique_id=1074778724]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, -1.136634)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/mesh_part = true
+
+[node name="pult" type="Node3D" parent="." unique_id=1093383746]
+transform = Transform3D(0, -1, 0, 0, 0, 1, -1, 0, 0, 0.154251, -0.293995, -0.574497)
+metadata/unity_name = "pult"
+
+[node name="Collider" type="StaticBody3D" parent="pult" unique_id=479264227]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="pult/Collider" unique_id=616854557]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("11")
+
+[node name="mesh" type="MeshInstance3D" parent="pult" unique_id=1296638806]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("13")
+metadata/mesh_part = true
+
+[node name="Sink" parent="." unique_id=564002048 instance=ExtResource("14")]
+transform = Transform3D(0, -1, 0, 0, 0, 1, -1, 0, 0, 0.154251, -0.258394, -0.574497)

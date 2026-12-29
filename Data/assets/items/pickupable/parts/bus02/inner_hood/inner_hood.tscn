@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bpgh5k6vp3bp"]
+
+[ext_resource type="ArrayMesh" uid="uid://b8btbn8y1yr6y" path="res://assets/shared/meshes/bus02_meshes/inner_hood.res" id="1"]
+[ext_resource type="Material" uid="uid://bb84q1y1f80ww" path="res://assets/shared/materials/leather2_middle_2.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iam5i"]
+size = Vector3(0.45004636, 0.03651049, 0.6676823)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b6irv"]
+size = Vector3(0.2681254, 0.03651049, 0.6676823)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pxpt0"]
+size = Vector3(0.2681254, 0.03651049, 0.6676823)
+
+[node name="InnerHood" type="Node3D" unique_id=1433294982]
+metadata/unity_name = "InnerHood"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/InnerHood.prefab"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=622932232]
+metadata/unity_name = "GameObject"
+
+[node name="inner hood" type="MeshInstance3D" parent="GameObject" unique_id=1675727660]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "inner hood"
+
+[node name="Collider" type="Node3D" parent="GameObject" unique_id=416541170]
+transform = Transform3D(1, 0, 0, 0, 0.998134, -0.061054, 0, 0.061054, 0.998134, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider" unique_id=359109847]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider" unique_id=1461253915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.331203)
+shape = SubResource("BoxShape3D_iam5i")
+
+[node name="Collider (1)" type="Node3D" parent="GameObject/Collider" unique_id=1693724985]
+transform = Transform3D(0.401868, -0.911742, 0.08502, 0.91549, 0.402021, -0.016072, -0.019526, 0.084294, 0.99625, -0.277, -0.117435, 0.029224)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider/Collider (1)" unique_id=268050773]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider (1)/Collider" unique_id=969294560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008069, 0, 0.331202)
+shape = SubResource("BoxShape3D_b6irv")
+
+[node name="Collider (2)" type="Node3D" parent="GameObject/Collider" unique_id=1419368722]
+transform = Transform3D(0.401861, 0.911745, -0.085025, -0.915493, 0.402013, -0.016081, 0.01952, 0.084302, 0.996249, 0.277, -0.117435, 0.029224)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider/Collider (2)" unique_id=1784725926]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider (2)/Collider" unique_id=1088030377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008069, 0, 0.331202)
+shape = SubResource("BoxShape3D_pxpt0")

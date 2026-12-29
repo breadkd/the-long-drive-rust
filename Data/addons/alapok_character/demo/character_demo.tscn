@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b0t7rihc1un41"]
+
+[ext_resource type="Script" uid="uid://ds3jqc7cgdx5r" path="res://addons/alapok_character/demo/character_demo.gd" id="1"]
+
+[node name="CharacterDemo" type="Node3D" unique_id=1961897691]
+editor_description = "Movement course: stairs, ladders, water, doors, things to carry."
+script = ExtResource("1")

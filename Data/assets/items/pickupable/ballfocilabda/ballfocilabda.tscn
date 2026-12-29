@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://4441ebwawacx"]
+
+[ext_resource type="ArrayMesh" uid="uid://ctxgq6xepe65u" path="res://assets/items/pickupable/ballfocilabda/ball01_meshes/ball_lp_001.res" id="1"]
+[ext_resource type="Material" uid="uid://bg6tl0jgovti4" path="res://assets/shared/materials/leather1_used_2.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://e41djkt7fcpr" path="res://assets/items/pickupable/ballfocilabda/ball01_meshes/ball_lp.res" id="3"]
+[ext_resource type="Material" uid="uid://b3dtq3w11adm7" path="res://assets/shared/materials/leather1_used_3.tres" id="4"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="5"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_laoh4"]
+radius = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_lsqym"]
+
+[node name="ballfocilabda" type="Node3D" unique_id=599318633]
+metadata/unity_name = "ballfocilabda"
+metadata/unity_source = "Assets/prefabs/pickupable/ballfocilabda.prefab"
+
+[node name="Ball-LP_001" type="MeshInstance3D" parent="." unique_id=645546452]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Ball-LP.001"
+
+[node name="Ball-LP" type="MeshInstance3D" parent="." unique_id=124061281]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Ball-LP"
+
+[node name="Collider" type="Node3D" parent="." unique_id=806999006]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=2085784900]
+collision_mask = 4039039487
+
+[node name="Sphere" type="CollisionShape3D" parent="Collider/Collider" unique_id=180424426]
+shape = SubResource("SphereShape3D_laoh4")
+
+[node name="partconditionb" type="Node3D" parent="." unique_id=1215987609]
+metadata/unity_name = "partconditionb"
+
+[node name="Sphere" type="MeshInstance3D" parent="." unique_id=1394247314]
+transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 0, 0, 0)
+layers = 128
+mesh = SubResource("SphereMesh_lsqym")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "Sphere"
+metadata/unity_layer = "displacement"

@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://bjg78o7har8uw" path="res://assets/items/pickupable/parts/bus02/bus02_tank_indicator/bus02_tank_indicator.tscn" id="1"]
+
+[node name="Car12Fuel" type="Node3D" unique_id=1490907586]
+
+[node name="Bus02TankIndicator" parent="." unique_id=705347357 instance=ExtResource("1")]

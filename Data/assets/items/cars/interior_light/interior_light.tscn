@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c7qxkfr8nwvgb"]
+
+[ext_resource type="ArrayMesh" uid="uid://bs4e6iox4ik6p" path="res://assets/shared/meshes/oldcar01_meshes/interiorlight.res" id="1"]
+[ext_resource type="Material" uid="uid://byxs1gvu42500" path="res://assets/shared/surfaces/kapcsolo_interior_light/kapcsolo_interior_light.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0ahvj"]
+size = Vector3(0.1117277, 0.07131348, 0.03540766)
+
+[node name="InteriorLight" type="Node3D" unique_id=1406923374]
+metadata/unity_name = "InteriorLight"
+metadata/unity_layer = "ray"
+metadata/unity_source = "Assets/prefabs/cars/InteriorLight.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=1451919815]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=1059485517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.015428)
+shape = SubResource("BoxShape3D_0ahvj")
+
+[node name="cockpitlight" type="Node3D" parent="." unique_id=1434153756]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0.0325)
+metadata/unity_name = "cockpitlight"
+
+[node name="InteriorLightModel" type="MeshInstance3D" parent="." unique_id=197405231]
+transform = Transform3D(-100, 0, 0, 0, 100, 0, 0, 0, -100, 0, 0, 0)
+layers = 8
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "InteriorLightModel"
+metadata/unity_layer = "ray"

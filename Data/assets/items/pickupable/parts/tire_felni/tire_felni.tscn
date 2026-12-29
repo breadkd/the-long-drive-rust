@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://bf6ndhbk1ebjs"]
+
+[ext_resource type="ArrayMesh" uid="uid://cqw2nufv2ij8l" path="res://assets/items/pickupable/parts/_shared/tire03_meshes/felni.res" id="1"]
+[ext_resource type="Material" uid="uid://4l7rjq0ytyq5" path="res://assets/shared/materials/fem3.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5mwtn"]
+size = Vector3(0.05, 0.2, 0.2)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0uu5j"]
+radius = 0.09
+height = 0.4
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_uuvn3"]
+radius = 0.09
+height = 0.4
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jkxtr"]
+radius = 0.09
+height = 0.4
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4srsh"]
+radius = 0.09
+height = 0.4
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mjypm"]
+size = Vector3(0.1, 0.45, 0.45)
+
+[node name="TireFelni" type="Node3D" unique_id=785055569]
+metadata/unity_name = "TireFelni"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/TireFelni.prefab"
+
+[node name="DisztarcsaSlot" type="Node3D" parent="." unique_id=1658213500]
+metadata/unity_name = "DisztarcsaSlot"
+
+[node name="DisztarcsaSlotCol" type="Node3D" parent="DisztarcsaSlot" unique_id=815950367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0, 0)
+metadata/unity_name = "DisztarcsaSlotCol"
+
+[node name="Trigger" type="Area3D" parent="DisztarcsaSlot/DisztarcsaSlotCol" unique_id=314608896]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="DisztarcsaSlot/DisztarcsaSlotCol/Trigger" unique_id=1248722248]
+shape = SubResource("BoxShape3D_5mwtn")
+
+[node name="DT" type="Node3D" parent="DisztarcsaSlot" unique_id=776728427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0701, 0, 0)
+metadata/unity_name = "DT"
+
+[node name="Collider (4)" type="Node3D" parent="." unique_id=576667938 groups=["Metal"]]
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (4)" unique_id=1537700745]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (4)/Collider" unique_id=550876034]
+shape = SubResource("CapsuleShape3D_0uu5j")
+
+[node name="Collider (5)" type="Node3D" parent="." unique_id=1455094168 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (5)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (5)" unique_id=1044795507]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (5)/Collider" unique_id=1680044804]
+shape = SubResource("CapsuleShape3D_uuvn3")
+
+[node name="Collider (6)" type="Node3D" parent="." unique_id=1501144602 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "Collider (6)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (6)" unique_id=967652574]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (6)/Collider" unique_id=298026619]
+shape = SubResource("CapsuleShape3D_jkxtr")
+
+[node name="Collider (7)" type="Node3D" parent="." unique_id=1069913886 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, -0.707107, 0.707107, 0, -0.707107, -0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (7)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (7)" unique_id=648791510]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (7)/Collider" unique_id=348293825]
+shape = SubResource("CapsuleShape3D_4srsh")
+
+[node name="Felni" type="MeshInstance3D" parent="." unique_id=2065033897]
+transform = Transform3D(-1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Felni"
+
+[node name="GumiSlot" type="Node3D" parent="." unique_id=242832764]
+metadata/unity_name = "GumiSlot"
+
+[node name="GumiSLotCol" type="Node3D" parent="GumiSlot" unique_id=1699804088]
+metadata/unity_name = "GumiSLotCol"
+
+[node name="Trigger" type="Area3D" parent="GumiSlot/GumiSLotCol" unique_id=2093503895]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GumiSlot/GumiSLotCol/Trigger" unique_id=1977339064]
+shape = SubResource("BoxShape3D_mjypm")

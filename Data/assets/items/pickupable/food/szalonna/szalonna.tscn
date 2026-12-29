@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://vk5afr5be5ub"]
+
+[ext_resource type="PackedScene" uid="uid://dq070oelf242" path="res://assets/items/pickupable/food/szalonna/szalonna.glb" id="1"]
+[ext_resource type="Material" uid="uid://bfm4vkiyylr47" path="res://assets/items/pickupable/food/szalonna/szalonna.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nxw7l"]
+size = Vector3(0.37785792, 0.052597046, 0.27380675)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6xqdw"]
+size = Vector3(0.2842636, 0.05227661, 0.27342528)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3ujdh"]
+size = Vector3(0.19054565, 0.05227661, 0.27302855)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w2ly7"]
+size = Vector3(0.094177246, 0.051315308, 0.27380675)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d7vm6"]
+size = Vector3(0.327816, 0.052581787, 0.27380675)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j7ywj"]
+size = Vector3(0.23817444, 0.051956177, 0.27342528)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j8j1v"]
+size = Vector3(0.14208603, 0.051635742, 0.27342528)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qi202"]
+size = Vector3(0.049368285, 0.05227661, 0.27264708)
+
+[node name="Szalonna" type="Node3D" unique_id=1149958775]
+metadata/unity_name = "Szalonna"
+metadata/unity_source = "Assets/prefabs/pickupable/food/Szalonna.prefab"
+
+[node name="szalonna" parent="." unique_id=94881391 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "szalonna"
+
+[node name="Szalonna0" parent="szalonna" index="0" unique_id=2104038139]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="szalonna/Szalonna0" index="0" unique_id=2140385663 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="szalonna/Szalonna0/Collider" unique_id=1844515161]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="szalonna/Szalonna0/Collider/Collider" unique_id=939116552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003801, -0.005409, -0.001756)
+shape = SubResource("BoxShape3D_nxw7l")
+
+[node name="Szalonna1" parent="szalonna" index="1" unique_id=323452167]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider (1)" type="Node3D" parent="szalonna/Szalonna1" index="0" unique_id=1483483474 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.038, 0, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="szalonna/Szalonna1/Collider (1)" unique_id=455578205]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="szalonna/Szalonna1/Collider (1)/Collider" unique_id=301119632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004723, -0.005569, -0.001947)
+shape = SubResource("BoxShape3D_6xqdw")
+
+[node name="Szalonna2" parent="szalonna" index="2" unique_id=461102367]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider" type="Node3D" parent="szalonna/Szalonna2" index="0" unique_id=1259009123 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.091, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="szalonna/Szalonna2/Collider" unique_id=1905703618]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="szalonna/Szalonna2/Collider/Collider" unique_id=2016205615]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00159, -0.005569, -0.002145)
+shape = SubResource("BoxShape3D_3ujdh")
+
+[node name="Szalonna3" parent="szalonna" index="3" unique_id=1871407284]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider (1)" type="Node3D" parent="szalonna/Szalonna3" index="0" unique_id=1328778297 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.043, 0, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="szalonna/Szalonna3/Collider (1)" unique_id=1836261375]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="szalonna/Szalonna3/Collider (1)/Collider" unique_id=295795037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.094566, -0.005089, -0.001756)
+shape = SubResource("BoxShape3D_w2ly7")
+
+[node name="Szalonna0_5" parent="szalonna" index="4" unique_id=976999366]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider (3)" type="Node3D" parent="szalonna/Szalonna0_5" index="0" unique_id=1869590522 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.016, 0, 0)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="szalonna/Szalonna0_5/Collider (3)" unique_id=1973725866]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="szalonna/Szalonna0_5/Collider (3)/Collider" unique_id=360387720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005407, -0.005722, -0.001756)
+shape = SubResource("BoxShape3D_d7vm6")
+
+[node name="Szalonna1_5" parent="szalonna" index="5" unique_id=481268203]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider (2)" type="Node3D" parent="szalonna/Szalonna1_5" index="0" unique_id=570848414 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="szalonna/Szalonna1_5/Collider (2)" unique_id=123495349]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="szalonna/Szalonna1_5/Collider (2)/Collider" unique_id=468613180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.066132, -0.005409, -0.001947)
+shape = SubResource("BoxShape3D_j7ywj")
+
+[node name="Szalonna2_5" parent="szalonna" index="6" unique_id=1363619483]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider (1)" type="Node3D" parent="szalonna/Szalonna2_5" index="0" unique_id=725420958 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.063, 0, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="szalonna/Szalonna2_5/Collider (1)" unique_id=1159596248]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="szalonna/Szalonna2_5/Collider (1)/Collider" unique_id=1254628010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.050684, -0.005249, -0.001947)
+shape = SubResource("BoxShape3D_j8j1v")
+
+[node name="Szalonna3_5" parent="szalonna" index="7" unique_id=2097588471]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collider (2)" type="Node3D" parent="szalonna/Szalonna3_5" index="0" unique_id=248710562 groups=["Flesh"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.167, 0, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="szalonna/Szalonna3_5/Collider (2)" unique_id=1902842457]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="szalonna/Szalonna3_5/Collider (2)/Collider" unique_id=2133922963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.006633, -0.005249, -0.002336)
+shape = SubResource("BoxShape3D_qi202")
+
+[editable path="szalonna"]

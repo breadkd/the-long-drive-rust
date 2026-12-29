@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bv2hgc7jae41k"]
+
+[ext_resource type="Script" uid="uid://btplky30eq37x" path="res://addons/alapok_mirror/mirror_stand.gd" id="1"]
+
+[node name="MirrorStand" type="RigidBody3D" unique_id=2069486580]
+script = ExtResource("1")

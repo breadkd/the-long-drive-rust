@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://dluwicnrhkd26"]
+
+[ext_resource type="ArrayMesh" uid="uid://031fmmm3qgs7" path="res://assets/shared/meshes/car10_meshes/tank_kijelzo.res" id="1"]
+[ext_resource type="Material" uid="uid://bqtycvcts6yf7" path="res://assets/items/pickupable/parts/car10/car10_indicators/car10indicators_off.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://t46qcgggwmby" path="res://assets/shared/meshes/car10_meshes/tank_kijelzo_001.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://d4n20a1vq1fb5" path="res://assets/shared/meshes/car10_meshes/tank_mutato.res" id="4"]
+[ext_resource type="Material" uid="uid://bt0hi5mibeep3" path="res://assets/shared/materials/mutato_white.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://fysqk70ijsrv" path="res://assets/shared/meshes/car10_meshes/temp_mutato.res" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://byodxtdm5tvbx" path="res://assets/shared/meshes/car10_meshes/plexi_001.res" id="7"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://dutipc14yg8b1" path="res://assets/shared/meshes/car10_meshes/doboz_001.res" id="9"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="10"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t2x3y"]
+size = Vector3(0.11990127, 0.12265044, 0.03729088)
+
+[node name="Car10Indicators" type="Node3D" unique_id=667590525]
+metadata/unity_name = "Car10Indicators"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car10/Car10Indicators.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=714482064]
+transform = Transform3D(-1, 0, 0, 0, 0.987256, -0.159141, 0, -0.159141, -0.987256, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=732780686]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1851446949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.009486)
+shape = SubResource("BoxShape3D_t2x3y")
+
+[node name="tank kijelzo" type="MeshInstance3D" parent="." unique_id=1500929003]
+transform = Transform3D(-1, 0, 0, 0, -0.988062, 0.154055, 0, 0.154055, 0.988062, 0.000174, 0.00111, 0.004472)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "tank kijelzo"
+metadata/lit_mat = "res://assets/shared/materials/lit/car10indicatorson__car10indicators_off.tres"
+
+[node name="tank kijelzo_001" type="MeshInstance3D" parent="." unique_id=318576415]
+transform = Transform3D(-1, 0, 0, 0, -0.988062, 0.154055, 0, 0.154055, 0.988062, 0.000174, 0.00111, 0.004472)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "tank kijelzo.001"
+
+[node name="TankMutato" type="Node3D" parent="." unique_id=1422148286]
+transform = Transform3D(1, 0, 0, 0, -0.988062, -0.154055, 0, 0.154055, -0.988062, 0.000174, -0.03775, 0.008729)
+metadata/unity_name = "TankMutato"
+
+[node name="tank mutato" type="MeshInstance3D" parent="TankMutato" unique_id=1018534295]
+transform = Transform3D(-0.866025, -0.5, 0, -0.5, 0.866025, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "tank mutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteorangeon__mutato_white.tres"
+
+[node name="TempMutato" type="Node3D" parent="." unique_id=958494955]
+transform = Transform3D(1, 0, 0, 0, -0.988062, -0.154055, 0, 0.154055, -0.988062, 0.000174, 0.039421, -0.003304)
+metadata/unity_name = "TempMutato"
+
+[node name="temp mutato" type="MeshInstance3D" parent="TempMutato" unique_id=1574140409]
+transform = Transform3D(0.472853, 0.881141, 0, 0.881141, -0.472853, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "temp mutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteorangeon__mutato_white.tres"
+
+[node name="Plexi_001" type="MeshInstance3D" parent="." unique_id=2140693299]
+transform = Transform3D(-1, 0, 0, 0, -0.988062, 0.154055, 0, 0.154055, 0.988062, 0.000174, 0.001131, 0.007764)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "Plexi.001"
+
+[node name="Doboz_001" type="MeshInstance3D" parent="." unique_id=895223594]
+transform = Transform3D(-1, 0, 0, 0, -0.988062, 0.154062, 0, 0.154062, 0.988062, 0.000174, 0.00111, 0.004472)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "Doboz.001"

@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://bx1brj2sk4yh5"]
+
+[ext_resource type="ArrayMesh" uid="uid://2d3l6jmu0fpe" path="res://assets/shared/meshes/bike01_meshes/kosar.res" id="1"]
+[ext_resource type="Material" uid="uid://bw46dbphci71r" path="res://assets/items/pickupable/parts/bike01/bike01_kosar/ebattakosar.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ic5ug"]
+size = Vector3(0.23224574, 0.018791258, 0.50228024)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6pylr"]
+size = Vector3(0.18297671, 0.018791255, 0.50228024)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bu5uq"]
+size = Vector3(0.18707208, 0.018791255, 0.50228024)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_axrvp"]
+size = Vector3(0.1849175, 0.018791258, 0.23829937)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vv07u"]
+size = Vector3(0.18737529, 0.018791258, 0.23829937)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_par4f"]
+size = Vector3(0.21983297, 0.23239619, 0.48696512)
+
+[node name="Bike01Kosar" type="Node3D" unique_id=192540499]
+metadata/unity_name = "Bike01Kosar"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bike01/Bike01Kosar.prefab"
+
+[node name="kosar" type="MeshInstance3D" parent="." unique_id=902969338]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "kosar"
+
+[node name="Collider" type="Node3D" parent="." unique_id=2054304933]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1211694239]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1377238320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.083241, 0)
+shape = SubResource("BoxShape3D_ic5ug")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1276398729]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.0255, 0, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1826794368]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=997765208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000843, -0.083241, 0)
+shape = SubResource("BoxShape3D_6pylr")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=1702244323]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, -0.0249, 0.0148, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1445450591]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=582108706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015859, -0.083241, 0)
+shape = SubResource("BoxShape3D_bu5uq")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1659187460]
+transform = Transform3D(0, 1e-06, -1, 1, 0, 0, 0, -1, -1e-06, 0.0004, 0, 0.1678)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=407573988]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=189613378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.000127, -0.083241, 0)
+shape = SubResource("BoxShape3D_axrvp")
+
+[node name="Collider (4)" type="Node3D" parent="." unique_id=855155021]
+transform = Transform3D(0, 1e-06, -1, 1, 0, 0, 0, -1, -1e-06, 0.0004, 0, -0.3342)
+metadata/unity_name = "Collider (4)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (4)" unique_id=1495843360]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (4)/Collider" unique_id=673277815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001356, -0.083241, 0)
+shape = SubResource("BoxShape3D_vv07u")
+
+[node name="Mount" type="Node3D" parent="." unique_id=1273232846]
+metadata/unity_name = "Mount"
+
+[node name="Collider" type="StaticBody3D" parent="Mount" unique_id=51805418]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Mount/Collider" unique_id=814738279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.029708, 0)
+shape = SubResource("BoxShape3D_par4f")
+disabled = true

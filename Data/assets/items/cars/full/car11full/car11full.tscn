@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://dvucxqtljjyd0"]
+
+[ext_resource type="PackedScene" uid="uid://wuevrtdv5sno" path="res://assets/items/cars/car11/car11.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://dvju0q2wi8okw" path="res://assets/items/pickupable/parts/variation/car11_wheel_r/car11_wheel_r.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://qfn8c6a2gmxn" path="res://assets/items/pickupable/parts/variation/car11_wheel_f/car11_wheel_f.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://luirv16o3xax" path="res://assets/items/pickupable/parts/car11/car11_frdoor/car11_frdoor.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://dy4grie7j0jxb" path="res://assets/items/pickupable/parts/car11/car11_fldoor/car11_fldoor.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://q44jacdlbqon" path="res://assets/items/pickupable/parts/radio01/radio01.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://c6g1o4p3hct5b" path="res://assets/items/pickupable/parts/car11/car11_coolant/car11_coolant.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://oc0jddpnndb3" path="res://assets/items/pickupable/parts/car11/car11_engine/car11_engine.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://c0k0ag7cnws5q" path="res://assets/items/pickupable/parts/head_lights/car11_head_light/car11_head_light.tscn" id="9"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5dqjj"]
+size = Vector3(0.40519732, 0.023770273, 0.46296883)
+
+[node name="Car11full" unique_id=443364926 instance=ExtResource("1")]
+metadata/unity_name = "Car11full"
+metadata/unity_source = "Assets/prefabs/cars/full/Car11full.prefab"
+
+[node name="Box2" type="CollisionShape3D" parent="Trigger" parent_id_path=PackedInt32Array(1563972517) index="1" unique_id=136016096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435222, 0.268516)
+shape = SubResource("BoxShape3D_5dqjj")
+
+[node name="Car11WheelR" parent="CarStuff/TRRROT/TRR" parent_id_path=PackedInt32Array(533589717) index="2" unique_id=1639379360 instance=ExtResource("2")]
+
+[node name="Car11Wheel" parent="CarStuff/TFRROT/TFR" parent_id_path=PackedInt32Array(1519493151) index="2" unique_id=1625521657 instance=ExtResource("3")]
+metadata/unity_name = "Car11Wheel"
+
+[node name="Car11WheelR" parent="CarStuff/TRLROT/TRL" parent_id_path=PackedInt32Array(1635354482) index="2" unique_id=1334273902 instance=ExtResource("2")]
+
+[node name="Car11Wheel" parent="CarStuff/TFLROT/TFL" parent_id_path=PackedInt32Array(907944912) index="2" unique_id=127193688 instance=ExtResource("3")]
+metadata/unity_name = "Car11Wheel"
+
+[node name="Car11FRDoor" parent="Slots/FRDoorSlot" parent_id_path=PackedInt32Array(933279982) index="2" unique_id=1004511205 instance=ExtResource("4")]
+
+[node name="Car11FLDoor" parent="Slots/FLDoorSlot" parent_id_path=PackedInt32Array(112773870) index="2" unique_id=1727907510 instance=ExtResource("5")]
+
+[node name="Radio01" parent="Slots/RadioSlot" parent_id_path=PackedInt32Array(376978213) index="2" unique_id=754122362 instance=ExtResource("6")]
+
+[node name="Car11Coolant" parent="Slots/CoolantSlot" parent_id_path=PackedInt32Array(1449148872) index="2" unique_id=50077279 instance=ExtResource("7")]
+
+[node name="Car11Engine" parent="Slots/EngineSlot" parent_id_path=PackedInt32Array(1177633258) index="2" unique_id=491720464 instance=ExtResource("8")]
+
+[node name="GameObject" parent="Slots/EngineSlot/Car11Engine/TMove" parent_id_path=PackedInt32Array(491720464, 811119223) index="16" unique_id=439223842]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.102502, -0.186207, -0.393271)
+
+[node name="Car11HeadLight" parent="HeadLightRot/HeadLightLeftRight" parent_id_path=PackedInt32Array(587359397) index="3" unique_id=1645917579 instance=ExtResource("9")]
+
+[node name="Car11HeadLight" parent="HeadLightRot/HeadLightLeftLeft" parent_id_path=PackedInt32Array(1261958818) index="3" unique_id=875361246 instance=ExtResource("9")]
+
+[node name="Car11HeadLight" parent="HeadLightRot/HeadLightRightLeft" parent_id_path=PackedInt32Array(423522567) index="3" unique_id=1884533177 instance=ExtResource("9")]
+
+[node name="Car11HeadLight" parent="HeadLightRot/HeadLightRightRight" parent_id_path=PackedInt32Array(1005904522) index="3" unique_id=547889946 instance=ExtResource("9")]
+
+[editable path="CarStuff/TRRROT/tire2kerekagyblend"]
+[editable path="CarStuff/TFRROT/tire2kerekagyblend"]
+[editable path="CarStuff/TRLROT/tire2kerekagyblend"]
+[editable path="CarStuff/TFLROT/tire2kerekagyblend"]
+[editable path="CarStuff/InteriorLight"]
+[editable path="Slots/EngineSlot/Car11Engine"]
+[editable path="Slots/EngineSlot/Car11Engine/TMove/cap"]
+[editable path="Slots/EngineSlot/Car11Engine/TMove/cap (1)"]
+[editable path="VonoHorog"]
+[editable path="car11"]
+[editable path="Leak_KarroT"]

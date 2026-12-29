@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cj2cni7it5wor"]
+
+[ext_resource type="PackedScene" uid="uid://bdvf2g341568y" path="res://assets/items/pickupable/pohar/pohar.glb" id="1"]
+[ext_resource type="Material" uid="uid://f04on8xfsnn1" path="res://assets/items/pickupable/pohar/pohar.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x66a1"]
+size = Vector3(0.1, 0.13, 0.1)
+
+[node name="pohar" type="Node3D" unique_id=647491488 groups=["Metal"]]
+metadata/unity_name = "pohar"
+metadata/unity_source = "Assets/prefabs/pickupable/pohar.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=752412322 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0047, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=926918232]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1460476182]
+shape = SubResource("BoxShape3D_x66a1")
+
+[node name="pohar" parent="." unique_id=695905660 instance=ExtResource("1")]
+transform = Transform3D(-0.019603, 0, 0, 0, 0.019603, 0, 0, 0, -0.019603, 0, -0.0643, 0)
+metadata/unity_name = "pohar"
+
+[node name="Circle" parent="pohar" index="0" unique_id=2077449316]
+surface_material_override/0 = ExtResource("2")
+
+[editable path="pohar"]

@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://mcbg6mr4miqa"]
+
+[ext_resource type="ArrayMesh" uid="uid://cir6v0juhse10" path="res://assets/shared/meshes/oldcar01_meshes/frontmirrorscreen.res" id="1"]
+[ext_resource type="Material" uid="uid://c8byyv4rq2iec" path="res://assets/shared/materials/def_mirror_m.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://w532qf821be0" path="res://assets/shared/meshes/oldcar01_meshes/frontmirror.res" id="3"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://bw8hvp0innl11" path="res://assets/shared/meshes/oldcar01_meshes/frontmirrorholder.res" id="5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8jh0a"]
+size = Vector3(0.0023, 0.00034, 0.00075)
+
+[node name="FrontMirror" type="Node3D" unique_id=1840100497]
+metadata/unity_name = "FrontMirror"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Mirrors/FrontMirror.prefab"
+
+[node name="FrontMirrorRot" type="Node3D" parent="." unique_id=1188066686]
+transform = Transform3D(-100.00001, 0, 0, 0, -5e-06, -100.00001, 0, -100.00001, -5e-06, 0, -0.053, 0)
+metadata/unity_name = "FrontMirrorRot"
+
+[node name="FrontMirror" type="Node3D" parent="FrontMirrorRot" unique_id=1647135756]
+metadata/unity_name = "FrontMirror"
+
+[node name="FrontMirrorScreen" type="MeshInstance3D" parent="FrontMirrorRot/FrontMirror" unique_id=168853274]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "FrontMirrorScreen"
+
+[node name="Camera" type="Node3D" parent="FrontMirrorRot/FrontMirror" unique_id=1862937531]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0.000418)
+metadata/unity_name = "Camera"
+
+[node name="Collider" type="Node3D" parent="FrontMirrorRot/FrontMirror" unique_id=360088345 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000262, 0.000317)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="FrontMirrorRot/FrontMirror/Collider" unique_id=1826621222]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="FrontMirrorRot/FrontMirror/Collider/Collider" unique_id=799701736]
+shape = SubResource("BoxShape3D_8jh0a")
+
+[node name="AttachTarget" type="Node3D" parent="FrontMirrorRot/FrontMirror/Collider" unique_id=1034491423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.000157, -0.000103)
+metadata/unity_name = "AttachTarget"
+
+[node name="FrontMirror" type="MeshInstance3D" parent="FrontMirrorRot/FrontMirror" unique_id=987622306]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "FrontMirror"
+
+[node name="FrontMirrorBlack" type="MeshInstance3D" parent="FrontMirrorRot/FrontMirror" unique_id=559736740]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "FrontMirrorBlack"
+
+[node name="Plane" type="Node3D" parent="FrontMirrorRot/FrontMirror" unique_id=2005988917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000412, 0.000313)
+metadata/unity_name = "Plane"
+
+[node name="FrontMirrorHolder" type="MeshInstance3D" parent="." unique_id=2045518179]
+transform = Transform3D(100.00001, 0, 0, 0, -5e-06, 100.00001, 0, -100.00001, 5e-06, 0, -0.0125, 0.0015)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "FrontMirrorHolder"
+
+[node name="FrontMirrorHolderBlack" type="MeshInstance3D" parent="." unique_id=1313560148]
+transform = Transform3D(100.00001, 0, 0, 0, -5e-06, 100.00001, 0, -100.00001, 5e-06, 0, -0.0125, 0.0015)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "FrontMirrorHolderBlack"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=566441627]
+metadata/unity_name = "PartConDarkMetal"

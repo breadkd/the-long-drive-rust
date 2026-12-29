@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cdbnr2xdh1sc2"]
+
+[ext_resource type="ArrayMesh" uid="uid://bo3r56ui7phx1" path="res://assets/items/pickupable/radiator/radiator_02_meshes/low_005.res" id="1"]
+[ext_resource type="Material" uid="uid://dnnvaye020u14" path="res://assets/shared/materials/karpit1_used_3.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y8scc"]
+size = Vector3(0.14386915, 0.75046074, 0.68809795)
+
+[node name="radiator" type="Node3D" unique_id=206815884]
+metadata/unity_name = "radiator"
+metadata/unity_source = "Assets/prefabs/pickupable/radiator.prefab"
+
+[node name="mesh" type="MeshInstance3D" parent="." unique_id=867275637]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="Collider" type="Node3D" parent="." unique_id=425798417 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1223390389]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1454930791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.282097, 0.306516)
+shape = SubResource("BoxShape3D_y8scc")

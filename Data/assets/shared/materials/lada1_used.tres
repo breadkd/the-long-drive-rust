@@ -1,0 +1,48 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dmxclyv0lqhn4"]
+
+[ext_resource type="Shader" uid="uid://cboy1qpvolh23" path="res://assets/shared/shaders/unity_standard_opaque.gdshader" id="1"]
+[ext_resource type="Texture2D" uid="uid://bg6jvqog4in1m" path="res://assets/shared/textures/plain_rust1_c_1x1_512_albedo.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b7b88fsfnc6qa" path="res://assets/shared/textures/detailmask.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://de1agv8ab00de" path="res://assets/shared/textures/plain_rust1_c_1x1_512_normal.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://eefdgtq14olo" path="res://assets/shared/textures/metal_steel_rusted_1k_normal.png" id="5"]
+
+[resource]
+resource_name = "Lada1Used"
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/albedo_color = Color(0.424528, 0.155887, 0.070087, 1)
+shader_parameter/albedo_texture = null
+shader_parameter/main_uv_scale = Vector2(4, 4)
+shader_parameter/main_uv_offset = Vector2(0, -3)
+shader_parameter/alpha_cutoff = 0.5
+shader_parameter/metallic = 0.4
+shader_parameter/smoothness = 0.6
+shader_parameter/use_metallic_gloss_map = false
+shader_parameter/metallic_gloss_map = null
+shader_parameter/gloss_map_scale = 0.0
+shader_parameter/smoothness_from_albedo_alpha = false
+shader_parameter/use_normal_map = true
+shader_parameter/normal_map = ExtResource("5")
+shader_parameter/normal_scale = 0.4
+shader_parameter/occlusion_map = null
+shader_parameter/occlusion_strength = 0.0
+shader_parameter/use_emission = false
+shader_parameter/emission_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 1.0
+shader_parameter/emission_map = null
+shader_parameter/use_parallax = false
+shader_parameter/parallax_map = null
+shader_parameter/parallax_height = 0.02
+shader_parameter/use_detail = true
+shader_parameter/detail_mask = ExtResource("3")
+shader_parameter/use_detail_albedo = true
+shader_parameter/detail_albedo = ExtResource("2")
+shader_parameter/use_detail_normal = true
+shader_parameter/detail_normal = ExtResource("4")
+shader_parameter/detail_normal_scale = 0.1
+shader_parameter/detail_uv_scale = Vector2(0.5, 0.5)
+shader_parameter/detail_uv_offset = Vector2(0, 0.5)
+shader_parameter/detail_uses_uv2 = false
+metadata/unity_source = "Assets/materials/CarMaterials/lada/Lada1Used.mat"
+metadata/unity_shader = "Standard"

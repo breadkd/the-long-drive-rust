@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://co0u1imavdm1v"]
+
+[ext_resource type="ArrayMesh" uid="uid://uk4208btsyhf" path="res://assets/items/pickupable/parts/bike_taska/biketaska_meshes/cube_001.res" id="1"]
+[ext_resource type="Material" uid="uid://cv78ldcyp6xoa" path="res://assets/shared/materials/cleather1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://fv8nxcxqmeyt" path="res://assets/items/pickupable/parts/bike_taska/biketaska_meshes/cube_020.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://ch7k3fyknumwq" path="res://assets/items/pickupable/parts/bike_taska/biketaska_meshes/cube_026.res" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://ddqk6sim6f1md" path="res://assets/items/pickupable/parts/bike_taska/biketaska_meshes/cube_002.res" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://b0lvck8rk6gyc" path="res://assets/items/pickupable/parts/bike_taska/biketaska_meshes/metal.res" id="6"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3mv5o"]
+size = Vector3(0.19607703, 0.014411204, 0.47119656)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wki56"]
+size = Vector3(0.18472068, 0.3283694, 0.46895885)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vtkmw"]
+size = Vector3(0.19018464, 0.009036265, 0.47119656)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hr20e"]
+size = Vector3(0.0097754905, 0.2527304, 0.47119656)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8agqh"]
+size = Vector3(0.0097754905, 0.2527304, 0.47119656)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pa0pf"]
+size = Vector3(0.0097754905, 0.2527304, 0.18724278)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3st5u"]
+size = Vector3(0.0097754905, 0.2527304, 0.18724278)
+
+[node name="BikeTaska" type="Node3D" unique_id=1218728390]
+metadata/unity_name = "BikeTaska"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/BikeTaska.prefab"
+
+[node name="biketaska" type="Node3D" parent="." unique_id=2133035438]
+transform = Transform3D(-9e-06, 0, 1, 0, 1, 0, -1, 0, -9e-06, -0.526, -1.35, -0.165)
+metadata/unity_name = "biketaska"
+
+[node name="Cube_001" type="MeshInstance3D" parent="biketaska" unique_id=1507366992]
+transform = Transform3D(-1e-06, 0, 1, 0, 1, 0, -1, 0, -1e-06, -0.205286, 1.393344, 0.53351)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube.001"
+
+[node name="Cube_020" type="MeshInstance3D" parent="biketaska" unique_id=700420395]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.205286, 1.393344, 0.53351)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube.020"
+
+[node name="Cube_026" type="Node3D" parent="biketaska" unique_id=1657451923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.111081, 1.509531, 0.574038)
+metadata/unity_name = "Cube.026"
+
+[node name="mesh" type="MeshInstance3D" parent="biketaska/Cube_026" unique_id=165884398]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="Collider" type="Node3D" parent="biketaska/Cube_026" unique_id=837346535]
+transform = Transform3D(0.999881, 0.01544, 0, -0.01544, 0.999881, 0, 0, 0, 1, -0.093269, 0.013209, -0.040438)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="biketaska/Cube_026/Collider" unique_id=2110708345]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="biketaska/Cube_026/Collider/Collider" unique_id=720479783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001188, 0)
+shape = SubResource("BoxShape3D_3mv5o")
+
+[node name="Cube_002" type="MeshInstance3D" parent="biketaska/Cube_026" unique_id=2127521221]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube.002"
+
+[node name="Metal" type="MeshInstance3D" parent="biketaska" unique_id=295578903]
+transform = Transform3D(-1e-06, 0, 1, 0, 1, 0, -1, 0, -1e-06, -0.205286, 1.393344, 0.53351)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "Metal"
+
+[node name="Mount" type="Node3D" parent="biketaska" unique_id=560268614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.099, 1.474, 0.529)
+metadata/unity_name = "Mount"
+
+[node name="Collider" type="StaticBody3D" parent="biketaska/Mount" unique_id=1078621245]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="biketaska/Mount/Collider" unique_id=2109191962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.103986, -0.04925, 0.003601)
+shape = SubResource("BoxShape3D_wki56")
+disabled = true
+
+[node name="Collider" type="Node3D" parent="biketaska" unique_id=1605436209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2041, 1.26079, 0.5336)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="biketaska/Collider" unique_id=396656801]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="biketaska/Collider/Collider" unique_id=494191763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001008, 0)
+shape = SubResource("BoxShape3D_vtkmw")
+
+[node name="Collider2" type="Node3D" parent="biketaska" unique_id=203447443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1086, 1.3884, 0.5336)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="biketaska/Collider2" unique_id=1633344883]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="biketaska/Collider2/Collider" unique_id=453895239]
+shape = SubResource("BoxShape3D_hr20e")
+
+[node name="Collider3" type="Node3D" parent="biketaska" unique_id=1852274745 groups=["ContainsMetal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3023, 1.3884, 0.5336)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="biketaska/Collider3" unique_id=256126356]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="biketaska/Collider3/Collider" unique_id=1272098032]
+shape = SubResource("BoxShape3D_8agqh")
+
+[node name="Collider4" type="Node3D" parent="biketaska" unique_id=1286874399]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.20676, 1.3884, 0.7661)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="biketaska/Collider4" unique_id=155853067]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="biketaska/Collider4/Collider" unique_id=554501352]
+shape = SubResource("BoxShape3D_pa0pf")
+
+[node name="Collider5" type="Node3D" parent="biketaska" unique_id=606789061]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.20676, 1.3884, 0.3021)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="biketaska/Collider5" unique_id=310644418]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="biketaska/Collider5/Collider" unique_id=1435129451]
+shape = SubResource("BoxShape3D_3st5u")
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=1494569943]
+metadata/unity_name = "PartConMetal"
+
+[node name="PartConCLeather2" type="Node3D" parent="." unique_id=241950071]
+metadata/unity_name = "PartConCLeather2"

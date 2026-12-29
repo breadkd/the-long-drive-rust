@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://baityrpfdbk67"]
+
+[ext_resource type="ArrayMesh" uid="uid://bpdvl6jwxkpa7" path="res://assets/shared/meshes/car05_meshes/glovestore_button.res" id="1"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dtb8e4uhwoof4" path="res://assets/shared/meshes/car05_meshes/glovestore_door.res" id="3"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0rs0k"]
+size = Vector3(0.38845885, 0.01509423, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hxmt6"]
+size = Vector3(0.38845885, 0.014968764, 0.17832737)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eecbd"]
+size = Vector3(0.38845885, 0.018390637, 0.09669137)
+
+[node name="Car05Kesztyutarto" type="Node3D" unique_id=1533650441]
+metadata/unity_name = "Car05Kesztyutarto"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car05/Car05Kesztyutarto.prefab"
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=2049506531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.831818, 0.420182, -1.78894)
+metadata/unity_name = "PartConMetal"
+
+[node name="KESZTYUTARTO" type="Node3D" parent="." unique_id=2115937810]
+metadata/unity_name = "KESZTYUTARTO"
+
+[node name="glovestore button" type="MeshInstance3D" parent="KESZTYUTARTO" unique_id=908782416]
+transform = Transform3D(100.00002, -2e-06, 6.8e-05, 2e-06, 99.999985, 2.4e-05, -6.8e-05, -2.4e-05, 99.999985, 0.138112, 0.0905, 0.21055)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "glovestore button"
+
+[node name="glovestore door" type="MeshInstance3D" parent="KESZTYUTARTO" unique_id=1826755724]
+transform = Transform3D(100.00002, -2e-06, 6.8e-05, 2e-06, 99.999985, 2.4e-05, -6.8e-05, -2.4e-05, 99.999985, 0.270099, 0.004241, 0.000131)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "glovestore door"
+
+[node name="Collider (1)" type="Node3D" parent="KESZTYUTARTO" unique_id=1012113368]
+transform = Transform3D(1, 0, 0, 0, 0.483535, 0.875325, 0, -0.875325, 0.483535, -0.0214, 0.0205, 0.0113)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="KESZTYUTARTO/Collider (1)" unique_id=678631501]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KESZTYUTARTO/Collider (1)/Collider" unique_id=1256671911]
+shape = SubResource("BoxShape3D_0rs0k")
+
+[node name="Collider (2)" type="Node3D" parent="KESZTYUTARTO/Collider (1)" unique_id=593531109]
+transform = Transform3D(1, 0, 0, 0, 0.813333, -0.581798, 0, 0.581798, 0.813333, 0, -0.046644, 0.081631)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="KESZTYUTARTO/Collider (1)/Collider (2)" unique_id=1013120541]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KESZTYUTARTO/Collider (1)/Collider (2)/Collider" unique_id=1116927569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.000399, 0)
+shape = SubResource("BoxShape3D_hxmt6")
+
+[node name="Collider (3)" type="Node3D" parent="KESZTYUTARTO/Collider (1)" unique_id=460915377]
+transform = Transform3D(1, 0, 0, 0, 0.156181, -0.987729, 0, 0.987729, 0.156181, 0, -0.136226, 0.154194)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="KESZTYUTARTO/Collider (1)/Collider (3)" unique_id=1072878668]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KESZTYUTARTO/Collider (1)/Collider (3)/Collider" unique_id=995085774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.000399, 0)
+shape = SubResource("BoxShape3D_eecbd")

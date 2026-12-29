@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://h6c6eg2xupyq"]
+
+[ext_resource type="PackedScene" uid="uid://bqjbq2h4mhvo0" path="res://assets/items/cars/utan_futo/utan_futo.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://ttlbn5mhhc1x" path="res://assets/items/pickupable/parts/variation/wheel/wheel.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://c7qcy8g0sw2gr" path="res://assets/items/pickupable/parts/plate/plate.tscn" id="3"]
+
+[node name="UtanFutoFull" unique_id=724396882 instance=ExtResource("1")]
+metadata/unity_name = "UtanFutoFull"
+metadata/unity_source = "Assets/prefabs/cars/full/UtanFutoFull.prefab"
+
+[node name="Wheel" parent="LeftWheelRot/LeftWheelSlot" parent_id_path=PackedInt32Array(20597708) index="2" unique_id=785055569 instance=ExtResource("2")]
+
+[node name="Wheel" parent="RightWheelRot/RightWheelSlot" parent_id_path=PackedInt32Array(404856549) index="2" unique_id=1687767497 instance=ExtResource("2")]
+
+[node name="plate" parent="RearLicensePlate" parent_id_path=PackedInt32Array(829564310) index="1" unique_id=417702430 instance=ExtResource("3")]
+
+[editable path="utanfuto4"]

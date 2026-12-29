@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b3gtmm62gokbu"]
+
+[ext_resource type="PackedScene" uid="uid://c7n0l8bkm3h5e" path="res://assets/items/buildings/_shared/rope.glb" id="1"]
+[ext_resource type="Material" uid="uid://cm8rllyqhqi1r" path="res://assets/items/buildings/_shared/amplify_rope.tres" id="2"]
+
+[node name="OneRope" type="Node3D" unique_id=1386967884]
+metadata/unity_name = "OneRope"
+metadata/unity_source = "Assets/prefabs/buildings/OneRope.prefab"
+
+[node name="rope" parent="." unique_id=1288077102 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "rope"
+
+[node name="Cube" parent="rope" index="0" unique_id=450645940]
+surface_material_override/0 = ExtResource("2")
+
+[editable path="rope"]

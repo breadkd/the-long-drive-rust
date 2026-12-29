@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dt374rbmd4200"]
+
+[ext_resource type="PackedScene" uid="uid://ccpik5de4xar" path="res://assets/shared/meshes/izzo.glb" id="1"]
+[ext_resource type="Material" uid="uid://c5p7m8aj5i6re" path="res://assets/shared/surfaces/izzotekero/izzotekero.tres" id="2"]
+[ext_resource type="Material" uid="uid://b5dtdcrsc8hiw" path="res://assets/shared/materials/darkrubber_2.tres" id="3"]
+[ext_resource type="Material" uid="uid://dkgvwxjqdfoxa" path="res://assets/shared/materials/glass_izzo.tres" id="4"]
+[ext_resource type="Material" uid="uid://cov505ob3wq0v" path="res://assets/shared/materials/fem5.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://ctt8fqca86qcn" path="res://assets/items/cob_web/cob_web.tscn" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7nuv3"]
+size = Vector3(0.05, 0.05, 0.05)
+
+[node name="Izzo" type="Node3D" unique_id=855979491]
+metadata/unity_name = "Izzo"
+metadata/unity_source = "Assets/prefabs/buildings/Izzo.prefab"
+
+[node name="IZZO" parent="." unique_id=979844257 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "IZZO"
+
+[node name="csavarnivalo" parent="IZZO" index="0" unique_id=1587158108]
+visible = false
+surface_material_override/0 = ExtResource("2")
+
+[node name="tarto" parent="IZZO" index="1" unique_id=580750376]
+surface_material_override/0 = ExtResource("3")
+
+[node name="korte" parent="IZZO" index="2" unique_id=51027964]
+visible = false
+surface_material_override/0 = ExtResource("4")
+
+[node name="izzoszal" parent="IZZO" index="3" unique_id=1924602540]
+visible = false
+surface_material_override/0 = ExtResource("5")
+
+[node name="tartofekete" parent="IZZO" index="4" unique_id=1246053334]
+surface_material_override/0 = ExtResource("5")
+
+[node name="CobWeb" parent="." unique_id=2067318697 instance=ExtResource("6")]
+transform = Transform3D(0.354919, -0.890759, 0.283868, 0.658085, 0.453705, 0.600895, -0.664045, -0.02646, 0.747224, 0.0101, 0.1079, -0.0216)
+
+[node name="Slot" type="Node3D" parent="." unique_id=864544148]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+metadata/unity_name = "Slot"
+
+[node name="Trigger" type="Area3D" parent="Slot" unique_id=1199558961]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Slot/Trigger" unique_id=1810326361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.04)
+shape = SubResource("BoxShape3D_7nuv3")
+
+[node name="DT" type="Node3D" parent="Slot" unique_id=632787463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0451)
+metadata/unity_name = "DT"
+
+[editable path="IZZO"]

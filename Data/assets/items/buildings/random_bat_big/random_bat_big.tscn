@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dnv0k24p74q1h"]
+
+[node name="RandomBatBig" type="Node3D" unique_id=2027334324]
+metadata/unity_name = "RandomBatBig"
+metadata/unity_source = "Assets/prefabs/buildings/RandomBatBig.prefab"

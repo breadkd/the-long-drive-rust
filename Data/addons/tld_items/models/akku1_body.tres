@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://p0w242qaioq2"]
+
+[ext_resource type="Shader" uid="uid://dihet3r5tky8f" path="res://addons/tld_items/shaders/tld_battery_body.gdshader" id="1"]
+[ext_resource type="Texture2D" uid="uid://bsg1uubb4ehvb" path="res://addons/tld_items/models/akku1_test1.jpg" id="2"]
+
+[resource]
+resource_name = "akku1_body"
+render_priority = 0
+next_pass = null
+shader = ExtResource("1")
+shader_parameter/label_tex = ExtResource("2")
+shader_parameter/grey = Color(0.6, 0.6, 0.58, 1)
+shader_parameter/brown = Color(0.46, 0.34, 0.23, 1)
+shader_parameter/black = Color(0.035, 0.035, 0.037, 1)
+shader_parameter/lid_from = 0.8
+shader_parameter/stains = 0.6
+shader_parameter/bumps = 0.35
+shader_parameter/x_scale = 1.42513

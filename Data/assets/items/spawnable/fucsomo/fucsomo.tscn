@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c8ufipoeg2woa"]
+
+[ext_resource type="PackedScene" uid="uid://dmndhmar51i6n" path="res://assets/items/spawnable/fucsomo/fucsomo01.glb" id="1"]
+[ext_resource type="Material" uid="uid://b3pwjvcw3iqbh" path="res://assets/shared/materials/fucsomo.tres" id="2"]
+
+[node name="Fucsomo" type="Node3D" unique_id=573165415]
+metadata/unity_name = "Fucsomo"
+metadata/unity_source = "Assets/prefabs/spawnable/Fucsomo.prefab"
+
+[node name="fucsomo01" parent="." unique_id=394836861 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 0.3, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "fucsomo01"
+
+[node name="Cube" parent="fucsomo01" index="0" unique_id=1719854992]
+cast_shadow = 0
+surface_material_override/0 = ExtResource("2")
+
+[editable path="fucsomo01"]

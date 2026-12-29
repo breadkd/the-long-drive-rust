@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cbej3tqbtpeq1"]
+
+[ext_resource type="Script" uid="uid://dn4ukfe6igru8" path="res://addons/tld_items/tld_phonebooth.gd" id="1"]
+
+[node name="PhoneBooth" type="StaticBody3D" unique_id=1580713658 groups=["Metal"]]
+script = ExtResource("1")

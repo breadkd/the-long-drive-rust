@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://dg4gxyq6ujhh6"]
+
+[ext_resource type="ArrayMesh" uid="uid://dsqlok64f6qq3" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/bus01kmhstuff.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://byw5px682xu1o" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/bus01kmhstuffkijelzo.res" id="3"]
+[ext_resource type="Material" uid="uid://bxco7saxf5670" path="res://assets/items/pickupable/parts/bus01/bus01_kmh_stuff/bus01kmhstuffoff.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://dtjltrlostm8w" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/bus01kmhstuffplexi.res" id="5"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://ceriu0ol2h618" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/fuelmutato.res" id="7"]
+[ext_resource type="Material" uid="uid://bt0hi5mibeep3" path="res://assets/shared/materials/mutato_white.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://cc82afa3quyqs" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/ledbattery.res" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://d4lla6uo3yei1" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/ledheadlight.res" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://8qga0caa6b7r" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/ledindex.res" id="11"]
+[ext_resource type="Material" uid="uid://dle14yfs3et6k" path="res://assets/shared/materials/light_small_green_off.tres" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://cpl15wxkxuaoq" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/ledlowfuel.res" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://d1xdglo8pq56t" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/ledstop.res" id="14"]
+[ext_resource type="ArrayMesh" uid="uid://dysthj6h0prkf" path="res://assets/items/pickupable/parts/bus01/_shared/bus01kmhk_meshes/tempmutato.res" id="15"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iimv8"]
+size = Vector3(0.12, 0.12, 0.085)
+
+[node name="Bus01KmhStuff" type="Node3D" unique_id=91430738]
+metadata/unity_name = "Bus01KmhStuff"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus01/Bus01KmhStuff.prefab"
+
+[node name="Bus01KmhStuff" type="MeshInstance3D" parent="." unique_id=1352574818]
+transform = Transform3D(100.00011, 0, 0, 0, 0.034888, 99.99997, 0, -99.99997, 0.034905, 0, 0, 5e-06)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Bus01KmhStuff"
+
+[node name="Bus01KmhStuffKijelzo" type="MeshInstance3D" parent="." unique_id=1989691403]
+transform = Transform3D(100.00011, 0, 0, 0, 0.034888, 99.99997, 0, -99.99997, 0.034905, 0, 0, 0.012352)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Bus01KmhStuffKijelzo"
+metadata/lit_mat = "res://assets/shared/materials/lit/bus01kmhstuffon__bus01kmhstuffoff.tres"
+
+[node name="Bus01KmhStuffPlexi" type="MeshInstance3D" parent="." unique_id=31233748]
+transform = Transform3D(-100.00002, 3.9e-05, 0, 0, -0.034909, 99.99997, 3.9e-05, 99.99997, 0.034905, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Bus01KmhStuffPlexi"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=970460699]
+transform = Transform3D(-100.0002, 0, 0, 0, 0.034894, -100, 0, -100, -0.034911, 0, 0.038773, 0.030853)
+metadata/unity_name = "GameObject"
+
+[node name="FuelMutato" type="MeshInstance3D" parent="GameObject" unique_id=24818440]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "FuelMutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="LedBattery" type="MeshInstance3D" parent="." unique_id=1838557448]
+transform = Transform3D(70.71074, 70.71069, -2.5e-05, -70.71073, 70.71066, -0.034886, -0.024651, 0.024686, 100.00006, 0.037125, -0.03714, 0.033134)
+mesh = ExtResource("9")
+metadata/unity_name = "LedBattery"
+
+[node name="LedHeadlight" type="MeshInstance3D" parent="." unique_id=271077629]
+transform = Transform3D(-70.71074, 70.71072, 4.9e-05, -70.71066, -70.71082, -0.034889, -0.024636, -0.024705, 100.00009, -0.037125, -0.03714, 0.033127)
+mesh = ExtResource("10")
+metadata/unity_name = "LedHeadlight"
+
+[node name="LedIndex" type="MeshInstance3D" parent="." unique_id=534966328]
+transform = Transform3D(70.710724, -70.7107, -2.9e-05, 70.71074, 70.71068, -0.03496, 0.024741, 0.0247, 100.00007, 0.037125, 0.037109, 0.033157)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "LedIndex"
+
+[node name="LedLowFuel" type="MeshInstance3D" parent="." unique_id=1474911848]
+transform = Transform3D(-70.71069, -70.71069, 2.6e-05, 70.71066, -70.71073, -0.034959, 0.024738, -0.024701, 99.99998, -0.037125, 0.037109, 0.033157)
+mesh = ExtResource("13")
+metadata/unity_name = "LedLowFuel"
+
+[node name="LedStop" type="MeshInstance3D" parent="." unique_id=1670078135]
+transform = Transform3D(100.00011, 0, 0, 0, 0.034888, 99.99997, 0, -99.99997, 0.034905, 0, -1.5e-05, 0.033142)
+mesh = ExtResource("14")
+metadata/unity_name = "LedStop"
+
+[node name="GameObject2" type="Node3D" parent="." unique_id=1330323376]
+transform = Transform3D(-100.0002, 0, 0, 0, 0.034894, -100, 0, -100, -0.034911, 0.038788, -1.5e-05, 0.030846)
+metadata/unity_name = "GameObject"
+
+[node name="TempMutato" type="MeshInstance3D" parent="GameObject2" unique_id=935817218]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("15")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "TempMutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="Collider" type="Node3D" parent="." unique_id=681647407]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1026447914]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=2124336550]
+shape = SubResource("BoxShape3D_iimv8")
+
+[node name="leds" type="Node3D" parent="." unique_id=2033846770]
+metadata/unity_name = "leds"

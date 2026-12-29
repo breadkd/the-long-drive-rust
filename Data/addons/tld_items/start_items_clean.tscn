@@ -1,0 +1,668 @@
+[gd_scene format=3 uid="uid://cpei43c82qetp"]
+
+[ext_resource type="PackedScene" uid="uid://cc2187qshy710" path="res://assets/items/pickupable/elephant/elephant.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://f48bxudws4e2" path="res://assets/items/pickupable/jimmy/jimmy.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bo43frx4rb0lu" path="res://assets/items/buildings/kezdolevel/kezdolevel.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://boongue4joa76" path="res://assets/items/pickupable/cans/beer/beer.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://di0q0qnmu4l8e" path="res://assets/items/pickupable/ammo/bbgun_ammo/bbgun_ammo.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://cgfnr0ynq16xa" path="res://assets/items/pickupable/broom/broom.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://c6mrlrj1qim4n" path="res://assets/items/pickupable/trophy/trophy_stark/trophy_stark.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://bqqxrfb3rqx5b" path="res://assets/items/pickupable/cans/benzineskanna/benzineskanna.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://ryhg61olpq5u" path="res://assets/items/pickupable/ammo/revolver_ammo/revolver_ammo.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://c1ahworri0qpv" path="res://assets/items/pickupable/food/kiflike/kiflike.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://djcpi3uvaa4f8" path="res://assets/items/pickupable/food/kolbasz/kolbasz.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://cfk83w1y53vs1" path="res://assets/items/pickupable/food/zsemle/zsemle.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://vk5afr5be5ub" path="res://assets/items/pickupable/food/szalonna/szalonna.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://y0huhye2wfla" path="res://assets/items/pickupable/parts/clock/clock.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://bl4ceckjqrl6m" path="res://assets/items/pickupable/music_box/music_box.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://d2wly2yt8xl02" path="res://assets/items/pickupable/szelveny/szelveny.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://bhqofpki36t42" path="res://assets/items/pickupable/cleaning/jizzonit/jizzonit.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://df0obs5ao8s0c" path="res://assets/items/pickupable/cleaning/portorlo/portorlo.tscn" id="18"]
+[ext_resource type="PackedScene" uid="uid://7tgj5sn7uhm2" path="res://assets/items/pickupable/cleaning/sponge/sponge.tscn" id="19"]
+[ext_resource type="PackedScene" uid="uid://bo7ynnn2e1idb" path="res://assets/items/pickupable/cleaning/drotkefe/drotkefe.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://bsfidr6w1srmq" path="res://assets/items/pickupable/cleaning/paint_spray/paint_spray.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://bnowwfdi21mif" path="res://assets/items/pickupable/firearm/revolver/revolver.tscn" id="22"]
+[ext_resource type="PackedScene" uid="uid://3pmpg4t571q" path="res://assets/items/pickupable/parts/bus01/bus01_tire_felni/bus01_tire_felni.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://dont488vfgx13" path="res://assets/items/pickupable/polip/polip.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://25u6r0ht8vec" path="res://assets/items/pickupable/parts/bus01/bus_tire_gumi/bus_tire_gumi.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://cp527gx7xdsgp" path="res://assets/items/pickupable/leszivocso/leszivocso.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://bwxly08wf0q26" path="res://assets/items/pickupable/trophy/trophy_hoer_fuchs/trophy_hoer_fuchs.tscn" id="27"]
+[ext_resource type="PackedScene" uid="uid://f57e81olnoar" path="res://assets/items/pickupable/cans/oil_can/oil_can.tscn" id="28"]
+[ext_resource type="PackedScene" uid="uid://b3vupwynf55tm" path="res://assets/items/pickupable/attachable05/attachable05.tscn" id="29"]
+[ext_resource type="PackedScene" uid="uid://bj38u5dxfhvln" path="res://assets/items/pickupable/bigger/bed/bed.tscn" id="30"]
+[ext_resource type="PackedScene" uid="uid://2qkyrxvb4cxx" path="res://assets/items/pickupable/turd/turd.tscn" id="31"]
+[ext_resource type="PackedScene" uid="uid://77xh1q61sqdc" path="res://assets/items/pickupable/deszka_hosszu/deszka_hosszu.tscn" id="32"]
+[ext_resource type="PackedScene" uid="uid://ewpa0eufmkqc" path="res://assets/items/pickupable/magazin/magazin.tscn" id="33"]
+[ext_resource type="PackedScene" uid="uid://bxn4pphsyqo6a" path="res://assets/items/pickupable/melee/legycsapo/legycsapo.tscn" id="34"]
+[ext_resource type="PackedScene" uid="uid://byxm11meshcft" path="res://assets/items/pickupable/gep01/gep01.tscn" id="35"]
+[ext_resource type="PackedScene" uid="uid://ctq1i3wr16hgn" path="res://assets/items/pickupable/lights/ujtv/ujtv.tscn" id="36"]
+[ext_resource type="PackedScene" uid="uid://d3ajbuv6vxicm" path="res://assets/items/pickupable/palack01/palack01.tscn" id="37"]
+[ext_resource type="PackedScene" uid="uid://dr1jdksukd5qn" path="res://assets/shared/meshes/ujtolteny.glb" id="38"]
+[ext_resource type="Material" uid="uid://cxwfu7f0he08q" path="res://assets/shared/materials/bbgunammotolteny.tres" id="39"]
+[ext_resource type="PackedScene" uid="uid://b1mj2y7plkg40" path="res://assets/items/pickupable/cigi/cigi.tscn" id="40"]
+[ext_resource type="PackedScene" uid="uid://b3x6ci5gpypko" path="res://assets/items/pickupable/rubber_woman/rubber_woman.tscn" id="41"]
+[ext_resource type="PackedScene" uid="uid://bxsil5xmvu0s0" path="res://assets/shared/meshes/rubberwoman_1.glb" id="42"]
+[ext_resource type="Material" uid="uid://m5kofvj6c5pn" path="res://assets/shared/materials/rubberw02.tres" id="43"]
+[ext_resource type="Material" uid="uid://cmw7nhiaojqaw" path="res://assets/shared/materials/rubberw01.tres" id="44"]
+[ext_resource type="PackedScene" uid="uid://pq3lxh5u8lhy" path="res://assets/items/pickupable/szifon/szifon.tscn" id="45"]
+[ext_resource type="PackedScene" uid="uid://tpm70q20gi2q" path="res://assets/shared/meshes/szifonsingle.glb" id="46"]
+[ext_resource type="Material" uid="uid://bsqx0d47kblfx" path="res://assets/shared/materials/feketefem.tres" id="47"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="48"]
+[ext_resource type="Material" uid="uid://cov505ob3wq0v" path="res://assets/shared/materials/fem5.tres" id="49"]
+[ext_resource type="PackedScene" uid="uid://dldngqjeisrj3" path="res://assets/items/pickupable/cans/vodor/vodor.tscn" id="50"]
+[ext_resource type="PackedScene" uid="uid://e5d16bigp2d3" path="res://assets/items/pickupable/tavcso/tavcso.tscn" id="51"]
+[ext_resource type="PackedScene" uid="uid://dv5gr5y1qbxh7" path="res://assets/items/pickupable/sulyzo1/sulyzo1.tscn" id="52"]
+[ext_resource type="PackedScene" uid="uid://b4varth40ntil" path="res://assets/items/pickupable/melee/katana/katana.tscn" id="53"]
+[ext_resource type="PackedScene" uid="uid://bvd6l4ccktrcd" path="res://assets/items/pickupable/gold/gold.tscn" id="54"]
+[ext_resource type="PackedScene" uid="uid://uvgxbagkd01t" path="res://assets/items/pickupable/cans/barrel/barrel.tscn" id="55"]
+[ext_resource type="PackedScene" uid="uid://cxd1k1ugpnqye" path="res://assets/items/pickupable/firearm/bbgun/bbgun.tscn" id="56"]
+[ext_resource type="PackedScene" uid="uid://cf8ndvgxai4r5" path="res://assets/items/pickupable/lights/regizseblampa/regizseblampa.tscn" id="57"]
+[ext_resource type="PackedScene" uid="uid://bf6ndhbk1ebjs" path="res://assets/items/pickupable/parts/tire_felni/tire_felni.tscn" id="58"]
+[ext_resource type="PackedScene" uid="uid://bdw5xm77iowv0" path="res://assets/items/pickupable/parts/car07_tire_gumi/car07_tire_gumi.tscn" id="59"]
+[ext_resource type="PackedScene" uid="uid://cewpa82fmy54h" path="res://assets/items/pickupable/bigger/szanko/szanko.tscn" id="60"]
+[ext_resource type="PackedScene" uid="uid://c4g5eynsvdtlr" path="res://assets/items/pickupable/hand/hand.tscn" id="61"]
+[ext_resource type="PackedScene" uid="uid://ckwww3i2syb50" path="res://assets/items/pickupable/box/box.tscn" id="62"]
+[ext_resource type="PackedScene" uid="uid://b2hhlidou05yb" path="res://assets/items/pickupable/raklap/raklap.tscn" id="63"]
+[ext_resource type="PackedScene" uid="uid://cr3lov7y61s5" path="res://assets/items/pickupable/attachable04/attachable04.tscn" id="64"]
+[ext_resource type="PackedScene" uid="uid://btgi80yufr8jo" path="res://assets/shared/meshes/turd2.glb" id="65"]
+[ext_resource type="Material" uid="uid://c0mlkt304nq4s" path="res://assets/shared/materials/turd02.tres" id="66"]
+[ext_resource type="PackedScene" uid="uid://b2n15myxxnhvx" path="res://assets/items/pickupable/attachable03/attachable03.tscn" id="67"]
+[ext_resource type="PackedScene" uid="uid://dh8q4gb14hoej" path="res://assets/items/pickupable/attachable02/attachable02.tscn" id="68"]
+[ext_resource type="PackedScene" uid="uid://cpwwp8l11u70t" path="res://assets/items/pickupable/attachable06/attachable06.tscn" id="69"]
+[ext_resource type="PackedScene" uid="uid://c3n8ic7i388ut" path="res://assets/items/pickupable/attachable01/attachable01.tscn" id="70"]
+[ext_resource type="PackedScene" uid="uid://d3ngy3w7tcn1o" path="res://assets/items/pickupable/parts/car07_tire_disztarcsa/car07_tire_disztarcsa.tscn" id="71"]
+[ext_resource type="PackedScene" uid="uid://4441ebwawacx" path="res://assets/items/pickupable/ballfocilabda/ballfocilabda.tscn" id="72"]
+[ext_resource type="PackedScene" uid="uid://ubfaym7hgelm" path="res://assets/items/pickupable/parts/radio02/radio02.tscn" id="73"]
+[ext_resource type="PackedScene" uid="uid://btwf47r238f3y" path="res://assets/items/pickupable/parts/mirrors/bike01_lmirror/bike01_lmirror.tscn" id="74"]
+[ext_resource type="PackedScene" uid="uid://bkbd6537v0ytg" path="res://assets/items/pickupable/parts/bike01/bike01_tire/bike01_tire.tscn" id="75"]
+[ext_resource type="PackedScene" uid="uid://rdpw6lca5baq" path="res://assets/items/pickupable/parts/mirrors/bike01_rmirror/bike01_rmirror.tscn" id="76"]
+[ext_resource type="PackedScene" uid="uid://bxvr1p86gvsdi" path="res://assets/items/pickupable/tape_measure_centi/tape_measure_centi.tscn" id="77"]
+
+[node name="StartItems" type="Node3D" unique_id=640760894]
+metadata/unity_name = "StartStuff"
+metadata/unity_source = "Assets/prefabs/Maps/StartStuff.prefab"
+
+[node name="Toy1" type="Node3D" parent="." unique_id=1668566]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -3.829012, 0.855, -2.625999)
+visible = false
+metadata/unity_name = "Toy1"
+
+[node name="elephant" parent="Toy1" unique_id=1838286442 instance=ExtResource("1")]
+transform = Transform3D(0.687274, 0, -0.726398, 0, 1, 0, 0.726398, 0, 0.687274, -3.149993, -0.138, -6.124997)
+
+[node name="Toy2" type="Node3D" parent="." unique_id=1384529664]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -3.829012, 0.855, -2.625999)
+visible = false
+metadata/unity_name = "Toy2"
+
+[node name="jimmy" parent="Toy2" unique_id=1629102551 instance=ExtResource("2")]
+transform = Transform3D(0.687274, 0, -0.726398, 0, 1, 0, 0.726398, 0, 0.687274, -3.149993, -0.138, -6.125001)
+
+[node name="Kezdolevel" parent="." unique_id=1166764025 instance=ExtResource("3")]
+transform = Transform3D(-4e-06, 0.177353, -0.984147, -1e-06, 0.984147, 0.177353, 1, 2e-06, -4e-06, -23.690516, 1.4275, 3.31781)
+
+[node name="OnWell" type="Node3D" parent="." unique_id=1854956727]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -6.174033, 0.856, 29.738018)
+metadata/unity_name = "OnWell"
+
+[node name="Beer (29)" parent="OnWell" unique_id=1547794259 instance=ExtResource("4")]
+transform = Transform3D(0.158457, 0, 0.987366, 0, 1, 0, -0.987366, 0, 0.158457, 0, 0, 0)
+metadata/unity_name = "Beer (29)"
+
+[node name="LegPuskaTolteny (3)" parent="OnWell" unique_id=1697155552 instance=ExtResource("5")]
+transform = Transform3D(-0.67056, 0, -0.741856, 0, 1, 0, 0.741856, 0, -0.67056, -0.098, -0.079, -0.022999)
+metadata/unity_name = "LegPuskaTolteny (3)"
+
+[node name="Broom" parent="OnWell" unique_id=1874476048 instance=ExtResource("6")]
+transform = Transform3D(-1, 0, 0, 0, 0.99558, 0.09392, 0, 0.09392, -0.99558, 0, -4.815, 1.556)
+
+[node name="Trophy_Stark" parent="." unique_id=1270773444 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.402985, 2.8238, -5.913995)
+
+[node name="benzineskanna (7)" parent="." unique_id=477256073 instance=ExtResource("8")]
+transform = Transform3D(0.194321, 0.980938, 0, -0.980938, 0.194321, 0, 0, 0, 1, 1.739984, -0.116, 6.060001)
+metadata/unity_name = "benzineskanna (7)"
+
+[node name="RevolverAmmo" parent="." unique_id=1466985970 instance=ExtResource("9")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -6.191117, 4.8624, -1.601998)
+
+[node name="Kiflike" parent="." unique_id=653894330 instance=ExtResource("10")]
+transform = Transform3D(0.947654, 0, -0.319299, 0, 1, 0, 0.319299, 0, 0.947654, -0.054016, 1, -2.658997)
+
+[node name="Kolbasz" parent="." unique_id=1909540858 instance=ExtResource("11")]
+transform = Transform3D(-0.187447, -0.301248, 0.93494, -0.977376, -0.037745, -0.208117, 0.097984, -0.952799, -0.287358, 0.104983, 0.992, -2.775)
+
+[node name="Zsemle" parent="." unique_id=698524263 instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033241, 0.960362, -5.025689)
+
+[node name="Szalonna" parent="." unique_id=1149958775 instance=ExtResource("13")]
+transform = Transform3D(1e-06, 0, -1, 0, 1, 0, 1, 0, 1e-06, 1.294483, 4.8812, -2.153358)
+
+[node name="clock" parent="." unique_id=578560574 instance=ExtResource("14")]
+transform = Transform3D(0.373355, 0, 0.927689, 0, 1, 0, -0.927689, 0, 0.373355, 0.943682, 0.953, -5.3903)
+
+[node name="MusicBox" parent="." unique_id=1987773785 instance=ExtResource("15")]
+transform = Transform3D(0.869965, 0, -0.493113, 0, 1, 0, 0.493113, 0, 0.869965, 0.301983, 0.9685, -3.173996)
+
+[node name="Szelveny (2)" parent="." unique_id=1851046913 instance=ExtResource("16")]
+transform = Transform3D(1e-06, 0.975186, -0.221386, -1, 1e-06, 0, 0, 0.221386, 0.975186, -4.279018, -1.997, -4.351399)
+metadata/unity_name = "Szelveny (2)"
+
+[node name="Szelveny (1)" parent="." unique_id=90489865 instance=ExtResource("16")]
+transform = Transform3D(1e-06, 0.975186, -0.221386, -1, 1e-06, 0, 0, 0.221386, 0.975186, 7.595985, -0.08, 22.861002)
+metadata/unity_name = "Szelveny (1)"
+
+[node name="Szelveny" parent="." unique_id=373319625 instance=ExtResource("16")]
+transform = Transform3D(1e-06, 0.975186, -0.221386, -1, 1e-06, 0, 0, 0.221386, 0.975186, -0.833862, 1.089, -3.874123)
+
+[node name="Jizzonit (1)" parent="." unique_id=1999675741 instance=ExtResource("17")]
+transform = Transform3D(0.900077, 0, 0.43573, 0, 1, 0, -0.43573, 0, 0.900077, -0.151018, 2.84, -5.926)
+metadata/unity_name = "Jizzonit (1)"
+
+[node name="Jizzonit" parent="." unique_id=1009117550 instance=ExtResource("17")]
+transform = Transform3D(0.900077, 0, 0.43573, 0, 1, 0, -0.43573, 0, 0.900077, -0.885717, 0.5478, -3.1784)
+
+[node name="portorlo" parent="." unique_id=1569804696 instance=ExtResource("18")]
+transform = Transform3D(0, -0.707107, -0.707107, 1, 0, 0, 0, -0.707107, 0.707107, 0.445885, 0.9451, -4.992494)
+
+[node name="sponge (1)" parent="." unique_id=952948300 instance=ExtResource("19")]
+transform = Transform3D(0.769113, -0.639113, 1e-06, 1e-06, 2e-06, 1, -0.639113, -0.769113, 2e-06, -6.138018, 2.768, 0.853002)
+metadata/unity_name = "sponge (1)"
+
+[node name="sponge" parent="." unique_id=998333543 instance=ExtResource("19")]
+transform = Transform3D(0.769113, -0.639113, 1e-06, 1e-06, 2e-06, 1, -0.639113, -0.769113, 2e-06, 0.087183, 0.982, 0.016901)
+
+[node name="Drotkefe (1)" parent="." unique_id=1980595540 instance=ExtResource("20")]
+transform = Transform3D(-0.961835, 0.088801, 0.25882, -0.257724, 0.023794, -0.965926, -0.091934, -0.995765, 0, -0.746418, 2.2613, -4.4513)
+metadata/unity_name = "Drotkefe (1)"
+
+[node name="Drotkefe" parent="." unique_id=87676028 instance=ExtResource("20")]
+transform = Transform3D(-0.836516, 0.482963, 0.25882, -0.224144, 0.12941, -0.965926, -0.5, -0.866026, 0, -0.881417, 0.5821, -2.4507)
+
+[node name="PaintSpray (2)" parent="." unique_id=184799259 instance=ExtResource("21")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.861183, -1.9738, -1.541695)
+metadata/unity_name = "PaintSpray (2)"
+
+[node name="PaintSpray" parent="." unique_id=1136812949 instance=ExtResource("21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.841015, 1.71, -2.503998)
+
+[node name="magnum" parent="." unique_id=2054338008 instance=ExtResource("22")]
+transform = Transform3D(0, 0, 1, 1, 0, 0, 0, 1, 0, 0.845818, 0.404, -6.063996)
+metadata/unity_name = "magnum"
+
+[node name="Bus01TireFelni" parent="." unique_id=1563850742 instance=ExtResource("23")]
+transform = Transform3D(-0.527867, -0.349379, -0.774139, -0.551927, 0.833892, 0, 0.645548, 0.427268, -0.633016, -0.820018, -0.245, -9.740001)
+
+[node name="Polip" parent="." unique_id=1546233852 instance=ExtResource("24")]
+transform = Transform3D(-0.040414, 0, -0.999183, 0, 1, 0, 0.999183, 0, -0.040414, -0.793018, 0.2682, -4.414001)
+
+[node name="BusTireGumi" parent="." unique_id=160674051 instance=ExtResource("25")]
+transform = Transform3D(0.92038, -0.391026, 0, 0.391026, 0.92038, 0, 0, 0, 1, 3.081984, 0.901, -1.364)
+
+[node name="Leszivocso" parent="." unique_id=1108887100 instance=ExtResource("26")]
+transform = Transform3D(0.717999, 0.680928, -0.14427, -0.69174, 0.721078, -0.039278, 0.077284, 0.127999, 0.988758, -2.455018, 2.8514, -0.444698)
+
+[node name="LeszivocsoB0" parent="Leszivocso" index="0" unique_id=1910215388]
+transform = Transform3D(100.00014, 0, 0, 0, 100.0001, 0, 0, 0, 100.000084, 0.016, 0.06, -0.072)
+
+[node name="LeszivocsoB1" parent="Leszivocso" index="1" unique_id=2080417448]
+transform = Transform3D(-99.99978, 0.279254, 0, -0.279254, -99.99974, 0, 0, 0, 100.000084, -0.047, 0.207, -0.004)
+
+[node name="LeszivocsoB2" parent="Leszivocso" index="2" unique_id=43160632]
+transform = Transform3D(100.00014, 0, 0, 0, 100.0001, 0, 0, 0, 100.000084, 0.015, 0.018, 0.072)
+
+[node name="LeszivocsoB3" parent="Leszivocso" index="3" unique_id=1863894794]
+transform = Transform3D(-99.99978, 0.279254, 0, -0.279254, -99.99974, 0, 0, 0, 100.000084, 0.023, 0.181, 0.092)
+
+[node name="LeszivocsoB4" parent="Leszivocso" index="4" unique_id=2051195677]
+transform = Transform3D(100.00014, 0, 0, 0, 100.0001, 0, 0, 0, 100.000084, -0.004, 0.007, 0.205)
+
+[node name="LeszivocsoB5" parent="Leszivocso" index="5" unique_id=1089788011]
+transform = Transform3D(-99.99978, 0.279254, 0, -0.279254, -99.99974, 0, 0, 0, 100.000084, 0.032, 0.1992, 0.2629)
+
+[node name="Trophy" parent="." unique_id=501684447 instance=ExtResource("27")]
+transform = Transform3D(0.87423, 0, 0.485512, 0, 1, 0, -0.485512, 0, 0.87423, 1.294983, 2.829, -5.864)
+metadata/unity_name = "Trophy"
+
+[node name="OilCan" parent="." unique_id=368037761 instance=ExtResource("28")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.81275, 1.327, 0.469849)
+
+[node name="wunderbortokos" parent="." unique_id=885789321 instance=ExtResource("29")]
+transform = Transform3D(0, 0.265386, -0.964142, 1, 0, 0, 0, -0.964142, -0.265386, -0.371017, 1.179568, -5.955)
+metadata/unity_name = "wunderbortokos"
+
+[node name="Bed" parent="." unique_id=1027068621 instance=ExtResource("30")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1.942982, 0.345, -4.835)
+
+[node name="Turd (1)" parent="." unique_id=177669529 instance=ExtResource("31")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1.788982, 0.4911, -6.704)
+metadata/unity_name = "Turd (1)"
+
+[node name="deszka (2)" parent="." unique_id=918394029 instance=ExtResource("32")]
+transform = Transform3D(0.999497, 0.031699, 0, 0, 0, 1, 0.031699, -0.999498, 0, -2.949018, 3.031, -2.300999)
+metadata/unity_name = "deszka (2)"
+
+[node name="deszka (1)" parent="." unique_id=876187395 instance=ExtResource("32")]
+transform = Transform3D(0.997945, 0.064079, 0, 0, 0, 1, 0.064079, -0.997945, 0, -2.779018, 3.031, -1.068998)
+metadata/unity_name = "deszka (1)"
+
+[node name="Magazin" parent="." unique_id=2102500224 instance=ExtResource("33")]
+transform = Transform3D(0.890069, 0.455827, 0, 0, 0, -1, -0.455827, 0.890069, 0, -0.904017, 1.0364, -1.896999)
+
+[node name="Legycsapo" parent="." unique_id=1787157608 instance=ExtResource("34")]
+transform = Transform3D(-0.873521, -0.486787, 0, -0.069098, 0.123994, 0.989874, -0.481858, 0.864676, -0.141947, -2.060018, 1.145, 0.068002)
+
+[node name="C64" parent="." unique_id=814413690 instance=ExtResource("35")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.235983, 1.004, -3.62)
+metadata/unity_name = "C64"
+
+[node name="ujtv" parent="." unique_id=2062425869 instance=ExtResource("36")]
+transform = Transform3D(-0.030297, 0, 0.999541, 0, 1, 0, -0.999541, 0, -0.030297, -0.177128, 1.21, -3.55484)
+
+[node name="Palack01" parent="." unique_id=1310540577 instance=ExtResource("37")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.352983, 0.357, -3.514)
+
+[node name="LegPuskaTolteny2" parent="." unique_id=431321203 instance=ExtResource("5")]
+transform = Transform3D(-0.952373, 0, 0.304935, 0, 1, 0, -0.304935, 0, -0.952373, -1.609318, 0.9765, 0.177602)
+metadata/unity_name = "LegPuskaTolteny"
+
+[node name="ujtolteny2" parent="LegPuskaTolteny2" unique_id=380628238 instance=ExtResource("38")]
+metadata/unity_name = "ujtolteny"
+
+[node name="Cylinder" parent="LegPuskaTolteny2/ujtolteny2" index="0" unique_id=1826443938]
+surface_material_override/0 = ExtResource("39")
+
+[node name="Cigi" parent="." unique_id=1063662703 instance=ExtResource("40")]
+transform = Transform3D(99.994965, -1.008409, 0, 0, 2.6e-05, -99.99993, 1.00841, 99.99491, 2.6e-05, -3.662118, 0.9594, 1.036801)
+
+[node name="Cigi (3)" parent="." unique_id=1567503230 instance=ExtResource("40")]
+transform = Transform3D(61.4794, 24.575268, -74.94234, 20.891266, -96.70172, -14.572342, -76.051575, -6.697416, -64.58568, -1.171763, 0.994653, 0.611271)
+metadata/unity_name = "Cigi (3)"
+
+[node name="Cigi (4)" parent="." unique_id=1388773851 instance=ExtResource("40")]
+transform = Transform3D(-34.601887, -1.183618, 93.81526, 0.409475, -99.993004, -1.110532, 93.821884, -0.000115, 34.604263, 0.309747, 0.994653, -2.590243)
+metadata/unity_name = "Cigi (4)"
+
+[node name="Turd" parent="." unique_id=1382205757 instance=ExtResource("31")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.317483, 0.1311, -3.817699)
+
+[node name="RubberWoman2" parent="." unique_id=380351274 instance=ExtResource("41")]
+transform = Transform3D(-0.757663, -0.206829, -0.619007, 0.010996, 0.944276, -0.328971, 0.652554, -0.256055, -0.713168, -4.493019, -1.786, -5.897999)
+
+[node name="rubberwoman (1)2" parent="RubberWoman2" unique_id=1444558284 instance=ExtResource("42")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "rubberwoman (1)"
+
+[node name="Plane" parent="RubberWoman2/rubberwoman (1)2" index="0" unique_id=1371431997]
+surface_material_override/0 = ExtResource("43")
+
+[node name="Cylinder" parent="RubberWoman2/rubberwoman (1)2" index="1" unique_id=652947762]
+surface_material_override/0 = ExtResource("44")
+
+[node name="Cylinder_001" parent="RubberWoman2/rubberwoman (1)2" index="2" unique_id=1020273087]
+surface_material_override/0 = ExtResource("44")
+
+[node name="Sphere" parent="RubberWoman2/rubberwoman (1)2" index="3" unique_id=149353512]
+surface_material_override/0 = ExtResource("44")
+
+[node name="Sphere_001" parent="RubberWoman2/rubberwoman (1)2" index="4" unique_id=1688918123]
+surface_material_override/0 = ExtResource("44")
+
+[node name="Szifon2" parent="." unique_id=800270265 instance=ExtResource("45")]
+transform = Transform3D(1, 0, 0.000327, 0, 1, 0, -0.000327, 0, 1, -0.355517, 1.13, -2.5306)
+
+[node name="SZIFONSINGLE2" parent="Szifon2" unique_id=870579997 instance=ExtResource("46")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "SZIFONSINGLE"
+
+[node name="SZIFON" parent="Szifon2/SZIFONSINGLE2" index="0" unique_id=1340100794]
+surface_material_override/0 = ExtResource("47")
+
+[node name="Cylinder" parent="Szifon2/SZIFONSINGLE2" index="1" unique_id=1732471273]
+surface_material_override/0 = ExtResource("48")
+
+[node name="SZIFON_001" parent="Szifon2/SZIFONSINGLE2" index="2" unique_id=1742686281]
+surface_material_override/0 = ExtResource("48")
+
+[node name="SZIFON_002" parent="Szifon2/SZIFONSINGLE2" index="3" unique_id=1953248487]
+surface_material_override/0 = ExtResource("49")
+surface_material_override/1 = ExtResource("49")
+
+[node name="Vodor (1)" parent="." unique_id=1705482032 instance=ExtResource("50")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.506018, 2.936, -5.425)
+metadata/unity_name = "Vodor (1)"
+
+[node name="TÁVCSO (2)" parent="." unique_id=969388316 instance=ExtResource("51")]
+transform = Transform3D(-0.579019, 0.053174, -0.813578, 0.09145, 0.99581, 0, 0.810169, -0.074402, -0.581456, -3.287018, 1.133, 0.337002)
+metadata/unity_name = "TÁVCSO (2)"
+
+[node name="sulyzo1 (1)" parent="." unique_id=890394797 instance=ExtResource("52")]
+transform = Transform3D(0.62829, 0, -0.777979, 0, 1, 0, 0.777979, 0, 0.62829, -0.897018, 0.164, -3.474799)
+metadata/unity_name = "sulyzo1 (1)"
+
+[node name="katana (1)" parent="." unique_id=157674250 instance=ExtResource("53")]
+transform = Transform3D(0.187894, 0.416243, 0.889628, 0.086526, -0.909253, 0.407151, 0.978371, 0.000475, -0.206859, -6.106018, 3.113, -3.673999)
+metadata/unity_name = "katana (1)"
+
+[node name="gold (12)" parent="." unique_id=384288990 instance=ExtResource("54")]
+transform = Transform3D(0.826482, 0.562964, 0.00024, -0.061568, 0.090812, -0.993963, -0.559587, 0.821477, 0.109715, -0.843018, 0.468, -4.236)
+metadata/unity_name = "gold (12)"
+
+[node name="BARREL (7)" parent="." unique_id=1942131321 instance=ExtResource("55")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -5.892017, 0.664, 0.591002)
+metadata/unity_name = "BARREL (7)"
+
+[node name="BARREL (9)" parent="." unique_id=862285695 instance=ExtResource("55")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.228, 0.664, -2.559)
+metadata/unity_name = "BARREL (9)"
+
+[node name="BARREL (12)" parent="." unique_id=1531329382 instance=ExtResource("55")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.213, 0.664, -3.061)
+metadata/unity_name = "BARREL (12)"
+
+[node name="beer2" parent="." unique_id=354132221 instance=ExtResource("4")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.220017, 1.089, -2.65)
+metadata/unity_name = "beer2"
+
+[node name="Légpuska2" parent="." unique_id=368697880 instance=ExtResource("56")]
+transform = Transform3D(0, 0.126449, 0.991973, 0.999995, -0.002984, 0.00038, 0.003009, 0.991969, -0.126449, -1.188017, 0.989, 0.257001)
+metadata/unity_name = "Légpuska"
+
+[node name="sulyzo1 (2)" parent="." unique_id=1262527198 instance=ExtResource("52")]
+transform = Transform3D(0.596558, 0, -0.80257, 0, 1, 0, 0.80257, 0, 0.596558, -0.876617, 0.169, -3.7061)
+metadata/unity_name = "sulyzo1 (2)"
+
+[node name="BARREL (11)" parent="." unique_id=269771009 instance=ExtResource("55")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4.171018, -1.514, -1.220999)
+metadata/unity_name = "BARREL (11)"
+
+[node name="BARREL (10)" parent="." unique_id=1990145700 instance=ExtResource("55")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.181017, -1.565, -2.514999)
+metadata/unity_name = "BARREL (10)"
+
+[node name="BARREL (8)" parent="." unique_id=557934759 instance=ExtResource("55")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.541018, 0.664, -6.628)
+metadata/unity_name = "BARREL (8)"
+
+[node name="beer2 (5)" parent="." unique_id=1729890944 instance=ExtResource("4")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.891717, 2.3368, -1.846)
+metadata/unity_name = "beer2 (5)"
+
+[node name="Vodor (2)" parent="." unique_id=1593714701 instance=ExtResource("50")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.22, 0.327, 0.47)
+metadata/unity_name = "Vodor (2)"
+
+[node name="beer2 (3)" parent="." unique_id=784441109 instance=ExtResource("4")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.899017, 1.79, -3.568)
+metadata/unity_name = "beer2 (3)"
+
+[node name="beer2 (1)" parent="." unique_id=585679122 instance=ExtResource("4")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -2.569018, 1.118, 0.743002)
+metadata/unity_name = "beer2 (1)"
+
+[node name="benzineskanna (6)" parent="." unique_id=1451244650 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.025017, 0.399, 0.273001)
+metadata/unity_name = "benzineskanna (6)"
+
+[node name="benzineskanna (1)" parent="." unique_id=683531135 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.330017, 0.407, 0.251)
+metadata/unity_name = "benzineskanna (1)"
+
+[node name="regizseblampa" parent="." unique_id=902148068 instance=ExtResource("57")]
+transform = Transform3D(0.904187, 0.427137, 0, 0, 0, -1, -0.427137, 0.904187, 0, -0.889017, 1.0365, -2.41)
+
+[node name="Beer (26)" parent="." unique_id=1869919692 instance=ExtResource("4")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1.108982, 6.952, -5.894)
+metadata/unity_name = "Beer (26)"
+
+[node name="Beer (25)" parent="." unique_id=925210561 instance=ExtResource("4")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 3.714483, 3.659, -3.037399)
+metadata/unity_name = "Beer (25)"
+
+[node name="Beer (24)" parent="." unique_id=801029850 instance=ExtResource("4")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 3.741983, 2.13, -0.403999)
+metadata/unity_name = "Beer (24)"
+
+[node name="TireFelni" parent="." unique_id=1654172434 instance=ExtResource("58")]
+transform = Transform3D(0, 0, 1, -1, 0, 0, 0, -1, 0, -3.153018, 0.251, 0.250002)
+
+[node name="Car07TireGumi" parent="." unique_id=898748098 instance=ExtResource("59")]
+transform = Transform3D(0, 0, 1, 0.345225, 0.93852, 0, -0.93852, 0.345225, 0, -4.884016, 0.458, 0.736084)
+
+[node name="Szanko" parent="." unique_id=131523158 instance=ExtResource("60")]
+transform = Transform3D(-0.025465, -0.971211, -0.236856, -0.144418, 0.238021, -0.960463, 0.989189, 0.009748, -0.146322, 2.109983, 3.924, -3.547)
+
+[node name="LL2" type="Node3D" parent="Szanko/defseat/Seat" parent_id_path=PackedInt32Array(131523158, 342055690) index="6" unique_id=1174885926]
+transform = Transform3D(0.795584, -0.604865, -0.034428, 0.349658, 0.50483, -0.789231, 0.494758, 0.615862, 0.61313, -0.318, -0.159, -0.585)
+metadata/unity_name = "LL"
+
+[node name="RL2" type="Node3D" parent="Szanko/defseat/Seat" parent_id_path=PackedInt32Array(131523158, 342055690) index="7" unique_id=708036211]
+transform = Transform3D(0.895898, 0.442924, -0.034429, -0.296264, 0.537901, -0.789234, -0.331051, 0.717273, 0.613127, 0.318, -0.159, -0.585)
+metadata/unity_name = "RL"
+
+[node name="LH2" type="Node3D" parent="Szanko/defseat/Seat" parent_id_path=PackedInt32Array(131523158, 342055690) index="8" unique_id=1343208348]
+transform = Transform3D(0.432649, -0.900592, -0.041815, 0.499393, 0.20078, 0.84279, -0.750615, -0.385514, 0.536616, -0.16, -0.0184, -0.25)
+metadata/unity_name = "LH"
+
+[node name="RH2" type="Node3D" parent="Szanko/defseat/Seat" parent_id_path=PackedInt32Array(131523158, 342055690) index="9" unique_id=839401936]
+transform = Transform3D(0.432646, 0.900593, 0.041818, -0.499393, 0.200775, 0.842791, 0.750616, -0.385514, 0.536614, 0.16, -0.0184, -0.25)
+metadata/unity_name = "RH"
+
+[node name="LL2" type="Node3D" parent="Szanko/Seat (1)" parent_id_path=PackedInt32Array(131523158, 1900202266) index="6" unique_id=1537272240]
+transform = Transform3D(0.928942, -0.369654, 0.020562, 0.316492, 0.764076, -0.562157, 0.192093, 0.528718, 0.826775, -0.312327, -0.183427, -0.393391)
+metadata/unity_name = "LL"
+
+[node name="RL2" type="Node3D" parent="Szanko/Seat (1)" parent_id_path=PackedInt32Array(131523158, 1900202266) index="7" unique_id=2116266405]
+transform = Transform3D(0.918244, 0.395481, 0.020567, -0.316491, 0.764078, -0.562155, -0.238036, 0.509687, 0.826776, 0.312327, -0.183427, -0.393391)
+metadata/unity_name = "RL"
+
+[node name="LH2" type="Node3D" parent="Szanko/Seat (1)" parent_id_path=PackedInt32Array(131523158, 1900202266) index="8" unique_id=1148465118]
+transform = Transform3D(0.432649, -0.900592, -0.041815, 0.499393, 0.20078, 0.84279, -0.750615, -0.385514, 0.536616, -0.16, -0.0184, -0.2973)
+metadata/unity_name = "LH"
+
+[node name="RH2" type="Node3D" parent="Szanko/Seat (1)" parent_id_path=PackedInt32Array(131523158, 1900202266) index="9" unique_id=322492277]
+transform = Transform3D(0.432646, 0.900593, 0.041818, -0.499393, 0.200775, 0.842791, 0.750616, -0.385514, 0.536614, 0.16, -0.0184, -0.2973)
+metadata/unity_name = "RH"
+
+[node name="LL2" type="Node3D" parent="Szanko/Seat (2)" parent_id_path=PackedInt32Array(131523158, 1872550575) index="6" unique_id=142738997]
+transform = Transform3D(0.364941, -0.911154, -0.191354, 0.927159, 0.37439, -0.014468, 0.084824, -0.172136, 0.981414, -0.311367, -0.213888, -0.276791)
+metadata/unity_name = "LL"
+
+[node name="RL2" type="Node3D" parent="Szanko/Seat (2)" parent_id_path=PackedInt32Array(131523158, 1872550575) index="7" unique_id=1363096584]
+transform = Transform3D(0.364942, 0.911152, 0.191363, -0.927159, 0.37439, -0.014461, -0.084821, -0.172146, 0.981413, 0.311367, -0.213888, -0.276791)
+metadata/unity_name = "RL"
+
+[node name="LH2" type="Node3D" parent="Szanko/Seat (2)" parent_id_path=PackedInt32Array(131523158, 1872550575) index="8" unique_id=1157027498]
+transform = Transform3D(0.432649, -0.900592, -0.041815, 0.499393, 0.20078, 0.84279, -0.750615, -0.385514, 0.536616, -0.16, -0.0184, -0.2973)
+metadata/unity_name = "LH"
+
+[node name="RH2" type="Node3D" parent="Szanko/Seat (2)" parent_id_path=PackedInt32Array(131523158, 1872550575) index="9" unique_id=516101096]
+transform = Transform3D(0.432646, 0.900593, 0.041818, -0.499393, 0.200775, 0.842791, 0.750616, -0.385514, 0.536614, 0.16, -0.0184, -0.2973)
+metadata/unity_name = "RH"
+
+[node name="Hand" parent="." unique_id=1744949194 instance=ExtResource("61")]
+transform = Transform3D(-3e-06, -1, 0, -1, 3e-06, -6e-06, 6e-06, 0, -1, -2.174017, -2.048, -5.006997)
+
+[node name="outside" type="Node3D" parent="." unique_id=1683795684]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -13.410019, -0.74, -1.059998)
+metadata/unity_name = "outside"
+
+[node name="Beer (27)" parent="outside" unique_id=749769476 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7955, 2.073, 19.6328)
+metadata/unity_name = "Beer (27)"
+
+[node name="Beer (22)" parent="outside" unique_id=1017126009 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.611897, 1.972, 16.611593)
+metadata/unity_name = "Beer (22)"
+
+[node name="Beer (16)" parent="outside" unique_id=1412768136 instance=ExtResource("4")]
+transform = Transform3D(0.158457, 0, 0.987366, 0, 1, 0, -0.987366, 0, 0.158457, -9.5429, 3.275, 12.1704)
+metadata/unity_name = "Beer (16)"
+
+[node name="Beer (17)" parent="outside" unique_id=285365763 instance=ExtResource("4")]
+transform = Transform3D(0.158457, 0, 0.987366, 0, 1, 0, -0.987366, 0, 0.158457, -11.478, 2.285, 13.608)
+metadata/unity_name = "Beer (17)"
+
+[node name="Beer (2)" parent="outside" unique_id=1068463228 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.504, 2.024, 17.5844)
+metadata/unity_name = "Beer (2)"
+
+[node name="Beer (3)" parent="outside" unique_id=2080238807 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5752, 2.024, 17.8487)
+metadata/unity_name = "Beer (3)"
+
+[node name="Beer (7)" parent="outside" unique_id=1812784183 instance=ExtResource("4")]
+transform = Transform3D(0.985478, 0, -0.169804, 0, 1, 0, 0.169804, 0, 0.985478, 7.8824, 3.136, 19.4147)
+metadata/unity_name = "Beer (7)"
+
+[node name="Beer (8)" parent="outside" unique_id=1942419882 instance=ExtResource("4")]
+transform = Transform3D(0.985478, 0, -0.169804, 0, 1, 0, 0.169804, 0, 0.985478, 7.7256, 3.136, 19.9885)
+metadata/unity_name = "Beer (8)"
+
+[node name="Beer (18)" parent="outside" unique_id=1530118363 instance=ExtResource("4")]
+transform = Transform3D(0.158457, 0, 0.987366, 0, 1, 0, -0.987366, 0, 0.158457, -11.351, 2.285, 13.043)
+metadata/unity_name = "Beer (18)"
+
+[node name="Beer (19)" parent="outside" unique_id=903921985 instance=ExtResource("4")]
+transform = Transform3D(0.158457, 0, 0.987366, 0, 1, 0, -0.987366, 0, 0.158457, -23.801, 3.1176, 24.4719)
+metadata/unity_name = "Beer (19)"
+
+[node name="Beer (21)" parent="outside" unique_id=487919914 instance=ExtResource("4")]
+transform = Transform3D(0.158457, 0, 0.987366, 0, 1, 0, -0.987366, 0, 0.158457, -10.264, 3.275, 11.8627)
+metadata/unity_name = "Beer (21)"
+
+[node name="Box (11)" parent="outside" unique_id=953439291 instance=ExtResource("62")]
+transform = Transform3D(-0.978257, -0.207398, 0, 0, 0, -1, 0.207398, -0.978257, 0, 8.839004, 1.375, 17.482002)
+metadata/unity_name = "Box (11)"
+
+[node name="Beer (12)" parent="outside" unique_id=712253175 instance=ExtResource("4")]
+transform = Transform3D(0.158457, 0, 0.987366, 0, 1, 0, -0.987366, 0, 0.158457, -10.633, 2.285, 12.476)
+metadata/unity_name = "Beer (12)"
+
+[node name="Box (10)" parent="outside" unique_id=1411886461 instance=ExtResource("62")]
+transform = Transform3D(-0.967779, 0.251801, 0, 0, 0, -1, -0.251801, -0.967779, 0, 8.113128, 2.471, 19.737)
+metadata/unity_name = "Box (10)"
+
+[node name="Beer (15)" parent="outside" unique_id=1759382681 instance=ExtResource("4")]
+transform = Transform3D(0.158457, 0, 0.987366, 0, 1, 0, -0.987366, 0, 0.158457, -9.7728, 3.275, 12.2257)
+metadata/unity_name = "Beer (15)"
+
+[node name="Box (9)" parent="outside" unique_id=1951400016 instance=ExtResource("62")]
+transform = Transform3D(-0.812999, 0.582265, 0, 0, 0, -1, -0.582265, -0.812999, 0, 8.113128, 1.375, 19.737)
+metadata/unity_name = "Box (9)"
+
+[node name="Box (16)" parent="outside" unique_id=1125246490 instance=ExtResource("62")]
+transform = Transform3D(-0.081918, -0.996639, 0, 0, 0, -1, 0.996639, -0.081918, 0, -9.194, 1.594, 11.928)
+metadata/unity_name = "Box (16)"
+
+[node name="Box (13)" parent="outside" unique_id=229913494 instance=ExtResource("62")]
+transform = Transform3D(0.630785, -0.775958, 0, 0, 0, -1, 0.775958, 0.630785, 0, -10.532, 1.636, 12.388)
+metadata/unity_name = "Box (13)"
+
+[node name="Box (14)" parent="outside" unique_id=764347684 instance=ExtResource("62")]
+transform = Transform3D(0.214473, -0.97673, 0, 0, 0, -1, 0.97673, 0.214473, 0, -9.911, 2.634, 11.891)
+metadata/unity_name = "Box (14)"
+
+[node name="Box (15)" parent="outside" unique_id=574948612 instance=ExtResource("62")]
+transform = Transform3D(0.843083, -0.537783, -1e-06, 0, 0, -1, 0.537783, 0.843083, 0, -11.405, 1.636, 13.291)
+metadata/unity_name = "Box (15)"
+
+[node name="Box (12)" parent="outside" unique_id=1734663738 instance=ExtResource("62")]
+transform = Transform3D(-0.78699, -0.616966, 0, 0, 0, -1, 0.616966, -0.78699, 0, -3.72, 1.375, 19.35)
+metadata/unity_name = "Box (12)"
+
+[node name="LegPuskaTolteny (1)" parent="outside" unique_id=1448398837 instance=ExtResource("5")]
+transform = Transform3D(-0.67056, 0, -0.741856, 0, 1, 0, 0.741856, 0, -0.67056, -3.735, 1.9565, 19.7816)
+metadata/unity_name = "LegPuskaTolteny (1)"
+
+[node name="BARREL (13)" parent="outside" unique_id=962727589 instance=ExtResource("55")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.634, 1.3777, 16.491)
+metadata/unity_name = "BARREL (13)"
+
+[node name="Raklap (1)" parent="outside" unique_id=5796498 instance=ExtResource("63")]
+transform = Transform3D(1, 0, 0, 0, 0.443515, -0.896267, 0, 0.896267, 0.443515, 3.547, 2.098, 16.943)
+metadata/unity_name = "Raklap (1)"
+
+[node name="Raklap" parent="outside" unique_id=1998553113 instance=ExtResource("63")]
+transform = Transform3D(1, 0, 0, 0, 0.207429, -0.97825, 0, 0.97825, 0.207429, 3.585, 1.714, 16.507)
+
+[node name="Kolbasz (1)" parent="." unique_id=252908766 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.298, 4.6135, -2.6345)
+metadata/unity_name = "Kolbasz (1)"
+
+[node name="wunderturd2" parent="." unique_id=912319161 instance=ExtResource("64")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.2398, 0.8438, -2.9631)
+metadata/unity_name = "wunderturd"
+
+[node name="TURD3" parent="wunderturd2" unique_id=1486335533 instance=ExtResource("65")]
+transform = Transform3D(0.96632, 0.18103, -0.182904, -0.18103, -0.026963, -0.983108, -0.182904, 0.983108, 0.006717, 0.0038, -0.1623, -0.0061)
+metadata/unity_name = "TURD2"
+
+[node name="Turd02" parent="wunderturd2/TURD3" index="0" unique_id=778446920]
+surface_material_override/0 = ExtResource("66")
+
+[node name="wundergk" parent="." unique_id=2057622011 instance=ExtResource("67")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -6.470217, 3.9212, -2.994832)
+metadata/unity_name = "wundergk"
+
+[node name="wunderLongikorn" parent="." unique_id=208958749 instance=ExtResource("68")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -2.996637, -0.9277, -4.8089)
+metadata/unity_name = "wunderLongikorn"
+
+[node name="Doggyandi" parent="." unique_id=954428761 instance=ExtResource("69")]
+transform = Transform3D(0.329002, 0, -0.944329, 0, 1, 0, 0.944329, 0, 0.329002, 3.642708, 1.6125, -1.266296)
+metadata/unity_name = "Doggyandi"
+
+[node name="Wunderbaum" parent="." unique_id=1969265950 instance=ExtResource("70")]
+transform = Transform3D(0.425687, 0.001709, -0.904869, -0.004807, 0.999988, -0.000373, 0.904857, 0.004508, 0.425691, -1.0434, 1.4834, -1.8193)
+metadata/unity_name = "Wunderbaum"
+
+[node name="Car07TireDisztarcsa" parent="." unique_id=1844462196 instance=ExtResource("71")]
+transform = Transform3D(0, 0, 1, -1, 0, 0, 0, -1, 0, -2.535018, 0.904, 0.256001)
+
+[node name="Ballfocilabda" parent="." unique_id=1907321554 instance=ExtResource("72")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.65, 0.13, 0.15)
+
+[node name="Radio02" parent="." unique_id=696193292 instance=ExtResource("73")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.274014, 1.057, -2.838997)
+
+[node name="Bike01LMirror" parent="." unique_id=190156404 instance=ExtResource("74")]
+transform = Transform3D(0, 1, 0.000349, 0, 0.000349, -1, -1, 0, 0, 1.701035, 3.016, 0.285278)
+
+[node name="Bike01Tire" parent="." unique_id=1493642037 instance=ExtResource("75")]
+transform = Transform3D(0.065848, -0.048531, 0.996649, 0.392876, 0.919399, 0.018813, -0.917231, 0.39032, 0.079607, -4.892015, 0.494, 0.556007)
+
+[node name="Bike01Tire (1)" parent="." unique_id=2284374 instance=ExtResource("75")]
+transform = Transform3D(0.065848, -0.048531, 0.996649, 0.392876, 0.919399, 0.018813, -0.917231, 0.39032, 0.079607, -4.883013, 0.5, 0.443001)
+metadata/unity_name = "Bike01Tire (1)"
+
+[node name="Bike01RMirror" parent="." unique_id=1091915753 instance=ExtResource("76")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.403791, -1.939, -2.069038)
+
+[node name="TapeMeasureCenti" parent="." unique_id=1697889553 instance=ExtResource("77")]
+transform = Transform3D(-0.371081, 0, 0.928601, 0, 1, 0, -0.928601, 0, -0.371081, -4.6573, 0.7297, 30.3866)
+
+[editable path="OnWell/Broom"]
+[editable path="OnWell/Broom/sepru"]
+[editable path="OnWell/Broom/Seat"]
+[editable path="Leszivocso"]
+[editable path="Leszivocso/LeszivocsoModel"]
+[editable path="Bed"]
+[editable path="Bed/Seat"]
+[editable path="Bed/Seat (1)"]
+[editable path="Bed/Seat (2)"]
+[editable path="Bed/Seat (3)"]
+[editable path="Bed/Seat (4)"]
+[editable path="Bed/Seat (5)"]
+[editable path="Palack01"]
+[editable path="Palack01/gazpalack"]
+[editable path="LegPuskaTolteny2/ujtolteny2"]
+[editable path="RubberWoman2/rubberwoman (1)2"]
+[editable path="Szifon2/SZIFONSINGLE2"]
+[editable path="Légpuska2"]
+[editable path="Szanko"]
+[editable path="Szanko/szanko2"]
+[editable path="Szanko/defseat/Seat"]
+[editable path="Szanko/Seat (1)"]
+[editable path="Szanko/Seat (2)"]
+[editable path="wunderturd2/TURD3"]

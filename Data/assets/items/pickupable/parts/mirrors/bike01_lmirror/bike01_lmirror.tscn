@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://btwf47r238f3y"]
+
+[ext_resource type="ArrayMesh" uid="uid://bowtfk1802g5c" path="res://assets/shared/meshes/bike01_meshes/lmirrorbotholder.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://d17byb3cw38ne" path="res://assets/shared/meshes/bike01_meshes/lmirrorbot.res" id="3"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://bro5my8etdest" path="res://assets/shared/meshes/bike01_meshes/lmirrorhandle.res" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://bbeywbglfrptt" path="res://assets/shared/meshes/bike01_meshes/lmirror.res" id="6"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qpdmi"]
+radius = 0.015
+height = 0.3
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4anu5"]
+size = Vector3(0.1000003, 0.03630127, 0.1)
+
+[node name="Bike01LMirror" type="Node3D" unique_id=190156404]
+metadata/unity_name = "Bike01LMirror"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Mirrors/Bike01LMirror.prefab"
+
+[node name="LMirrorBotHolder" type="MeshInstance3D" parent="." unique_id=1214714172]
+transform = Transform3D(-0.965346, -0.089258, 0.245234, -0.260972, 0.330168, -0.907129, 0, -0.939693, -0.34202, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "LMirrorBotHolder"
+
+[node name="MirrorBotRot" type="Node3D" parent="." unique_id=818526963]
+transform = Transform3D(0.965346, -0.089258, -0.245234, 0.260972, 0.330168, 0.907129, 0, -0.939693, 0.34202, -0.002191, -0.022205, -0.011895)
+metadata/unity_name = "MirrorBotRot"
+
+[node name="MirrorRot" type="Node3D" parent="MirrorBotRot" unique_id=186185255]
+metadata/unity_name = "MirrorRot"
+
+[node name="LMirrorBot" type="MeshInstance3D" parent="MirrorBotRot/MirrorRot" unique_id=1654116587]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "LMirrorBot"
+
+[node name="Collider" type="Node3D" parent="MirrorBotRot/MirrorRot" unique_id=753986690 groups=["Metal"]]
+transform = Transform3D(0.922194, -0.301425, 0.242285, 0.192546, 0.901195, 0.388295, -0.335388, -0.311432, 0.889115, -0.042877, 0.121761, -0.032417)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="MirrorBotRot/MirrorRot/Collider" unique_id=934132327]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="MirrorBotRot/MirrorRot/Collider/Collider" unique_id=373956315]
+shape = SubResource("CapsuleShape3D_qpdmi")
+
+[node name="MirrorRot" type="Node3D" parent="MirrorBotRot/MirrorRot" unique_id=541830899]
+transform = Transform3D(0.864762, -0.081402, 0.495541, -0.220458, 0.825067, 0.520253, -0.451204, -0.559141, 0.695541, -0.128677, 0.261699, -0.05084)
+metadata/unity_name = "MirrorRot"
+
+[node name="Mirror" type="Node3D" parent="MirrorBotRot/MirrorRot/MirrorRot" unique_id=1701189278]
+metadata/unity_name = "Mirror"
+
+[node name="Plane" type="Node3D" parent="MirrorBotRot/MirrorRot/MirrorRot/Mirror" unique_id=1644968689]
+transform = Transform3D(0.961037, -0.275298, 0.024867, -0.000174, -0.090564, -0.995891, 0.276418, 0.957084, -0.087083, -0.0011, -0.0004, 0.0045)
+metadata/unity_name = "Plane"
+
+[node name="Collider" type="Node3D" parent="MirrorBotRot/MirrorRot/MirrorRot/Mirror" unique_id=1921674781 groups=["Metal"]]
+transform = Transform3D(0.961037, -0.275297, 0.024867, -0.000174, -0.090564, -0.995891, 0.276418, 0.957084, -0.087083, 0.0035, 0.0011, -0.0113)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="MirrorBotRot/MirrorRot/MirrorRot/Mirror/Collider" unique_id=339067554]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="MirrorBotRot/MirrorRot/MirrorRot/Mirror/Collider/Collider" unique_id=1104614239]
+shape = SubResource("BoxShape3D_4anu5")
+
+[node name="LMirrorHandle" type="MeshInstance3D" parent="MirrorBotRot/MirrorRot/MirrorRot/Mirror" unique_id=558595606]
+transform = Transform3D(-0.864762, -0.220458, 0.451204, 0.081402, 0.825067, 0.559141, -0.495541, 0.520253, -0.695541, 0.008331, 0.005474, -0.020136)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "LMirrorHandle"
+
+[node name="LMirror" type="MeshInstance3D" parent="MirrorBotRot/MirrorRot/MirrorRot/Mirror" unique_id=62061446]
+transform = Transform3D(-0.864762, -0.220458, 0.451204, 0.081402, 0.825067, 0.559141, -0.495541, 0.520253, -0.695541, 0.008331, 0.005474, -0.020136)
+mesh = ExtResource("6")
+metadata/unity_name = "LMirror"
+
+[node name="Camera" type="Node3D" parent="MirrorBotRot/MirrorRot/MirrorRot/Mirror" unique_id=475533993]
+transform = Transform3D(100.00005, 0, 0, 0, -100.00016, 0, 0, 0, -100.00018, 0.008331, 0.005474, -0.020136)
+metadata/unity_name = "Camera"
+
+[node name="partcondarkmetal" type="Node3D" parent="." unique_id=71114547]
+metadata/unity_name = "partcondarkmetal"

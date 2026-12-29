@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bvcugwunmf0gh"]
+
+[node name="Steam" type="Node3D" unique_id=1888011342]
+metadata/unity_name = "Steam"
+metadata/unity_source = "Assets/prefabs/Steam.prefab"

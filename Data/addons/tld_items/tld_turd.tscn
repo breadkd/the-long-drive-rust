@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b5ugpu6uh5ek0"]
+
+[ext_resource type="Script" uid="uid://w4ive1h3xcc1" path="res://addons/tld_items/tld_turd.gd" id="1"]
+
+[node name="Turd" type="RigidBody3D" unique_id=1803664208]
+script = ExtResource("1")

@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://bo6gftgj0ax6x"]
+
+[ext_resource type="ArrayMesh" uid="uid://d4p01ipna4fn" path="res://assets/shared/meshes/car07_meshes/left_mirror_talp.res" id="1"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://b6ty1gwq6ytfa" path="res://assets/shared/meshes/car07_meshes/left_mirror.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://cu2duc5lxoi2n" path="res://assets/shared/meshes/car07_meshes/left_mirror_cam.res" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fxl22"]
+size = Vector3(0.0012871347, 0.00080677227, 0.001498507)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vy35w"]
+size = Vector3(0.031295538, 0.14364144, 0.011760612)
+
+[node name="Car07LeftMirror" type="Node3D" unique_id=746763723]
+metadata/unity_name = "Car07LeftMirror"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Mirrors/Car07LeftMirror.prefab"
+
+[node name="left mirror talp" type="MeshInstance3D" parent="." unique_id=1283554036]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, -0.010806, -0.00048, -0.051989)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "left mirror talp"
+
+[node name="SideMirror" type="Node3D" parent="." unique_id=272500734]
+transform = Transform3D(100, 0, 0, 0, 100.00006, 0, 0, 0, 100.00006, -0.016653, 0.006093, -0.086907)
+metadata/unity_name = "SideMirror"
+
+[node name="Collider" type="Node3D" parent="SideMirror" unique_id=418369292 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="SideMirror/Collider" unique_id=56426503]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="SideMirror/Collider/Collider" unique_id=1061649028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6e-05, 0.000161)
+shape = SubResource("BoxShape3D_fxl22")
+
+[node name="Camera" type="Node3D" parent="SideMirror" unique_id=1007023272]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+metadata/unity_name = "Camera"
+
+[node name="left mirror" type="MeshInstance3D" parent="SideMirror" unique_id=903230033]
+transform = Transform3D(-0.01, 0, 0, 0, 0, -0.01, 0, -0.01, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "left mirror"
+
+[node name="left mirror  cam" type="MeshInstance3D" parent="SideMirror" unique_id=1880344360]
+transform = Transform3D(-0.01, 0, 0, 0, 0, -0.01, 0, -0.01, 0, 0, 0, 0)
+mesh = ExtResource("4")
+metadata/unity_name = "left mirror  cam"
+
+[node name="left mirror black" type="MeshInstance3D" parent="SideMirror" unique_id=1310591363]
+transform = Transform3D(-0.01, 0, 0, 0, 0, -0.01, 0, -0.01, 0, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "left mirror black"
+
+[node name="Plane" type="Node3D" parent="SideMirror" unique_id=757663382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.000403, 0)
+metadata/unity_name = "Plane"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1831890220 groups=["Metal"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=92363354]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=2008917720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.039115, 0.006649)
+shape = SubResource("BoxShape3D_vy35w")
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=176651542]
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="left mirror talp black" type="MeshInstance3D" parent="." unique_id=1570750324]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, -0.010806, -0.00048, -0.051989)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "left mirror talp black"

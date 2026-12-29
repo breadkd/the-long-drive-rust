@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://kj7ikgimilr6"]
+
+[ext_resource type="ArrayMesh" uid="uid://cpgs25dmppg60" path="res://assets/shared/meshes/bus02_meshes/fl_door.res" id="1"]
+[ext_resource type="Material" uid="uid://bc5wn4s2cbmxq" path="res://assets/shared/materials/tarbanc0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bdqtm3fr25lxm" path="res://assets/shared/meshes/bus02_meshes/fl_door_carpet.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://c67jh45pvejo" path="res://assets/shared/meshes/bus02_meshes/fl_door_handles.res" id="4"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://cixekgwgkcvnu" path="res://assets/shared/meshes/bus02_meshes/fl_door_handles_inner.res" id="6"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://c7ioym1frkjcf" path="res://assets/shared/meshes/bus02_meshes/fl_door_handles_001.res" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://cndvv76yfpiu3" path="res://assets/shared/meshes/bus02_meshes/fl_window_inner.res" id="9"]
+[ext_resource type="Material" uid="uid://84ydts07eflq" path="res://assets/shared/materials/glass_no_reflection.tres" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://dm88sdprnrinc" path="res://assets/shared/meshes/bus02_meshes/fl_window_keret.res" id="11"]
+[ext_resource type="Material" uid="uid://s7eo4xx7wr54" path="res://assets/shared/materials/glass_keret.tres" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://bq30vlc368rgm" path="res://assets/shared/meshes/bus02_meshes/fl_window_outer.res" id="13"]
+[ext_resource type="Material" uid="uid://drisgk2dn8pos" path="res://assets/shared/materials/glass.tres" id="14"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w1a60"]
+size = Vector3(0.15, 0.15, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ip3ij"]
+size = Vector3(0.044894613, 0.12874885, 0.08362466)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gnglo"]
+size = Vector3(0.09955938, 0.68080163, 0.82805085)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uo2sp"]
+size = Vector3(0.014050775, 0.45906895, 0.5109556)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mjl8s"]
+size = Vector3(0.02134078, 0.039871216, 0.70898473)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7u4kp"]
+size = Vector3(0.015162269, 0.4607472, 0.064416885)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_882k4"]
+size = Vector3(0.014050774, 0.48915952, 0.030496135)
+
+[node name="Bus02LDoor" type="Node3D" unique_id=1851205581]
+metadata/unity_name = "Bus02LDoor"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bus02/Bus02LDoor.prefab"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=616779608]
+metadata/unity_name = "GameObject"
+
+[node name="fl door" type="MeshInstance3D" parent="GameObject" unique_id=858573253]
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "fl door"
+
+[node name="fl door  carpet" type="MeshInstance3D" parent="GameObject" unique_id=1160568971]
+mesh = ExtResource("3")
+metadata/unity_name = "fl door  carpet"
+
+[node name="fl door handles" type="MeshInstance3D" parent="GameObject" unique_id=494436840]
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "fl door handles"
+
+[node name="fl door handles inner" type="MeshInstance3D" parent="GameObject" unique_id=110586211]
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "fl door handles inner"
+
+[node name="LeftMirrorCollider" type="Node3D" parent="GameObject" unique_id=1317123312]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "LeftMirrorCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/LeftMirrorCollider" unique_id=33094773]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/LeftMirrorCollider/Collider" unique_id=1420577108]
+shape = SubResource("BoxShape3D_w1a60")
+
+[node name="WindowStart" type="Node3D" parent="GameObject" unique_id=1513057978]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.140655, 0.688599, -0.437014)
+metadata/unity_name = "WindowStart"
+metadata/unity_layer = "Glass"
+
+[node name="HandleStart" type="Node3D" parent="GameObject" unique_id=627641588]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.131684, -0.068727, -0.431826)
+metadata/unity_name = "HandleStart"
+
+[node name="Handle" type="Node3D" parent="GameObject/HandleStart" unique_id=1358792139]
+metadata/unity_name = "Handle"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/HandleStart/Handle" unique_id=887220991]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/HandleStart/Handle/Collider" unique_id=2061442765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021295, 0.039469, 0.000163)
+shape = SubResource("BoxShape3D_ip3ij")
+
+[node name="fl door handles_001" type="MeshInstance3D" parent="GameObject/HandleStart/Handle" unique_id=911910552]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "fl door handles.001"
+
+[node name="Collider" type="Node3D" parent="GameObject" unique_id=589832275 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.068, 0.084, -0.41)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider" unique_id=1556530399]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider" unique_id=1124895109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009783, -0.159599, 0)
+shape = SubResource("BoxShape3D_gnglo")
+
+[node name="Window" type="Node3D" parent="GameObject/Collider" unique_id=1262587947]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.072655, 0.604599, -0.027014)
+metadata/unity_name = "Window"
+metadata/unity_layer = "Glass"
+
+[node name="fl window inner" type="MeshInstance3D" parent="GameObject/Collider/Window" unique_id=1384569531]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.007744, -0.187337, 0.014228)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "fl window inner"
+metadata/unity_layer = "Glass"
+
+[node name="fl window KERET" type="MeshInstance3D" parent="GameObject/Collider/Window" unique_id=1512740889]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "fl window KERET"
+metadata/unity_layer = "Glass"
+
+[node name="fl window outer" type="MeshInstance3D" parent="GameObject/Collider/Window" unique_id=1771996534]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.009952, -0.186313, 0.016083)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("14")
+metadata/unity_name = "fl window outer"
+metadata/unity_layer = "Glass"
+
+[node name="GlassCollider" type="Node3D" parent="GameObject/Collider/Window" unique_id=551165234]
+transform = Transform3D(-0.997022, 0.077114, 0, 0.077114, 0.997022, 0, 0, 0, -1, -0.006655, -0.196599, -0.014014)
+metadata/unity_name = "GlassCollider"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider/Window/GlassCollider" unique_id=193639560]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Window/GlassCollider/Collider" unique_id=96879098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010653, 0.000839, -0.087694)
+shape = SubResource("BoxShape3D_uo2sp")
+
+[node name="Collider (1)" type="Node3D" parent="GameObject/Collider" unique_id=1175951791 groups=["Metal"]]
+transform = Transform3D(0.999439, 0, 0.033486, 0, 1, 0, -0.033486, 0, 0.999439, -0.0022, 0.491, 0.0001)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider/Collider (1)" unique_id=2017491667]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider (1)/Collider" unique_id=1558810828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.070777, 0.160866, -0.059533)
+shape = SubResource("BoxShape3D_mjl8s")
+
+[node name="Collider (2)" type="Node3D" parent="GameObject/Collider" unique_id=707914977 groups=["Metal"]]
+transform = Transform3D(0.998391, -0.056708, 0, 0.056708, 0.998391, 0, 0, 0, 1, 0.008, 0.496, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider/Collider (2)" unique_id=1303823073]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider (2)/Collider" unique_id=68497966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.091258, -0.081055, -0.393416)
+shape = SubResource("BoxShape3D_7u4kp")
+
+[node name="Collider (3)" type="Node3D" parent="GameObject/Collider" unique_id=1344517789 groups=["Metal"]]
+transform = Transform3D(0.998391, -0.055271, -0.012683, 0.056708, 0.9731, 0.223297, 0, -0.223657, 0.974668, -0.066, 0.408, 0.325)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider/Collider (3)" unique_id=253233912]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider (3)/Collider" unique_id=505171550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010653, -0.014207, 0.01696)
+shape = SubResource("BoxShape3D_882k4")
+
+[node name="WindowEnd" type="Node3D" parent="GameObject" unique_id=2088544791]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.1169, 0.2519, -0.437)
+metadata/unity_name = "WindowEnd"
+metadata/unity_layer = "Glass"
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=184083098]
+metadata/unity_name = "PartConMetal"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=2109352758]
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="PartConKarpit" type="Node3D" parent="." unique_id=859541406]
+metadata/unity_name = "PartConKarpit"

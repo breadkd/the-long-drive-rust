@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bsluv0ydh0cx1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xv6x6"]
+size = Vector3(0.15, 0.15, 0.15)
+
+[node name="TankCap" type="Node3D" unique_id=1874327601]
+metadata/unity_name = "TankCap"
+metadata/unity_layer = "tankcap"
+metadata/unity_source = "Assets/prefabs/TankCap.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=46362421]
+collision_layer = 4194304
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=1730027501]
+shape = SubResource("BoxShape3D_xv6x6")
+
+[node name="Particle System" type="Node3D" parent="." unique_id=502776547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.025)
+metadata/unity_name = "Particle System"
+metadata/unity_layer = "Water"
+
+[node name="SubEmitter0" type="Node3D" parent="Particle System" unique_id=2069864555]
+visible = false
+metadata/unity_name = "SubEmitter0"
+metadata/unity_layer = "Water"

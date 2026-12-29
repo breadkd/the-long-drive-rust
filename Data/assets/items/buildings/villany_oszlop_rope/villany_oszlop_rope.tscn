@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cwts0g2y2i3ou"]
+
+[ext_resource type="PackedScene" uid="uid://c7n0l8bkm3h5e" path="res://assets/items/buildings/_shared/rope.glb" id="1"]
+[ext_resource type="Material" uid="uid://cm8rllyqhqi1r" path="res://assets/items/buildings/_shared/amplify_rope.tres" id="2"]
+
+[node name="VillanyOszlopRope" type="Node3D" unique_id=322684915]
+metadata/unity_name = "VillanyOszlopRope"
+metadata/unity_source = "Assets/prefabs/buildings/VillanyOszlopRope.prefab"
+
+[node name="rope" parent="." unique_id=1288077102 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1.068, 10.909, 0.149)
+metadata/unity_name = "rope"
+
+[node name="Cube" parent="rope" index="0" unique_id=450645940]
+surface_material_override/0 = ExtResource("2")
+
+[node name="rope (1)" parent="." unique_id=2072935746 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1.137, 10.909, 0.147)
+metadata/unity_name = "rope (1)"
+
+[node name="Cube" parent="rope (1)" index="0" unique_id=450645940]
+surface_material_override/0 = ExtResource("2")
+
+[node name="rope (2)" parent="." unique_id=404869007 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.0015, 11.4714, -0.0025)
+metadata/unity_name = "rope (2)"
+
+[node name="Cube" parent="rope (2)" index="0" unique_id=450645940]
+surface_material_override/0 = ExtResource("2")
+
+[editable path="rope"]
+[editable path="rope (1)"]
+[editable path="rope (2)"]

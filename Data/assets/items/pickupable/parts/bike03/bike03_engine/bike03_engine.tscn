@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://dmeadnjb88uw"]
+
+[ext_resource type="ArrayMesh" uid="uid://br7ryqgbejo2c" path="res://assets/shared/meshes/bike03_meshes/cylhead.res" id="1"]
+[ext_resource type="Material" uid="uid://4l7rjq0ytyq5" path="res://assets/shared/materials/fem3.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dhnm0jk82w3qa" path="res://assets/shared/meshes/bike03_meshes/engine.res" id="3"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://bnolkqq50bu7b" path="res://assets/shared/meshes/bike03_meshes/engine_part_02.res" id="5"]
+[ext_resource type="Material" uid="uid://8frd6gkje8e3" path="res://assets/shared/surfaces/metal2_2_middle/metal2_2_middle.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://btgu4a6v4ljqf" path="res://assets/shared/meshes/bike03_meshes/kickstarter_rod.res" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://csnr2qth5sfap" path="res://assets/shared/meshes/bike03_meshes/kickstarter_rubber.res" id="8"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://cbux7ohmxhfaq" path="res://assets/shared/meshes/bike03_meshes/transmission.res" id="10"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://ckxj1184grnvn" path="res://assets/shared/meshes/bike03_meshes/transmission_rubber.res" id="12"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_0xw8r"]
+radius = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hs2x8"]
+size = Vector3(0.11280187, 0.2056691, 0.17134762)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_em2qc"]
+size = Vector3(0.11280187, 0.16426937, 0.17134762)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_20lh0"]
+radius = 0.1
+height = 0.4
+
+[node name="Bike03Engine" type="Node3D" unique_id=281333688]
+metadata/unity_name = "Bike03Engine"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Bike03/Bike03Engine.prefab"
+
+[node name="Move" type="Node3D" parent="." unique_id=1073284730]
+metadata/unity_name = "Move"
+
+[node name="soundStimul" type="Node3D" parent="Move" unique_id=1619643979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0952, -0.0687, 0.0908)
+metadata/unity_name = "soundStimul"
+metadata/unity_layer = "stimul"
+
+[node name="Trigger" type="Area3D" parent="Move/soundStimul" unique_id=1971855181]
+collision_layer = 33554432
+collision_mask = 4026532040
+
+[node name="Sphere" type="CollisionShape3D" parent="Move/soundStimul/Trigger" unique_id=218417791]
+shape = SubResource("SphereShape3D_0xw8r")
+
+[node name="Collider" type="Node3D" parent="Move" unique_id=140849296 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.089, -0.005)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Move/Collider" unique_id=1576222002]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Move/Collider/Collider" unique_id=1302342430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.023299, -0.018339)
+shape = SubResource("BoxShape3D_hs2x8")
+
+[node name="cylhead (1)" type="MeshInstance3D" parent="Move" unique_id=1534633011]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.1017, -0.004362)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "cylhead (1)"
+
+[node name="engine (1)" type="MeshInstance3D" parent="Move" unique_id=1936730554]
+transform = Transform3D(0, -1, 0, -1, 0, 0, 0, 0, -1, 0, -0.091771, -0.624141)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "engine (1)"
+
+[node name="engine part 02 (1)" type="MeshInstance3D" parent="Move" unique_id=1184166090]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, -0.03542, -0.031694)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "engine part 02 (1)"
+
+[node name="KickStartRot" type="Node3D" parent="Move" unique_id=1124786889]
+transform = Transform3D(0, -1, 0, 0.799774, 0, -0.600301, 0.600301, 0, 0.799774, -0.121739, -0.081735, 0.266746)
+metadata/unity_name = "KickStartRot"
+
+[node name="LLPosForward" type="Node3D" parent="Move/KickStartRot" unique_id=264839896]
+transform = Transform3D(-0.064611, 0.738505, 0.671146, -0.996195, -0.087156, 0, 0.058494, -0.668592, 0.741325, 0.1898, 0.0416, -0.0562)
+metadata/unity_name = "LLPosForward"
+
+[node name="KickStart" type="Node3D" parent="Move/KickStartRot" unique_id=295840037]
+metadata/unity_name = "KickStart"
+
+[node name="kickstarter rod (1)" type="MeshInstance3D" parent="Move/KickStartRot/KickStart" unique_id=950464063]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "kickstarter rod (1)"
+
+[node name="kickstarter rubber (1)" type="MeshInstance3D" parent="Move/KickStartRot/KickStart" unique_id=148530804]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.014359, 0)
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "kickstarter rubber (1)"
+
+[node name="LLPos" type="Node3D" parent="Move/KickStartRot/KickStart" unique_id=374933279]
+transform = Transform3D(0.025533, -0.291845, 0.956125, -0.996195, -0.087155, 0, 0.083331, -0.952487, -0.292959, 0.1898, 0.0416, -0.0562)
+metadata/unity_name = "LLPos"
+
+[node name="TransmissionRot" type="Node3D" parent="Move" unique_id=1232953122]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -0.153091, -0.081735, 0.266746)
+metadata/unity_name = "TransmissionRot"
+
+[node name="Transmission" type="Node3D" parent="Move/TransmissionRot" unique_id=1117560713]
+metadata/unity_name = "Transmission"
+
+[node name="transmission (1)" type="MeshInstance3D" parent="Move/TransmissionRot/Transmission" unique_id=1400631172]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("11")
+metadata/unity_name = "transmission (1)"
+
+[node name="transmission rubber (1)" type="MeshInstance3D" parent="Move/TransmissionRot/Transmission" unique_id=1635319084]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "transmission rubber (1)"
+
+[node name="LLPosD" type="Node3D" parent="Move/TransmissionRot/Transmission" unique_id=52265766]
+transform = Transform3D(-0.08689, 0.993157, 0.078034, -0.996195, -0.087156, 0, 0.006801, -0.077737, 0.996951, -0.0153, 0.0284, -0.1088)
+metadata/unity_name = "LLPosD"
+
+[node name="LLPosU" type="Node3D" parent="Move/TransmissionRot/Transmission" unique_id=1724294269]
+transform = Transform3D(-0.081251, 0.928708, 0.361799, -0.996195, -0.087155, 0, 0.031533, -0.360423, 0.932256, -0.0618, 0.0332, -0.0787)
+metadata/unity_name = "LLPosU"
+
+[node name="Collider (1)" type="Node3D" parent="Move" unique_id=2048936918 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.888761, 0.45837, 0, -0.45837, 0.888761, 0, -0.099, 0.018)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Move/Collider (1)" unique_id=750337204]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Move/Collider (1)/Collider" unique_id=1563165710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.043998, -0.018339)
+shape = SubResource("BoxShape3D_em2qc")
+
+[node name="Collider (2)" type="Node3D" parent="Move" unique_id=926278575 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, -0.003955, 0.999992, 0, -0.999992, -0.003955, 0.003, -0.074, 0.14)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Move/Collider (2)" unique_id=798286884]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Move/Collider (2)/Collider" unique_id=1416896509]
+shape = SubResource("CapsuleShape3D_20lh0")

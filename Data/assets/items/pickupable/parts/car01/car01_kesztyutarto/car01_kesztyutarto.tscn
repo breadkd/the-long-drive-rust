@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cg7ygsyo1n38o"]
+
+[ext_resource type="ArrayMesh" uid="uid://b2oujwc37oj3n" path="res://assets/shared/meshes/car01_meshes/glove_store.res" id="1"]
+[ext_resource type="Material" uid="uid://b5dtdcrsc8hiw" path="res://assets/shared/materials/darkrubber_2.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dk0agon5muuwe" path="res://assets/shared/meshes/car01_meshes/glove_store_001.res" id="3"]
+[ext_resource type="Material" uid="uid://bm6lscur7l05i" path="res://assets/shared/materials/darkrubber.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_upylt"]
+size = Vector3(0.003, 0.00015, 0.0014)
+
+[node name="Car01Kesztyutarto" type="Node3D" unique_id=671382842]
+metadata/unity_name = "Car01Kesztyutarto"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car01/Car01Kesztyutarto.prefab"
+
+[node name="KesztyutartoRot" type="Node3D" parent="." unique_id=155526144]
+metadata/unity_name = "KesztyutartoRot"
+
+[node name="glove store" type="MeshInstance3D" parent="KesztyutartoRot" unique_id=1892011732]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.006978, -0.000443, -0.002657)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "glove store"
+
+[node name="glove store_001" type="MeshInstance3D" parent="KesztyutartoRot" unique_id=703214809]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "glove store.001"
+
+[node name="Kesztyutartoajto" type="Node3D" parent="KesztyutartoRot" unique_id=1712698726]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.000688, -5.3e-05)
+metadata/unity_name = "Kesztyutartoajto"
+
+[node name="Collider" type="StaticBody3D" parent="KesztyutartoRot/Kesztyutartoajto" unique_id=329277606]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KesztyutartoRot/Kesztyutartoajto/Collider" unique_id=1920343553]
+shape = SubResource("BoxShape3D_upylt")
+
+[node name="LeatherPartConditionChild" type="Node3D" parent="." unique_id=112362979]
+metadata/unity_name = "LeatherPartConditionChild"

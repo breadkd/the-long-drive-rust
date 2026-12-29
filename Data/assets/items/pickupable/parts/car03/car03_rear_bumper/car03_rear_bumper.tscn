@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://bhhcyvucla4np"]
+
+[ext_resource type="ArrayMesh" uid="uid://djxl2v5ba06of" path="res://assets/shared/meshes/car03_meshes/rearbumper.res" id="1"]
+[ext_resource type="Material" uid="uid://cpcthys4rjjic" path="res://assets/shared/materials/def_tarbanc.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cy6sgo481ckop" path="res://assets/shared/meshes/car03_meshes/bumper_butyok.res" id="3"]
+[ext_resource type="Material" uid="uid://bm6lscur7l05i" path="res://assets/shared/materials/darkrubber.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a8pwg"]
+size = Vector3(1.4, 0.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_odrok"]
+size = Vector3(0.1, 0.1, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_npmgo"]
+size = Vector3(0.1, 0.1, 0.2)
+
+[node name="Car03Rear Bumper" type="Node3D" unique_id=245488870]
+metadata/unity_name = "Car03Rear Bumper"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car03/Car03Rear Bumper.prefab"
+
+[node name="rearbumper" type="MeshInstance3D" parent="." unique_id=429836055]
+transform = Transform3D(-100, 0, 0, 0, 100, 0, 0, 0, -100, 0, 0.385124, -0.058171)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "rearbumper"
+
+[node name="bumper butyok" type="MeshInstance3D" parent="." unique_id=1301944788]
+transform = Transform3D(-100, 0, 0, 0, 1.6e-05, 99.99995, 0, 99.99995, -1.6e-05, -4.4e-05, -0.044866, 1.727889)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "bumper butyok"
+
+[node name="Collider" type="Node3D" parent="." unique_id=858446246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.035)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1743202627]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1297861118]
+shape = SubResource("BoxShape3D_a8pwg")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=509335529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.662, 0, 0.024)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=81635094]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1461701060]
+shape = SubResource("BoxShape3D_odrok")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=1625139335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.662, 0, 0.024)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1936289451]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=553909722]
+shape = SubResource("BoxShape3D_npmgo")
+
+[node name="partconchild" type="Node3D" parent="." unique_id=1313670806]
+metadata/unity_name = "partconchild"

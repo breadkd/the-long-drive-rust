@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="TerrainTextureSet" format=3 uid="uid://57d46vqm1cql"]
+
+[ext_resource type="Resource" path="res://addons/tld_items/tld_terrain_textures_baked.res" id="1"]
+[ext_resource type="Texture2D" uid="uid://ckr3qt85fldw3" path="res://addons/tld_items/textures/old_sand_albedo.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://vsbt212dtgfd" path="res://addons/tld_items/textures/old_sand_height.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://duy52aevhtark" path="res://addons/tld_items/textures/old_sand_normal.png" id="4"]
+[ext_resource type="Script" uid="uid://3bw382hmurg2" path="res://addons/alapok_terrain/terrain_texture_layer.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://n1e28vsnhqoc" path="res://addons/tld_items/textures/tld_sand_red_albedo.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dybgcjhbhbnaw" path="res://addons/tld_items/textures/tld_sand_red_height.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ca0njjoirxt80" path="res://addons/tld_items/textures/tld_sand_red_normal.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://q77qfdgy10o2" path="res://addons/tld_items/textures/tld_sand_red_roughness.png" id="9"]
+[ext_resource type="Script" uid="uid://cbwu0kjmramhy" path="res://addons/alapok_terrain/terrain_texture_set.gd" id="10"]
+
+[sub_resource type="Resource" id="Resource_b6518"]
+script = ExtResource("5")
+name = "Sand"
+albedo = ExtResource("2")
+normal = ExtResource("4")
+roughness = null
+height = ExtResource("3")
+tile_size = 3.33
+normal_strength = 0.94
+parallax_depth = 0.035
+grass = 0.0
+roughness_value = 1.0
+
+[sub_resource type="Resource" id="Resource_e2ub0"]
+script = ExtResource("5")
+name = "Red sand"
+albedo = ExtResource("6")
+normal = ExtResource("8")
+roughness = ExtResource("9")
+height = ExtResource("7")
+tile_size = 3.0
+normal_strength = 1.2
+parallax_depth = 0.035
+grass = 0.0
+
+[resource]
+script = ExtResource("10")
+layers = [null, null, SubResource("Resource_b6518"), null, null, null, null, SubResource("Resource_e2ub0")]
+resolution = 512
+baked = ExtResource("1")

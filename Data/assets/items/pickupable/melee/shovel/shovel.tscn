@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://ctwj7koqlktt6"]
+
+[ext_resource type="PackedScene" uid="uid://07ac1wmn5hro" path="res://assets/items/pickupable/melee/shovel/shovel.glb" id="1"]
+[ext_resource type="Material" uid="uid://clr2uny0ch22o" path="res://assets/items/pickupable/_shared/oh_metalsilverrust.tres" id="2"]
+[ext_resource type="Material" uid="uid://dw2c4xw1lnsbc" path="res://assets/shared/materials/fawoodvillanyoszlop.tres" id="3"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_muvts"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_r8ch7"]
+radius = 0.018029183
+height = 0.9369192
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_66t2k"]
+size = Vector3(0.04758188, 0.29565585, 0.21558875)
+
+[node name="shovel" type="Node3D" unique_id=422414890 groups=["Metal"]]
+metadata/unity_name = "shovel"
+metadata/unity_source = "Assets/prefabs/pickupable/melee/shovel.prefab"
+
+[node name="RHPos" type="Node3D" parent="." unique_id=1920900772 groups=["Metal"]]
+transform = Transform3D(0, 1, 0, -1, 0, 1e-06, 1e-06, 0, 1, 0, 0.078, 0.005)
+metadata/unity_name = "RHPos"
+
+[node name="LHPos" type="Node3D" parent="." unique_id=735067152 groups=["Metal"]]
+transform = Transform3D(0, -1, 0, 0.999999, 0, -0.001167, 0.001167, 0, 0.999999, 0, -0.128, 0.005)
+metadata/unity_name = "LHPos"
+
+[node name="AttackTrigger" type="MeshInstance3D" parent="." unique_id=1162990793 groups=["Metal"]]
+transform = Transform3D(0.091405, 0, 0, 0, 1.080017, 0, 0, 0, 0.219471, 0, 0.3553, 0)
+layers = 0
+cast_shadow = 0
+mesh = SubResource("BoxMesh_muvts")
+metadata/unity_name = "AttackTrigger"
+
+[node name="AttackMoveObj" type="Node3D" parent="." unique_id=935597406 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.697, 0)
+metadata/unity_name = "AttackMoveObj"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1177559337 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0066, 0.195, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=734660074]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=664219732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002987, 0.039843, 0)
+shape = SubResource("CapsuleShape3D_r8ch7")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=141001670 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0017, 0.7933, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1797763648]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1125104792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00744, 0.029687, 0)
+shape = SubResource("BoxShape3D_66t2k")
+
+[node name="shovel" parent="." unique_id=1309409235 instance=ExtResource("1")]
+transform = Transform3D(0, -1, 0, 1e-06, 0, 1, -1, 0, 1e-06, 0, 0.697, 0)
+metadata/unity_name = "shovel"
+
+[node name="aso" parent="shovel" index="0" unique_id=1638790516]
+surface_material_override/0 = ExtResource("2")
+
+[node name="asonyel" parent="shovel" index="1" unique_id=744385093]
+surface_material_override/0 = ExtResource("3")
+
+[editable path="shovel"]

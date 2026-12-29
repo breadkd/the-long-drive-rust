@@ -1,0 +1,177 @@
+[gd_scene format=3 uid="uid://cbiixdyuorpo5"]
+
+[ext_resource type="ArrayMesh" uid="uid://cxr8nydyelssm" path="res://assets/shared/meshes/car01kmh_meshes/battery.res" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://sf3cd1uif51l" path="res://assets/shared/meshes/car01kmh_meshes/fuel.res" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://j3xr6abpjgpg" path="res://assets/shared/meshes/car01kmh_meshes/headlight.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://dvja5ylahc4hs" path="res://assets/shared/meshes/car01kmh_meshes/oil.res" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://pvw7jt8ftkf7" path="res://assets/shared/meshes/car01kmh_meshes/cube.res" id="5"]
+[ext_resource type="Material" uid="uid://bpoc2w7fuyjcg" path="res://assets/shared/materials/car01kmh.tres" id="6"]
+[ext_resource type="Material" uid="uid://bm6lscur7l05i" path="res://assets/shared/materials/darkrubber.tres" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://bjolofhwo22v1" path="res://assets/shared/meshes/car01kmh_meshes/cube_0022.res" id="8"]
+[ext_resource type="Material" uid="uid://bt0hi5mibeep3" path="res://assets/shared/materials/mutato_white.tres" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://cibw4p11m7olo" path="res://assets/shared/meshes/car01kmh_meshes/cube_0032.res" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://bcq313uuhq00q" path="res://assets/shared/meshes/car01kmh_meshes/cube_004.res" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://bpl7ycp00pdd7" path="res://assets/shared/meshes/car01kmh_meshes/cube_0052.res" id="12"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://ceb7la8dr3kt" path="res://assets/shared/meshes/kmszamlalo_meshes/0.res" id="14"]
+[ext_resource type="Material" uid="uid://ctq8k8w08miel" path="res://assets/shared/materials/kmh_szamlalo_off.tres" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://dtfnbktm53sup" path="res://assets/shared/meshes/kmszamlalo_meshes/1.res" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://cy3yx5uxuflek" path="res://assets/shared/meshes/kmszamlalo_meshes/2.res" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://bghgybft6s4q1" path="res://assets/shared/meshes/kmszamlalo_meshes/3.res" id="18"]
+[ext_resource type="ArrayMesh" uid="uid://bn3vdffq3e6s5" path="res://assets/shared/meshes/kmszamlalo_meshes/4.res" id="19"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eg8xu"]
+size = Vector3(0.3, 0.08, 0.041384958)
+
+[node name="Car01Car01kmh" type="Node3D" unique_id=693814175]
+metadata/unity_name = "Car01Car01kmh"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car01/Car01Car01kmh.prefab"
+
+[node name="battery" type="MeshInstance3D" parent="." unique_id=1560633019]
+transform = Transform3D(79.39005, 0, 0, 0, 79.345665, 2.652426, 0, -2.652425, 79.3457, -0.056648, -0.017284, 0.001)
+mesh = ExtResource("1")
+metadata/unity_name = "battery"
+
+[node name="fuel" type="MeshInstance3D" parent="." unique_id=20385609]
+transform = Transform3D(79.39005, 0, 0, 0, 79.345665, 2.652426, 0, -2.652425, 79.3457, 0.039762, -0.017284, 0.001)
+mesh = ExtResource("2")
+metadata/unity_name = "fuel"
+
+[node name="Headlight" type="MeshInstance3D" parent="." unique_id=1550213935]
+transform = Transform3D(79.39005, 0, 0, 0, 79.345665, 2.652426, 0, -2.652425, 79.3457, -0.119466, -0.017284, 0.001)
+mesh = ExtResource("3")
+metadata/unity_name = "Headlight"
+
+[node name="Oil" type="MeshInstance3D" parent="." unique_id=250141950]
+transform = Transform3D(79.39005, 0, 0, 0, 79.345665, 2.652426, 0, -2.652425, 79.3457, -0.038676, -0.017284, 0.001)
+mesh = ExtResource("4")
+metadata/unity_name = "Oil"
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1961233363]
+transform = Transform3D(99.999985, 0, 0, 0, -1.2e-05, 99.99993, 0, -99.99993, -3e-05, 0, -0.0313, 0.0017)
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Cube"
+metadata/lit_mat = "res://assets/shared/materials/lit/car01kmhon__car01kmh.tres"
+
+[node name="Cube_001" type="MeshInstance3D" parent="." unique_id=365722653]
+transform = Transform3D(99.999985, 0, 0, 0, -1.2e-05, 99.99993, 0, -99.99993, -3e-05, 0, -0.0313, 0.0017)
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "Cube.001"
+
+[node name="SpeedMutato" type="Node3D" parent="." unique_id=18875141]
+transform = Transform3D(-100.000015, 0, 0, 0, -6.566894, -99.78422, 0, -99.784225, 6.566876, 0, -0.0313, 0.0017)
+metadata/unity_name = "SpeedMutato"
+
+[node name="Cube_002" type="MeshInstance3D" parent="SpeedMutato" unique_id=190353546]
+transform = Transform3D(-1, 0, 0, 0, 0.997841, -0.065669, 0, -0.065669, -0.997841, 0, 0, 0)
+cast_shadow = 0
+mesh = ExtResource("8")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "Cube.002"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="TempMutato" type="Node3D" parent="." unique_id=270162830]
+transform = Transform3D(-99.999985, 0, 0, 0, -5e-06, -99.9999, 0, -99.9999, 2.3e-05, -0.086599, -0.0313, -0.000268)
+metadata/unity_name = "TempMutato"
+
+[node name="TempMutato" type="MeshInstance3D" parent="TempMutato" unique_id=1704812690]
+transform = Transform3D(-1, 0, 0, 0, 0.997842, 0.065669, 0, 0.065669, -0.997842, -0.000866, -2e-05, 0)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "TempMutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="TankMutato" type="Node3D" parent="." unique_id=161491933]
+transform = Transform3D(-99.999985, 0, 0, 0, -5e-06, -99.9999, 0, -99.9999, 2.3e-05, 0.087949, -0.0313, -0.000268)
+metadata/unity_name = "TankMutato"
+
+[node name="TankMutato" type="MeshInstance3D" parent="TankMutato" unique_id=2104502851]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("9")
+metadata/unity_name = "TankMutato"
+metadata/lit_mat = "res://assets/shared/materials/lit/mutatowhiteon__mutato_white.tres"
+
+[node name="Cube_005" type="MeshInstance3D" parent="." unique_id=1425735689]
+transform = Transform3D(99.999985, 0, 0, 0, -1.2e-05, 99.99993, 0, -99.99993, -3e-05, -0.086599, -0.0313, -0.000267)
+cast_shadow = 0
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("13")
+metadata/unity_name = "Cube.005"
+
+[node name="Collider" type="Node3D" parent="." unique_id=577814562]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.0037, -0.0066)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1840684755]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1796360661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.003582)
+shape = SubResource("BoxShape3D_eg8xu")
+
+[node name="kmszamlalo" type="Node3D" parent="." unique_id=2034232293]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.01832, -0.014002)
+metadata/unity_name = "kmszamlalo"
+
+[node name="GameObject" type="Node3D" parent="kmszamlalo" unique_id=1358421133]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="0" type="MeshInstance3D" parent="kmszamlalo/GameObject" unique_id=1080443964]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "0"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlalodon__kmh_szamlalo_off.tres"
+
+[node name="GameObject2" type="Node3D" parent="kmszamlalo" unique_id=767167580]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="1" type="MeshInstance3D" parent="kmszamlalo/GameObject2" unique_id=1663738211]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("16")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "1"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="GameObject3" type="Node3D" parent="kmszamlalo" unique_id=1057437596]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="2" type="MeshInstance3D" parent="kmszamlalo/GameObject3" unique_id=1213714580]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("17")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "2"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="GameObject4" type="Node3D" parent="kmszamlalo" unique_id=692287257]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="3" type="MeshInstance3D" parent="kmszamlalo/GameObject4" unique_id=1845796709]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "3"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="GameObject5" type="Node3D" parent="kmszamlalo" unique_id=840440548]
+transform = Transform3D(100, 0, 0, 0, 40.44904, -91.45422, 0, 91.45422, 40.44904, -0.012836, 0.000156, 0.000153)
+metadata/unity_name = "GameObject"
+
+[node name="4" type="MeshInstance3D" parent="kmszamlalo/GameObject5" unique_id=305795597]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("19")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "4"
+metadata/lit_mat = "res://assets/shared/materials/lit/kmhszamlaloon__kmh_szamlalo_off.tres"
+
+[node name="leds" type="Node3D" parent="." unique_id=1209754147]
+metadata/unity_name = "leds"

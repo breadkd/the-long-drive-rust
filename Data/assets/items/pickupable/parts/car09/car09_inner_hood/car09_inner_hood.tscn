@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://brxbs8digdsdh"]
+
+[ext_resource type="ArrayMesh" uid="uid://dohv6lqsno57m" path="res://assets/shared/meshes/car09_meshes/engine_inner_door.res" id="1"]
+[ext_resource type="Material" uid="uid://difnx8ht8uu1r" path="res://assets/shared/materials/leather0_new_3.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ui8qe"]
+size = Vector3(0.3677813, 0.02810784, 0.45067495)
+
+[node name="Car09InnerHood" type="Node3D" unique_id=1173968760]
+metadata/unity_name = "Car09InnerHood"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car09/Car09InnerHood.prefab"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=1431132985]
+metadata/unity_name = "GameObject"
+
+[node name="engine inner door (1)" type="MeshInstance3D" parent="GameObject" unique_id=1654926406]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 3.2e-05, 3.3e-05)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "engine inner door (1)"
+
+[node name="Collider" type="Node3D" parent="GameObject" unique_id=1396534092]
+transform = Transform3D(1, 0, 0, 0, 0.994209, -0.10746, 0, 0.10746, 0.994209, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider" unique_id=1014476046]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider" unique_id=123000082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001004, 0.222698)
+shape = SubResource("BoxShape3D_ui8qe")

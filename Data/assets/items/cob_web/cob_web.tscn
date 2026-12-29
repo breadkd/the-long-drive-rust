@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://ctt8fqca86qcn"]
+
+[ext_resource type="PackedScene" uid="uid://beshxaqj6oj77" path="res://assets/items/cob_web/cobweb.glb" id="1"]
+[ext_resource type="Material" uid="uid://ck2nyql4julec" path="res://assets/items/cob_web/cobwebmaterial.tres" id="2"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_gah8q"]
+radius = 0.12
+
+[node name="CobWeb" type="Node3D" unique_id=2067318697 groups=["Cobweb"]]
+metadata/unity_name = "CobWeb"
+metadata/unity_source = "Assets/prefabs/CobWeb.prefab"
+
+[node name="Trigger" type="Area3D" parent="." unique_id=1038058162]
+collision_mask = 4039039487
+
+[node name="Sphere" type="CollisionShape3D" parent="Trigger" unique_id=1572916764]
+shape = SubResource("SphereShape3D_gah8q")
+
+[node name="cobweb" parent="." unique_id=901107682 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "cobweb"
+
+[node name="Cube" parent="cobweb" index="0" unique_id=1595132108]
+surface_material_override/0 = ExtResource("2")
+
+[editable path="cobweb"]

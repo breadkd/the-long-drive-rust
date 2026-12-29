@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://7tgj5sn7uhm2"]
+
+[ext_resource type="ArrayMesh" uid="uid://uovdk8ehxwe7" path="res://assets/items/pickupable/cleaning/sponge/oldsponge_meshes/szivacs.res" id="1"]
+[ext_resource type="Material" uid="uid://66s5h8s2e6xo" path="res://assets/items/pickupable/cleaning/sponge/sponge.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://e48d8xef7rd8" path="res://assets/items/pickupable/cleaning/sponge/oldsponge_meshes/szivacs2.res" id="3"]
+[ext_resource type="Material" uid="uid://cxrehcqcc66rh" path="res://assets/items/pickupable/_shared/house_carpet.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nlo4r"]
+size = Vector3(0.11956034, 0.24574244, 0.05039802)
+
+[node name="sponge" type="Node3D" unique_id=952948300]
+metadata/unity_name = "sponge"
+metadata/unity_source = "Assets/prefabs/pickupable/cleaning/sponge.prefab"
+
+[node name="sponge" type="Node3D" parent="." unique_id=202480123]
+metadata/unity_name = "sponge"
+
+[node name="Particle System" type="Node3D" parent="sponge" unique_id=1589797200]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Particle System"
+
+[node name="Szivacs" type="MeshInstance3D" parent="sponge" unique_id=1052054641]
+transform = Transform3D(-100, 0, 0, 0, 100, 2.4e-05, 0, 2.4e-05, -100, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Szivacs"
+
+[node name="Szivacs2" type="MeshInstance3D" parent="sponge" unique_id=953265013]
+transform = Transform3D(-100, 0, 0, 0, 100, 2.4e-05, 0, 2.4e-05, -100, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Szivacs2"
+
+[node name="Particle System (1)" type="Node3D" parent="sponge" unique_id=441469701]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "Particle System (1)"
+
+[node name="RH" type="Node3D" parent="sponge" unique_id=1356314119]
+transform = Transform3D(0.707107, 0, -0.707107, -0.707107, 0, -0.707107, 0, 1, 0, 0, 0, 0.0134)
+metadata/unity_name = "RH"
+
+[node name="LH" type="Node3D" parent="sponge" unique_id=759611567]
+transform = Transform3D(0.707107, 0, 0.707107, 0.707107, 0, -0.707107, 0, 1, 0, 0, 0, 0.0134)
+metadata/unity_name = "LH"
+
+[node name="DefPos" type="Node3D" parent="." unique_id=895065631]
+metadata/unity_name = "DefPos"
+
+[node name="Local" type="Node3D" parent="." unique_id=407236616]
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+metadata/unity_name = "Local"
+
+[node name="Collider" type="Node3D" parent="." unique_id=1286531648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0727, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1591624850]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1072837226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.073468, 0)
+shape = SubResource("BoxShape3D_nlo4r")
+
+[node name="szivacscon" type="Node3D" parent="." unique_id=928560162]
+metadata/unity_name = "szivacscon"

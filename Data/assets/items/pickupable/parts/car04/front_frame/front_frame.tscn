@@ -1,0 +1,208 @@
+[gd_scene format=3 uid="uid://cndir3nxf4wvu"]
+
+[ext_resource type="ArrayMesh" uid="uid://ch6qskfs1jrg3" path="res://assets/shared/meshes/car04_meshes/frame_frame.res" id="1"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cclp7k3nknp5r" path="res://assets/shared/meshes/car04_meshes/front_kocka_frame.res" id="3"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://b0tupr2pkisla" path="res://assets/shared/meshes/car04_meshes/front_kerek_frame.res" id="5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2l81h"]
+size = Vector3(0.4463955, 0.22, 0.15598057)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yyxgm"]
+size = Vector3(0.4565469, 0.22, 0.15598057)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t4214"]
+size = Vector3(0.5603715, 0.22, 0.12047814)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pybhy"]
+size = Vector3(0.251413, 0.13722864, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bnm2d"]
+size = Vector3(0.251413, 0.13722864, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gats3"]
+size = Vector3(0.1, 0.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ruv8q"]
+size = Vector3(0.1, 0.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dq07h"]
+size = Vector3(0.1, 0.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_udbyv"]
+size = Vector3(0.1, 0.1, 0.1)
+
+[node name="FrontFrame" type="Node3D" unique_id=1793440882]
+metadata/unity_name = "FrontFrame"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car04/FrontFrame.prefab"
+
+[node name="frame frame" type="MeshInstance3D" parent="." unique_id=1853338521]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99993, 0, 99.99993, 1.2e-05, 0, 0.030831, -0.034561)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "frame frame"
+
+[node name="Collider" type="Node3D" parent="." unique_id=418888987]
+transform = Transform3D(0.981542, 0, -0.191248, 0, 1, 0, 0.191248, 0, 0.981542, 0.365, 0.024, 0.015)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=571054583]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=536475063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.110888, 0, 0)
+shape = SubResource("BoxShape3D_2l81h")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=1072913306]
+transform = Transform3D(0.98154, 0, 0.191254, 0, 1, 0, -0.191254, 0, 0.98154, -0.365, 0.024, 0.015)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1285360196]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=630218455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.105813, 0, 0)
+shape = SubResource("BoxShape3D_yyxgm")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=419112680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.024, -0.027)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1239157321]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=793743351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.002536)
+shape = SubResource("BoxShape3D_t4214")
+
+[node name="KockaFrame" type="Node3D" parent="." unique_id=1989344090]
+visible = false
+metadata/unity_name = "KockaFrame"
+
+[node name="front kocka frame" type="MeshInstance3D" parent="KockaFrame" unique_id=1936972663]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99984, 0, 99.99984, 1.2e-05, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "front kocka frame"
+
+[node name="HeadLightSlotLeft" type="Node3D" parent="KockaFrame" unique_id=1726103388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.519833, 0.024432, 0.048683)
+metadata/unity_name = "HeadLightSlotLeft"
+
+[node name="DT" type="Node3D" parent="KockaFrame/HeadLightSlotLeft" unique_id=1379609585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1059)
+metadata/unity_name = "DT"
+
+[node name="SlotCollider" type="Node3D" parent="KockaFrame/HeadLightSlotLeft" unique_id=1913227542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0754)
+metadata/unity_name = "SlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="KockaFrame/HeadLightSlotLeft/SlotCollider" unique_id=259672586]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KockaFrame/HeadLightSlotLeft/SlotCollider/Collider" unique_id=2011542943]
+shape = SubResource("BoxShape3D_pybhy")
+
+[node name="HeadLightSlotRight" type="Node3D" parent="KockaFrame" unique_id=1999563523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.519833, 0.024432, 0.048683)
+metadata/unity_name = "HeadLightSlotRight"
+
+[node name="DT" type="Node3D" parent="KockaFrame/HeadLightSlotRight" unique_id=1654050147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1059)
+metadata/unity_name = "DT"
+
+[node name="SlotCollider" type="Node3D" parent="KockaFrame/HeadLightSlotRight" unique_id=920026488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0754)
+metadata/unity_name = "SlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="KockaFrame/HeadLightSlotRight/SlotCollider" unique_id=556058586]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KockaFrame/HeadLightSlotRight/SlotCollider/Collider" unique_id=1530498613]
+shape = SubResource("BoxShape3D_bnm2d")
+
+[node name="KorFrame" type="Node3D" parent="." unique_id=112823043]
+visible = false
+metadata/unity_name = "KorFrame"
+
+[node name="front kerek frame" type="MeshInstance3D" parent="KorFrame" unique_id=930424890]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99984, 0, 99.99984, 1.2e-05, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "front kerek frame"
+
+[node name="HeadLightSlotLeft2" type="Node3D" parent="KorFrame" unique_id=589688489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5991, 0.0214, 0.03)
+metadata/unity_name = "HeadLightSlotLeft2"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="KorFrame/HeadLightSlotLeft2" unique_id=1323127411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="KorFrame/HeadLightSlotLeft2/HeadLightSlotCollider" unique_id=1984095425]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KorFrame/HeadLightSlotLeft2/HeadLightSlotCollider/Collider" unique_id=1673528120]
+shape = SubResource("BoxShape3D_gats3")
+
+[node name="DT" type="Node3D" parent="KorFrame/HeadLightSlotLeft2" unique_id=440767709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="HeadLightSlotLeft1" type="Node3D" parent="KorFrame" unique_id=2124278270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.44, 0.0214, 0.001)
+metadata/unity_name = "HeadLightSlotLeft1"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="KorFrame/HeadLightSlotLeft1" unique_id=1792151768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="KorFrame/HeadLightSlotLeft1/HeadLightSlotCollider" unique_id=794697136]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KorFrame/HeadLightSlotLeft1/HeadLightSlotCollider/Collider" unique_id=2134416028]
+shape = SubResource("BoxShape3D_ruv8q")
+
+[node name="DT" type="Node3D" parent="KorFrame/HeadLightSlotLeft1" unique_id=300584362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="HeadLightSlotRight2" type="Node3D" parent="KorFrame" unique_id=1749918592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5991, 0.0214, 0.03)
+metadata/unity_name = "HeadLightSlotRight2"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="KorFrame/HeadLightSlotRight2" unique_id=1812224435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="KorFrame/HeadLightSlotRight2/HeadLightSlotCollider" unique_id=1241158055]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KorFrame/HeadLightSlotRight2/HeadLightSlotCollider/Collider" unique_id=238671059]
+shape = SubResource("BoxShape3D_dq07h")
+
+[node name="DT" type="Node3D" parent="KorFrame/HeadLightSlotRight2" unique_id=601134204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="HeadLightSlotRight1" type="Node3D" parent="KorFrame" unique_id=1463091118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44, 0.0214, 0.001)
+metadata/unity_name = "HeadLightSlotRight1"
+
+[node name="HeadLightSlotCollider" type="Node3D" parent="KorFrame/HeadLightSlotRight1" unique_id=21342988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+metadata/unity_name = "HeadLightSlotCollider"
+
+[node name="Collider" type="StaticBody3D" parent="KorFrame/HeadLightSlotRight1/HeadLightSlotCollider" unique_id=1834772575]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="KorFrame/HeadLightSlotRight1/HeadLightSlotCollider/Collider" unique_id=1459385263]
+shape = SubResource("BoxShape3D_udbyv")
+
+[node name="DT" type="Node3D" parent="KorFrame/HeadLightSlotRight1" unique_id=675967665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1214)
+metadata/unity_name = "DT"
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=370003808]
+metadata/unity_name = "PartConMetal"

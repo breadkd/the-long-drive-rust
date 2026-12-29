@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://db1jijppisg7j"]
+
+[ext_resource type="Script" uid="uid://dudlra2fclyw" path="res://addons/tld_items/tld_munkas.gd" id="1"]
+
+[node name="Munkas" type="CharacterBody3D" unique_id=807371880]
+script = ExtResource("1")

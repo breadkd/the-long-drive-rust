@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bcck8ijlbpwnh"]
+
+[ext_resource type="PackedScene" uid="uid://cit6m36snex3m" path="res://assets/items/other/materials/player/bulging_eyes/eyes.glb" id="1"]
+[ext_resource type="Material" uid="uid://dhdnk8gt4ltci" path="res://assets/shared/materials/player_eyes.tres" id="2"]
+[ext_resource type="Material" uid="uid://bjw1v0vdxx0yk" path="res://assets/items/other/materials/player/bulging_eyes/bulging_eye.tres" id="3"]
+
+[node name="BulgingEyes" type="Node3D" unique_id=941281809]
+metadata/unity_name = "BulgingEyes"
+metadata/unity_source = "Assets/materials/Player/BulgingEyes.prefab"
+
+[node name="eyes" parent="." unique_id=1680067947 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "eyes"
+
+[node name="EyeR" parent="eyes" index="0" unique_id=1173589163]
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="EyeL" parent="eyes" index="1" unique_id=1244092738]
+surface_material_override/0 = ExtResource("3")
+surface_material_override/1 = ExtResource("2")
+
+[editable path="eyes"]

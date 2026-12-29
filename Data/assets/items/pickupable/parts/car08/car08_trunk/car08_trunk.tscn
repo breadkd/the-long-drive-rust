@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://cyqt2y1jnmts8"]
+
+[ext_resource type="ArrayMesh" uid="uid://c2hdob6xom0pp" path="res://assets/shared/meshes/car08_meshes/hood_rubber.res" id="1"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://c8pwghl842gyo" path="res://assets/shared/meshes/car08_meshes/hood_chrome.res" id="3"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://yoi0e4fsw58k" path="res://assets/shared/meshes/car08_meshes/trunk.res" id="5"]
+[ext_resource type="Material" uid="uid://chmoym7jf4mlm" path="res://assets/shared/materials/car081_used.tres" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y1c47"]
+size = Vector3(0.05553697, 0.47660193, 0.26635814)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v8bvl"]
+size = Vector3(0.047768045, 0.21014589, 0.103919074)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jjbc4"]
+size = Vector3(0.03581821, 0.3193667, 0.5143969)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v6ja1"]
+size = Vector3(0.03581821, 0.3193667, 0.5143969)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_00h8i"]
+size = Vector3(0.03581821, 0.41508746, 0.52743566)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xvith"]
+size = Vector3(0.46266186, 0.113036245, 0.04670974)
+
+[node name="Car08Trunk" type="Node3D" unique_id=2023787615]
+metadata/unity_name = "Car08Trunk"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car08/Car08Trunk.prefab"
+
+[node name="TrunkRot" type="Node3D" parent="." unique_id=673769694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.086913, 0, 0.005946)
+metadata/unity_name = "TrunkRot"
+
+[node name="hood rubber" type="MeshInstance3D" parent="TrunkRot" unique_id=86629362]
+transform = Transform3D(2e-06, 0.732496, -0.680771, -1, 3e-06, 1e-06, 2e-06, 0.680771, 0.732496, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "hood rubber"
+
+[node name="hood chrome" type="MeshInstance3D" parent="TrunkRot" unique_id=2075433101]
+transform = Transform3D(2e-06, 0.732496, -0.680771, -1, 3e-06, 1e-06, 2e-06, 0.680771, 0.732496, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "hood chrome"
+
+[node name="trunk" type="MeshInstance3D" parent="TrunkRot" unique_id=376429016]
+transform = Transform3D(2e-06, 0.732496, -0.680771, -1, 3e-06, 1e-06, 2e-06, 0.680771, 0.732496, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "trunk"
+
+[node name="Collider" type="Node3D" parent="TrunkRot" unique_id=324747410 groups=["Metal"]]
+transform = Transform3D(0.915823, 0, 0.401582, 0, 1, 0, -0.401582, 0, 0.915823, -0.190351, -0.034, -0.670872)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider" unique_id=1423115601]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/Collider" unique_id=1456349691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002955, 0.02521, 0.060615)
+shape = SubResource("BoxShape3D_y1c47")
+
+[node name="GameObject (7)" type="Node3D" parent="TrunkRot/Collider" unique_id=42098133 groups=["Metal"]]
+transform = Transform3D(0.965668, 0, -0.25978, 0, 1, 0, 0.25978, 0, 0.965668, 0.038488, 0.031, 0.374577)
+metadata/unity_name = "GameObject (7)"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/GameObject (7)" unique_id=1773048640]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/GameObject (7)/Collider" unique_id=184905460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003884, 0, 0)
+shape = SubResource("BoxShape3D_v8bvl")
+
+[node name="GameObject (6)" type="Node3D" parent="TrunkRot/Collider" unique_id=1700453487 groups=["Metal"]]
+transform = Transform3D(0.945461, 0.166259, -0.280111, -0.251934, 0.918332, -0.30528, 0.206479, 0.359199, 0.910133, -0.052248, -0.238, 0.414507)
+metadata/unity_name = "GameObject (6)"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/GameObject (6)" unique_id=1020158806]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/GameObject (6)/Collider" unique_id=1770823546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.009859, 0.04786, -0.006519)
+shape = SubResource("BoxShape3D_jjbc4")
+
+[node name="GameObject (5)" type="Node3D" parent="TrunkRot/Collider" unique_id=1532590991 groups=["Metal"]]
+transform = Transform3D(0.94546, -0.166263, -0.280111, 0.251939, 0.918328, 0.305287, 0.206476, -0.359207, 0.910131, -0.058571, 0.245, 0.434532)
+metadata/unity_name = "GameObject (5)"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/GameObject (5)" unique_id=124103644]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/GameObject (5)/Collider" unique_id=1505861199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009859, 0.04786, -0.006519)
+shape = SubResource("BoxShape3D_v6ja1")
+
+[node name="GameObject (4)" type="Node3D" parent="TrunkRot/Collider" unique_id=1125566081 groups=["Metal"]]
+transform = Transform3D(0.965668, 0, -0.25978, 0, 1, 0, 0.25978, 0, 0.965668, -0.010792, 0.031, 0.435988)
+metadata/unity_name = "GameObject (4)"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/GameObject (4)" unique_id=693905309]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/GameObject (4)/Collider" unique_id=1104258894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009859, 0, 0)
+shape = SubResource("BoxShape3D_00h8i")
+
+[node name="PlateAttach" type="Node3D" parent="TrunkRot" unique_id=28486438]
+transform = Transform3D(0, 0.334675, 0.942334, 1, 0, 0, 0, 0.942334, -0.334675, -0.034513, 0, -0.428046)
+metadata/unity_name = "PlateAttach"
+
+[node name="Trigger" type="Area3D" parent="TrunkRot/PlateAttach" unique_id=1431644857]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/PlateAttach/Trigger" unique_id=579033770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.000247)
+shape = SubResource("BoxShape3D_xvith")
+
+[node name="PartConMetal" type="Node3D" parent="." unique_id=338586695]
+metadata/unity_name = "PartConMetal"
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=66481955]
+metadata/unity_name = "PartConDarkMetal"

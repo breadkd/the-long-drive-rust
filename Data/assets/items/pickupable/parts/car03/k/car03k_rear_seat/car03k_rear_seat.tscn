@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://o67m8y6vu6nc"]
+
+[ext_resource type="ArrayMesh" uid="uid://cqvhqha50chfi" path="res://assets/shared/meshes/car03k_meshes/rear_seats_real.res" id="1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ngxxf"]
+size = Vector3(0.6, 0.14292496, 0.401587)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c4lf1"]
+size = Vector3(0.6, 0.09440625, 0.52909946)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_47ycs"]
+size = Vector3(0.6, 0.13607794, 0.42330706)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_igcl7"]
+size = Vector3(0.6, 0.08118661, 0.5076277)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s1slu"]
+size = Vector3(0.3, 0.13852638, 0.40655398)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wbinn"]
+size = Vector3(0.3, 0.08399266, 0.51888347)
+
+[node name="Car03kRearSeat" type="Node3D" unique_id=315447228]
+metadata/unity_name = "Car03kRearSeat"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car03/k/Car03kRearSeat.prefab"
+
+[node name="RearSeat (1)" type="Node3D" parent="." unique_id=1154950125]
+transform = Transform3D(-1, 0, 0, 0, 0.984563, -0.175028, 0, -0.175028, -0.984564, 0.3, -0.0306, 0.2149)
+metadata/unity_name = "RearSeat (1)"
+
+[node name="Collider" type="StaticBody3D" parent="RearSeat (1)" unique_id=1161529015]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="RearSeat (1)/Collider" unique_id=1122298758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.053318, -0.01086)
+shape = SubResource("BoxShape3D_ngxxf")
+
+[node name="Seat" type="Node3D" parent="RearSeat (1)" unique_id=724745449]
+transform = Transform3D(1, 0, 0, 0, 0.984563, 0.175028, 0, -0.175028, 0.984563, 0, 0, 0)
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+
+[node name="SitPos" type="Node3D" parent="RearSeat (1)/Seat" unique_id=527999058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0.131)
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"
+
+[node name="seatcol (3)" type="Node3D" parent="RearSeat (1)" unique_id=1816369078]
+transform = Transform3D(1, 0, 0, 0, 0.236986, 0.971513, 0, -0.971513, 0.236986, 0, 0.275851, 0.271916)
+metadata/unity_name = "seatcol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="RearSeat (1)/seatcol (3)" unique_id=1839469336]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="RearSeat (1)/seatcol (3)/Collider" unique_id=1864643394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.044293, 0.032179)
+shape = SubResource("BoxShape3D_c4lf1")
+
+[node name="RearSeat" type="Node3D" parent="." unique_id=856496150]
+transform = Transform3D(-1, 0, 0, 0, 0.984563, -0.175028, 0, -0.175028, -0.984564, -0.3, -0.0306, 0.2149)
+metadata/unity_name = "RearSeat"
+
+[node name="Collider" type="StaticBody3D" parent="RearSeat" unique_id=356921781]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="RearSeat/Collider" unique_id=2015937087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.057467, 0)
+shape = SubResource("BoxShape3D_47ycs")
+
+[node name="Seat" type="Node3D" parent="RearSeat" unique_id=711327925]
+transform = Transform3D(1, 0, 0, 0, 0.984563, 0.175028, 0, -0.175028, 0.984563, 0, 0, 0)
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+
+[node name="SitPos" type="Node3D" parent="RearSeat/Seat" unique_id=1301677409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0.131)
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"
+
+[node name="seatcol (3)" type="Node3D" parent="RearSeat" unique_id=1570215529]
+transform = Transform3D(1, 0, 0, 0, 0.236986, 0.971513, 0, -0.971513, 0.236986, 0, 0.275851, 0.271916)
+metadata/unity_name = "seatcol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="RearSeat/seatcol (3)" unique_id=1051330939]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="RearSeat/seatcol (3)/Collider" unique_id=1948531170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.037017, 0.035268)
+shape = SubResource("BoxShape3D_igcl7")
+
+[node name="RearSeat (2)" type="Node3D" parent="." unique_id=1884736929]
+transform = Transform3D(-1, 0, 0, 0, 0.984563, -0.175028, 0, -0.175028, -0.984564, 0, 0.007, 0.238)
+metadata/unity_name = "RearSeat (2)"
+
+[node name="Collider" type="StaticBody3D" parent="RearSeat (2)" unique_id=447174330]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="RearSeat (2)/Collider" unique_id=1108153207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.034069, 0.008377)
+shape = SubResource("BoxShape3D_s1slu")
+
+[node name="Seat" type="Node3D" parent="RearSeat (2)" unique_id=1962074885]
+transform = Transform3D(1, 0, 0, 0, 0.984563, 0.175028, 0, -0.175028, 0.984563, 0, 0, 0)
+metadata/unity_name = "Seat"
+metadata/unity_layer = "ray"
+
+[node name="SitPos" type="Node3D" parent="RearSeat (2)/Seat" unique_id=152414212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0126, 0.1541)
+metadata/unity_name = "SitPos"
+metadata/unity_layer = "ray"
+
+[node name="seatcol (3)" type="Node3D" parent="RearSeat (2)" unique_id=207265895]
+transform = Transform3D(1, 0, 0, 0, 0.236986, 0.971513, 0, -0.971513, 0.236986, 0, 0.275851, 0.271916)
+metadata/unity_name = "seatcol (3)"
+
+[node name="Collider" type="StaticBody3D" parent="RearSeat (2)/seatcol (3)" unique_id=573920489]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="RearSeat (2)/seatcol (3)/Collider" unique_id=817006705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.015589, 0.017752)
+shape = SubResource("BoxShape3D_wbinn")
+
+[node name="rear seats real" type="MeshInstance3D" parent="." unique_id=687203250]
+transform = Transform3D(-100, 0, 0, 0, -1.830356, 99.983246, 0, 99.983246, 1.830356, 0, 0.45, 0.7)
+mesh = ExtResource("1")
+metadata/unity_name = "rear seats real"

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://34rg664es754"]
+
+[ext_resource type="Script" uid="uid://dhh552ow2tiql" path="res://addons/tld_items/tld_road.gd" id="1"]
+
+[node name="TldRoad" type="Node3D" unique_id=1145810561]
+script = ExtResource("1")
+start_height = nan

@@ -1,0 +1,193 @@
+[gd_scene format=3 uid="uid://dqk8nclp85y17"]
+
+[ext_resource type="ArrayMesh" uid="uid://d32hjdpqqawjd" path="res://assets/shared/meshes/car10k_meshes/kombi_trunk.res" id="1"]
+[ext_resource type="Material" uid="uid://38ush0ei5wqn" path="res://assets/shared/materials/car071_used.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cpsmdcpie11e3" path="res://assets/shared/meshes/car10k_meshes/kombi_trunk_chrome.res" id="3"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://b0rk56x1x5qe1" path="res://assets/shared/meshes/car10k_meshes/trunk_window_inner.res" id="5"]
+[ext_resource type="Material" uid="uid://84ydts07eflq" path="res://assets/shared/materials/glass_no_reflection.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://bifmskmdyqqmu" path="res://assets/shared/meshes/car10k_meshes/trunk_window_oouter.res" id="7"]
+[ext_resource type="Material" uid="uid://drisgk2dn8pos" path="res://assets/shared/materials/glass.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://oqs740sobv8f" path="res://assets/shared/meshes/car10k_meshes/windows_rubber_kombi_trunk.res" id="9"]
+[ext_resource type="Material" uid="uid://difnx8ht8uu1r" path="res://assets/shared/materials/leather0_new_3.tres" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://cg0eggycpit3j" path="res://assets/shared/meshes/car10k_meshes/brake_light.res" id="11"]
+[ext_resource type="Material" uid="uid://bv7vl3einnkwv" path="res://assets/shared/surfaces/red_lamp_off/red_lamp_off.tres" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://bscng7wysbxh0" path="res://assets/shared/meshes/car10k_meshes/kombi_brake_light.res" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://dsfkm5filwatr" path="res://assets/shared/meshes/car10k_meshes/kombi_index_trunk.res" id="14"]
+[ext_resource type="Material" uid="uid://b77ws87o7xilg" path="res://assets/shared/materials/index.tres" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://bsngacj3plv1s" path="res://assets/shared/meshes/car10k_meshes/kombi_reverse_light.res" id="16"]
+[ext_resource type="Material" uid="uid://jldtkda2o6hk" path="res://assets/shared/materials/lamp_off.tres" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://b6slr4d7kk473" path="res://assets/shared/meshes/car10k_meshes/tail_light.res" id="18"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ca25s"]
+size = Vector3(1.1398003, 0.07224786, 0.16655105)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bv82v"]
+size = Vector3(1.1701345, 0.05236584, 0.5917159)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i6r6w"]
+size = Vector3(1.344823, 0.053217534, 0.29140997)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ectm"]
+size = Vector3(0.5204384, 0.13279174, 0.08774957)
+
+[node name="Car10KTrunk" type="Node3D" unique_id=1970490280]
+metadata/unity_name = "Car10KTrunk"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car10/Car10K/Car10KTrunk.prefab"
+
+[node name="TrunkRot" type="Node3D" parent="." unique_id=1892273389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025165, -0.009, 0.046138)
+metadata/unity_name = "TrunkRot"
+
+[node name="kombi trunk" type="Node3D" parent="TrunkRot" unique_id=2135448723]
+transform = Transform3D(0, 0.469307, 0.883035, 1, 0, 0, 0, 0.883035, -0.469307, 0, 0, 0)
+metadata/unity_name = "kombi trunk"
+
+[node name="mesh" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=122418629]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="kombi trunk chrome" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=836609633]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "kombi trunk chrome"
+
+[node name="kombi trunk chrome BLACK" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=1166726678]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "kombi trunk chrome BLACK"
+
+[node name="trunk window inner" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=1311678609]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "trunk window inner"
+metadata/unity_layer = "Glass"
+
+[node name="trunk window oouter" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=125324746]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+cast_shadow = 0
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "trunk window oouter"
+metadata/unity_layer = "Glass"
+
+[node name="windows rubber kombi trunk" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=1313141553]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "windows rubber kombi trunk"
+
+[node name="brake light" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=909470655]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "brake light"
+
+[node name="kombi brake light" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=438997551]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "kombi brake light"
+
+[node name="kombi index trunk" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=1708752575]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "kombi index trunk"
+
+[node name="kombi reverse light" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=1443160662]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("16")
+surface_material_override/0 = ExtResource("17")
+metadata/unity_name = "kombi reverse light"
+
+[node name="tail light" type="MeshInstance3D" parent="TrunkRot/kombi trunk" unique_id=459181491]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("12")
+metadata/unity_name = "tail light"
+
+[node name="Collider" type="Node3D" parent="TrunkRot" unique_id=121537073 groups=["Metal"]]
+transform = Transform3D(0, 0.850801, 0.525488, -1, 0, 0, 0, -0.525488, 0.850801, -0.023, 0, -0.925)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider" unique_id=850311271]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/Collider" unique_id=1513729451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.006115)
+shape = SubResource("BoxShape3D_ca25s")
+
+[node name="Collider (1)" type="Node3D" parent="TrunkRot/Collider" unique_id=545924307]
+transform = Transform3D(1, 0, 0, 0, 0.845662, -0.533718, 0, 0.533718, 0.845662, 0, -0.311995, 0.543035)
+metadata/unity_name = "Collider (1)"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/Collider (1)" unique_id=313398098]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/Collider (1)/Collider" unique_id=1077439471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001183, -0.020858)
+shape = SubResource("BoxShape3D_bv82v")
+
+[node name="Collider (2)" type="Node3D" parent="TrunkRot/Collider" unique_id=1486484945 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.850801, -0.525488, 0, 0.525488, 0.850801, 0, -0.074244, 0.171586)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/Collider/Collider (2)" unique_id=476561324]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/Collider/Collider (2)/Collider" unique_id=607221363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.001942)
+shape = SubResource("BoxShape3D_i6r6w")
+
+[node name="LicenseAttach" type="Node3D" parent="TrunkRot" unique_id=761121121]
+transform = Transform3D(0, 0.543104, 0.839665, 1, 0, 0, 0, 0.839665, -0.543104, 0.0151, 0, -0.9521)
+metadata/unity_name = "LicenseAttach"
+
+[node name="Collider" type="StaticBody3D" parent="TrunkRot/LicenseAttach" unique_id=1525211568]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="TrunkRot/LicenseAttach/Collider" unique_id=860873812]
+shape = SubResource("BoxShape3D_8ectm")
+
+[node name="PartConDarkMetal" type="Node3D" parent="." unique_id=964976287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.082764, 0.295483, -0.280222)
+metadata/unity_name = "PartConDarkMetal"
+
+[node name="PartConMetals" type="Node3D" parent="." unique_id=330805982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.082764, 0.295483, -0.280222)
+metadata/unity_name = "PartConMetals"
+
+[node name="ChildLeatherCondition" type="Node3D" parent="." unique_id=292653187]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, -0.025165, -0.009, 0.046138)
+metadata/unity_name = "ChildLeatherCondition"
+
+[node name="RLamp" type="Node3D" parent="." unique_id=1005521975]
+transform = Transform3D(0, 0.514103, -0.857729, -1, 0, 0, 0, 0.857729, 0.514103, -0.007654, -0.3165, -0.923189)
+visible = false
+metadata/unity_name = "RLamp"
+
+[node name="RLamp2" type="Node3D" parent="." unique_id=401375031]
+transform = Transform3D(0, 0.514103, -0.857729, -1, 0, 0, 0, 0.857729, 0.514103, -0.007654, 0.2985, -0.923189)
+visible = false
+metadata/unity_name = "RLamp"
+
+[node name="FLamp (1)" type="Node3D" parent="." unique_id=1528082487]
+transform = Transform3D(0, 0.461179, -0.887307, -1, 0, 0, 0, 0.887307, 0.461179, 0.022871, 0.4704, -0.84338)
+visible = false
+metadata/unity_name = "FLamp (1)"
+
+[node name="FLamp (2)" type="Node3D" parent="." unique_id=1282851153]
+transform = Transform3D(0, 0.461179, -0.887307, -1, 0, 0, 0, 0.887307, 0.461179, 0.021933, -0.4884, -0.845146)
+visible = false
+metadata/unity_name = "FLamp (2)"

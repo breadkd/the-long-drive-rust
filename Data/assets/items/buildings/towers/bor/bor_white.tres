@@ -1,0 +1,19 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dnq4be6y0abks" path="res://assets/items/buildings/towers/bor/bor_white.jpg" id="1"]
+[ext_resource type="Texture2D" uid="uid://bgbnob81ky1q7" path="res://assets/items/buildings/towers/bor/bor_grime.jpg" id="2"]
+[ext_resource type="Texture2D" uid="uid://8jpxx5qfo7ky" path="res://assets/items/buildings/towers/bor/bor_normal.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://oc1oxkwdneem" path="res://assets/items/buildings/towers/bor/bor_orm.jpg" id="4"]
+
+[resource]
+resource_name = "bor_white"
+albedo_texture = ExtResource("1")
+orm_texture = ExtResource("4")
+normal_enabled = true
+normal_scale = 0.35
+normal_texture = ExtResource("3")
+detail_enabled = true
+detail_blend_mode = 3
+detail_uv_layer = 1
+detail_albedo = ExtResource("2")
+texture_filter = 5

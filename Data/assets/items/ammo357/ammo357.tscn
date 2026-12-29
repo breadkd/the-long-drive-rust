@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://kpxu4a7oj66g"]
+
+[ext_resource type="ArrayMesh" uid="uid://d1sdm06ujp1i" path="res://assets/shared/meshes/ammo357_01_meshes/low.res" id="1"]
+[ext_resource type="Material" uid="uid://itrlyavstwxj" path="res://assets/shared/materials/ammo357.tres" id="2"]
+
+[node name="ammo357" type="Node3D" unique_id=1513419866]
+metadata/unity_name = "ammo357"
+metadata/unity_source = "Assets/prefabs/ammo357.prefab"
+
+[node name="mesh" type="MeshInstance3D" parent="." unique_id=575535807]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true

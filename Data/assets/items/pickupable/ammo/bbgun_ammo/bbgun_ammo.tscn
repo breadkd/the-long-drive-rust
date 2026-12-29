@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://di0q0qnmu4l8e"]
+
+[ext_resource type="PackedScene" uid="uid://dr1jdksukd5qn" path="res://assets/shared/meshes/ujtolteny.glb" id="1"]
+[ext_resource type="Material" uid="uid://cxwfu7f0he08q" path="res://assets/shared/materials/bbgunammotolteny.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kty3h"]
+size = Vector3(0.08, 0.022, 0.08)
+
+[node name="BBGunAmmo" type="Node3D" unique_id=1954233979]
+metadata/unity_name = "BBGunAmmo"
+metadata/unity_source = "Assets/prefabs/pickupable/Ammo/BBGunAmmo.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=971325524 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.00046, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1024621132]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=849912585]
+shape = SubResource("BoxShape3D_kty3h")
+
+[node name="ujtolteny" parent="." unique_id=380628238 instance=ExtResource("1")]
+metadata/unity_name = "ujtolteny"
+
+[node name="Cylinder" parent="ujtolteny" index="0" unique_id=1826443938]
+surface_material_override/0 = ExtResource("2")
+
+[editable path="ujtolteny"]

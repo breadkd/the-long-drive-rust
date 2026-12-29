@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://jsbupm4y56ql"]
+
+[ext_resource type="Script" uid="uid://bom4bgj3t62ui" path="res://addons/alapok_mirror/demo/mirror_demo.gd" id="1"]
+
+[node name="MirrorDemo" type="Node3D" unique_id=1957981178]
+editor_description = "A wall mirror and a convex mirror on a post."
+script = ExtResource("1")

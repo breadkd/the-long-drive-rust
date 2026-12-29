@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://bdw5xm77iowv0"]
+
+[ext_resource type="ArrayMesh" uid="uid://tfow50uuat5b" path="res://assets/items/pickupable/parts/_shared/tire04_meshes/gumi_001.res" id="1"]
+[ext_resource type="Material" uid="uid://crh60v1wsw3hc" path="res://assets/shared/materials/tire0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://b6ox2hofjw01h" path="res://assets/items/pickupable/parts/_shared/tire04_meshes/gumi_002.res" id="3"]
+[ext_resource type="Material" uid="uid://chy2uvpgsywed" path="res://assets/shared/materials/tire1_used.tres" id="4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wfss3"]
+radius = 0.075
+height = 0.69
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gsmgb"]
+radius = 0.075
+height = 0.69
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h1vtk"]
+radius = 0.075
+height = 0.69
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vrqr6"]
+radius = 0.075
+height = 0.69
+
+[node name="Car07TireGumi" type="Node3D" unique_id=898748098]
+metadata/unity_name = "Car07TireGumi"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car07TireGumi.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=846579333]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=218846321]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=1753388853]
+shape = SubResource("CapsuleShape3D_wfss3")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=774698685]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1662162824]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1302660857]
+shape = SubResource("CapsuleShape3D_gsmgb")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=2030165440]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=691465621]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=1073766473]
+shape = SubResource("CapsuleShape3D_h1vtk")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1224928184]
+transform = Transform3D(1, 0, 0, 0, -0.707107, 0.707107, 0, -0.707107, -0.707107, 0, 0, 0)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=1992264527]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=661260001]
+shape = SubResource("CapsuleShape3D_vrqr6")
+
+[node name="Gumi_001" type="MeshInstance3D" parent="." unique_id=630229582]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Gumi.001"
+
+[node name="Gumi_002" type="MeshInstance3D" parent="." unique_id=1340658490]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "Gumi.002"
+
+[node name="PartConditionWhiteTire" type="Node3D" parent="." unique_id=857015112]
+metadata/unity_name = "PartConditionWhiteTire"

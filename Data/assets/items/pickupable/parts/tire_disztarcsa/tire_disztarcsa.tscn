@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cm76cas1pwyc2"]
+
+[ext_resource type="ArrayMesh" uid="uid://b4h6sdm0144wg" path="res://assets/items/pickupable/parts/_shared/tire03_meshes/disztarcsa.res" id="1"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6lem3"]
+size = Vector3(0.02, 0.18, 0.18)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj1ud"]
+size = Vector3(0.02, 0.18, 0.18)
+
+[node name="TireDisztarcsa" type="Node3D" unique_id=887644221]
+metadata/unity_name = "TireDisztarcsa"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/TireDisztarcsa.prefab"
+
+[node name="Disztarcsa" type="MeshInstance3D" parent="." unique_id=557266147]
+transform = Transform3D(-1, 0, 0, 0, 0, 1, 0, 1, 0, 0.091535, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Disztarcsa"
+
+[node name="Col" type="Node3D" parent="." unique_id=254158272 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0785, 0, 0)
+metadata/unity_name = "Col"
+
+[node name="Collider" type="StaticBody3D" parent="Col" unique_id=811655054]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Col/Collider" unique_id=65738560]
+shape = SubResource("BoxShape3D_6lem3")
+
+[node name="Col (1)" type="Node3D" parent="." unique_id=872575315 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, -0.0785, 0, 0)
+metadata/unity_name = "Col (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Col (1)" unique_id=2060101544]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Col (1)/Collider" unique_id=495899549]
+shape = SubResource("BoxShape3D_uj1ud")

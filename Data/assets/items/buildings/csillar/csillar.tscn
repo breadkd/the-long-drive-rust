@@ -1,0 +1,595 @@
+[gd_scene format=3 uid="uid://cbgyk6uydeguk"]
+
+[ext_resource type="PackedScene" uid="uid://1b4k8uvb6vaj" path="res://assets/items/buildings/switch/switch.tscn" id="1"]
+[ext_resource type="Shape3D" uid="uid://c1l0me6rjdiil" path="res://assets/shared/meshes/mansion_meshes/collision/chain_metal_concave.res" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bmwr7pf8objfp" path="res://assets/shared/meshes/mansion_meshes/chain_metal.res" id="3"]
+[ext_resource type="Material" uid="uid://4l7rjq0ytyq5" path="res://assets/shared/materials/fem3.tres" id="4"]
+[ext_resource type="Shape3D" uid="uid://77qgb6dr74ew" path="res://assets/shared/meshes/mansion_meshes/collision/csillar_concave.res" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://dvdnxu08ju118" path="res://assets/shared/meshes/mansion_meshes/csillar.res" id="6"]
+[ext_resource type="Material" uid="uid://866orchaaq06" path="res://assets/shared/materials/goldmetal.tres" id="7"]
+[ext_resource type="Shape3D" uid="uid://biwou7dtrg3so" path="res://assets/shared/meshes/mansion_meshes/collision/csillar_fem_concave.res" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://cadgwi2b75eo6" path="res://assets/shared/meshes/mansion_meshes/csillar_fem.res" id="9"]
+[ext_resource type="Material" uid="uid://cvw2n2io2jtjk" path="res://assets/items/buildings/_shared/new_glass_door2.tres" id="10"]
+[ext_resource type="Shape3D" uid="uid://cpvy5k5j08u2k" path="res://assets/shared/meshes/mansion_meshes/collision/csillar_metal_concave.res" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://b8u6f0668fmfj" path="res://assets/shared/meshes/mansion_meshes/csillar_metal.res" id="12"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://d2g4niiema1rg" path="res://assets/shared/meshes/izzo_meshes/izzoszal.res" id="14"]
+[ext_resource type="Material" uid="uid://cov505ob3wq0v" path="res://assets/shared/materials/fem5.tres" id="15"]
+[ext_resource type="Shape3D" uid="uid://rk0ki6sibuao" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_001_concave.res" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://d06cwv0uekac1" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_001.res" id="17"]
+[ext_resource type="Material" uid="uid://dkgvwxjqdfoxa" path="res://assets/shared/materials/glass_izzo.tres" id="18"]
+[ext_resource type="Shape3D" uid="uid://pumrsj4hkjyx" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_002_concave.res" id="19"]
+[ext_resource type="ArrayMesh" uid="uid://crwo0tgwvn1a6" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_002.res" id="20"]
+[ext_resource type="Shape3D" uid="uid://d2tyisna6lt0o" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_003_concave.res" id="21"]
+[ext_resource type="ArrayMesh" uid="uid://rg4dpbytoffm" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_003.res" id="22"]
+[ext_resource type="Shape3D" uid="uid://dy6j44eb5tkrp" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_004_concave.res" id="23"]
+[ext_resource type="ArrayMesh" uid="uid://c6voifn8qwli5" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_004.res" id="24"]
+[ext_resource type="Shape3D" uid="uid://dij0ufdlat0hr" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_005_concave.res" id="25"]
+[ext_resource type="ArrayMesh" uid="uid://btmkqmh81ae42" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_005.res" id="26"]
+[ext_resource type="Shape3D" uid="uid://i8r66lq5vipw" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_006_concave.res" id="27"]
+[ext_resource type="ArrayMesh" uid="uid://caprbgwsbvow7" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_006.res" id="28"]
+[ext_resource type="Shape3D" uid="uid://cav1krscqhs3u" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_007_concave.res" id="29"]
+[ext_resource type="ArrayMesh" uid="uid://x17njvt2auww" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_007.res" id="30"]
+[ext_resource type="Shape3D" uid="uid://ydmqnwlaksdo" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_008_concave.res" id="31"]
+[ext_resource type="ArrayMesh" uid="uid://incickp3inmg" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_008.res" id="32"]
+[ext_resource type="Shape3D" uid="uid://dq1x7sl41osbf" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_009_concave.res" id="33"]
+[ext_resource type="ArrayMesh" uid="uid://cekh7nao684d5" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_009.res" id="34"]
+[ext_resource type="Shape3D" uid="uid://daklgo8bsuycs" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_010_concave.res" id="35"]
+[ext_resource type="ArrayMesh" uid="uid://d37jxni8ikuop" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_010.res" id="36"]
+[ext_resource type="Shape3D" uid="uid://cs8q60l8p7fme" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_011_concave.res" id="37"]
+[ext_resource type="ArrayMesh" uid="uid://co4tudqhrqwpg" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_011.res" id="38"]
+[ext_resource type="Shape3D" uid="uid://bdm06ommp36ov" path="res://assets/shared/meshes/mansion_meshes/collision/lamp_metal_012_concave.res" id="39"]
+[ext_resource type="ArrayMesh" uid="uid://bomo124c3qlct" path="res://assets/shared/meshes/mansion_meshes/lamp_metal_012.res" id="40"]
+[ext_resource type="PackedScene" uid="uid://ctt8fqca86qcn" path="res://assets/items/cob_web/cob_web.tscn" id="41"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hn788"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tqngg"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xoqhv"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0wpgh"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0r114"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dniqm"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gopnw"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ja2or"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ktmqo"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n0edc"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6jk3x"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2hndg"]
+size = Vector3(0.05, 0.1, 0.05)
+
+[node name="Csillar" type="Node3D" unique_id=2065283810]
+metadata/unity_name = "Csillar"
+metadata/unity_source = "Assets/prefabs/buildings/Csillar.prefab"
+
+[node name="SwitchCsillar" parent="." unique_id=654351330 instance=ExtResource("1")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4.490345, -3.544157, 4.797739)
+metadata/unity_name = "SwitchCsillar"
+
+[node name="chain metal" type="Node3D" parent="." unique_id=1260374739 groups=["Metal"]]
+metadata/unity_name = "chain metal"
+
+[node name="Collider" type="StaticBody3D" parent="chain metal" unique_id=440484136]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="chain metal/Collider" unique_id=1483779113]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("2")
+
+[node name="mesh" type="MeshInstance3D" parent="chain metal" unique_id=1705952328]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/mesh_part = true
+
+[node name="csillar" type="Node3D" parent="." unique_id=559680769 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.007959, -0.037738, -0.001648)
+metadata/unity_name = "csillar"
+
+[node name="Collider" type="StaticBody3D" parent="csillar" unique_id=874093751]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="csillar/Collider" unique_id=702059490]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("5")
+
+[node name="mesh" type="MeshInstance3D" parent="csillar" unique_id=1585052812]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("7")
+metadata/mesh_part = true
+
+[node name="csillar fem" type="Node3D" parent="." unique_id=442022790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008114, 0.004615, -0.001625)
+metadata/unity_name = "csillar fem"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="csillar fem" unique_id=280818029]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="csillar fem/Collider" unique_id=1969607850]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+shape = ExtResource("8")
+
+[node name="mesh" type="MeshInstance3D" parent="csillar fem" unique_id=2001628500]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+layers = 256
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/mesh_part = true
+
+[node name="csillar metal" type="Node3D" parent="csillar fem" unique_id=1621607723 groups=["Metal"]]
+metadata/unity_name = "csillar metal"
+
+[node name="Collider" type="StaticBody3D" parent="csillar fem/csillar metal" unique_id=1728372132]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="csillar fem/csillar metal/Collider" unique_id=1058345171]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+shape = ExtResource("11")
+
+[node name="mesh" type="MeshInstance3D" parent="csillar fem/csillar metal" unique_id=52746032]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("13")
+metadata/mesh_part = true
+
+[node name="izzoszal01" type="MeshInstance3D" parent="." unique_id=1290159940]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.435702, -0.0139, 0.220964)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal01"
+
+[node name="lamp metal_001" type="Node3D" parent="." unique_id=1532167903]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, 0.435702, 0.052529, 0.220963)
+metadata/unity_name = "lamp metal.001"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_001" unique_id=959708732]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_001/Collider" unique_id=1036511460]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+shape = ExtResource("16")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_001" unique_id=64563011]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+layers = 256
+mesh = ExtResource("17")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger01" type="Node3D" parent="." unique_id=799134067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.435702, 0.0513, 0.220966)
+metadata/unity_name = "BreakTrigger01"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger01" unique_id=1453407112]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger01/Collider" unique_id=851002866]
+shape = SubResource("BoxShape3D_hn788")
+
+[node name="izzoszal02" type="MeshInstance3D" parent="." unique_id=1733025240]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.26712, -0.0139, 0.404936)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal02"
+
+[node name="lamp metal_002" type="Node3D" parent="." unique_id=1174390419]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, 0.267121, 0.052529, 0.404934)
+metadata/unity_name = "lamp metal.002"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_002" unique_id=776320215]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_002/Collider" unique_id=2110034220]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("19")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_002" unique_id=2031303943]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+mesh = ExtResource("20")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger02" type="Node3D" parent="." unique_id=2061685576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26712, 0.0513, 0.404936)
+metadata/unity_name = "BreakTrigger02"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger02" unique_id=97328290]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger02/Collider" unique_id=1141088345]
+shape = SubResource("BoxShape3D_tqngg")
+
+[node name="izzoszal03" type="MeshInstance3D" parent="." unique_id=480561028]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.02914, -0.0139, 0.479971)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal03"
+
+[node name="lamp metal_003" type="Node3D" parent="." unique_id=1798286174]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, 0.029141, 0.052529, 0.479969)
+metadata/unity_name = "lamp metal.003"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_003" unique_id=924874701]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_003/Collider" unique_id=1949460501]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+shape = ExtResource("21")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_003" unique_id=300632450]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+layers = 256
+mesh = ExtResource("22")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger03" type="Node3D" parent="." unique_id=823367203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02914, 0.0513, 0.479971)
+metadata/unity_name = "BreakTrigger03"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger03" unique_id=2091344218]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger03/Collider" unique_id=2083774565]
+shape = SubResource("BoxShape3D_xoqhv")
+
+[node name="izzoszal04" type="MeshInstance3D" parent="." unique_id=1889682023]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.214475, -0.0139, 0.425964)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal04"
+
+[node name="lamp metal_004" type="Node3D" parent="." unique_id=299300149]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, -0.214474, 0.052529, 0.425962)
+metadata/unity_name = "lamp metal.004"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_004" unique_id=1084520422]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_004/Collider" unique_id=1882254606]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+shape = ExtResource("23")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_004" unique_id=516959654]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+layers = 256
+mesh = ExtResource("24")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger04" type="Node3D" parent="." unique_id=141375713]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.214475, 0.0513, 0.425964)
+metadata/unity_name = "BreakTrigger04"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger04" unique_id=1799685030]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger04/Collider" unique_id=1389923106]
+shape = SubResource("BoxShape3D_0wpgh")
+
+[node name="izzoszal05" type="MeshInstance3D" parent="." unique_id=316469139]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.398446, -0.0139, 0.257385)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal05"
+
+[node name="lamp metal_005" type="Node3D" parent="." unique_id=183840071]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, -0.398445, 0.052529, 0.257383)
+metadata/unity_name = "lamp metal.005"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_005" unique_id=2071001197]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_005/Collider" unique_id=1706258000]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+shape = ExtResource("25")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_005" unique_id=1968184942]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+layers = 256
+mesh = ExtResource("26")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger05" type="Node3D" parent="." unique_id=2058862819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.398446, 0.0513, 0.257385)
+metadata/unity_name = "BreakTrigger05"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger05" unique_id=294051080]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger05/Collider" unique_id=735933105]
+shape = SubResource("BoxShape3D_0r114")
+
+[node name="izzoszal06" type="MeshInstance3D" parent="." unique_id=1034759883]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.473481, -0.0139, 0.019403)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal06"
+
+[node name="lamp metal_006" type="Node3D" parent="." unique_id=15637602]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, -0.47348, 0.052529, 0.019402)
+metadata/unity_name = "lamp metal.006"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_006" unique_id=686289293]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_006/Collider" unique_id=153035623]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+shape = ExtResource("27")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_006" unique_id=1087583703]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 1e-06)
+layers = 256
+mesh = ExtResource("28")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger06" type="Node3D" parent="." unique_id=1566927399]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.473481, 0.0513, 0.019403)
+metadata/unity_name = "BreakTrigger06"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger06" unique_id=704160362]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger06/Collider" unique_id=264404688]
+shape = SubResource("BoxShape3D_dniqm")
+
+[node name="izzoszal07" type="MeshInstance3D" parent="." unique_id=667408144]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.419474, -0.0139, -0.224211)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal07"
+
+[node name="lamp metal_007" type="Node3D" parent="." unique_id=1191982315]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, -0.419473, 0.052529, -0.224213)
+metadata/unity_name = "lamp metal.007"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_007" unique_id=1803758092]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_007/Collider" unique_id=1292597613]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("29")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_007" unique_id=630010773]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+mesh = ExtResource("30")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger07" type="Node3D" parent="." unique_id=1858034733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.419474, 0.051299, -0.224211)
+metadata/unity_name = "BreakTrigger07"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger07" unique_id=415214057]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger07/Collider" unique_id=1560873189]
+shape = SubResource("BoxShape3D_gopnw")
+
+[node name="izzoszal08" type="MeshInstance3D" parent="." unique_id=816595347]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.250894, -0.0139, -0.408182)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal08"
+
+[node name="lamp metal_008" type="Node3D" parent="." unique_id=1579912811]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, -0.250893, 0.052529, -0.408184)
+metadata/unity_name = "lamp metal.008"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_008" unique_id=801411351]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_008/Collider" unique_id=769027279]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("31")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_008" unique_id=963249276]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+mesh = ExtResource("32")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger08" type="Node3D" parent="." unique_id=1781062349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.250894, 0.0513, -0.408182)
+metadata/unity_name = "BreakTrigger08"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger08" unique_id=369757901]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger08/Collider" unique_id=1620552792]
+shape = SubResource("BoxShape3D_ja2or")
+
+[node name="izzoszal09" type="MeshInstance3D" parent="." unique_id=139864464]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.012914, -0.0139, -0.483217)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal09"
+
+[node name="lamp metal_009" type="Node3D" parent="." unique_id=1634149548]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, -0.012913, 0.052529, -0.483219)
+metadata/unity_name = "lamp metal.009"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_009" unique_id=970911976]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_009/Collider" unique_id=1504024901]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("33")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_009" unique_id=748457]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+mesh = ExtResource("34")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger09" type="Node3D" parent="." unique_id=853416886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.012914, 0.0513, -0.483217)
+metadata/unity_name = "BreakTrigger09"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger09" unique_id=79958625]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger09/Collider" unique_id=1341893473]
+shape = SubResource("BoxShape3D_ktmqo")
+
+[node name="izzoszal10" type="MeshInstance3D" parent="." unique_id=204928541]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.230701, -0.0139, -0.429209)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal10"
+
+[node name="lamp metal_010" type="Node3D" parent="." unique_id=706378749]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, 0.230701, 0.052529, -0.429211)
+metadata/unity_name = "lamp metal.010"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_010" unique_id=1915607627]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_010/Collider" unique_id=566637885]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("35")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_010" unique_id=133873577]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+mesh = ExtResource("36")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger10" type="Node3D" parent="." unique_id=969151387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.230701, 0.0513, -0.429209)
+metadata/unity_name = "BreakTrigger10"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger10" unique_id=1938590037]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger10/Collider" unique_id=316188051]
+shape = SubResource("BoxShape3D_n0edc")
+
+[node name="izzoszal11" type="MeshInstance3D" parent="." unique_id=166265954]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.414673, -0.0139, -0.26063)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal11"
+
+[node name="lamp metal_011" type="Node3D" parent="." unique_id=1015681040]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, 0.414674, 0.052529, -0.260632)
+metadata/unity_name = "lamp metal.011"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_011" unique_id=832361389]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_011/Collider" unique_id=653149739]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("37")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_011" unique_id=1534776340]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+mesh = ExtResource("38")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger11" type="Node3D" parent="." unique_id=1127801331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.414673, 0.0513, -0.26063)
+metadata/unity_name = "BreakTrigger11"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger11" unique_id=1938278304]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger11/Collider" unique_id=207080212]
+shape = SubResource("BoxShape3D_6jk3x")
+
+[node name="izzoszal12" type="MeshInstance3D" parent="." unique_id=1415151585]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.489709, -0.0139, -0.022649)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "izzoszal12"
+
+[node name="lamp metal_012" type="Node3D" parent="." unique_id=1619829462]
+transform = Transform3D(-0.999048, 1e-06, 0.043619, -1e-06, -1, 0, 0.043619, 0, 0.999048, 0.489709, 0.052529, -0.022651)
+metadata/unity_name = "lamp metal.012"
+metadata/unity_layer = "Glass"
+
+[node name="Collider" type="StaticBody3D" parent="lamp metal_012" unique_id=1902727752]
+collision_layer = 8388608
+collision_mask = 4036679881
+
+[node name="Mesh" type="CollisionShape3D" parent="lamp metal_012/Collider" unique_id=1619281040]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("39")
+
+[node name="mesh" type="MeshInstance3D" parent="lamp metal_012" unique_id=920674109]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+layers = 256
+mesh = ExtResource("40")
+surface_material_override/0 = ExtResource("18")
+metadata/mesh_part = true
+
+[node name="BreakTrigger12" type="Node3D" parent="." unique_id=1666332789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.489709, 0.0513, -0.022649)
+metadata/unity_name = "BreakTrigger12"
+
+[node name="Collider" type="StaticBody3D" parent="BreakTrigger12" unique_id=1363020918]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="BreakTrigger12/Collider" unique_id=1344868564]
+shape = SubResource("BoxShape3D_2hndg")
+
+[node name="LightCsillar" type="Node3D" parent="." unique_id=2035692676]
+transform = Transform3D(100.00046, 0, 0, 0, -5e-06, -100.0002, 0, 100.00033, -5e-06, 0.017656, 0.109643, 0.011736)
+metadata/unity_name = "LightCsillar"
+
+[node name="CobWeb" parent="." unique_id=2067318697 instance=ExtResource("41")]
+transform = Transform3D(0.876854, -0.431894, -0.211176, 0.470821, 0.682608, 0.558904, -0.097237, -0.589503, 0.801892, 0, -0.0858, 0)

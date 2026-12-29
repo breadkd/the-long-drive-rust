@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b3vupwynf55tm"]
+
+[ext_resource type="PackedScene" uid="uid://br0s7ui5iu1h0" path="res://assets/items/pickupable/attachable05/bortokos.glb" id="1"]
+[ext_resource type="Material" uid="uid://d3xp55wtuerh3" path="res://assets/items/pickupable/attachable05/bortok02.tres" id="2"]
+[ext_resource type="Material" uid="uid://g5ekxqlk18w4" path="res://assets/items/pickupable/attachable05/bortok01.tres" id="3"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4am0v"]
+radius = 0.02
+height = 0.26330814
+
+[sub_resource type="BoxMesh" id="BoxMesh_gx2kb"]
+
+[node name="Attachable05" type="Node3D" unique_id=885789321]
+metadata/unity_name = "Attachable05"
+metadata/unity_source = "Assets/prefabs/pickupable/Attachable05.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=519473599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.16, -0.0006)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1213019989]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Collider/Collider" unique_id=889116639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.031654, 0)
+shape = SubResource("CapsuleShape3D_4am0v")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1946229964]
+transform = Transform3D(0.002608, 0, 0, 0, 0.153945, 0, 0, 0, 0.001334, 6e-05, -0.07937, 0)
+mesh = SubResource("BoxMesh_gx2kb")
+metadata/unity_name = "Cube"
+
+[node name="BORTOKOS" parent="." unique_id=779966720 instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.16, -0.0102)
+metadata/unity_name = "BORTOKOS"
+
+[node name="Cylinder" parent="BORTOKOS" index="0" unique_id=1326675415]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Cylinder_001" parent="BORTOKOS" index="1" unique_id=134626702]
+surface_material_override/0 = ExtResource("3")
+
+[editable path="BORTOKOS"]

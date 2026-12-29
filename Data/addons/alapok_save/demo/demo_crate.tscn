@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cs0wvht1a6sa1"]
+
+[ext_resource type="Script" uid="uid://nw8mj3a00eax" path="res://addons/alapok_save/save_transform.gd" id="1"]
+
+[sub_resource type="BoxMesh" id="Mesh_crate"]
+size = Vector3(0.8, 0.8, 0.8)
+
+[sub_resource type="StandardMaterial3D" id="Mat_crate"]
+albedo_color = Color(0.78, 0.56, 0.3, 1)
+
+[sub_resource type="BoxShape3D" id="Shape_crate"]
+size = Vector3(0.8, 0.8, 0.8)
+
+[node name="Crate" type="RigidBody3D" unique_id=172067158]
+collision_layer = 2
+collision_mask = 23
+mass = 15.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=184254473]
+mesh = SubResource("Mesh_crate")
+surface_material_override/0 = SubResource("Mat_crate")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=2121042878]
+shape = SubResource("Shape_crate")
+
+[node name="SaveTransform" type="Node" parent="." unique_id=1341791109]
+script = ExtResource("1")

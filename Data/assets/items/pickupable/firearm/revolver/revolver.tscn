@@ -1,0 +1,161 @@
+[gd_scene format=3 uid="uid://bnowwfdi21mif"]
+
+[ext_resource type="ArrayMesh" uid="uid://bs4r1qxt5kv4h" path="res://assets/items/pickupable/firearm/revolver/revolver2_meshes/trigger.res" id="1"]
+[ext_resource type="Material" uid="uid://c7dyr7bnnx1y0" path="res://assets/items/pickupable/firearm/revolver/revolver.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://c1wjrt4rl2keg" path="res://assets/items/pickupable/firearm/revolver/revolver2_meshes/mainbody.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://cxg7xeoo7e77" path="res://assets/items/pickupable/firearm/revolver/revolver2_meshes/grip.res" id="4"]
+[ext_resource type="Material" uid="uid://bht8u6tdw2atf" path="res://assets/shared/materials/bus_fa2_middle.tres" id="5"]
+[ext_resource type="ArrayMesh" uid="uid://cwcor3sjjfmhr" path="res://assets/items/pickupable/firearm/revolver/revolver2_meshes/cock.res" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://byy2vs0ey08rw" path="res://assets/items/pickupable/firearm/revolver/revolver2_meshes/cylinder.res" id="7"]
+[ext_resource type="PackedScene" uid="uid://kpxu4a7oj66g" path="res://assets/items/ammo357/ammo357.tscn" id="8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h7ujd"]
+size = Vector3(0.021424115, 0.067133166, 0.12848717)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wqhej"]
+size = Vector3(0.0145670455, 0.0680817, 0.10192822)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7evbe"]
+radius = 0.018
+height = 0.15
+
+[node name="Revolver" type="Node3D" unique_id=2054338008 groups=["Metal"]]
+metadata/unity_name = "Revolver"
+metadata/unity_source = "Assets/prefabs/pickupable/firearm/Revolver.prefab"
+
+[node name="ScrollPos" type="Node3D" parent="." unique_id=1161550463]
+transform = Transform3D(1, 0, 0, 0, 0.99999, 0.004363, 0, -0.004363, 0.99999, 0, 0.06193, 0.078)
+metadata/unity_name = "ScrollPos"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=1903421016]
+metadata/unity_name = "GameObject"
+
+[node name="TRIGGER" type="MeshInstance3D" parent="GameObject" unique_id=320962239]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.000168, -0.00185, 0.046555)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "TRIGGER"
+
+[node name="MAINBODY" type="MeshInstance3D" parent="GameObject" unique_id=98148710]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.010325, 0.064859)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "MAINBODY"
+
+[node name="GRIP" type="MeshInstance3D" parent="GameObject" unique_id=1195259468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.2e-05, -0.034642, 0.108906)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "GRIP"
+
+[node name="COCK" type="MeshInstance3D" parent="GameObject" unique_id=1857812792]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1.9e-05, 0.038126, 0.083305)
+mesh = ExtResource("6")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "COCK"
+
+[node name="ShootBulletPos" type="Node3D" parent="GameObject" unique_id=678954520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010023, 0.033863, 0.03841)
+metadata/unity_name = "ShootBulletPos"
+
+[node name="Tar" type="Node3D" parent="GameObject" unique_id=38663663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0016, -0.0028, 0.03009)
+metadata/unity_name = "Tar"
+
+[node name="Cylinder" type="Node3D" parent="GameObject/Tar" unique_id=1930517977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0016, 0.030876, 3.7e-05)
+metadata/unity_name = "Cylinder"
+
+[node name="Cylinder" type="Node3D" parent="GameObject/Tar/Cylinder" unique_id=311960531]
+transform = Transform3D(-1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0)
+metadata/unity_name = "Cylinder"
+
+[node name="mesh" type="MeshInstance3D" parent="GameObject/Tar/Cylinder/Cylinder" unique_id=586857877]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true
+
+[node name="ammo357" parent="GameObject/Tar/Cylinder/Cylinder" unique_id=1513419866 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.008282, 0.011574)
+
+[node name="ammo357 (1)" parent="GameObject/Tar/Cylinder/Cylinder" unique_id=376682647 instance=ExtResource("8")]
+transform = Transform3D(0.5, 0.866025, 0, 0, 0, -1, -0.866025, 0.5, 0, 0.010023, 0.008282, 0.005787)
+metadata/unity_name = "ammo357 (1)"
+
+[node name="ammo357 (2)" parent="GameObject/Tar/Cylinder/Cylinder" unique_id=2022676025 instance=ExtResource("8")]
+transform = Transform3D(-0.5, 0.866026, 0, 0, 0, -1, -0.866026, -0.5, 0, 0.010023, 0.008282, -0.005787)
+metadata/unity_name = "ammo357 (2)"
+
+[node name="ammo357 (3)" parent="GameObject/Tar/Cylinder/Cylinder" unique_id=1210784376 instance=ExtResource("8")]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0, 0.008282, -0.011574)
+metadata/unity_name = "ammo357 (3)"
+
+[node name="ammo357 (4)" parent="GameObject/Tar/Cylinder/Cylinder" unique_id=722225770 instance=ExtResource("8")]
+transform = Transform3D(-0.5, -0.866025, 0, 0, 0, -1, 0.866025, -0.5, 0, -0.010023, 0.008282, -0.005787)
+metadata/unity_name = "ammo357 (4)"
+
+[node name="ammo357 (5)" parent="GameObject/Tar/Cylinder/Cylinder" unique_id=1203980516 instance=ExtResource("8")]
+transform = Transform3D(0.5, -0.866025, 0, 0, 0, -1, 0.866025, 0.5, 0, -0.010023, 0.008282, 0.005787)
+metadata/unity_name = "ammo357 (5)"
+
+[node name="LHPosR" type="Node3D" parent="GameObject/Tar" unique_id=814434796 groups=["Metal"]]
+transform = Transform3D(-0.230289, -0.973122, 0, -0.023866, 0.005648, -0.999699, 0.97283, -0.230219, -0.024525, -0.0016, 0.0248, -0.02509)
+metadata/unity_name = "LHPosR"
+
+[node name="Shot" type="Node3D" parent="GameObject" unique_id=202204100 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0388, -0.1389)
+metadata/unity_name = "Shot"
+
+[node name="Flash" type="Node3D" parent="GameObject" unique_id=1602576344 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0448, -0.1684)
+visible = false
+metadata/unity_name = "Flash"
+
+[node name="LHPos" type="Node3D" parent="GameObject" unique_id=966812892 groups=["Metal"]]
+transform = Transform3D(0.1811, -0.98209, 0.051988, 0.943953, 0.188415, 0.27102, -0.275962, -8e-06, 0.961169, -0.0162, -0.0335, 0.0717)
+metadata/unity_name = "LHPos"
+
+[node name="RHPos" type="Node3D" parent="GameObject" unique_id=1043068577 groups=["Metal"]]
+transform = Transform3D(0.181092, 0.982091, -0.051995, -0.943953, 0.188408, 0.271026, 0.275968, 0, 0.961167, 0.0162, -0.0335, 0.0717)
+metadata/unity_name = "RHPos"
+
+[node name="LHPosD" type="Node3D" parent="GameObject" unique_id=33886086 groups=["Metal"]]
+transform = Transform3D(0.1811, -0.98209, 0.051988, 0.943953, 0.188415, 0.27102, -0.275962, -8e-06, 0.961169, -0.0162, -0.0335, 0.0717)
+metadata/unity_name = "LHPosD"
+
+[node name="partconmetal" type="Node3D" parent="GameObject" unique_id=211684220]
+metadata/unity_name = "partconmetal"
+
+[node name="Collider" type="Node3D" parent="GameObject" unique_id=2056170901 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 0.353986, -0.935251, 0, 0.935251, 0.353986, 0, -0.0348, 0.1096)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider" unique_id=1130847541]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider/Collider" unique_id=612790181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.008964)
+shape = SubResource("BoxShape3D_h7ujd")
+
+[node name="Collider (1)" type="Node3D" parent="GameObject" unique_id=1909692202 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0269, -0.0115)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider (1)" unique_id=66253364]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider (1)/Collider" unique_id=1687596341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.000474, 0.055015)
+shape = SubResource("BoxShape3D_wqhej")
+
+[node name="Collider (2)" type="Node3D" parent="GameObject" unique_id=143561962 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0442, -0.0701)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject/Collider (2)" unique_id=158413169]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="GameObject/Collider (2)/Collider" unique_id=1926657274]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_7evbe")

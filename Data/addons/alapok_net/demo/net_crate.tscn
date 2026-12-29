@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cuopygd2l4ba6"]
+
+[sub_resource type="BoxMesh" id="Mesh_crate"]
+size = Vector3(0.7, 0.7, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="Mat_crate"]
+albedo_color = Color(0.35, 0.6, 0.85, 1)
+
+[sub_resource type="BoxShape3D" id="Shape_crate"]
+size = Vector3(0.7, 0.7, 0.7)
+
+[node name="NetCrate" type="RigidBody3D" unique_id=1157715322]
+collision_layer = 2
+collision_mask = 23
+mass = 12.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1277453672]
+mesh = SubResource("Mesh_crate")
+surface_material_override/0 = SubResource("Mat_crate")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=2032237399]
+shape = SubResource("Shape_crate")

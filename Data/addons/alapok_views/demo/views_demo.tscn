@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://5dwptb2tx4fv"]
+
+[ext_resource type="Script" uid="uid://c3s7yuo1sb425" path="res://addons/alapok_views/demo/views_demo.gd" id="1"]
+
+[node name="ViewsDemo" type="Node3D" unique_id=1773401463]
+script = ExtResource("1")

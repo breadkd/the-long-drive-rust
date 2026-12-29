@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cgolnag2fhlqp"]
+
+[ext_resource type="ArrayMesh" uid="uid://yj8hwj2jbl5q" path="res://assets/items/gibs/_shared/cactigib_meshes/cylinder.res" id="1"]
+[ext_resource type="Material" uid="uid://bci6ngg5n523j" path="res://assets/shared/materials/cacti.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n52dt"]
+size = Vector3(0.09295295, 0.1574725, 0.4822806)
+
+[node name="cactigib" type="Node3D" unique_id=1261744548 groups=["Plant"]]
+metadata/unity_name = "cactigib"
+metadata/unity_source = "Assets/prefabs/gibs/gibs/cactigib.prefab"
+
+[node name="Collider" type="StaticBody3D" parent="." unique_id=1749608664]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider" unique_id=946214020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.034262, 0.005097, 0.00451)
+shape = SubResource("BoxShape3D_n52dt")
+
+[node name="mesh" type="MeshInstance3D" parent="." unique_id=1373426749]
+transform = Transform3D(-50, 0, 0, 0, 50, 3e-06, 0, 3e-06, -50, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/mesh_part = true

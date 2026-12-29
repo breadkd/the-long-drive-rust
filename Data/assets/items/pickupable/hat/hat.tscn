@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://cahhkdc0j67b"]
+
+[ext_resource type="ArrayMesh" uid="uid://fs7wsri6bnny" path="res://assets/items/pickupable/hat/hat_meshes/hat.res" id="1"]
+[ext_resource type="Material" uid="uid://b1tndvk2n836r" path="res://assets/items/pickupable/hat/hatmat.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://de2g0v8o5muj8" path="res://assets/items/pickupable/hat/hat_meshes/hat_001.res" id="3"]
+[ext_resource type="Material" uid="uid://cq7vrfs5tcvw8" path="res://assets/shared/materials/darkmetal4_rusty.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bgfin"]
+size = Vector3(0.3259722, 0.016329244, 0.4008029)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2q3rj"]
+size = Vector3(0.15602735, 0.119494155, 0.20754534)
+
+[node name="hat" type="Node3D" unique_id=350282774]
+metadata/unity_name = "hat"
+metadata/unity_source = "Assets/prefabs/pickupable/hat.prefab"
+
+[node name="hat" type="MeshInstance3D" parent="." unique_id=1913614302]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.003106, 0.093065, 0.082263)
+cast_shadow = 0
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "hat"
+
+[node name="hat_001" type="MeshInstance3D" parent="." unique_id=1441984680]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.003106, 0.093065, 0.082263)
+cast_shadow = 0
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "hat.001"
+
+[node name="Collider" type="Node3D" parent="." unique_id=669016181]
+transform = Transform3D(1, 0, 0, 0, 0.985854, -0.167604, 0, 0.167604, 0.985854, 0, 0.026, 0.085)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=94505505]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=605751584]
+shape = SubResource("BoxShape3D_bgfin")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=61066457]
+transform = Transform3D(1, 0, 0, 0, 0.985854, -0.167604, 0, 0.167604, 0.985854, 0, 0.089, 0.095)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1452569029]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=1095484529]
+shape = SubResource("BoxShape3D_2q3rj")
+
+[node name="hat (1)" type="MeshInstance3D" parent="." unique_id=376497711]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.003106, 0.093065, 0.082263)
+cast_shadow = 3
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "hat (1)"
+
+[node name="hat_001 (1)" type="MeshInstance3D" parent="." unique_id=209809020]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.003106, 0.093065, 0.082263)
+cast_shadow = 3
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "hat.001 (1)"

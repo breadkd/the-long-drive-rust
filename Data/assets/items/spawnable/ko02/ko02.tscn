@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://slwvhqlo0xfs"]
+
+[ext_resource type="Shape3D" uid="uid://cap0lk76mu600" path="res://assets/items/spawnable/ko02/ko02_meshes/collision/sphere_convex.res" id="1"]
+[ext_resource type="ArrayMesh" uid="uid://48t5ew3l5ok" path="res://assets/items/spawnable/ko02/ko02_meshes/sphere.res" id="2"]
+[ext_resource type="Material" uid="uid://cu1prsw0u0ljs" path="res://assets/shared/materials/rock_cliff_granite4_1k_albedo.tres" id="3"]
+[ext_resource type="PackedScene" uid="uid://bx0kughml28ub" path="res://assets/items/seat/seat.tscn" id="4"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="5"]
+
+[node name="KO02" type="Node3D" unique_id=1421312072]
+metadata/unity_name = "KO02"
+metadata/unity_source = "Assets/prefabs/spawnable/KO02.prefab"
+
+[node name="ko02" type="Node3D" parent="." unique_id=1164095110]
+transform = Transform3D(48.569, 0, 0, 0, -4e-06, -56.85095, 0, 77.5759, -3e-06, 0, 0.262885, 0)
+metadata/unity_name = "ko02"
+
+[node name="Collider" type="StaticBody3D" parent="ko02" unique_id=1039569577]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="ko02/Collider" unique_id=459158147]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+shape = ExtResource("1")
+
+[node name="mesh" type="MeshInstance3D" parent="ko02" unique_id=1018209434]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("3")
+metadata/mesh_part = true
+
+[node name="Seat" parent="." unique_id=342055690 instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.071, 0.75, 0.006)
+
+[node name="SitPos" parent="Seat" index="0" unique_id=285010829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
+
+[node name="grassDisplacement" type="MeshInstance3D" parent="." unique_id=85777739]
+transform = Transform3D(-48.569, 0, 0, 0, -1.1e-05, 56.85095, 0, 77.5759, 6e-06, 0, 2.089, 0)
+layers = 128
+cast_shadow = 0
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("5")
+metadata/unity_name = "grassDisplacement"
+metadata/unity_layer = "displacement"
+
+[node name="Impostor" type="Node3D" parent="." unique_id=1403931115]
+metadata/unity_name = "Impostor"
+
+[editable path="Seat"]

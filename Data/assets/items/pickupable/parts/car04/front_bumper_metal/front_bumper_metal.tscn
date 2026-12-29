@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://bgcibiy7orort"]
+
+[ext_resource type="ArrayMesh" uid="uid://dbux5nb45scnv" path="res://assets/shared/meshes/car04_meshes/fr_bumper.res" id="1"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://d0lfbtrru33v4" path="res://assets/shared/meshes/car04_meshes/buper_index.res" id="3"]
+[ext_resource type="Material" uid="uid://b77ws87o7xilg" path="res://assets/shared/materials/index.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://b7r7rwal2btj8" path="res://assets/shared/meshes/car04_meshes/bumper_muanyag.res" id="5"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e7v4h"]
+size = Vector3(0.7270967, 0.09716314, 0.066193104)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vdbwk"]
+size = Vector3(0.21977206, 0.09459096, 0.066193104)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ktebq"]
+size = Vector3(0.7270967, 0.09716314, 0.066193104)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n2b8b"]
+size = Vector3(0.21977206, 0.09459096, 0.066193104)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ii2ts"]
+size = Vector3(0.44228375, 0.10848169, 0.0745704)
+
+[node name="FrontBumperMetal" type="Node3D" unique_id=1653354140]
+metadata/unity_name = "FrontBumperMetal"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car04/FrontBumperMetal.prefab"
+
+[node name="fr bumper" type="MeshInstance3D" parent="." unique_id=1145354990]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99987, 0, 99.99987, 1.2e-05, 0, -0.12, 0.06)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "fr bumper"
+
+[node name="buper index" type="MeshInstance3D" parent="." unique_id=543913006]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99987, 0, 99.99987, 1.2e-05, 0, -0.12, 0.06)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "buper index"
+
+[node name="bumper muanyag" type="MeshInstance3D" parent="." unique_id=1296364886]
+transform = Transform3D(-100, 0, 0, 0, -1.2e-05, 99.99987, 0, 99.99987, 1.2e-05, 0, -0.070039, 0.085333)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "bumper muanyag"
+
+[node name="PartConDarkmetal" type="Node3D" parent="." unique_id=1646961881]
+metadata/unity_name = "PartConDarkmetal"
+
+[node name="Collider" type="Node3D" parent="." unique_id=147218127 groups=["Metal"]]
+transform = Transform3D(0.990026, 0, 0.140882, 0, 1, 0, -0.140882, 0, 0.990026, -0.351, -0.069, 0.041)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=562279825]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=505907142]
+shape = SubResource("BoxShape3D_e7v4h")
+
+[node name="Collider (1)" type="Node3D" parent="." unique_id=756707971 groups=["Metal"]]
+transform = Transform3D(0.204572, 0, 0.978852, 0, 1, 0, -0.978852, 0, 0.204572, -0.7225, -0.069, 0.2178)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (1)" unique_id=1019669234]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (1)/Collider" unique_id=2069896325]
+shape = SubResource("BoxShape3D_vdbwk")
+
+[node name="Collider (2)" type="Node3D" parent="." unique_id=728348659 groups=["Metal"]]
+transform = Transform3D(0.990026, 0, -0.140884, 0, 1, 0, 0.140884, 0, 0.990026, 0.351, -0.069, 0.041)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (2)" unique_id=1788570930]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (2)/Collider" unique_id=500963966]
+shape = SubResource("BoxShape3D_ktebq")
+
+[node name="Collider (3)" type="Node3D" parent="." unique_id=1898190304 groups=["Metal"]]
+transform = Transform3D(0.204564, 0, -0.978853, 0, 1, 0, 0.978853, 0, 0.204564, 0.7225, -0.069, 0.2178)
+metadata/unity_name = "Collider (3)"
+
+[node name="Collider" type="StaticBody3D" parent="Collider (3)" unique_id=1002112939]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider (3)/Collider" unique_id=1108078937]
+shape = SubResource("BoxShape3D_n2b8b")
+
+[node name="LicensePlate" type="Node3D" parent="." unique_id=1014836568]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.0773, -0.037)
+metadata/unity_name = "LicensePlate"
+
+[node name="Collider" type="StaticBody3D" parent="LicensePlate" unique_id=309117433]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="LicensePlate/Collider" unique_id=1752117758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.014983)
+shape = SubResource("BoxShape3D_ii2ts")

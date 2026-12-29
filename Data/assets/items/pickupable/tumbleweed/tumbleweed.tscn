@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dcqu1i36pvwhw"]
+
+[ext_resource type="PackedScene" uid="uid://dt3toqkv65ubd" path="res://assets/items/pickupable/tumbleweed/thumbleweed.glb" id="1"]
+[ext_resource type="Material" uid="uid://cxyxhjwmaowcq" path="res://assets/items/pickupable/tumbleweed/thumbleweed.tres" id="2"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_an2v1"]
+radius = 0.66
+
+[node name="tumbleweed" type="Node3D" unique_id=820914710]
+metadata/unity_name = "tumbleweed"
+metadata/unity_source = "Assets/prefabs/pickupable/tumbleweed.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=351348187 groups=["Wood"]]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=1164466639]
+collision_mask = 4039039487
+
+[node name="Sphere" type="CollisionShape3D" parent="Collider/Collider" unique_id=1886989328]
+shape = SubResource("SphereShape3D_an2v1")
+
+[node name="thumbleweed" parent="Collider" unique_id=943456005 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "thumbleweed"
+
+[node name="Circle" parent="Collider/thumbleweed" index="0" unique_id=1515627204]
+surface_material_override/0 = ExtResource("2")
+
+[editable path="Collider/thumbleweed"]

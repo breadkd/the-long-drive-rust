@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://y0huhye2wfla"]
+
+[ext_resource type="ArrayMesh" uid="uid://cqr2v7jv232b8" path="res://assets/items/pickupable/parts/clock/clock_meshes/min_cock.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://cfi54wkcwpsme" path="res://assets/items/pickupable/parts/clock/clock_meshes/horus_cock.res" id="3"]
+[ext_resource type="Material" uid="uid://bfjgmcrogm1l" path="res://assets/shared/materials/darkmetal1_used.tres" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://f1ty7a08aif8" path="res://assets/items/pickupable/parts/clock/clock_meshes/cock.res" id="5"]
+[ext_resource type="Material" uid="uid://cov505ob3wq0v" path="res://assets/shared/materials/fem5.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://p2y0ulkth5uo" path="res://assets/items/pickupable/parts/clock/clock_meshes/cockstick.res" id="7"]
+[ext_resource type="Material" uid="uid://c8jug80jott2k" path="res://assets/shared/materials/fem5nemcsillog.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://cxertnvxx3e62" path="res://assets/items/pickupable/parts/clock/clock_meshes/szamlap.res" id="9"]
+[ext_resource type="Material" uid="uid://bmo31hv1036hn" path="res://assets/items/pickupable/parts/clock/cockszamlap.tres" id="10"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bkc0s"]
+size = Vector3(0.033393547, 0.015612086, 0.032355055)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ppktt"]
+size = Vector3(0.08369594, 0.088026166, 0.0517727)
+
+[node name="clock" type="Node3D" unique_id=578560574]
+metadata/unity_name = "clock"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/clock.prefab"
+
+[node name="TekeroCollider" type="Node3D" parent="." unique_id=855917130]
+transform = Transform3D(-1, 0, 0, 0, 1, -0.000349, 0, -0.000349, -1, 0, 0.0551, -1.9e-05)
+metadata/unity_name = "TekeroCollider"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="TekeroCollider" unique_id=1438321940]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="TekeroCollider/Collider" unique_id=935311194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001149, -0.000864)
+shape = SubResource("BoxShape3D_bkc0s")
+
+[node name="Collider" type="Node3D" parent="." unique_id=1796807520 groups=["Metal"]]
+transform = Transform3D(-1, 0, 0, 0, 1, -0.000349, 0, -0.000349, -1, 0, 0, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=526258808]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1592330104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001149, -0.000864)
+shape = SubResource("BoxShape3D_ppktt")
+
+[node name="Min" type="Node3D" parent="." unique_id=1732452285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.02188)
+metadata/unity_name = "Min"
+
+[node name="min cock" type="MeshInstance3D" parent="Min" unique_id=718541368]
+transform = Transform3D(0.809017, -0.587785, 0, -0.587785, -0.809017, 0, 0, 0, -1, 0, 0, -0.002523)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "min cock"
+
+[node name="Hour" type="Node3D" parent="." unique_id=810468686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.019358)
+metadata/unity_name = "Hour"
+
+[node name="horus cock" type="MeshInstance3D" parent="Hour" unique_id=875657712]
+transform = Transform3D(0.809017, -0.587785, 0, -0.587785, -0.809017, 0, 0, 0, -1, 0, 0, 0.002523)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "horus cock"
+
+[node name="clock" type="Node3D" parent="." unique_id=878103304]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "clock"
+
+[node name="cock" type="MeshInstance3D" parent="clock" unique_id=1986181347]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "cock"
+
+[node name="cockstick" type="MeshInstance3D" parent="clock" unique_id=1726852534]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, -0.000183, 0.03352, -0.000116)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "cockstick"
+
+[node name="szamlap" type="MeshInstance3D" parent="clock" unique_id=1007529959]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("10")
+metadata/unity_name = "szamlap"

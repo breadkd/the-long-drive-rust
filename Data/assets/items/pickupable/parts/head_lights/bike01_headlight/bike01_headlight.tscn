@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://beseg04acahcu"]
+
+[ext_resource type="ArrayMesh" uid="uid://vtvhrbqgg1tx" path="res://assets/shared/meshes/bike01_meshes/headlight.res" id="1"]
+[ext_resource type="Material" uid="uid://dmyx351wlq6yd" path="res://assets/shared/materials/plasticfem.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://dfv8uvd6rtu8d" path="res://assets/shared/meshes/bike01_meshes/headlight_001.res" id="3"]
+[ext_resource type="Material" uid="uid://cngn3xk27h0y5" path="res://assets/items/pickupable/parts/head_lights/_shared/kocka_lamp.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qe8gv"]
+size = Vector3(0.09338677, 0.08659713, 0.09362629)
+
+[node name="Bike01Headlight" type="Node3D" unique_id=1567079258]
+metadata/unity_name = "Bike01Headlight"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/HeadLights/Bike01Headlight.prefab"
+
+[node name="headlight" type="MeshInstance3D" parent="." unique_id=157967046]
+transform = Transform3D(-1, 0, 0, 0, 0.91276, 0.408495, 0, 0.408495, -0.91276, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "headlight"
+
+[node name="headlight_001" type="MeshInstance3D" parent="." unique_id=991831943]
+transform = Transform3D(-1, 0, 0, 0, 0.91276, 0.408495, 0, 0.408495, -0.91276, 0, 0.001862, -0.04897)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("4")
+metadata/unity_name = "headlight.001"
+
+[node name="Tompitott" type="Node3D" parent="." unique_id=1446297037]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.006, -0.003, -0.066)
+metadata/unity_name = "Tompitott"
+
+[node name="Fenyszoro" type="Node3D" parent="." unique_id=1378351845]
+transform = Transform3D(1, 0, 0, 0, 0.986286, 0.165048, 0, -0.165048, 0.986286, 0.006, -0.003, -0.066)
+metadata/unity_name = "Fenyszoro"
+
+[node name="Collider" type="Node3D" parent="." unique_id=216941933 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0023, -0.0029)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=908717746]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1999518250]
+shape = SubResource("BoxShape3D_qe8gv")

@@ -1,0 +1,23 @@
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://bsj1gemcwy8av"]
+
+[ext_resource type="Texture2D" uid="uid://c4t1xpljqmh07" path="res://assets/shared/textures/rustyship.jpg" id="1"]
+[ext_resource type="Texture2D" uid="uid://cfcv1cxs0d1yg" path="res://assets/shared/textures/rustyship_height.jpg" id="2"]
+[ext_resource type="Texture2D" uid="uid://bawyauhpmiab0" path="res://assets/shared/textures/rustyship_normal.jpg" id="3"]
+[ext_resource type="Texture2D" uid="uid://cdukojddphexv" path="res://assets/shared/textures/rustyship_orm.jpg" id="4"]
+
+[resource]
+resource_name = "rustyship"
+albedo_texture = ExtResource("1")
+orm_texture = ExtResource("4")
+normal_enabled = true
+normal_scale = 0.5
+normal_texture = ExtResource("3")
+heightmap_enabled = true
+heightmap_scale = 0.14
+heightmap_deep_parallax = true
+heightmap_min_layers = 8
+heightmap_max_layers = 32
+heightmap_texture = ExtResource("2")
+texture_filter = 5
+metadata/unity_source = "Assets/materials/rustyship.mat"
+metadata/note = "PBR from the rust photo itself (tools: its height, normal and ORM maps): rust rough and dull, bare metal smoother and a little metallic; deep parallax"

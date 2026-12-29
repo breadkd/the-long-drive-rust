@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://dldngqjeisrj3"]
+
+[ext_resource type="ArrayMesh" uid="uid://cxnuxct1ws838" path="res://assets/shared/meshes/oldpetrolstation_meshes/cylinder.res" id="1"]
+[ext_resource type="Material" uid="uid://i2k0u16ercxd" path="res://assets/items/pickupable/cans/vodor/fem01.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://bsluv0ydh0cx1" path="res://assets/items/tank_cap/tank_cap.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://daxcs36w7y08d" path="res://assets/items/pickupable/cans/vodor/hole24.glb" id="4"]
+[ext_resource type="Material" uid="uid://fgfscqja6000" path="res://assets/items/pickupable/cans/vodor/fluid_graphic.tres" id="5"]
+[ext_resource type="Material" uid="uid://d0u2id56kiv7" path="res://assets/shared/materials/redlamp.tres" id="6"]
+[ext_resource type="Material" uid="uid://bydmr4tfuhq61" path="res://assets/shared/materials/light_small_blue_off.tres" id="7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m1thg"]
+size = Vector3(0.15, 0.1, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rvn3v"]
+size = Vector3(0.24, 0.1, 0.24)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_hvbx1"]
+radius = 0.14
+height = 0.35
+
+[sub_resource type="SphereMesh" id="SphereMesh_vlr1r"]
+
+[node name="Vodor" type="Node3D" unique_id=1705482032]
+metadata/unity_name = "Vodor"
+metadata/unity_source = "Assets/prefabs/pickupable/cans/Vodor.prefab"
+
+[node name="Vodor" type="MeshInstance3D" parent="." unique_id=1785320954]
+transform = Transform3D(-19.015919, 0, 0, 0, -2e-06, 19.015902, 0, 19.015902, 2e-06, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Vodor"
+
+[node name="GameObject" type="Node3D" parent="." unique_id=984774000 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.138, 0)
+metadata/unity_name = "GameObject"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject" unique_id=1592742602]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject/Collider" unique_id=1776331255]
+shape = SubResource("BoxShape3D_m1thg")
+
+[node name="GameObject (1)" type="Node3D" parent="." unique_id=532669171 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.137, 0)
+metadata/unity_name = "GameObject (1)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject (1)" unique_id=208121871]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="GameObject (1)/Collider" unique_id=450414748]
+shape = SubResource("BoxShape3D_rvn3v")
+
+[node name="GameObject (2)" type="Node3D" parent="." unique_id=1993555210 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0021, 0)
+metadata/unity_name = "GameObject (2)"
+
+[node name="Collider" type="StaticBody3D" parent="GameObject (2)" unique_id=125182482]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="GameObject (2)/Collider" unique_id=1174082759]
+shape = SubResource("CapsuleShape3D_hvbx1")
+
+[node name="TankCap" parent="." unique_id=1874327601 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.2109, 0)
+
+[node name="Quad" type="Node3D" parent="." unique_id=1930371625]
+metadata/unity_name = "Quad"
+
+[node name="Hole24" parent="." unique_id=390293053 instance=ExtResource("4")]
+transform = Transform3D(-0.275, 0, 0, 0, 0.275, 0, 0, 0, -0.275, 0, 0.019, 0)
+metadata/unity_name = "Hole24"
+
+[node name="Cylinder" parent="Hole24" index="0" unique_id=77657171]
+surface_material_override/0 = ExtResource("5")
+
+[node name="Full" parent="." unique_id=658141299 instance=ExtResource("4")]
+transform = Transform3D(-0.31, 0, 0, 0, 0.31, 0, 0, 0, -0.31, 0, 0.181, 0)
+visible = false
+metadata/unity_name = "Full"
+
+[node name="Empty" parent="." unique_id=15611798 instance=ExtResource("4")]
+transform = Transform3D(-0.2275, 0, 0, 0, 0.2275, 0, 0, 0, -0.2275, 0, -0.1665, 0)
+visible = false
+metadata/unity_name = "Empty"
+
+[node name="FluidGraphic" type="Node3D" parent="." unique_id=135773697]
+metadata/unity_name = "FluidGraphic"
+
+[node name="MaxPosV" type="MeshInstance3D" parent="." unique_id=796872239]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 0, 0, 0)
+layers = 0
+cast_shadow = 0
+mesh = SubResource("SphereMesh_vlr1r")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "MaxPosV"
+
+[node name="PartoclePos" type="Node3D" parent="MaxPosV" unique_id=149660124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+metadata/unity_name = "PartoclePos"
+
+[node name="MinPosV" type="MeshInstance3D" parent="." unique_id=1193195679]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 0, 0, 0)
+layers = 0
+cast_shadow = 0
+mesh = SubResource("SphereMesh_vlr1r")
+surface_material_override/0 = ExtResource("7")
+metadata/unity_name = "MinPosV"
+
+[editable path="Hole24"]
+[editable path="Full"]
+[editable path="Empty"]

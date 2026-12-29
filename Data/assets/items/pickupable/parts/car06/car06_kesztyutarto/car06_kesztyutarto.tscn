@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://b13kq4vbj1pwf"]
+
+[ext_resource type="ArrayMesh" uid="uid://sm0xr4qgos03" path="res://assets/shared/meshes/car06_meshes/glove_store_door.res" id="1"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jgg7d"]
+size = Vector3(0.29246378, 0.01509423, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bxhh1"]
+size = Vector3(0.28970397, 0.014968764, 0.12354855)
+
+[node name="Car06Kesztyutarto" type="Node3D" unique_id=1486022195]
+metadata/unity_name = "Car06Kesztyutarto"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car06/Car06Kesztyutarto.prefab"
+
+[node name="Car06Kesztyutarto" type="Node3D" parent="." unique_id=940618893]
+metadata/unity_name = "Car06Kesztyutarto"
+
+[node name="glove store door" type="MeshInstance3D" parent="Car06Kesztyutarto" unique_id=410821972]
+transform = Transform3D(1, 1e-06, 0, 0, 0, -1, -1e-06, 1, 0, -0.026604, -6.8e-05, 0.000278)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "glove store door"
+
+[node name="Collider (1)" type="Node3D" parent="Car06Kesztyutarto" unique_id=838333857]
+transform = Transform3D(1, 0, 0, 0, 0.588928, 0.808186, 0, -0.808186, 0.588928, -0.0214, 0.0184, 0.0197)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="Car06Kesztyutarto/Collider (1)" unique_id=725747578]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Car06Kesztyutarto/Collider (1)/Collider" unique_id=682028086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.005545, 0, 0)
+shape = SubResource("BoxShape3D_jgg7d")
+
+[node name="Collider (2)" type="Node3D" parent="Car06Kesztyutarto/Collider (1)" unique_id=1749210834]
+transform = Transform3D(1, 0, 0, 0, 0.839765, -0.54295, 0, 0.54295, 0.839765, 0, -0.0306, 0.0673)
+metadata/unity_name = "Collider (2)"
+
+[node name="Collider" type="StaticBody3D" parent="Car06Kesztyutarto/Collider (1)/Collider (2)" unique_id=1944101153]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Car06Kesztyutarto/Collider (1)/Collider (2)/Collider" unique_id=1030967504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.005545, -0.000399, 0)
+shape = SubResource("BoxShape3D_bxhh1")

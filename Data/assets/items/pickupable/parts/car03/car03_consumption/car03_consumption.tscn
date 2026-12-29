@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bdn6nvyfsxiyy"]
+
+[ext_resource type="PackedScene" uid="uid://d2ayu73ipe1bw" path="res://assets/items/pickupable/parts/car03/car03_consumption/car03consumptionmeter.glb" id="1"]
+[ext_resource type="Material" uid="uid://c6oo2axamlggs" path="res://assets/items/pickupable/parts/car03/car03_consumption/tarbancconsumption.tres" id="2"]
+[ext_resource type="Material" uid="uid://dle14yfs3et6k" path="res://assets/shared/materials/light_small_green_off.tres" id="3"]
+[ext_resource type="Material" uid="uid://dai66csdn3mt3" path="res://assets/items/pickupable/parts/_shared/light_small_yellow_off.tres" id="4"]
+[ext_resource type="Material" uid="uid://bsx2pv36f3dvh" path="res://assets/shared/materials/light_small_red_off.tres" id="5"]
+[ext_resource type="Material" uid="uid://cntwkj7whaslf" path="res://assets/shared/materials/pleximaterial.tres" id="6"]
+
+[node name="Car03Consumption" type="Node3D" unique_id=1696807986]
+metadata/unity_name = "Car03Consumption"
+metadata/unity_source = "Assets/prefabs/pickupable/parts/Car03/Car03Consumption.prefab"
+
+[node name="tarbancconsumption" parent="." unique_id=1760579530 instance=ExtResource("1")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "tarbancconsumption"
+
+[node name="kijelzo" parent="tarbancconsumption" index="0" unique_id=1605777153]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Plane" parent="tarbancconsumption" index="1" unique_id=799313548]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Plane_001" parent="tarbancconsumption" index="2" unique_id=556181004]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Plane_002" parent="tarbancconsumption" index="3" unique_id=1237815861]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Plane_003" parent="tarbancconsumption" index="4" unique_id=137115746]
+surface_material_override/0 = ExtResource("3")
+
+[node name="Plane_004" parent="tarbancconsumption" index="5" unique_id=1498731020]
+surface_material_override/0 = ExtResource("4")
+
+[node name="Plane_005" parent="tarbancconsumption" index="6" unique_id=1185706338]
+surface_material_override/0 = ExtResource("4")
+
+[node name="Plane_006" parent="tarbancconsumption" index="7" unique_id=582735936]
+surface_material_override/0 = ExtResource("5")
+
+[node name="plexi" parent="tarbancconsumption" index="8" unique_id=1137310838]
+surface_material_override/0 = ExtResource("6")
+
+[editable path="tarbancconsumption"]

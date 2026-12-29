@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_bumper_front_chrome.res" id="1"]
+[ext_resource type="ArrayMesh" path="res://assets/items/cars/car12/car12_bumper_front_plastic_black.res" id="2"]
+
+[node name="Car12FrontBumper" type="Node3D" unique_id=1669924863]
+
+[node name="car 12 front bumper chrome" type="MeshInstance3D" parent="." unique_id=626839175]
+mesh = ExtResource("1")
+metadata/tld_cond = ["car 12 front bumper chrome", "metals", false, []]
+
+[node name="car 12 front bumper plastic black" type="MeshInstance3D" parent="." unique_id=374321970]
+mesh = ExtResource("2")
+metadata/tld_cond = ["car 12 front bumper plastic black", "leather", false, []]

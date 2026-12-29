@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ueg7lao3e1ce"]
+
+[ext_resource type="Script" uid="uid://c868i2xnoklk2" path="res://addons/alapok_net/demo/net_demo.gd" id="1"]
+
+[node name="NetDemo" type="Node3D" unique_id=12891479]
+editor_description = "A small yard for multiplayer: crates, a door and its switch."
+script = ExtResource("1")

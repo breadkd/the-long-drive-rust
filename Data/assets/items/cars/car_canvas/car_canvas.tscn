@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://de53t1m1dvxrn"]
+
+[node name="CarCanvas" type="Node3D" unique_id=391217420]
+metadata/unity_name = "CarCanvas"
+metadata/unity_layer = "UI"
+metadata/unity_source = "Assets/prefabs/cars/CarCanvas.prefab"
+
+[node name="kmhstuff" type="Node3D" parent="." unique_id=444269595]
+metadata/unity_name = "kmhstuff"
+metadata/unity_layer = "UI"
+
+[node name="kmh" type="Node3D" parent="kmhstuff" unique_id=1061245943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -574, 320.4, 0.0283)
+metadata/unity_name = "kmh"
+metadata/unity_layer = "UI"
+
+[node name="mrpm" type="Node3D" parent="kmhstuff" unique_id=679081373]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -277.29993, 320.47015, 0.0285)
+metadata/unity_name = "mrpm"
+metadata/unity_layer = "UI"
+
+[node name="gear" type="Node3D" parent="kmhstuff" unique_id=998351094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -53, 294.6, 0)
+metadata/unity_name = "gear"
+metadata/unity_layer = "UI"
+
+[node name="tank" type="Node3D" parent="kmhstuff" unique_id=1505274152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 186, 396.62, 0)
+metadata/unity_name = "tank"
+metadata/unity_layer = "UI"
+
+[node name="distance" type="Node3D" parent="kmhstuff" unique_id=133000239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200.45001, 326.3, -0.001)
+metadata/unity_name = "distance"
+metadata/unity_layer = "UI"
+
+[node name="temp" type="Node3D" parent="kmhstuff" unique_id=1872003102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -392, 399.92, 0.031)
+metadata/unity_name = "temp"
+metadata/unity_layer = "UI"

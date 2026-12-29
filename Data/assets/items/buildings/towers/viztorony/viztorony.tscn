@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://b22sdus1x07tt"]
+
+[ext_resource type="PackedScene" uid="uid://d0bb6m4gk8quq" path="res://assets/items/obj_remove_quad/obj_remove_quad.tscn" id="1"]
+[ext_resource type="Material" uid="uid://dcsgc4v1baqhb" path="res://assets/shared/materials/izzo.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://c6o0b8uvvr17t" path="res://assets/items/buildings/csap/csap.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://b4r3pvb0a8qyw" path="res://assets/items/buildings/towers/viztorony/0viztorony.glb" id="4"]
+[ext_resource type="Material" uid="uid://djc3tmba51aqk" path="res://assets/shared/surfaces/house_brick/house_brick.tres" id="5"]
+[ext_resource type="Shape3D" uid="uid://bwoqwkopyin2f" path="res://assets/items/buildings/towers/viztorony/0viztorony_meshes/collision/viztorony_002_concave.res" id="6"]
+[ext_resource type="Material" uid="uid://cj4hjpm7tu5v3" path="res://assets/shared/surfaces/csernobilfal/csernobilfal.tres" id="7"]
+[ext_resource type="Shape3D" uid="uid://feakhdt61fw2" path="res://assets/items/buildings/towers/viztorony/0viztorony_meshes/collision/viztorony_001_concave.res" id="8"]
+[ext_resource type="Shape3D" uid="uid://daglxj7vborth" path="res://assets/items/buildings/towers/viztorony/0viztorony_meshes/collision/viztorony_005_concave.res" id="9"]
+[ext_resource type="Material" uid="uid://bgc48l821gtyg" path="res://assets/shared/materials/house_wall.tres" id="10"]
+[ext_resource type="Shape3D" uid="uid://buwq70phg5q7o" path="res://assets/items/buildings/towers/viztorony/0viztorony_meshes/collision/viztorony_concave.res" id="11"]
+[ext_resource type="Shape3D" uid="uid://cuwg8hkeh7rgn" path="res://assets/items/buildings/towers/viztorony/0viztorony_meshes/collision/viztorony_003_concave.res" id="12"]
+[ext_resource type="Material" uid="uid://v3vcw683ayyh" path="res://assets/shared/materials/fem2.tres" id="13"]
+[ext_resource type="Shape3D" uid="uid://dgdkdrmne8q3" path="res://assets/items/buildings/towers/viztorony/0viztorony_meshes/collision/viztorony_004_concave.res" id="14"]
+[ext_resource type="Material" uid="uid://bmy0hp0714jyg" path="res://assets/shared/materials/grass_displacement_red.tres" id="15"]
+[ext_resource type="PackedScene" uid="uid://bp46b6t6ebgia" path="res://assets/items/buildings/buildings_road_desert/1_underground/1_underground.tscn" id="16"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_q65fe"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d2hsm"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ohuyg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kviyx"]
+radius = 5.43
+height = 27.42
+
+[node name="Viztorony" type="Node3D" unique_id=1147837158]
+metadata/unity_name = "Viztorony"
+metadata/unity_source = "Assets/prefabs/buildings/towers/Viztorony.prefab"
+
+[node name="ObjRemoveQuad" parent="." unique_id=497703908 instance=ExtResource("1")]
+transform = Transform3D(600, 0, 0, 0, 100, 0, 0, 0, 600, 0, 0, 0)
+visible = false
+
+[node name="Point Light" type="Node3D" parent="." unique_id=336273478]
+transform = Transform3D(0, 0, -0.1, -0.1, 0, 0, 0, 0.1, 0, 4.175998, 2.686, -0.01)
+metadata/unity_name = "Point Light"
+
+[node name="Cube" type="MeshInstance3D" parent="Point Light" unique_id=536188531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.01)
+mesh = SubResource("BoxMesh_q65fe")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Cube"
+
+[node name="Collider" type="StaticBody3D" parent="Point Light/Cube" unique_id=509302106]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Point Light/Cube/Collider" unique_id=2054892776]
+shape = SubResource("BoxShape3D_d2hsm")
+
+[node name="Csap" parent="." unique_id=178804396 instance=ExtResource("3")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 5.3594, 2.5, -0.01)
+
+[node name="0viztorony" parent="." unique_id=1812060941 instance=ExtResource("4")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+metadata/unity_name = "0viztorony"
+
+[node name="Viztorony_002" parent="0viztorony" index="0" unique_id=2120578835]
+surface_material_override/0 = ExtResource("5")
+
+[node name="Collider" type="StaticBody3D" parent="0viztorony/Viztorony_002" index="0" unique_id=1298457184]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="0viztorony/Viztorony_002/Collider" unique_id=2082341816]
+shape = ExtResource("6")
+
+[node name="Viztorony_001" parent="0viztorony" index="1" unique_id=469642119]
+surface_material_override/0 = ExtResource("7")
+
+[node name="Collider" type="StaticBody3D" parent="0viztorony/Viztorony_001" index="0" unique_id=1093757379]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="0viztorony/Viztorony_001/Collider" unique_id=1259620452]
+shape = ExtResource("8")
+
+[node name="Viztorony_005" parent="0viztorony" index="2" unique_id=663875563]
+surface_material_override/0 = ExtResource("7")
+
+[node name="Collider" type="StaticBody3D" parent="0viztorony/Viztorony_005" index="0" unique_id=1257650337]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="0viztorony/Viztorony_005/Collider" unique_id=2074141172]
+shape = ExtResource("9")
+
+[node name="Viztorony" parent="0viztorony" index="3" unique_id=415644530]
+surface_material_override/0 = ExtResource("10")
+
+[node name="Collider" type="StaticBody3D" parent="0viztorony/Viztorony" index="0" unique_id=2124676224]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="0viztorony/Viztorony/Collider" unique_id=1415575553]
+shape = ExtResource("11")
+
+[node name="Viztorony_003" parent="0viztorony" index="4" unique_id=1227901714]
+surface_material_override/0 = ExtResource("5")
+
+[node name="Collider" type="StaticBody3D" parent="0viztorony/Viztorony_003" index="0" unique_id=708820872]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="0viztorony/Viztorony_003/Collider" unique_id=1113945429]
+shape = ExtResource("12")
+
+[node name="Viztorony_004" parent="0viztorony" index="5" unique_id=475715795]
+surface_material_override/0 = ExtResource("13")
+
+[node name="Collider" type="StaticBody3D" parent="0viztorony/Viztorony_004" index="0" unique_id=1907160658]
+collision_mask = 4039039487
+
+[node name="Mesh" type="CollisionShape3D" parent="0viztorony/Viztorony_004/Collider" unique_id=366282682]
+shape = ExtResource("14")
+
+[node name="GrassDisplacement" type="MeshInstance3D" parent="0viztorony" unique_id=1619111060]
+transform = Transform3D(-11.5, 0, 0, 0, 1, 0, 0, 0, -11.5, 0, 2.96, 0)
+layers = 128
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_ohuyg")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "GrassDisplacement"
+metadata/unity_layer = "displacement"
+
+[node name="Impostor" type="Node3D" parent="." unique_id=266958866]
+metadata/unity_name = "Impostor"
+
+[node name="Interior (2)" type="Node3D" parent="." unique_id=745990790]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 12.32, 0)
+metadata/unity_name = "Interior (2)"
+metadata/unity_layer = "interior"
+
+[node name="Collider" type="StaticBody3D" parent="Interior (2)" unique_id=1126828253]
+collision_layer = 8192
+collision_mask = 4028899528
+
+[node name="Capsule" type="CollisionShape3D" parent="Interior (2)/Collider" unique_id=1679329342]
+shape = SubResource("CapsuleShape3D_kviyx")
+
+[node name="1Underground" parent="." unique_id=1631008291 instance=ExtResource("16")]
+
+[editable path="0viztorony"]

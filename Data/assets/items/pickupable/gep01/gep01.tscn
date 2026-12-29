@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://byxm11meshcft"]
+
+[ext_resource type="PackedScene" uid="uid://bl8lwour30lp5" path="res://assets/items/pickupable/gep01/gep01.glb" id="1"]
+[ext_resource type="Material" uid="uid://ci4jtx28jbnm1" path="res://assets/items/pickupable/gep01/gep01.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_512et"]
+size = Vector3(0.27, 0.05, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uu0u8"]
+size = Vector3(0.1, 0.1, 0.1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_ul30w"]
+
+[node name="gep01" type="Node3D" unique_id=814413690]
+metadata/unity_name = "gep01"
+metadata/unity_source = "Assets/prefabs/pickupable/gep01.prefab"
+
+[node name="Collider" type="Node3D" parent="." unique_id=265385787 groups=["ContainsMetal"]]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.0012, 0.0064)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=245296263]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1634451797]
+shape = SubResource("BoxShape3D_512et")
+
+[node name="gep01" parent="." unique_id=977246576 instance=ExtResource("1")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0, 0)
+metadata/unity_name = "gep01"
+
+[node name="C64" parent="gep01" index="0" unique_id=597780647]
+surface_material_override/0 = ExtResource("2")
+
+[node name="Camera" type="Node3D" parent="." unique_id=1711240485]
+metadata/unity_name = "Camera"
+metadata/unity_layer = "ray"
+
+[node name="Collider" type="StaticBody3D" parent="Camera" unique_id=1935194849]
+collision_layer = 512
+collision_mask = 4026532040
+
+[node name="Box" type="CollisionShape3D" parent="Camera/Collider" unique_id=1715017434]
+shape = SubResource("BoxShape3D_uu0u8")
+
+[node name="Canvas" type="Node3D" parent="." unique_id=279154299]
+transform = Transform3D(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+visible = false
+metadata/unity_name = "Canvas"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="OS" type="Node3D" parent="Canvas" unique_id=1504936360]
+metadata/unity_name = "OS"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Back" type="Node3D" parent="Canvas/OS" unique_id=853387303]
+metadata/unity_name = "Back"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Front" type="Node3D" parent="Canvas/OS" unique_id=2002718965]
+metadata/unity_name = "Front"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Cursor" type="Node3D" parent="Canvas/OS/Front" unique_id=291725978]
+metadata/unity_name = "Cursor"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Text" type="Node3D" parent="Canvas/OS/Front" unique_id=347790180]
+metadata/unity_name = "Text"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="InputField" type="Node3D" parent="Canvas/OS" unique_id=1525052409]
+metadata/unity_name = "InputField"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Placeholder" type="Node3D" parent="Canvas/OS/InputField" unique_id=1304332481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, -4.5, 0)
+metadata/unity_name = "Placeholder"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Text" type="Node3D" parent="Canvas/OS/InputField" unique_id=620260037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, -4.5, 0)
+metadata/unity_name = "Text"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="New Sprite" type="Node3D" parent="Canvas" unique_id=37936815]
+metadata/unity_name = "New Sprite"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Image" type="Node3D" parent="Canvas" unique_id=1562137540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -208.7, 46.1, 0)
+metadata/unity_name = "Image"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Image (1)" type="Node3D" parent="Canvas" unique_id=2071786099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -208.7, -39.2, 0)
+metadata/unity_name = "Image (1)"
+metadata/unity_layer = "Ignore Raycast"
+
+[node name="Quad" type="MeshInstance3D" parent="Canvas" unique_id=52740260]
+transform = Transform3D(320, 0, 0, 0, 240, 0, 0, 0, 1, 0, 0, 0.45)
+visible = false
+layers = 2
+cast_shadow = 0
+mesh = SubResource("QuadMesh_ul30w")
+metadata/unity_name = "Quad"
+metadata/unity_layer = "Ignore Raycast"
+
+[editable path="gep01"]

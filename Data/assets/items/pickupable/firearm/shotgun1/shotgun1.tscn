@@ -1,0 +1,342 @@
+[gd_scene format=3 uid="uid://dcym2usaqgjyy"]
+
+[ext_resource type="ArrayMesh" uid="uid://cxulbjoj6n7j3" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/ammo.res" id="1"]
+[ext_resource type="Material" uid="uid://bybln7wsyvaa0" path="res://assets/items/pickupable/firearm/_shared/ammo_tex.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://2wnw2pu4ocdq" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/ammoused.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://c6hmfe8uyo48a" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/barrelmetal.res" id="4"]
+[ext_resource type="ArrayMesh" uid="uid://d16kvoyur6tvi" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/barrelmetalsawed.res" id="5"]
+[ext_resource type="Material" uid="uid://cqtt7qbsnsri6" path="res://assets/shared/materials/metal1_used.tres" id="6"]
+[ext_resource type="ArrayMesh" uid="uid://dpaylaeqc77w6" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/barrelwood.res" id="7"]
+[ext_resource type="Material" uid="uid://cbv6j0euc0eu7" path="res://assets/shared/materials/firearmwood1used.tres" id="8"]
+[ext_resource type="ArrayMesh" uid="uid://iwiu4px63o2k" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/lock.res" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://hds8gswfotyc" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/stockmetal.res" id="10"]
+[ext_resource type="ArrayMesh" uid="uid://cmjplue0isbip" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/stockwood.res" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://dgfs30rdmuguq" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/triggerl.res" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://ohq6oltptjua" path="res://assets/items/pickupable/firearm/_shared/shotgun4_meshes/triggerr.res" id="13"]
+[ext_resource type="ArrayMesh" uid="uid://n0gl3nw024nb" path="res://assets/shared/meshes/legpuska_meshes/plane_003.res" id="14"]
+[ext_resource type="Material" uid="uid://4ta2bwbwpcgk" path="res://assets/shared/materials/darkmetal0_new.tres" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://50c0j06jt1cv" path="res://assets/shared/meshes/legpuska_meshes/plane_004.res" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://dh38pyupd8od3" path="res://assets/shared/meshes/legpuska_meshes/tus.res" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://dt4fcrqahqv41" path="res://assets/shared/meshes/legpuska_meshes/barrel_001.res" id="18"]
+[ext_resource type="Material" uid="uid://bh728dulagr4x" path="res://assets/shared/materials/ezust.tres" id="19"]
+[ext_resource type="ArrayMesh" uid="uid://cl514p4g77eie" path="res://assets/shared/meshes/legpuska_meshes/plane.res" id="20"]
+[ext_resource type="ArrayMesh" uid="uid://dxvgpybpq2b2u" path="res://assets/shared/meshes/legpuska_meshes/lehuzo.res" id="21"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rjfav"]
+size = Vector3(0.030766562, 0.06779149, 0.21137694)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_uqdq0"]
+radius = 0.0095
+height = 0.6
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bhutk"]
+radius = 0.0095
+height = 0.6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ufapd"]
+size = Vector3(0.033198223, 0.022255875, 0.1926705)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rigis"]
+size = Vector3(0.030766562, 0.035627205, 0.16513743)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vc223"]
+size = Vector3(0.025, 0.1, 0.6)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iinay"]
+radius = 0.008
+height = 0.69480854
+
+[sub_resource type="SphereMesh" id="SphereMesh_bk1la"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_pxn1m"]
+radius = 0.008
+height = 0.3
+
+[node name="Shotgun1" type="Node3D" unique_id=1521249963]
+metadata/unity_name = "Shotgun1"
+metadata/unity_source = "Assets/prefabs/pickupable/firearm/Shotgun1.prefab"
+
+[node name="shotgun4" type="Node3D" parent="." unique_id=1562352534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0094, 0.0976)
+metadata/unity_name = "shotgun4"
+
+[node name="RHPos" type="Node3D" parent="shotgun4" unique_id=1972327478]
+transform = Transform3D(0.280885, 0.959742, 0, -0.957508, 0.280231, 0.068189, 0.065444, -0.019153, 0.997672, 0.02, -0.054, 0.08)
+metadata/unity_name = "RHPos"
+
+[node name="Collder (1)" type="Node3D" parent="shotgun4" unique_id=627730310 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 0.962146, -0.272536, 0, 0.272536, 0.962146, 0, -0.08, 0.3294)
+metadata/unity_name = "Collder (1)"
+
+[node name="Collider" type="StaticBody3D" parent="shotgun4/Collder (1)" unique_id=752511516]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="shotgun4/Collder (1)/Collider" unique_id=572086920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004343, -0.081983)
+shape = SubResource("BoxShape3D_rjfav")
+
+[node name="S" type="Node3D" parent="shotgun4" unique_id=1229671876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01523, -0.59054)
+metadata/unity_name = "S"
+
+[node name="Barrel" type="Node3D" parent="shotgun4" unique_id=1661436634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.002983, -0.05604)
+metadata/unity_name = "Barrel"
+
+[node name="Ammo" type="MeshInstance3D" parent="shotgun4/Barrel" unique_id=1695392983]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.010714, 0.016649, 0.057765)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Ammo"
+
+[node name="AmmoUsed" type="MeshInstance3D" parent="shotgun4/Barrel" unique_id=1828560223]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.010714, 0.016649, 0.057765)
+visible = false
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "AmmoUsed"
+
+[node name="BarrelMetal" type="MeshInstance3D" parent="shotgun4/Barrel" unique_id=1509487309]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("4")
+metadata/unity_name = "BarrelMetal"
+
+[node name="BarrelMetalSawed" type="MeshInstance3D" parent="shotgun4/Barrel" unique_id=1603864411]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+visible = false
+mesh = ExtResource("5")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "BarrelMetalSawed"
+
+[node name="BarrelWood" type="MeshInstance3D" parent="shotgun4/Barrel" unique_id=948072629]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("7")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "BarrelWood"
+
+[node name="Collider" type="Node3D" parent="shotgun4/Barrel" unique_id=1248281647 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0101, 0.0177, -0.2385)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="shotgun4/Barrel/Collider" unique_id=1676624462]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="shotgun4/Barrel/Collider/Collider" unique_id=2145521475]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_uqdq0")
+
+[node name="Collider (1)" type="Node3D" parent="shotgun4/Barrel" unique_id=956203089 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0101, 0.0177, -0.2385)
+metadata/unity_name = "Collider (1)"
+
+[node name="Collider" type="StaticBody3D" parent="shotgun4/Barrel/Collider (1)" unique_id=1349679903]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="shotgun4/Barrel/Collider (1)/Collider" unique_id=528046516]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_bhutk")
+
+[node name="Collder" type="Node3D" parent="shotgun4/Barrel" unique_id=896995163 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0035, -0.0049)
+metadata/unity_name = "Collder"
+
+[node name="Collider" type="StaticBody3D" parent="shotgun4/Barrel/Collder" unique_id=2104401207]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="shotgun4/Barrel/Collder/Collider" unique_id=363594168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.006128, -0.091335)
+shape = SubResource("BoxShape3D_ufapd")
+
+[node name="LHPosR" type="Node3D" parent="shotgun4/Barrel" unique_id=1886895143]
+transform = Transform3D(2e-06, -9.7e-05, -100.00018, -2.994501, 99.95534, -9.7e-05, 99.9553, 2.994502, -1e-06, 0, 0.0133, -0.3389)
+metadata/unity_name = "LHPosR"
+
+[node name="Ammo (1)" type="MeshInstance3D" parent="shotgun4/Barrel" unique_id=669555510]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.010714, 0.016649, 0.057765)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Ammo (1)"
+
+[node name="LHPosDef" type="Node3D" parent="shotgun4/Barrel" unique_id=907907795]
+transform = Transform3D(0, 1e-06, -1, 0.029946, -0.999552, -1e-06, -0.999552, -0.029946, 0, 0, -0.010217, -0.12746)
+metadata/unity_name = "LHPosDef"
+
+[node name="LHPos" type="Node3D" parent="shotgun4/Barrel" unique_id=1050652396]
+transform = Transform3D(0, 1e-06, -1, 0.029946, -0.999552, -1e-06, -0.999552, -0.029946, 0, 0, -0.010217, -0.12746)
+metadata/unity_name = "LHPos"
+
+[node name="GameObject" type="Node3D" parent="shotgun4" unique_id=1449322556]
+transform = Transform3D(0.9948, 0.016007, -0.10058, -0.042995, 0.961262, -0.272264, 0.092325, 0.275172, 0.956952, 0, 0.021906, 0.021915)
+metadata/unity_name = "GameObject"
+
+[node name="Lock" type="MeshInstance3D" parent="shotgun4/GameObject" unique_id=1177711769]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("9")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "Lock"
+
+[node name="StockMetal" type="MeshInstance3D" parent="shotgun4" unique_id=710713458]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.013666, 0.000726)
+mesh = ExtResource("10")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "StockMetal"
+
+[node name="StockWood" type="MeshInstance3D" parent="shotgun4" unique_id=1524848772]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.013666, 0.000726)
+mesh = ExtResource("11")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "StockWood"
+
+[node name="TriggerL" type="MeshInstance3D" parent="shotgun4" unique_id=1471878793]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.002, -0.021636, 0.044357)
+mesh = ExtResource("12")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "TriggerL"
+
+[node name="TriggerR" type="MeshInstance3D" parent="shotgun4" unique_id=635618019]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.002, -0.021636, 0.044357)
+mesh = ExtResource("13")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "TriggerR"
+
+[node name="Collder (2)" type="Node3D" parent="shotgun4" unique_id=1834654739 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 0.947399, -0.320054, 0, 0.320054, 0.947399, 0, -0.0402, 0.1335)
+metadata/unity_name = "Collder (2)"
+
+[node name="Collider" type="StaticBody3D" parent="shotgun4/Collder (2)" unique_id=2133236465]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="shotgun4/Collder (2)/Collider" unique_id=762181581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005919, -0.058862)
+shape = SubResource("BoxShape3D_rigis")
+
+[node name="ScrollPos" type="Node3D" parent="." unique_id=1716096202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0364, 0.1065)
+metadata/unity_name = "ScrollPos"
+
+[node name="Tus" type="Node3D" parent="." unique_id=1471923081]
+visible = false
+metadata/unity_name = "Tus"
+
+[node name="LEGPUSKA" type="Node3D" parent="Tus" unique_id=204976025]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 0)
+metadata/unity_name = "LEGPUSKA"
+
+[node name="Plane_003" type="MeshInstance3D" parent="Tus/LEGPUSKA" unique_id=1280955731]
+transform = Transform3D(-0.999552, 0, 0.029946, -0.029946, 0, -0.999552, 0, -1, 0, -0.146422, -0.043925, 0)
+mesh = ExtResource("14")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "Plane.003"
+
+[node name="Plane_004" type="MeshInstance3D" parent="Tus/LEGPUSKA" unique_id=1092384442]
+transform = Transform3D(-0.999552, 0, 0.029946, -0.029946, 0, -0.999552, 0, -1, 0, -0.154226, -0.02259, 0)
+mesh = ExtResource("16")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "Plane.004"
+
+[node name="TUS" type="MeshInstance3D" parent="Tus/LEGPUSKA" unique_id=699815724]
+transform = Transform3D(-0.999552, 0, 0.029946, -0.029946, 0, -0.999552, 0, -1, 0, -0.060572, -0.003998, 0)
+mesh = ExtResource("17")
+surface_material_override/0 = ExtResource("8")
+metadata/unity_name = "TUS"
+
+[node name="LHPosAmmo" type="Node3D" parent="Tus" unique_id=605442728]
+transform = Transform3D(0.000272, -2.994318, -99.95534, 0.000123, 99.955345, -2.994318, 100.00014, -0.000115, 0.000276, 0, 0.023, -0.0506)
+metadata/unity_name = "LHPosAmmo"
+
+[node name="Collider" type="Node3D" parent="Tus" unique_id=1252630910 groups=["Wood"]]
+transform = Transform3D(1, 0, 0, 0, 0.993458, -0.114195, 0, 0.114195, 0.993458, 0, -0.0292, 0.1834)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Tus/Collider" unique_id=157658032]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Tus/Collider/Collider" unique_id=1098882335]
+shape = SubResource("BoxShape3D_vc223")
+
+[node name="Collider2" type="Node3D" parent="Tus" unique_id=458913301 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0.0263, -0.1469)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Tus/Collider2" unique_id=587860859]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Tus/Collider2/Collider" unique_id=659513694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.002596, 0)
+shape = SubResource("CapsuleShape3D_iinay")
+
+[node name="Barrel" type="Node3D" parent="Tus" unique_id=1364786042]
+transform = Transform3D(0, 0, 1, 1, -0.000263, 0, 0.000263, 1, 0, 0, 0.026597, -0.018093)
+metadata/unity_name = "Barrel"
+
+[node name="CsuszoCucc" type="Node3D" parent="Tus/Barrel" unique_id=2019043463]
+transform = Transform3D(100.00006, 0, 0, 0, 100.00008, 0, 0, 0, 100.000015, 0, 0, 0)
+metadata/unity_name = "CsuszoCucc"
+
+[node name="BARREL_001" type="MeshInstance3D" parent="Tus/Barrel/CsuszoCucc" unique_id=1137505338]
+transform = Transform3D(-0.01, 0, 0, 0, 3e-06, -0.01, 0, -0.01, -3e-06, 0, 0, 0)
+mesh = ExtResource("18")
+surface_material_override/0 = ExtResource("6")
+metadata/unity_name = "BARREL.001"
+
+[node name="Csuszocucc0" type="Node3D" parent="Tus/Barrel" unique_id=137043861]
+transform = Transform3D(100.00006, 0, 0, 0, 100.00008, 0, 0, 0, 100.000015, 0, 0, 0)
+metadata/unity_name = "Csuszocucc0"
+
+[node name="CsuszoCucc1" type="Node3D" parent="Tus/Barrel" unique_id=493766244]
+transform = Transform3D(100.00006, 0, 0, 0, 100.00008, 0, 0, 0, 100.000015, 0, 0.0676, 0)
+metadata/unity_name = "CsuszoCucc1"
+
+[node name="BBAmmo" type="MeshInstance3D" parent="Tus/Barrel" unique_id=421847061]
+transform = Transform3D(0.005, 0, 0, 0, 0.005, 0, 0, 0, 0.005, 0.002392, -0.040908, 0)
+visible = false
+mesh = SubResource("SphereMesh_bk1la")
+surface_material_override/0 = ExtResource("19")
+metadata/unity_name = "BBAmmo"
+
+[node name="Rot01P" type="Node3D" parent="Tus" unique_id=1732100647]
+transform = Transform3D(100.0001, 0, 0, 0, 100.00005, 0, 0, 0, 100.00006, 0, 0.017897, -0.102881)
+metadata/unity_name = "Rot01P"
+
+[node name="Rot01" type="Node3D" parent="Tus/Rot01P" unique_id=1083605531]
+metadata/unity_name = "Rot01"
+
+[node name="Plane" type="MeshInstance3D" parent="Tus/Rot01P/Rot01" unique_id=1383588417]
+transform = Transform3D(0, -0.01, 0, -0.000299, 0, -0.009996, 0.009996, 0, -0.000299, 0, 0, 0)
+mesh = ExtResource("20")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "Plane"
+
+[node name="Rot2P" type="Node3D" parent="Tus/Rot01P/Rot01" unique_id=869071791]
+transform = Transform3D(1, 0, 1e-06, 1e-06, -0.000263, -1, 0, 1, -0.000263, 0, -0.000216, -0.000925)
+metadata/unity_name = "Rot2P"
+
+[node name="Rot02" type="Node3D" parent="Tus/Rot01P/Rot01/Rot2P" unique_id=1915084505]
+metadata/unity_name = "Rot02"
+
+[node name="LEHUZO" type="MeshInstance3D" parent="Tus/Rot01P/Rot01/Rot2P/Rot02" unique_id=443139098]
+transform = Transform3D(0, -0.01, -3e-06, 0, 3e-06, -0.01, 0.01, 0, 0, 0, 0, 0)
+mesh = ExtResource("21")
+surface_material_override/0 = ExtResource("15")
+metadata/unity_name = "LEHUZO"
+
+[node name="Collider" type="Node3D" parent="Tus/Rot01P/Rot01/Rot2P/Rot02" unique_id=1130798455 groups=["Metal"]]
+transform = Transform3D(0, -3e-06, 0.01, 0, -0.01, -3e-06, 0.01, 0, 0, 5.5e-05, -0.000706, 0)
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Tus/Rot01P/Rot01/Rot2P/Rot02/Collider" unique_id=1209086313]
+collision_mask = 4039039487
+
+[node name="Capsule" type="CollisionShape3D" parent="Tus/Rot01P/Rot01/Rot2P/Rot02/Collider/Collider" unique_id=1502104464]
+shape = SubResource("CapsuleShape3D_pxn1m")
+
+[node name="partconmetal" type="Node3D" parent="." unique_id=48468340]
+metadata/unity_name = "partconmetal"
+
+[node name="partconwood" type="Node3D" parent="." unique_id=815041688]
+metadata/unity_name = "partconwood"
+
+[node name="Flash" type="Node3D" parent="." unique_id=891883114 groups=["Metal"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02621, -0.503)
+visible = false
+metadata/unity_name = "Flash"

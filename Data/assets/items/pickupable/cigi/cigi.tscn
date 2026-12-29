@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://b1mj2y7plkg40"]
+
+[ext_resource type="ArrayMesh" uid="uid://bxhr2y11qpamw" path="res://assets/items/pickupable/cigi/ujcigik_meshes/nymphonia.res" id="1"]
+[ext_resource type="Material" uid="uid://c47nwvrctmlcg" path="res://assets/items/pickupable/cigi/cigaretta.tres" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://bx71c70j517ou" path="res://assets/items/pickupable/cigi/ujcigik_meshes/szopjale.res" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://det7iw2jtmwqp" path="res://assets/items/pickupable/cigi/ujcigik_meshes/telinyom.res" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o1ijj"]
+size = Vector3(0.0005997108, 0.0002127406, 0.00082826253)
+
+[node name="Cigi" type="Node3D" unique_id=575036690]
+metadata/unity_name = "Cigi"
+metadata/unity_source = "Assets/prefabs/pickupable/Cigi.prefab"
+
+[node name="Nymphonia" type="MeshInstance3D" parent="." unique_id=978915071]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Nymphonia"
+
+[node name="Szopjále" type="MeshInstance3D" parent="." unique_id=86650273]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Szopjále"
+
+[node name="Telinyom" type="MeshInstance3D" parent="." unique_id=734505158]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("4")
+surface_material_override/0 = ExtResource("2")
+metadata/unity_name = "Telinyom"
+
+[node name="Collider" type="Node3D" parent="." unique_id=205628505]
+metadata/unity_name = "Collider"
+
+[node name="Collider" type="StaticBody3D" parent="Collider" unique_id=2056376338]
+collision_mask = 4039039487
+
+[node name="Box" type="CollisionShape3D" parent="Collider/Collider" unique_id=1827761890]
+shape = SubResource("BoxShape3D_o1ijj")

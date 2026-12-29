@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://lt3i76t6s60i"]
+
+[ext_resource type="Script" uid="uid://dhxt0btd3jub5" path="res://addons/tld_items/car01teszt_vehicle.gd" id="1"]
+
+[node name="Car01teszt" type="RigidBody3D" unique_id=484793420]
+linear_damp_mode = 1
+script = ExtResource("1")
+build_default_car = false
+base_mass = 750.0
+center_of_mass_offset = Vector3(0, -0.35, 0.45)
+suspension_length = 0.3
+spring = 18000.0
+damping = 1050.0
+rolling_resistance = 1.5
+rolling_coef = 0.012
+engine_force = 1900.0
+brake_force = 7000.0
+top_speed = 1750.0
+engine_power = 19700.0
+max_speed = 35.0
+air_drag = 0.18
+third_person_distance = 5.5
+third_person_height = 0.9
