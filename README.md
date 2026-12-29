@@ -6,6 +6,8 @@ A high-performance Windows port of *The Long Drive* running on a custom Rust eng
 
 Extract `TheLongDriveRust-Windows.zip` from **Releases** and run `TheLongDriveRust.exe`. Keep the complete `Data/` folder beside the EXE.
 
+**Updating from v0.1.0?** Close the game and replace just `TheLongDriveRust.exe` with the standalone EXE from v0.1.1. Keep your existing `Data/` and `saves/` folders. Everyone in a co-op session needs the same build.
+
 Press **F1** for controls or **Shift + P** for the performance monitor. Saves and settings live in `saves/rust/`.
 
 ## Inside the engine
