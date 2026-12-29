@@ -21,7 +21,7 @@ Both games ran separately on a Ryzen 5 3600 and Radeon RX 6600 with the same car
 
 Extract `TheLongDriveRust-Windows.zip` from **Releases** and run `TheLongDriveRust.exe`. Keep the complete `Data/` folder beside the EXE.
 
-**Updating from v0.1.0?** Close the game and replace just `TheLongDriveRust.exe` with the standalone EXE from v0.1.1. Keep your existing `Data/` and `saves/` folders. Everyone in a co-op session needs the same build.
+**Already have the game?** Close it and replace `TheLongDriveRust.exe` with the standalone EXE from the latest release. The `Data/` folder is unchanged in v0.1.2. Keep your `saves/` folder and make sure everyone in your co-op session uses the same version.
 
 Press **F1** for controls or **Shift + P** for the performance monitor. Saves and settings live in `saves/rust/`.
 
@@ -30,7 +30,7 @@ Press **F1** for controls or **Shift + P** for the performance monitor. Saves an
 | System | How it works |
 | --- | --- |
 | Rendering | The engine uses wgpu with DirectX 12 or Vulkan. It skips objects outside the camera view and draws repeated models in batches. |
-| Simulation | Physics runs at 120 Hz by default. Rendering runs independently and smooths camera and vehicle motion between physics updates. |
+| Simulation | Physics runs at 120 Hz by default. The renderer smooths player animation, camera movement and vehicle motion between physics updates. |
 | Vehicles | The vehicle model simulates engine torque, gear changes, suspension travel and tyre grip. Rapier handles loose items and detached parts. |
 | World streaming | Background workers build terrain in 256-metre tiles. The engine adds detail as you approach and releases distant tiles as you drive away. |
 | Interface | The engine draws menus and the HUD from the original layouts, theme and artwork at the display's resolution. |
