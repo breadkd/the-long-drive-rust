@@ -21,7 +21,7 @@ Both games ran separately on a Ryzen 5 3600 and Radeon RX 6600 with the same car
 
 Extract `TheLongDriveRust-Windows.zip` from **Releases** and run `TheLongDriveRust.exe`. Keep the complete `Data/` folder beside the EXE.
 
-**Already have the game?** Close it and replace `TheLongDriveRust.exe` with the standalone EXE from the latest release. The `Data/` folder is unchanged in v0.1.2. Keep your `saves/` folder and make sure everyone in your co-op session uses the same version.
+**Updating to v0.1.3?** Close the game and replace `TheLongDriveRust.exe` with the standalone EXE from Releases. Keep your existing `Data/` and `saves/` folders. **Everyone in a co-op session needs the new EXE.**
 
 Press **F1** for controls or **Shift + P** for the performance monitor. Saves and settings live in `saves/rust/`.
 
@@ -46,3 +46,5 @@ Press **F1** for controls or **Shift + P** for the performance monitor. Saves an
 Use the same build on both PCs. Choose **Multiplayer → Host → Host friends** and send the invite privately. Your friend selects **Join → Paste invite → Join**. Compare the six digits before accepting.
 
 The host runs the world and keeps the save. Sessions are unlisted and use an iroh relay by default. When the host exits, the session ends.
+
+The host checks part removals and fittings so two players can’t take the same wheel. Park and leave the driver’s seat before a friend works on the car. Passengers can use the headlights, cabin switches and radio. Radio settings sync across the session, though playback can be at a different point on each PC.
