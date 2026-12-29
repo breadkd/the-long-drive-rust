@@ -2,6 +2,21 @@
 
 A high-performance Windows port of *The Long Drive* running on a custom Rust engine. The engine handles rendering, physics, audio and multiplayer. It loads the original game's assets directly from `Data/` and runs without Godot.
 
+## 1440p benchmark
+
+On this 24-second drive, the Rust port averaged **456.8 FPS**, about **6.2×** the original Godot build's **73.6 FPS**.
+
+https://github.com/user-attachments/assets/bdfddfb8-fc48-432e-aad0-4ea47f6099c2
+
+[Download the 1440p MP4 (33 MB)](https://github.com/breadkd/the-long-drive-rust/releases/download/v0.1.1/The-Long-Drive-Godot-vs-Rust-1440p.mp4)
+
+| Build | Average FPS | 1% low FPS | CPU usage | GPU usage |
+| --- | ---: | ---: | ---: | ---: |
+| Original (Godot) | 73.6 | 42.2 | 12.2% | 73.8% |
+| Rust port | **456.8** | **262.0** | 3.1% | 85.4% |
+
+Both games ran separately on a Ryzen 5 3600 and Radeon RX 6600 with the same car and world seed. Each used its own High preset at 2560 × 1440 with VSync and frame limits off. The video plays at 30 FPS. The counters show each game's measured performance.
+
 ## Play on Windows
 
 Extract `TheLongDriveRust-Windows.zip` from **Releases** and run `TheLongDriveRust.exe`. Keep the complete `Data/` folder beside the EXE.
